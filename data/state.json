@@ -382,7 +382,12 @@
     "careers.icrc.org/job/Geneva-%28GVA%29-Global-Affairs-Associate-34135/1459453533",
     "kariyerkapisi.gov.tr/IlanDetay?i=fbe6dbe7-e178-4680-8509-e91d11d9e505",
     "ipam.ucla.edu/programs/student-research-programs/research-in-industrial-projects-for-students-rips-2027-los-angeles",
-    "fulbright.org.tr/burs/17/Fulbright-E%C4%9Fitimde-M%C3%BCkemmeliyet-ve-Ba%C5%9Far%C4%B1-Program%C4%B1"
+    "fulbright.org.tr/burs/17/Fulbright-E%C4%9Fitimde-M%C3%BCkemmeliyet-ve-Ba%C5%9Far%C4%B1-Program%C4%B1",
+    "newsroom.hlf-foundation.org/news/article/the-application-process-for-the-14th-heidelberg-laureate-forum-has-begun",
+    "jackson.yale.edu/international-leadership-center/yale-world-fellows",
+    "docs.google.com/forms/d/e/1FAIpQLSef4QYeYFK7WqjH9yAo8EDbfNcWq8WSdYBSZu9DxR93WR2H0Q/viewform",
+    "ait.ac.th/apply-online",
+    "volunteer.2027istanbul.org"
   ],
   "outbox": [
     {
@@ -556,34 +561,6 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
-    "100d8b4dbae2": {
-      "apply_link_id": 3,
-      "apply_url": "https://scholars.richmond.edu/",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "The USA scholarships for international students follow a competitive selection process.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, yemek ve konaklama)",
-      "highlights_tr": [
-        "Tam eğitim, konaklama ve yemek desteği",
-        "4 yıllık lisans eğitimi süresince geçerli",
-        "5.500 dolara kadar ek zenginleştirme hibesi"
-      ],
-      "id": "100d8b4dbae2",
-      "is_opportunity": true,
-      "message_id": 80,
-      "organization": "University of Richmond",
-      "organization_domain": "richmond.edu",
-      "queued_at": "2026-11-21T17:26:42.703551+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/richmond-scholars-program/",
-      "summary_tr": "University of Richmond tarafından sunulan bu lisans burs programı, akademik başarısı yüksek ve liderlik potansiyeli olan uluslararası öğrencilere tam eğitim, konaklama ve yemek desteği sağlar.",
-      "title_tr": "University of Richmond Lisans Burs Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "16d960be27d0": {
       "apply_link_id": 1,
       "apply_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
@@ -617,32 +594,32 @@
       "unclear_reason_tr": "Türkiye'nin TWAS tarafından tanımlanan 'gelişmekte olan ülkeler' listesinde olup olmadığı metinde belirtilmemiştir.",
       "visual_kind": "institution"
     },
-    "2b6f06743729": {
+    "1c97770b971f": {
       "apply_link_id": 1,
-      "apply_url": "https://www.emich.edu/admissions/scholarships/psc.php",
-      "category": "staj",
-      "country_tr": "Tayvan",
-      "deadline": "2027-03-31",
-      "eligibility_evidence": "The international internship is based in Taipei, Taiwan, and applicants must remain in Taiwan throughout the program.",
-      "fee_required": false,
-      "funding_tr": "Ücretli staj",
+      "apply_url": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
+      "category": "diger",
+      "country_tr": "ABD",
+      "deadline": "2026-12-02",
+      "eligibility_evidence": "They should possess citizenship in a nation other than the US.",
+      "fee_required": true,
+      "funding_tr": "Tam burslu (yaşam masrafları, konaklama, sigorta ve ulaşım)",
       "highlights_tr": [
-        "Doktora öğrencileri için",
-        "10-12 hafta süreli",
-        "Tayvan'da tam zamanlı çalışma"
+        "ABD'de 4 aylık tam burslu program",
+        "5-25 yıl arası iş deneyimi şartı",
+        "Konaklama, sigorta ve ulaşım dahil"
       ],
-      "id": "2b6f06743729",
+      "id": "1c97770b971f",
       "is_opportunity": true,
-      "message_id": 79,
-      "organization": "Google",
-      "organization_domain": "google.com",
-      "queued_at": "2026-11-21T17:26:30.101599+00:00",
+      "message_id": 133,
+      "organization": "Yale University",
+      "organization_domain": "yale.edu",
+      "queued_at": "2026-11-28T20:54:30.927940+00:00",
       "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/google-mechanical-engineer-internship/",
-      "summary_tr": "Google Tayvan ofisinde, makine mühendisliği veya ilgili alanlarda doktora yapan öğrencilere yönelik 10-12 haftalık tam zamanlı ücretli staj programı.",
-      "title_tr": "Google Makine Mühendisliği Stajı 2027 - Tayvan",
+      "source_url": "https://www.opportunitiescircle.com/maurice-r-greenberg-world-fellows-program/",
+      "summary_tr": "Yale Üniversitesi bünyesinde düzenlenen, orta kariyer profesyonellerine yönelik 4 aylık tam burslu bir liderlik ve değişim programıdır.",
+      "title_tr": "Maurice R. Greenberg World Fellows Program 2027",
       "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
     "2efbda7c0630": {
@@ -909,6 +886,39 @@
       "title_tr": "Goldman Sachs 2027 Dönem Dışı Staj Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "86c47676bfb4": {
+      "apply_link_id": 1,
+      "apply_url": "https://ait.ac.th/apply-online/",
+      "category": "burs",
+      "country_tr": "Tayland",
+      "deadline": "2026-12-10",
+      "eligibility_evidence": "The AIT Scholarships are available to candidates from all nationalities, making them truly inclusive and open to individuals from around the world.",
+      "fee_required": true,
+      "funding_tr": "Kısmi burs",
+      "highlights_tr": [
+        "Tüm milletlerden öğrencilere açık",
+        "Yüksek lisans ve doktora seviyesi",
+        "İngilizce yeterlilik şartı aranıyor"
+      ],
+      "id": "86c47676bfb4",
+      "image_queries": [
+        "Asian Institute of Technology campus",
+        "Thailand university students",
+        "international students studying abroad"
+      ],
+      "is_opportunity": true,
+      "message_id": 134,
+      "organization": "Asian Institute of Technology",
+      "organization_domain": "ait.ac.th",
+      "queued_at": "2026-11-28T20:54:43.832865+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/ait-scholarships-in-thailand/",
+      "summary_tr": "Tayland'daki Asian Institute of Technology (AIT) bünyesinde sunulan yüksek lisans ve doktora programları için uluslararası öğrencilere yönelik kısmi burs imkanı.",
+      "title_tr": "AIT 2027 Yüksek Lisans ve Doktora Bursları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
     "b22ad837d4f8": {
@@ -4260,6 +4270,85 @@
       "title_tr": "Fulbright Eğitimde Mükemmeliyet ve Başarı Programı (TEA)",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.newsroom.hlf-foundation.org/news/article/the-application-process-for-the-14th-heidelberg-laureate-forum-has-begun/",
+      "category": "egitim",
+      "country_tr": "Almanya",
+      "deadline": "2027-02-11",
+      "eligibility_evidence": "Applicants from all countries are eligible.",
+      "fee_required": false,
+      "funding_tr": "Tam burs",
+      "highlights_tr": [
+        "Matematik ve Bilgisayar Bilimleri öğrencileri/mezunları",
+        "Tüm masraflar karşılanmaktadır",
+        "Lisans, yüksek lisans, doktora ve doktora sonrası"
+      ],
+      "id": "4e9a4be369e7",
+      "is_opportunity": true,
+      "organization": "Heidelberg Laureate Forum Foundation",
+      "organization_domain": "heidelberg-laureate-forum.org",
+      "queued_at": "2026-11-28T20:54:09.296701+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+      "summary_tr": "Matematik ve Bilgisayar Bilimleri alanındaki genç araştırmacıları, alanında uzman bilim insanlarıyla bir araya getiren tam kapsamlı bir forumdur.",
+      "title_tr": "Heidelberg Laureate Forum 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSef4QYeYFK7WqjH9yAo8EDbfNcWq8WSdYBSZu9DxR93WR2H0Q/viewform",
+      "category": "egitim",
+      "country_tr": "Portekiz",
+      "deadline": "2026-12-01",
+      "eligibility_evidence": "Türkiye’den 10 Katılımcı Aranıyor!",
+      "fee_required": false,
+      "funding_tr": "Seyahat, konaklama ve geçim giderleri karşılanır",
+      "highlights_tr": [
+        "18 yaş ve üzeri başvuru imkanı",
+        "Tüm seyahat ve konaklama masrafları karşılanır",
+        "Youthpass sertifikası verilecektir"
+      ],
+      "id": "3d7e57f044cf",
+      "is_opportunity": true,
+      "organization": "İstanbul Nişantaşı Üniversitesi",
+      "organization_domain": "nisantasi.edu.tr",
+      "queued_at": "2026-11-28T20:54:37.449737+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/portekiz-12-gun-erasmus-projesi/",
+      "summary_tr": "İstanbul Nişantaşı Üniversitesi koordinatörlüğünde Portekiz'de düzenlenecek 12 günlük Erasmus+ eğitim programı, gençlik çalışmaları ve çevik öğrenme yöntemlerine odaklanıyor.",
+      "title_tr": "Portekiz'de 12 Günlük Erasmus+ Eğitim Projesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://volunteer.2027istanbul.org/",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "Türkiye’nin ev sahipliğinde gerçekleştirilecek etkinlik kapsamında katılımcılar, farklı operasyon alanlarında sorumluluk üstlenerek organizasyonun başarılı bir şekilde yürütülmesine katkı sağlayacak.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Uluslararası spor organizasyonu deneyimi",
+        "12 gün sürecek etkinlik dönemi",
+        "Etkinlik yönetimi becerilerini geliştirme"
+      ],
+      "id": "343197cba53a",
+      "is_opportunity": true,
+      "organization": "İstanbul 2027 Avrupa Oyunları",
+      "organization_domain": "2027istanbul.org",
+      "queued_at": "2026-11-28T20:55:05.241854+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/istanbul-2027-avrupa-oyunlari-katilimci-basvurulari/",
+      "summary_tr": "İstanbul 2027 Avrupa Oyunları'nda müsabaka operasyonları, seyirci deneyimi, akreditasyon ve lojistik gibi alanlarda görev alacak gönüllüler aranıyor.",
+      "title_tr": "İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4516,10 +4605,10 @@
       "ts": "2026-11-15T22:45:43.244908+00:00"
     },
     "100d8b4dbae2": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Richmond Scholars Program 2027 in USA | Fully Funded",
-      "ts": "2026-11-21T17:26:42.703569+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of Richmond Lisans Burs Programı 2027",
+      "ts": "2026-11-28T20:53:49.866731+00:00"
     },
     "107a2621e7fd": {
       "reason": "Türkiye'ye kapalı: Confirm that you are the founder, co-founder, or senior-most decision-maker of an organisation that serves people in Pak",
@@ -4718,6 +4807,12 @@
       "status": "rejected",
       "title": "Nükleer Düzenleme Kurumu 8 Sözleşmeli Bilişim Personeli Alacak",
       "ts": "2026-11-18T21:54:35.987944+00:00"
+    },
+    "1c97770b971f": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "Maurice R. Greenberg World Fellows Program 2027",
+      "ts": "2026-11-28T20:54:30.927960+00:00"
     },
     "1d2ca2849d02": {
       "reason": "bekleme süresi doldu",
@@ -4918,10 +5013,10 @@
       "ts": "2026-11-26T09:30:21.280805+00:00"
     },
     "2b6f06743729": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Google Mechanical Engineer Internship 2027 | Paid",
-      "ts": "2026-11-21T17:26:30.101621+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Google Makine Mühendisliği Stajı 2027 - Tayvan",
+      "ts": "2026-11-28T20:53:49.866749+00:00"
     },
     "2b93f398a0fc": {
       "reason": "bekleme süresi doldu",
@@ -5042,6 +5137,12 @@
       "status": "published",
       "title": "Kuzey Makedonya'da Erasmus+ Gençlik Değişimi",
       "ts": "2026-11-16T11:06:22.006226+00:00"
+    },
+    "343197cba53a": {
+      "reason": "",
+      "status": "queued",
+      "title": "İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları",
+      "ts": "2026-11-28T20:55:05.241873+00:00"
     },
     "34442f2e1663": {
       "reason": "",
@@ -5198,6 +5299,12 @@
       "status": "rejected",
       "title": "Benden Olsun Akademi Burs Duyurusu",
       "ts": "2026-11-21T01:29:27.258585+00:00"
+    },
+    "3d7e57f044cf": {
+      "reason": "",
+      "status": "queued",
+      "title": "Portekiz'de 12 Günlük Erasmus+ Eğitim Projesi",
+      "ts": "2026-11-28T20:54:37.449755+00:00"
     },
     "3d89b0d2c276": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5463,6 +5570,12 @@
       "title": "UTRIP Yaz Stajı 2027 - Japonya",
       "ts": "2026-11-26T19:35:10.952904+00:00"
     },
+    "4e9a4be369e7": {
+      "reason": "",
+      "status": "queued",
+      "title": "Heidelberg Laureate Forum 2027",
+      "ts": "2026-11-28T20:54:09.296719+00:00"
+    },
     "4ef46d949125": {
       "reason": "Türkiye'ye kapalı: The Asia Foundation Development Fellows Program 2027 presents a valuable leadership development opportunity for outstand",
       "status": "rejected",
@@ -5630,6 +5743,12 @@
       "status": "expired",
       "title": "RIKEN CBS Yaz Programı 2027 - Japonya",
       "ts": "2026-11-24T00:47:29.533192+00:00"
+    },
+    "5bc7df27152d": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Ücretsiz Yabancı Dil Sertifikası Veren 6 Online Eğitim Platformu",
+      "ts": "2026-11-28T20:54:25.022933+00:00"
     },
     "5c3d11ff6613": {
       "reason": "bekleme süresi doldu",
@@ -6261,6 +6380,12 @@
       "title": "SDG 5 Toplumsal Cinsiyet Eşitliği Burs Programı 2027",
       "ts": "2026-11-24T10:52:10.748248+00:00"
     },
+    "86c47676bfb4": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "AIT Scholarships 2027 | Study in Thailand",
+      "ts": "2026-11-28T20:54:43.832884+00:00"
+    },
     "86ca8e8f911f": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -6771,6 +6896,12 @@
       "title": "JPMorganChase ReEntry Program 2027: 15 Haftalık Ücretli Fellowship",
       "ts": "2026-11-26T09:28:22.634823+00:00"
     },
+    "a9b1ab0d209d": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Letonya , Liepaja : Kısa Dönem Erasmus+ Projesi",
+      "ts": "2026-11-28T20:54:56.628090+00:00"
+    },
     "ab17b962f612": {
       "reason": "",
       "status": "published",
@@ -6956,6 +7087,12 @@
       "status": "rejected",
       "title": "Nalafem Project Coordinator Job Opportunity 2026: Apply for a Fully Remote Programme Coordination Role in Gender Equalit",
       "ts": "2026-11-24T00:49:35.016089+00:00"
+    },
+    "b4e954b31ace": {
+      "reason": "Türkiye'ye kapalı: JPMorgan Chase does not provide employment-based immigration sponsorship, OPT or CPT assistance for this programme.",
+      "status": "rejected",
+      "title": "2027 Chase Leadership Development Program in the USA: Full-Time Analyst Opportunity in Communications at JPMorgan Chase",
+      "ts": "2026-11-28T20:54:18.748533+00:00"
     },
     "b5c375b38d32": {
       "reason": "Türkiye'ye kapalı: This initiative seeks to increase access to quality technical and vocational education for deserving and vulnerable youn",
@@ -7538,6 +7675,12 @@
       "status": "expired",
       "title": "AB Hibe Programlarına Yönelik Proje Hazırlama Eğitimi (Online)",
       "ts": "2026-11-17T03:46:54.669129+00:00"
+    },
+    "e5f281395835": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Norveç , Bergen : 5 Gün Erasmus+ Projesi",
+      "ts": "2026-11-28T20:54:50.422658+00:00"
     },
     "e63b709752e4": {
       "reason": "Türkiye'ye kapalı: Applicants must be resident in the UK, Channel Islands, Isle of Man or Republic of Ireland.",
@@ -8283,6 +8426,11 @@
     "icrc global affairs associate traineeship",
     "gelir i daresi başkanlığı sözleşmeli tekniker giriş sınavı",
     "rips 2027 yaz staj programı abd",
-    "fulbright eğitimde mükemmeliyet ve başarı programı tea"
+    "fulbright eğitimde mükemmeliyet ve başarı programı tea",
+    "heidelberg laureate forum 2027",
+    "maurice r greenberg world fellows program 2027",
+    "portekiz'de 12 günlük erasmus eğitim projesi",
+    "ait 2027 yüksek lisans ve doktora bursları",
+    "i stanbul 2027 avrupa oyunları gönüllü başvuruları"
   ]
 }
