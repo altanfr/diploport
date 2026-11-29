@@ -387,7 +387,8 @@
     "jackson.yale.edu/international-leadership-center/yale-world-fellows",
     "docs.google.com/forms/d/e/1FAIpQLSef4QYeYFK7WqjH9yAo8EDbfNcWq8WSdYBSZu9DxR93WR2H0Q/viewform",
     "ait.ac.th/apply-online",
-    "volunteer.2027istanbul.org"
+    "volunteer.2027istanbul.org",
+    "kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f"
   ],
   "outbox": [
     {
@@ -469,6 +470,16 @@
       "source": "Youthall",
       "title": "Eczacıbaşı Gel Bi‘ Keşfet Webinar Serisi",
       "ts": "2026-11-28T12:56:04.191626+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8892720e-d38e-46f8-994e-138c6d4b7d81",
+      "attempts": 0,
+      "caption": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı\n\nAFAD bünyesinde görevlendirilmek üzere Afet ve Acil Durum Yönetimi Uzman Yardımcısı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.\n\n- A Grubu kariyer meslek pozisyonu\n- Kariyer Kapısı üzerinden başvuru\n- T.C. vatandaşlarına özel\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=8892720e-d38e-46f8-994e-138c6d4b7d81\nTüm fırsatlar: https://diploport.dev/#fbe06e0388f2\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "fbe06e0388f2",
+      "photo_query": "logo: Afet ve Acil Durum Yönetimi Başkanlığı (Vikipedi (tr) sayfa logosu)",
+      "source": "Kariyer Kapısı",
+      "title": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı",
+      "ts": "2026-11-29T10:16:40.625344+00:00"
     }
   ],
   "pending": {
@@ -1539,33 +1550,6 @@
       "title_tr": "Avrupa Konseyi 2027 Gençlik Delegeleri Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8892720e-d38e-46f8-994e-138c6d4b7d81",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "A Grubu kariyer meslek pozisyonu",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "fbe06e0388f2",
-      "is_opportunity": true,
-      "organization": "AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI (AFAD)",
-      "organization_domain": "afad.gov.tr",
-      "queued_at": "2026-11-16T11:05:01.595098+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8892720e-d38e-46f8-994e-138c6d4b7d81",
-      "summary_tr": "AFAD bünyesinde görevlendirilmek üzere Afet ve Acil Durum Yönetimi Uzman Yardımcısı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
-      "title_tr": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -4349,6 +4333,33 @@
       "title_tr": "İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "B Grubu memur alımı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşları için"
+      ],
+      "icon": "landmark",
+      "id": "49e16030cfe3",
+      "is_opportunity": true,
+      "organization": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
+      "organization_domain": "hsk.gov.tr",
+      "queued_at": "2026-11-29T10:16:31.372203+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+      "summary_tr": "Hakimler ve Savcılar Kurulu Başkanlığı bünyesinde B Grubu memur statüsünde 8 personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4393,6 +4404,12 @@
       "status": "expired",
       "title": "Visit Finland'dan 16 Kişiye Ücretsiz Finlandiya Seyahati",
       "ts": "2026-11-10T23:14:22.263532+00:00"
+    },
+    "027729b765b6": {
+      "reason": "Türkiye'ye kapalı: Applicants must be citizens of any of the Commonwealth countries or hold refugee status in a Commonwealth country.",
+      "status": "rejected",
+      "title": "Queen Elizabeth Commonwealth Scholarships 2027 | Fully Funded",
+      "ts": "2026-11-29T10:16:14.273340+00:00"
     },
     "02b414cff81c": {
       "reason": "",
@@ -5516,6 +5533,12 @@
       "title": "TEV Dr. Orhan Birman Tıp Araştırma Bursu",
       "ts": "2026-11-26T19:35:10.952872+00:00"
     },
+    "49e16030cfe3": {
+      "reason": "",
+      "status": "queued",
+      "title": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
+      "ts": "2026-11-29T10:16:31.372220+00:00"
+    },
     "4a003a589fd4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5839,6 +5862,12 @@
       "status": "expired",
       "title": "Etstur - Pricing Data Entry Assistant Specialist",
       "ts": "2026-11-13T22:34:34.615974+00:00"
+    },
+    "622c9cf5e991": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Heidelberg Laureate Forum 2027 in Germany",
+      "ts": "2026-11-29T10:16:38.065655+00:00"
     },
     "626ad2420bcb": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8431,6 +8460,7 @@
     "maurice r greenberg world fellows program 2027",
     "portekiz'de 12 günlük erasmus eğitim projesi",
     "ait 2027 yüksek lisans ve doktora bursları",
-    "i stanbul 2027 avrupa oyunları gönüllü başvuruları"
+    "i stanbul 2027 avrupa oyunları gönüllü başvuruları",
+    "hakimler ve savcılar kurulu başkanlığı 8 personel alımı"
   ]
 }
