@@ -388,7 +388,12 @@
     "docs.google.com/forms/d/e/1FAIpQLSef4QYeYFK7WqjH9yAo8EDbfNcWq8WSdYBSZu9DxR93WR2H0Q/viewform",
     "ait.ac.th/apply-online",
     "volunteer.2027istanbul.org",
-    "kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f"
+    "kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+    "one-future.org/switzerland2027?ref=2",
+    "salto-youth.net/tools/european-training-calendar/training/community-in-action-conflict-transformation-and-emotional-literacy-for-community-building-in-the-context-of-youth-work.15562",
+    "netherlandsandyou.nl/web/turkiye/vacancies-and-internships",
+    "law-ai.org/srf-eu",
+    "equalitynow.bamboohr.com/careers/75"
   ],
   "outbox": [
     {
@@ -572,38 +577,33 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
-    "16d960be27d0": {
+    "16624a3cd069": {
       "apply_link_id": 1,
-      "apply_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
-      "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2027-02-28",
-      "eligibility_evidence": "Candidates must be citizens of eligible developing countries in the Southern Hemisphere, as defined by TWAS.",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
+      "apply_url": "https://one-future.org/switzerland2027/?ref=2",
+      "category": "egitim",
+      "country_tr": "İsviçre",
+      "deadline": "2027-02-20",
+      "eligibility_evidence": "Applicants from all countries are eligible.",
+      "fee_required": true,
+      "funding_tr": "Tam ve kısmi burslu seçenekler",
       "highlights_tr": [
-        "4 yıla kadar tam burslu doktora eğitimi",
-        "Aylık 6.000-7.000 CNY yaşam desteği",
-        "35 yaş sınırı (1 Ocak 1992 ve sonrası doğumlu)"
+        "17-47 yaş arası başvuru imkanı",
+        "Cenevre'de 4 günlük konferans",
+        "Dil yeterlilik belgesi zorunlu değil"
       ],
-      "id": "16d960be27d0",
-      "image_queries": [
-        "University of Chinese Academy of Sciences",
-        "China university campus",
-        "students studying library"
-      ],
+      "id": "16624a3cd069",
       "is_opportunity": true,
-      "message_id": 82,
-      "organization": "ANSO",
-      "organization_domain": "anso.org.cn",
-      "queued_at": "2026-11-22T15:15:36.023156+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/anso-cas-twas-unesco-phd-scholarship/",
-      "summary_tr": "ANSO-CAS-TWAS/UNESCO, gelişmekte olan ülkelerden gelen öğrencilere Çin'de doktora eğitimi için tam burslu program sunmaktadır.",
-      "title_tr": "ANSO-CAS-TWAS/UNESCO Doktora Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Türkiye'nin TWAS tarafından tanımlanan 'gelişmekte olan ülkeler' listesinde olup olmadığı metinde belirtilmemiştir.",
-      "visual_kind": "institution"
+      "message_id": 141,
+      "organization": "One Future Conference Inc.",
+      "organization_domain": "one-future.org",
+      "queued_at": "2026-11-29T19:12:28.347676+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
+      "summary_tr": "Cenevre'de düzenlenecek olan One Future Konferansı, genç liderleri, öğrencileri ve profesyonelleri bir araya getiriyor. Program, katılımcılara ulaşım, konaklama ve yemek gibi çeşitli finansal destekler sunmaktadır.",
+      "title_tr": "One Future Conference İsviçre 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
     },
     "1c97770b971f": {
       "apply_link_id": 1,
@@ -721,39 +721,6 @@
       "title_tr": "Berlin'de İnsani Yardım Araştırma Bursu 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
-    "4cddf0e2a362": {
-      "apply_link_id": 3,
-      "apply_url": "https://aapm.secure-platform.com/gaf/page/dream",
-      "category": "staj",
-      "country_tr": "ABD ve Kanada",
-      "deadline": "2027-02-09",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "6.000$ burs desteği",
-      "highlights_tr": [
-        "10 haftalık yaz araştırma programı",
-        "6.000$ tutarında burs desteği",
-        "Tıbbi fizik alanında mentorluk imkanı"
-      ],
-      "id": "4cddf0e2a362",
-      "image_queries": [
-        "medical physics laboratory",
-        "USA university campus",
-        "science research students"
-      ],
-      "is_opportunity": true,
-      "message_id": 81,
-      "organization": "American Association of Physicists in Medicine",
-      "organization_domain": "aapm.org",
-      "queued_at": "2026-11-22T15:15:28.086887+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/22/aapm-dream-fellowship-2027-in-the-usa-and-canada-6000-stipend-10-week-medical-physics-research-programme-and-mentorship-for-undergraduate-students/",
-      "summary_tr": "AAPM DREAM Fellowship, lisans öğrencilerine ABD ve Kanada'daki kurumlarda 10 haftalık tıbbi fizik araştırma ve mentorluk deneyimi sunan bir programdır.",
-      "title_tr": "AAPM DREAM 2027 Tıbbi Fizik Araştırma Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metin, başvuru için gerekli vatandaşlık veya oturum izni şartlarını belirtmemiş, sadece bu şartların kontrol edilmesi gerektiğini ifade etmiştir.",
       "visual_kind": "scene"
     },
     "5148fd60d2b0": {
@@ -986,6 +953,35 @@
       "title_tr": "Giving Women Project Circle 2027 Kapasite Geliştirme Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "c149a361ea84": {
+      "apply_link_id": 1,
+      "apply_url": "https://equalitynow.bamboohr.com/careers/75",
+      "category": "is",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "However, applicants should consult each individual vacancy announcement to confirm the permitted working locations, geographical restrictions, and any country-specific employment requirements.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Beş farklı profesyonel pozisyon",
+        "Tamamen uzaktan çalışma imkanı",
+        "İnsan hakları odaklı çalışma"
+      ],
+      "id": "c149a361ea84",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 142,
+      "organization": "Equality Now",
+      "organization_domain": "equalitynow.org",
+      "queued_at": "2026-11-29T19:15:54.166454+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/29/equality-now-is-recruiting-for-five-remote-global-opportunities-in-communications-fundraising-legal-equality-and-digital-rights/",
+      "summary_tr": "Equality Now; iletişim, hukuk, dijital haklar ve kaynak geliştirme alanlarında beş farklı uzaktan çalışma pozisyonu için başvuru kabul etmektedir.",
+      "title_tr": "Equality Now Uzaktan Çalışma Fırsatları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "İlan, adayların belirli ülkelerde ikamet etme veya çalışma iznine sahip olma zorunluluğu olup olmadığını belirtmemiştir.",
       "visual_kind": "institution"
     },
     "dc65eab2da25": {
@@ -1378,117 +1374,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
-      "category": "staj",
-      "country_tr": "Japonya",
-      "deadline": "2027-04-15",
-      "eligibility_evidence": "Students can be from any country. There is no restriction on nationality.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (konaklama, ulaşım ve günlük harçlık dahil)",
-      "highlights_tr": [
-        "STEM alanlarında 3-6 ay süreli staj",
-        "Lisans, yüksek lisans ve yeni mezunlara açık",
-        "Dil puanı şartı aranmıyor"
-      ],
-      "id": "7143ff6c115e",
-      "is_opportunity": true,
-      "organization": "Okinawa Institute of Science and Technology",
-      "organization_domain": "oist.jp",
-      "queued_at": "2026-11-15T10:44:56.499787+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/oist-internship-in-japan-fall-2027/",
-      "summary_tr": "Okinawa Bilim ve Teknoloji Enstitüsü (OIST), STEM alanlarında lisans ve yüksek lisans öğrencileri ile yeni mezunlar için Japonya'da 3-6 aylık tam burslu araştırma stajı imkanı sunmaktadır.",
-      "title_tr": "OIST Japonya Araştırma Stajı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc1NODkcd2dY5jejj_eGVLR2yvEeRtlvOc645MQ0naMRES7PQ/viewform",
-      "category": "gonulluluk",
-      "country_tr": "İspanya, Kuzey Makedonya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek, ulaşım ve vize masrafları karşılanır",
-      "highlights_tr": [
-        "18-30 yaş arası gençler başvurabilir",
-        "Konaklama, yemek ve ulaşım masrafları karşılanır",
-        "Katılımcılara Youthpass sertifikası verilir"
-      ],
-      "id": "de8c794be5fa",
-      "image_queries": [
-        "Malaga Spain street",
-        "Spain youth volunteers",
-        "volunteers working together"
-      ],
-      "is_opportunity": true,
-      "organization": "e-gençlik Derneği",
-      "organization_domain": "",
-      "queued_at": "2026-11-15T17:42:11.566441+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-ve-k-makedonyada-kisa-donem-erasmus-projeleri/",
-      "summary_tr": "e-gençlik Derneği, İspanya ve Kuzey Makedonya'da gerçekleştirilecek Avrupa Dayanışma Programı (ESC) gönüllülük projeleri için 18-30 yaş arası katılımcılar arıyor.",
-      "title_tr": "İspanya ve Kuzey Makedonya'da ESC Gönüllülük Projeleri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://studyat.nwpu.edu.cn/info/1011/2120.htm",
-      "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2027-05-20",
-      "eligibility_evidence": "The Northwestern Polytechnical University offers this scholarship in China to students from all around the world.",
-      "fee_required": false,
-      "funding_tr": "Tam veya kısmi burs (öğrenim ücreti, konaklama ve aylık harçlık)",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Farklı burs seviyeleri ile tam veya kısmi destek",
-        "Yaş sınırı: Lisans 23, Yüksek Lisans 30, Doktora 35"
-      ],
-      "id": "5af3ba4b1bbe",
-      "is_opportunity": true,
-      "organization": "Northwestern Polytechnical University",
-      "organization_domain": "nwpu.edu.cn",
-      "queued_at": "2026-11-15T17:42:54.701632+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/npu-president-scholarship-in-china/",
-      "summary_tr": "Northwestern Polytechnical University (NPU) tarafından uluslararası öğrencilere sunulan, lisans, yüksek lisans ve doktora seviyelerinde eğitim imkanı sağlayan burs programıdır.",
-      "title_tr": "NPU President Bursu 2027 - Çin",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe_q8zDZeQZmd8-3BBE6uFEDstlarUrEX27-rRKAuW5OXqZjw/viewform?fbzx=1894055990057895455",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "",
-      "eligibility_evidence": "Türkiye’de ikamet ediyor olmak.",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve 400 Euro'ya kadar seyahat desteği",
-      "highlights_tr": [
-        "Yaş aralığı: 18-26",
-        "Tarih: 25 Ocak – 2 Şubat 2027",
-        "Konu: Belgesel yapımı ve göç"
-      ],
-      "id": "c4c357fce635",
-      "is_opportunity": true,
-      "organization": "",
-      "organization_domain": "",
-      "queued_at": "2026-11-15T17:43:03.293476+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-madrid-7-gun-erasmus-projesi/",
-      "summary_tr": "Madrid'de düzenlenecek Erasmus+ KA152-YOU projesi, belgesel yapımı ve göç temaları üzerine 18-26 yaş arası gençlere yönelik uluslararası bir eğitim deneyimi sunuyor.",
-      "title_tr": "İspanya'da Erasmus+ Gençlik Değişimi: RE-FRAME",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 2,
       "apply_url": "https://apps.adm.s.u-tokyo.ac.jp/UTRIP/",
@@ -4360,6 +4245,95 @@
       "title_tr": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/community-in-action-conflict-transformation-and-emotional-literacy-for-community-building-in-the-context-of-youth-work.15562/",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanır",
+      "highlights_tr": [
+        "13-20 Aralık 2026 tarihleri arasında",
+        "Konaklama ve seyahat masrafları karşılanıyor",
+        "Yaygın eğitim yöntemleriyle uygulamalı çalışma"
+      ],
+      "id": "1ded30d70356",
+      "image_queries": [
+        "Guriezo Cantabria Spain",
+        "Spain Erasmus plus project",
+        "international youth training"
+      ],
+      "is_opportunity": true,
+      "organization": "Erasmus+",
+      "organization_domain": "salto-youth.net",
+      "queued_at": "2026-11-29T19:15:28.223817+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ispanya-guriezo-7-gun-erasmus-projesi/",
+      "summary_tr": "İspanya'nın Guriezo kentinde düzenlenecek 7 günlük Erasmus+ eğitim kursu; çatışma dönüşümü, insan hakları ve toplumsal dayanışma konularında uluslararası deneyim sunuyor.",
+      "title_tr": "İspanya'da Erasmus+ Eğitim Kursu: Guriezo",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.netherlandsandyou.nl/web/turkiye/vacancies-and-internships",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-01",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Ankara'da tam zamanlı çalışma",
+        "6 aylık geçici görev süresi",
+        "En az 10 yıllık mesleki deneyim şartı"
+      ],
+      "id": "e39870f059e9",
+      "is_opportunity": true,
+      "organization": "Hollanda Krallığı Ankara Büyükelçiliği",
+      "organization_domain": "netherlandsandyou.nl",
+      "queued_at": "2026-11-29T19:15:41.658427+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/hollanda-ankara-buyukelciligi-personel-alimi-yapacak/",
+      "summary_tr": "Hollanda Ankara Büyükelçiliği, Ekonomi Bölümü'nde Ocak-Haziran 2027 döneminde görev yapacak tam zamanlı bir Kıdemli Ekonomi Politikaları Danışmanı arıyor.",
+      "title_tr": "Hollanda Ankara Büyükelçiliği Kıdemli Ekonomi Politikaları Danışmanı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://law-ai.org/srf-eu/",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-01-27",
+      "eligibility_evidence": "The Fellowship is open to all nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (Ulaşım, konaklama, yemek ve haftalık ödenek)",
+      "highlights_tr": [
+        "10 haftalık araştırma programı",
+        "Haftalık 1000 GBP ödenek",
+        "Tüm seyahat ve konaklama masrafları karşılanır"
+      ],
+      "id": "b08acdb9b5ba",
+      "image_queries": [
+        "Cambridge University campus",
+        "UK university students",
+        "students studying library"
+      ],
+      "is_opportunity": true,
+      "organization": "Institute for Law & AI",
+      "organization_domain": "law-ai.org",
+      "queued_at": "2026-11-29T19:15:47.839809+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
+      "summary_tr": "Institute for Law & AI tarafından düzenlenen 10 haftalık yaz araştırma programı, yapay zeka hukuku ve politikaları üzerine çalışmak isteyen mezun ve profesyonellere tam burslu katılım imkanı sunuyor.",
+      "title_tr": "Law AI Yaz Araştırma Bursu 2027 - Cambridge, Birleşik Krallık",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4711,6 +4685,12 @@
       "title": "Almanya’da Uzun Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-11-18T13:55:56.126326+00:00"
     },
+    "16624a3cd069": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "One Future Conference Switzerland 2027 (Fully Funded)",
+      "ts": "2026-11-29T19:12:28.347693+00:00"
+    },
     "1697d270e90c": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4718,10 +4698,10 @@
       "ts": "2026-11-27T12:06:26.341037+00:00"
     },
     "16d960be27d0": {
-      "reason": "Türkiye'nin TWAS tarafından tanımlanan 'gelişmekte olan ülkeler' listesinde olup olmadığı metinde belirtilmemiştir.",
-      "status": "pending",
-      "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship in China 2027",
-      "ts": "2026-11-22T15:15:36.023167+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "ANSO-CAS-TWAS/UNESCO Doktora Bursu",
+      "ts": "2026-11-29T19:11:53.052949+00:00"
     },
     "1701b0745250": {
       "reason": "",
@@ -4836,6 +4816,12 @@
       "status": "expired",
       "title": "PBS Accelerator Fellowship 2027–2028",
       "ts": "2026-11-26T19:35:10.953141+00:00"
+    },
+    "1ded30d70356": {
+      "reason": "",
+      "status": "queued",
+      "title": "İspanya'da Erasmus+ Eğitim Kursu: Guriezo",
+      "ts": "2026-11-29T19:15:28.223835+00:00"
     },
     "1e5ec320b681": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -5010,6 +4996,18 @@
       "status": "rejected",
       "title": "Summer Internship 2027: Analytics & Insights",
       "ts": "2026-11-05T10:47:17.180867+00:00"
+    },
+    "290b18fefc50": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Erasmus Mundus EMLE 2027-2028 Yüksek Lisans Bursu Başvuruları Devam Ediyor",
+      "ts": "2026-11-29T19:16:14.126946+00:00"
+    },
+    "298d747daa7f": {
+      "reason": "Türkiye'ye kapalı: Applicants must be legally authorized to work in the United States at the time of applying.",
+      "status": "rejected",
+      "title": "Broad Summer Research Program 2027 in USA | Fully Funded",
+      "ts": "2026-11-29T19:15:35.119043+00:00"
     },
     "2a43048e6795": {
       "reason": "Türkiye'ye kapalı: Candidates must be legally authorized to work in the country where the position is based.",
@@ -5564,10 +5562,10 @@
       "ts": "2026-11-28T03:53:22.587502+00:00"
     },
     "4cddf0e2a362": {
-      "reason": "Metin, başvuru için gerekli vatandaşlık veya oturum izni şartlarını belirtmemiş, sadece bu şartların kontrol edilmesi gerektiğini ifade etmiştir.",
-      "status": "pending",
-      "title": "AAPM DREAM Fellowship 2027 in the USA and Canada: $6,000 Stipend, 10-Week Medical Physics Research Programme and Mentors",
-      "ts": "2026-11-22T15:15:28.086899+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "AAPM DREAM 2027 Tıbbi Fizik Araştırma Bursu",
+      "ts": "2026-11-29T19:11:53.052969+00:00"
     },
     "4d25d0a24135": {
       "reason": "bekleme süresi doldu",
@@ -5622,6 +5620,12 @@
       "status": "queued",
       "title": "Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli (Şoför) Alımı",
       "ts": "2026-11-27T12:07:19.133817+00:00"
+    },
+    "50d48e122963": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Pegasus Kampanya :  Bir Sonraki Uçuşun 1 TL + Vergiler",
+      "ts": "2026-11-29T19:16:00.270938+00:00"
     },
     "5107c2437858": {
       "reason": "",
@@ -5750,10 +5754,10 @@
       "ts": "2026-11-05T18:43:51.066890+00:00"
     },
     "5af3ba4b1bbe": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "NPU President Bursu 2027 - Çin",
-      "ts": "2026-11-15T17:42:54.701645+00:00"
+      "ts": "2026-11-29T19:11:53.052644+00:00"
     },
     "5b650481d03b": {
       "reason": "Türkiye'ye kapalı: ITCILO is offering partial scholarships of €600 to eligible applicants who are nationals of countries included in the OE",
@@ -6019,6 +6023,12 @@
       "title": "NYU Küresel Burs Programları 2027-2028",
       "ts": "2026-11-12T02:55:59.308845+00:00"
     },
+    "69bef89a31e2": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Santa Fe Institute UCR Program 2027 | Fully Funded",
+      "ts": "2026-11-29T19:16:06.277859+00:00"
+    },
     "69bf51187f2b": {
       "reason": "",
       "status": "queued",
@@ -6116,10 +6126,10 @@
       "ts": "2026-11-21T17:26:05.925029+00:00"
     },
     "7143ff6c115e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "OIST Japonya Araştırma Stajı",
-      "ts": "2026-11-15T10:44:56.499800+00:00"
+      "ts": "2026-11-29T19:11:53.052608+00:00"
     },
     "7336429e997f": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7039,6 +7049,12 @@
       "title": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ - Sözleşmeli Personel Alım İlanı (06.11.2026)",
       "ts": "2026-11-06T07:54:06.811360+00:00"
     },
+    "b08acdb9b5ba": {
+      "reason": "",
+      "status": "queued",
+      "title": "Law AI Yaz Araştırma Bursu 2027 - Cambridge, Birleşik Krallık",
+      "ts": "2026-11-29T19:15:47.839829+00:00"
+    },
     "b08e17ef11f8": {
       "reason": "Türkiye'ye kapalı: The 2027 cohort will comprise 20 young women political leaders and politicians from across Africa and the Diaspora.",
       "status": "rejected",
@@ -7273,6 +7289,12 @@
       "title": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
       "ts": "2026-11-23T12:22:17.444849+00:00"
     },
+    "c149a361ea84": {
+      "reason": "İlan, adayların belirli ülkelerde ikamet etme veya çalışma iznine sahip olma zorunluluğu olup olmadığını belirtmemiştir.",
+      "status": "pending",
+      "title": "Equality Now Is Recruiting for Five Remote Global Opportunities in Communications, Fundraising, Legal Equality and Digit",
+      "ts": "2026-11-29T19:15:54.166471+00:00"
+    },
     "c159003011e5": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7310,10 +7332,10 @@
       "ts": "2026-11-10T23:14:22.263726+00:00"
     },
     "c4c357fce635": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İspanya'da Erasmus+ Gençlik Değişimi: RE-FRAME",
-      "ts": "2026-11-15T17:43:03.293489+00:00"
+      "ts": "2026-11-29T19:11:53.052653+00:00"
     },
     "c4e86cb18736": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7628,10 +7650,10 @@
       "ts": "2026-11-15T17:41:33.567995+00:00"
     },
     "de8c794be5fa": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İspanya ve Kuzey Makedonya'da ESC Gönüllülük Projeleri",
-      "ts": "2026-11-15T17:42:11.566454+00:00"
+      "ts": "2026-11-29T19:11:53.052632+00:00"
     },
     "de9101036334": {
       "reason": "bekleme süresi doldu",
@@ -7686,6 +7708,12 @@
       "status": "expired",
       "title": "Global Debate Championship 2026 - Malezya",
       "ts": "2026-11-13T07:52:37.571414+00:00"
+    },
+    "e39870f059e9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Hollanda Ankara Büyükelçiliği Kıdemli Ekonomi Politikaları Danışmanı",
+      "ts": "2026-11-29T19:15:41.658446+00:00"
     },
     "e3ab2862dfe6": {
       "reason": "",
@@ -7950,6 +7978,12 @@
       "status": "expired",
       "title": "Deakin Vice-Chancellor’s International Scholarship 2027",
       "ts": "2026-11-19T21:27:26.709075+00:00"
+    },
+    "f7e55d791ed2": {
+      "reason": "Türkiye'ye kapalı: Small and medium-sized enterprises (SMEs) in the Philippines and Indonesia working in climate-related sectors have an op",
+      "status": "rejected",
+      "title": "ClimaFii Alliance Southeast Asia Program 2027: USD 20,000 Grants and Up to USD 50,000 Catalytic Loans for Climate-Focuse",
+      "ts": "2026-11-29T19:15:15.074611+00:00"
     },
     "f8ca5d4840e8": {
       "reason": "bekleme süresi doldu",
@@ -8461,6 +8495,11 @@
     "portekiz'de 12 günlük erasmus eğitim projesi",
     "ait 2027 yüksek lisans ve doktora bursları",
     "i stanbul 2027 avrupa oyunları gönüllü başvuruları",
-    "hakimler ve savcılar kurulu başkanlığı 8 personel alımı"
+    "hakimler ve savcılar kurulu başkanlığı 8 personel alımı",
+    "one future conference i sviçre 2027",
+    "i spanya'da erasmus eğitim kursu guriezo",
+    "hollanda ankara büyükelçiliği kıdemli ekonomi politikaları danışmanı",
+    "law ai yaz araştırma bursu 2027 cambridge birleşik krallık",
+    "equality now uzaktan çalışma fırsatları"
   ]
 }
