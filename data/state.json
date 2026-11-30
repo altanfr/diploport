@@ -393,7 +393,13 @@
     "salto-youth.net/tools/european-training-calendar/training/community-in-action-conflict-transformation-and-emotional-literacy-for-community-building-in-the-context-of-youth-work.15562",
     "netherlandsandyou.nl/web/turkiye/vacancies-and-internships",
     "law-ai.org/srf-eu",
-    "equalitynow.bamboohr.com/careers/75"
+    "equalitynow.bamboohr.com/careers/75",
+    "salto-youth.net/tools/european-training-calendar/training/k-ll-the-boss-shared-governance-and-transformation-of-power-dynamics-in-youth-organisations.15464",
+    "iasociety.org/conferences/hivscience2027/take-part/scholarships",
+    "europass.europa.eu/select-language?destination=%2Fnode%2F1",
+    "lnkd.in/eJCkTv2u",
+    "lnkd.in/ek2mrC7s",
+    "app.unv.org/opportunities/1784888021274387"
   ],
   "outbox": [
     {
@@ -751,6 +757,34 @@
       "unclear_reason_tr": "Metin, Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair net bir liste veya ifade içermemektedir. Katılım ücreti var.",
       "visual_kind": "institution"
     },
+    "56c81b7e6481": {
+      "apply_link_id": 2,
+      "apply_url": "https://lnkd.in/ek2mrC7s",
+      "category": "diger",
+      "country_tr": "ABD",
+      "deadline": "2026-12-11",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "5.000 USD burs",
+      "highlights_tr": [
+        "6 ay süreli, haftalık 5 saatlik çalışma",
+        "5.000 USD burs desteği",
+        "FAS bünyesinde mentorluk ve eğitim imkanı"
+      ],
+      "id": "56c81b7e6481",
+      "is_opportunity": true,
+      "message_id": 146,
+      "organization": "Federation of American Scientists",
+      "organization_domain": "fas.org",
+      "queued_at": "2026-11-30T01:55:58.165324+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/29/fas-wildfire-policy-entrepreneurship-fellowship-2027-5000-stipend-for-professionals-advancing-state-level-wildfire-resilience-solutions/",
+      "summary_tr": "Federation of American Scientists (FAS) tarafından düzenlenen bu 6 aylık yarı zamanlı program, profesyonellerin orman yangını direnci konusundaki fikirlerini politika çözümlerine dönüştürmelerine destek olmayı amaçlamaktadır.",
+      "title_tr": "FAS Wildfire Policy Entrepreneurship Fellowship 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
     "591dc6cbbb02": {
       "apply_link_id": 2,
       "apply_url": "https://www.theliveabilitychallenge.org/",
@@ -898,6 +932,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
+    },
+    "96553bf8eb13": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.iasociety.org/conferences/hivscience2027/take-part/scholarships",
+      "category": "burs",
+      "country_tr": "İsviçre",
+      "deadline": "2027-01-20",
+      "eligibility_evidence": "The opportunity is aimed at individuals engaged in HIV research, prevention, treatment, care, advocacy, community health, and related work who would benefit from participating in international scientific discussions.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (yol ve katılım masrafları)",
+      "highlights_tr": [
+        "HIV alanında çalışma veya eğitim şartı",
+        "Cenevre'de uluslararası bilimsel konferans",
+        "2 Aralık'ta ücretsiz bilgilendirme webinarı"
+      ],
+      "id": "96553bf8eb13",
+      "image_queries": [
+        "Geneva Switzerland city",
+        "Switzerland scientific conference",
+        "international medical conference"
+      ],
+      "is_opportunity": true,
+      "message_id": 145,
+      "organization": "International AIDS Society",
+      "organization_domain": "iasociety.org",
+      "queued_at": "2026-11-30T01:55:32.875476+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
+      "summary_tr": "HIV alanında çalışan, gönüllülük yapan veya eğitim gören kişilere yönelik, Cenevre'de düzenlenecek HIVR4P 2027 ve IAS 2027 konferanslarına katılım için sağlanan tam destekli burs programıdır.",
+      "title_tr": "HIV Science 2027 Konferans Katılım Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "b22ad837d4f8": {
       "apply_link_id": 1,
@@ -2310,32 +2377,6 @@
       "title_tr": "OECD Geçici Genç Politika Analisti Pozisyonu",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55290_en",
-      "category": "gonulluluk",
-      "country_tr": "Sırbistan",
-      "deadline": "2026-11-29",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, aylık 500 avro destek ve ücretsiz ulaşım",
-      "highlights_tr": [
-        "52 hafta süreli gönüllülük projesi",
-        "Aylık 500 avro cep harçlığı ve konaklama",
-        "Daha önce ESC/EVS programına katılmamış olmak"
-      ],
-      "id": "405630d9298e",
-      "is_opportunity": true,
-      "organization": "ADRA Serbia",
-      "organization_domain": "adra.org.rs",
-      "queued_at": "2026-11-21T01:29:13.139905+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/sirbistanda-gerceklesecek-esc-projesi-gonullulerini-ariyor-2/",
-      "summary_tr": "ADRA Serbia bünyesinde Belgrad'da gerçekleşecek, sosyal içerme ve proje yönetimi odaklı 52 haftalık Avrupa Dayanışma Programı (ESC) gönüllülük fırsatı.",
-      "title_tr": "Sırbistan'da ADRA Serbia ile ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -4334,6 +4375,116 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/k-ll-the-boss-shared-governance-and-transformation-of-power-dynamics-in-youth-organisations.15464/",
+      "category": "egitim",
+      "country_tr": "Fransa",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve ulaşım desteği sağlanır",
+      "highlights_tr": [
+        "18-26 Mart 2027 tarihleri arasında",
+        "Marsilya'da 9 günlük eğitim",
+        "Konaklama, yemek ve ulaşım desteği"
+      ],
+      "id": "cd0f3ea50c02",
+      "image_queries": [
+        "Marseille France city",
+        "France youth training",
+        "international workshop group"
+      ],
+      "is_opportunity": true,
+      "organization": "Hors Pistes",
+      "organization_domain": "",
+      "queued_at": "2026-11-30T01:55:25.591708+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/fransa-marsilya-9-gunluk-uluslararasi-egitim-projesi/",
+      "summary_tr": "Fransa'nın Marsilya kentinde, katılımcı yönetim modelleri, kurumsal dönüşüm ve ortak karar alma mekanizmalarına odaklanan 9 günlük uluslararası bir eğitim programı düzenlenecektir.",
+      "title_tr": "Fransa, Marsilya: 9 Günlük Uluslararası Eğitim Projesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://europass.europa.eu/select-language?destination=%2Fnode%2F1",
+      "category": "gonulluluk",
+      "country_tr": "İtalya",
+      "deadline": "2026-12-30",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "ESC kapsamında konaklama, yemek ve ulaşım desteği sağlanır",
+      "highlights_tr": [
+        "18-30 yaş arası gençlere açık",
+        "1-2 ay süreli gönüllülük projesi",
+        "Ocak 2027 başlangıçlı"
+      ],
+      "id": "de06ebee2d99",
+      "is_opportunity": true,
+      "organization": "Mozaik",
+      "organization_domain": "mozaik.org.tr",
+      "queued_at": "2026-11-30T01:55:39.564502+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/italya-orta-nova-kisa-donem-erasmus-projesi/",
+      "summary_tr": "İtalya'nın Orta Nova kentinde 1-2 ay sürecek, 18-30 yaş arası gençlere yönelik sosyal ve eğitsel faaliyetleri içeren Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
+      "title_tr": "İtalya'da Kısa Dönem ESC Gönüllülük Projesi: Beyond Borders",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://lnkd.in/eJCkTv2u",
+      "category": "diger",
+      "country_tr": "Fransa",
+      "deadline": "2026-12-15",
+      "eligibility_evidence": "Open to non-French nationals",
+      "fee_required": false,
+      "funding_tr": "Aylık 2.500€ ödenek, 500€ yerleşme desteği ve sağlık sigortası",
+      "highlights_tr": [
+        "Aylık 2.500€ maaş desteği",
+        "Çevre ve iklim odaklı araştırma alanları",
+        "Fransa'da uluslararası araştırma deneyimi"
+      ],
+      "id": "270e1cf8df6a",
+      "is_opportunity": true,
+      "organization": "",
+      "organization_domain": "",
+      "queued_at": "2026-11-30T01:55:45.679152+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/29/france-visiting-fellowship-2027-e2500-monthly-allowance-health-coverage-and-research-funding-for-international-researchers/",
+      "summary_tr": "Fransa'da çevre, iklim, enerji ve halk sağlığı alanlarında araştırma yapmak isteyen, Fransız vatandaşı olmayan araştırmacılara yönelik bir misafir araştırmacı programıdır.",
+      "title_tr": "Fransa Misafir Araştırmacı Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://app.unv.org/opportunities/1784888021274387",
+      "category": "gonulluluk",
+      "country_tr": "Tayland",
+      "deadline": "2026-12-21",
+      "eligibility_evidence": "The assignment is intended for an international candidate who is a national of a country other than the country of assignment.",
+      "fee_required": false,
+      "funding_tr": "UN Volunteer hakları ve ödenekleri geçerlidir",
+      "highlights_tr": [
+        "En az 3 yıl mesleki deneyim şartı",
+        "12 ay süreli tam zamanlı görev",
+        "İstatistiksel yazılım (R, Stata, Python) yetkinliği"
+      ],
+      "id": "b075febfeb35",
+      "is_opportunity": true,
+      "organization": "UNESCO",
+      "organization_domain": "unesco.org",
+      "queued_at": "2026-11-30T01:56:21.861896+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/",
+      "summary_tr": "UNESCO Tayland bünyesinde, eğitim verileri analizi ve istatistiksel raporlama süreçlerinde görev alacak uluslararası bir gönüllü uzman aranmaktadır. 12 aylık tam zamanlı ve yerinde bir görevdir.",
+      "title_tr": "UNESCO Tayland Eğitim İstatistikleri Uzmanı Gönüllü Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4967,6 +5118,12 @@
       "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for Applicatio",
       "ts": "2026-11-06T00:18:10.387650+00:00"
     },
+    "270e1cf8df6a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Fransa Misafir Araştırmacı Bursu 2027",
+      "ts": "2026-11-30T01:55:45.679172+00:00"
+    },
     "27289da2aca9": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5352,10 +5509,10 @@
       "ts": "2026-10-29T09:48:17.218454+00:00"
     },
     "405630d9298e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Sırbistan'da ADRA Serbia ile ESC Gönüllülük Projesi",
-      "ts": "2026-11-21T01:29:13.139926+00:00"
+      "ts": "2026-11-30T01:54:54.479051+00:00"
     },
     "4074db4d200b": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -5699,11 +5856,23 @@
       "title": "Erasmus PlantHealth3 Yüksek Lisans Bursu 2027/29",
       "ts": "2026-11-14T22:18:36.825114+00:00"
     },
+    "56c81b7e6481": {
+      "reason": "Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır.",
+      "status": "pending",
+      "title": "FAS Wildfire Policy Entrepreneurship Fellowship 2027: $5,000 Stipend for Professionals Advancing State-Level Wildfire Re",
+      "ts": "2026-11-30T01:55:58.165345+00:00"
+    },
     "56ea7ba6911c": {
       "reason": "",
       "status": "queued",
       "title": "ETS Kariyere Erken Rezervasyon Staj Programı",
       "ts": "2026-11-20T20:05:50.281229+00:00"
+    },
+    "573fdc725932": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Turistik Doğu Ekspresi 2026-2027: Tren Bileti Satışları Başlıyor",
+      "ts": "2026-11-30T01:55:51.822119+00:00"
     },
     "578e6d05a3d0": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6479,6 +6648,12 @@
       "title": "WHO Academy Ücretsiz Online Sağlık Kursları",
       "ts": "2026-11-26T09:31:00.684910+00:00"
     },
+    "8a7bfe2b280f": {
+      "reason": "Türkiye'ye kapalı: The startup must have its headquarters or operations in one of the following countries: France, Germany, Portugal, Spain",
+      "status": "rejected",
+      "title": "Sage Impact Entrepreneurship Europe 2027: Grants of Up to US$50,000, Mentorship and Business Support for Impact-Driven S",
+      "ts": "2026-11-30T01:55:15.920380+00:00"
+    },
     "8a8db25c2bbc": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6670,6 +6845,12 @@
       "status": "expired",
       "title": "Plan International Gana İş İlanları",
       "ts": "2026-11-26T00:16:32.419812+00:00"
+    },
+    "96553bf8eb13": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
+      "ts": "2026-11-30T01:55:32.875497+00:00"
     },
     "984b86faeb90": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7049,6 +7230,12 @@
       "title": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ - Sözleşmeli Personel Alım İlanı (06.11.2026)",
       "ts": "2026-11-06T07:54:06.811360+00:00"
     },
+    "b075febfeb35": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNESCO Tayland Eğitim İstatistikleri Uzmanı Gönüllü Programı",
+      "ts": "2026-11-30T01:56:21.861916+00:00"
+    },
     "b08acdb9b5ba": {
       "reason": "",
       "status": "queued",
@@ -7331,6 +7518,12 @@
       "title": "CEPS İklim Liderliği Programı 2027",
       "ts": "2026-11-10T23:14:22.263726+00:00"
     },
+    "c4a5691a7fed": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TEV – Fransa Yurt Dışı Bursu: Aylık 900 Euro Eğitim Desteği",
+      "ts": "2026-11-30T01:56:08.276538+00:00"
+    },
     "c4c357fce635": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7427,6 +7620,12 @@
       "title": "Tarım ve Orman Bakanlığı Sözleşmeli Bilişim Personeli Alımı",
       "ts": "2026-11-13T22:34:34.615995+00:00"
     },
+    "cd0f3ea50c02": {
+      "reason": "",
+      "status": "queued",
+      "title": "Fransa, Marsilya: 9 Günlük Uluslararası Eğitim Projesi",
+      "ts": "2026-11-30T01:55:25.591728+00:00"
+    },
     "cd60844ef905": {
       "reason": "",
       "status": "queued",
@@ -7480,6 +7679,12 @@
       "status": "rejected",
       "title": "Max Planck MPIIB Summer Internship 2027 in Germany | Fully Funded",
       "ts": "2026-11-05T10:46:22.187057+00:00"
+    },
+    "d170bad6ce74": {
+      "reason": "Türkiye'ye kapalı: Applicants must be U.S. citizens or U.S. permanent residents who meet the green card validity requirement.",
+      "status": "rejected",
+      "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
+      "ts": "2026-11-30T01:56:13.831045+00:00"
     },
     "d17e8984b483": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7648,6 +7853,12 @@
       "status": "expired",
       "title": "GovAI Yaz Araştırma Bursu 2027 - Londra",
       "ts": "2026-11-15T17:41:33.567995+00:00"
+    },
+    "de06ebee2d99": {
+      "reason": "",
+      "status": "queued",
+      "title": "İtalya'da Kısa Dönem ESC Gönüllülük Projesi: Beyond Borders",
+      "ts": "2026-11-30T01:55:39.564522+00:00"
     },
     "de8c794be5fa": {
       "reason": "bekleme süresi doldu",
@@ -8500,6 +8711,12 @@
     "i spanya'da erasmus eğitim kursu guriezo",
     "hollanda ankara büyükelçiliği kıdemli ekonomi politikaları danışmanı",
     "law ai yaz araştırma bursu 2027 cambridge birleşik krallık",
-    "equality now uzaktan çalışma fırsatları"
+    "equality now uzaktan çalışma fırsatları",
+    "fransa marsilya 9 günlük uluslararası eğitim projesi",
+    "hiv science 2027 konferans katılım bursu",
+    "i talya'da kısa dönem esc gönüllülük projesi beyond borders",
+    "fransa misafir araştırmacı bursu 2027",
+    "fas wildfire policy entrepreneurship fellowship 2027",
+    "unesco tayland eğitim i statistikleri uzmanı gönüllü programı"
   ]
 }
