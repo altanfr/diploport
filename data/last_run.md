@@ -1,18 +1,19 @@
-# Son çalışma (2026-11-30 04:54 TR)
+# Son çalışma (2026-11-30 14:29 TR)
 
-Kuyruk: 110 · Onay bekleyen: 24 · Hazırlanan: -
-Bulunan yeni ilan: 12 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 8 yeni / 10 kayıt · Erasmusgram: 4 yeni / 8 kayıt · Opportunities Circle: okunamadı: HTTP 415 · AB İlan: 0 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 0 yeni / 28 kayıt
+Kuyruk: 111 · Onay bekleyen: 24 · Hazırlanan: 77b0d4b64c3d
+Logosu bulunamadığı için bekleyen ilanlar (assets/org_logos/ altına logo eklenebilir): SistersLab – Bilim ve Teknolojide Kadın Derneği — SistersLab Adıyaman Yapay Zeka ve Algoritma Eğitimi
+Bulunan yeni ilan: 16 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 8 yeni / 10 kayıt · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 1 yeni / 10 kayıt · AB İlan: 6 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 1 yeni / 28 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| elendi | Opportunities For Youth | Sage Impact Entrepreneurship Europe 2027: Grants of Up to US$50,000, Mentorship  | Türkiye'ye kapalı: The startup must have its headquarters or operations in one of the following countries: France, Germany, Portugal, Spain |
-| kuyrukta | Erasmusgram | Fransa, Marsilya: 9 Günlük Uluslararası Eğitim Projesi | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: - · link: https://www.salto-youth.net/tools/european-training-calendar/training/k-ll-the-boss-shared-governance-and-transformation-of-power-dynamics-in-youth-organisations.15464/ · foto: Marseille France city / France youth training / international workshop group |
-| onayda | Opportunities For Youth | HIV Science 2027 Konferans Katılım Bursu | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-01-20 · link: https://www.iasociety.org/conferences/hivscience2027/take-part/scholarships · foto: Geneva Switzerland city / Switzerland scientific conference / international medical conference |
-| kuyrukta | Erasmusgram | İtalya'da Kısa Dönem ESC Gönüllülük Projesi: Beyond Borders | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: 2026-12-30 · link: https://europass.europa.eu/select-language?destination=%2Fnode%2F1 |
-| kuyrukta | Opportunities For Youth | Fransa Misafir Araştırmacı Bursu 2027 | kanıt: Open to non-French nationals · son tarih: 2026-12-15 · link: https://lnkd.in/eJCkTv2u |
-| elendi | Erasmusgram | Turistik Doğu Ekspresi 2026-2027: Tren Bileti Satışları Başlıyor | fırsat değil (haber/liste/reklam) |
-| onayda | Opportunities For Youth | FAS Wildfire Policy Entrepreneurship Fellowship 2027 | Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır. · son tarih: 2026-12-11 · link: https://lnkd.in/ek2mrC7s · görsel: kurum logosu aranacak (Federation of American Scientists; stok foto yok) |
-| elendi | Erasmusgram | TEV – Fransa Yurt Dışı Bursu: Aylık 900 Euro Eğitim Desteği | tekrar |
-| elendi | Opportunities For Youth | CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fello | Türkiye'ye kapalı: Applicants must be U.S. citizens or U.S. permanent residents who meet the green card validity requirement. |
-| kuyrukta | Opportunities For Youth | UNESCO Tayland Eğitim İstatistikleri Uzmanı Gönüllü Programı | kanıt: The assignment is intended for an international candidate who is a national of a country other than the country of assignment. · son tarih: 2026-12-21 · link: https://app.unv.org/opportunities/1784888021274387 · görsel: kurum logosu aranacak (UNESCO; stok foto yok) |
+| kuyrukta | Opportunities For Youth | UNICEF Çocuk Koruma Danışmanlığı Küresel Havuzu | kanıt: UNICEF Opens Global Consultancy Opportunities for Child Protection Experts Worldwide · son tarih: 2026-12-10 · link: https://jobs.unicef.org/jobs/global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153 · görsel: kurum logosu aranacak (UNICEF; stok foto yok) |
+| kuyrukta | Opportunities Circle | Merck Innovation Cup Yaz Kampı 2027 | kanıt: This summer camp is open to international students and recent graduates from all over the world · son tarih: 2027-01-31 · link: https://www.merckgroup.com/en/research/open-innovation/innovation-cup/application.html · görsel: kurum logosu aranacak (Merck; stok foto yok) |
+| kuyrukta | AB İlan | 13. Yaşanabilir Şehirler Sempozyumu | kanıt: WRI Türkiye tarafından her yıl düzenlenen Yaşanabilir Şehirler Sempozyumu, 13. yılında “Kentlerin Geleceğini Birlikte Şekillendirmek” temasıyla 8 Aralık 2026 tarihinde İs · son tarih: - · link: https://yasanabilirsehirler.org/ · görsel: kurum logosu aranacak (WRI Türkiye; stok foto yok) |
+| kuyrukta | Kariyer Kapısı | Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6 · görsel: kurum logosu aranacak (BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ; stok foto yok) |
+| elendi | Opportunities For Youth | SAP Young Professionals Program 2027: Free SAP Certification and Digital Consult | Türkiye'ye kapalı: Local residency in the location associated with the program. |
+| elendi | AB İlan | Hâkimler ve Savcılar Kurulu Personel Alımı Yapacak | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| elendi | Opportunities For Youth | ICMA Scholarship Programme 2027: Apply for Fully Funded International Capital Ma | Türkiye'ye kapalı: It specifically targets individuals between the ages of 19 and 30 who are interested in developing careers in finance an |
+| elendi | AB İlan | GovTech İstanbul ile Yenilikçi Teknolojilere 5 Milyon TL’ye Kadar Destek | fırsat değil (haber/liste/reklam) |
+| elendi | Opportunities For Youth | Generation Regen Challenge 2027 by BMO: $200,000 Funding for Young Leaders and R | Türkiye'ye kapalı: The organisation must be legally registered in Canada or the United States and must satisfy the programme’s registration |
+| elendi | AB İlan | Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alımı Duyurusu | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |

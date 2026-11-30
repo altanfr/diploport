@@ -399,7 +399,11 @@
     "europass.europa.eu/select-language?destination=%2Fnode%2F1",
     "lnkd.in/eJCkTv2u",
     "lnkd.in/ek2mrC7s",
-    "app.unv.org/opportunities/1784888021274387"
+    "app.unv.org/opportunities/1784888021274387",
+    "jobs.unicef.org/jobs/global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153",
+    "merckgroup.com/en/research/open-innovation/innovation-cup/application.html",
+    "yasanabilirsehirler.org",
+    "kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6"
   ],
   "outbox": [
     {
@@ -491,6 +495,16 @@
       "source": "Kariyer Kapısı",
       "title": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı",
       "ts": "2026-11-29T10:16:40.625344+00:00"
+    },
+    {
+      "apply_url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "attempts": 0,
+      "caption": "Yenching Academy 2027 Yüksek Lisans Bursu\n\nPekin Üniversitesi bünyesindeki Yenching Academy, uluslararası öğrencilere Çin'de iki yıllık tam burslu yüksek lisans programı sunmaktadır.\n\n- Tam burslu yüksek lisans programı\n- İki yıllık eğitim süresi\n- İngilizce yeterlilik şartı\n\nSon başvuru: 30 Kasım 2026\nBaşvuru: https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm\nTüm fırsatlar: https://diploport.dev/#77b0d4b64c3d\n\nGörsel: DOKYUNG KIM / Unsplash\n\n#diploport #fırsat #türkgençler #burs #yurtdışıburs #üniversiteöğrencisi",
+      "id": "77b0d4b64c3d",
+      "photo_query": "Peking University campus",
+      "source": "Opportunities Circle",
+      "title": "Yenching Academy 2027 Yüksek Lisans Bursu",
+      "ts": "2026-11-30T11:31:51.219334+00:00"
     }
   ],
   "pending": {
@@ -1442,69 +1456,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://apps.adm.s.u-tokyo.ac.jp/UTRIP/",
-      "category": "staj",
-      "country_tr": "Japonya",
-      "deadline": "2026-12-25",
-      "eligibility_evidence": "International students from all around the world are eligible to apply for the University of Tokyo Summer Internship.",
-      "fee_required": false,
-      "funding_tr": "Konaklama ve kısmi burs desteği sağlanır",
-      "highlights_tr": [
-        "Lisans öğrencileri için 6 haftalık araştırma stajı",
-        "Doğa bilimleri ve ilgili alanlarda eğitim şartı",
-        "Konaklama desteği ve burs imkanı sağlanmaktadır"
-      ],
-      "id": "e056024b994d",
-      "image_queries": [
-        "University of Tokyo campus",
-        "Japan university students",
-        "science research laboratory"
-      ],
-      "is_opportunity": true,
-      "organization": "University of Tokyo",
-      "organization_domain": "u-tokyo.ac.jp",
-      "queued_at": "2026-11-16T11:04:16.148622+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/utrip-summer-internship-in-japan/",
-      "summary_tr": "Tokyo Üniversitesi'nin UTRIP programı, doğa bilimleri alanında lisans öğrencilerine 6 haftalık tam zamanlı bir araştırma stajı deneyimi sunmaktadır.",
-      "title_tr": "University of Tokyo UTRIP Yaz Araştırma Stajı",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.coe.int/en/web/portal/-/you-can-change-european-politics-for-the-next-generation.-get-involved-",
-      "category": "diger",
-      "country_tr": "Fransa",
-      "deadline": "2026-11-30",
-      "eligibility_evidence": "Avrupa Konseyi üye ülkelerinden 18–30 yaş arasındaki gençlerin başvurularını bekliyor.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "18-30 yaş arası gençlere açık",
-        "Strazburg'da iki oturuma katılım",
-        "Yerel düzeyde proje geliştirme imkanı"
-      ],
-      "id": "8b43360bb216",
-      "image_queries": [
-        "Strasbourg Council of Europe building",
-        "France youth conference",
-        "young people discussing politics"
-      ],
-      "is_opportunity": true,
-      "organization": "Avrupa Konseyi Yerel ve Bölgesel Yönetimler Kongresi",
-      "organization_domain": "coe.int",
-      "queued_at": "2026-11-16T11:04:28.930231+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/avrupa-konseyi-2027-genclik-delegeleri-programi-basvurulari-acildi/",
-      "summary_tr": "Avrupa Konseyi, 18-30 yaş arası gençlerin yerel ve bölgesel yönetim süreçlerine katılımını sağlamak amacıyla 2027 Gençlik Delegeleri Programı için başvuruları kabul ediyor.",
-      "title_tr": "Avrupa Konseyi 2027 Gençlik Delegeleri Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSelekrauMRxxBEN_TWSZKi5PHwGEp_UXOYZaCoNK8CCpUKkSA/viewform",
       "category": "egitim",
@@ -1692,37 +1643,6 @@
       "source_url": "https://www.erasmusgram.com/almanya-osterholz-8-gun-erasmus-programi/",
       "summary_tr": "Almanya'nın Osterholz-Scharmbeck şehrinde düzenlenecek olan tiyatro, kültürlerarası iletişim ve sosyal kapsayıcılık temalı 8 günlük Erasmus+ Gençlik Değişimi projesine Türkiye'den 7 katılımcı ve 1 grup lideri seçilecektir.",
       "title_tr": "Almanya'da 8 Günlük Erasmus+ Gençlik Değişimi Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-      "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2026-11-30",
-      "eligibility_evidence": "Yenching Academy of Peking University invites international students worldwide to apply for the Yenching Academy Scholarship for the academic year 2027.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, konaklama, aylık burs, seyahat masrafları)",
-      "highlights_tr": [
-        "Tam burslu yüksek lisans programı",
-        "İki yıllık eğitim süresi",
-        "İngilizce yeterlilik şartı"
-      ],
-      "id": "77b0d4b64c3d",
-      "image_queries": [
-        "Peking University campus",
-        "China university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "organization": "Yenching Academy of Peking University",
-      "organization_domain": "yenchingacademy.pku.edu.cn",
-      "queued_at": "2026-11-17T03:47:56.713307+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/yenching-academy-scholarship-in-china/",
-      "summary_tr": "Pekin Üniversitesi bünyesindeki Yenching Academy, uluslararası öğrencilere Çin'de iki yıllık tam burslu yüksek lisans programı sunmaktadır.",
-      "title_tr": "Yenching Academy 2027 Yüksek Lisans Bursu",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
     },
@@ -4485,6 +4405,114 @@
       "title_tr": "UNESCO Tayland Eğitim İstatistikleri Uzmanı Gönüllü Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://jobs.unicef.org/jobs/global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153",
+      "category": "is",
+      "country_tr": "Online",
+      "deadline": "2026-12-10",
+      "eligibility_evidence": "UNICEF Opens Global Consultancy Opportunities for Child Protection Experts Worldwide",
+      "fee_required": false,
+      "funding_tr": "Ücretli danışmanlık sözleşmeleri",
+      "highlights_tr": [
+        "2027-2030 dönemi için küresel danışmanlık havuzu",
+        "Çocuk koruma alanında uzmanlık gerektirir",
+        "Uzaktan çalışma imkanı"
+      ],
+      "id": "d32fbb0b6c3d",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "UNICEF",
+      "organization_domain": "unicef.org",
+      "queued_at": "2026-11-30T11:29:41.722729+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/11/30/unicef-global-roster-2027-2030-international-child-protection-consultant-opportunities-in-violence-prevention-and-response-solutions-remote-based/",
+      "summary_tr": "UNICEF, 2027-2030 yılları arasında çocuk koruma alanında uzman danışmanlar için küresel bir havuz oluşturuyor. Seçilen uzmanlar, ihtiyaç duyulduğunda çeşitli projelerde görevlendirilecektir.",
+      "title_tr": "UNICEF Çocuk Koruma Danışmanlığı Küresel Havuzu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.merckgroup.com/en/research/open-innovation/innovation-cup/application.html",
+      "category": "yarisma",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "This summer camp is open to international students and recent graduates from all over the world",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (yol, konaklama ve yemek karşılanır)",
+      "highlights_tr": [
+        "Lisansüstü ve doktora öğrencilerine açık",
+        "Tüm seyahat ve konaklama masrafları karşılanır",
+        "25.000 Euro'ya varan ödül imkanı"
+      ],
+      "id": "79750c1eedbf",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Merck",
+      "organization_domain": "merckgroup.com",
+      "queued_at": "2026-11-30T11:29:50.230205+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/merck-innovation-cup-summer-camp-in-germany/",
+      "summary_tr": "Merck tarafından Almanya'da düzenlenen, lisansüstü öğrencilerin ve doktora sonrası araştırmacıların iş stratejileri geliştirip ödüller için yarıştığı bir haftalık inovasyon kampıdır.",
+      "title_tr": "Merck Innovation Cup Yaz Kampı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://yasanabilirsehirler.org/",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "WRI Türkiye tarafından her yıl düzenlenen Yaşanabilir Şehirler Sempozyumu, 13. yılında “Kentlerin Geleceğini Birlikte Şekillendirmek” temasıyla 8 Aralık 2026 tarihinde İstanbul’da gerçekleştirilecek.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz katılım",
+      "highlights_tr": [
+        "8 Aralık 2026 tarihinde İstanbul'da",
+        "Sürdürülebilir kentleşme odaklı",
+        "İngilizce-Türkçe simultane tercüme"
+      ],
+      "id": "1ea678681203",
+      "is_opportunity": true,
+      "organization": "WRI Türkiye",
+      "organization_domain": "wri.org.tr",
+      "queued_at": "2026-11-30T11:30:02.574686+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/davetlisiniz-13-yasanabilir-sehirler-sempozyumu/",
+      "summary_tr": "WRI Türkiye tarafından düzenlenen 13. Yaşanabilir Şehirler Sempozyumu, sürdürülebilir kent planlaması ve kentsel dönüşüm konularını ele almak üzere 8 Aralık 2026'da İstanbul'da gerçekleşecek.",
+      "title_tr": "13. Yaşanabilir Şehirler Sempozyumu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "dd0635e731be",
+      "is_opportunity": true,
+      "organization": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "bandirma.edu.tr",
+      "queued_at": "2026-11-30T11:30:17.456584+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+      "summary_tr": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü tarafından 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4926,6 +4954,12 @@
       "title": "Asia House 2027/2028 Araştırma Bursu",
       "ts": "2026-11-20T20:05:23.822916+00:00"
     },
+    "1b1ca32a3a4a": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "GovTech İstanbul ile Yenilikçi Teknolojilere 5 Milyon TL’ye Kadar Destek",
+      "ts": "2026-11-30T11:31:01.633621+00:00"
+    },
     "1b67dbcb75a2": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4985,6 +5019,12 @@
       "status": "rejected",
       "title": "Fransa’da Erasmus+ Eğitim Kursu Fırsatı",
       "ts": "2026-11-05T18:43:18.005163+00:00"
+    },
+    "1ea678681203": {
+      "reason": "",
+      "status": "queued",
+      "title": "13. Yaşanabilir Şehirler Sempozyumu",
+      "ts": "2026-11-30T11:30:02.574703+00:00"
     },
     "1ed92e8e9a6e": {
       "reason": "Türkiye'ye kapalı: Not eligible if completing a bachelor’s degree at institutions outside the U.S., or if they are exchange students.",
@@ -5988,6 +6028,12 @@
       "title": "Eureka Network Türkiye-İspanya 2026 Yılı Çağrısı için Başvurular Devam Ediyor",
       "ts": "2026-11-05T18:43:44.231088+00:00"
     },
+    "5f47e16eae60": {
+      "reason": "Türkiye'ye kapalı: The organisation must be legally registered in Canada or the United States and must satisfy the programme’s registration",
+      "status": "rejected",
+      "title": "Generation Regen Challenge 2027 by BMO: $200,000 Funding for Young Leaders and Regenerative Agriculture Organisations in",
+      "ts": "2026-11-30T11:31:39.098166+00:00"
+    },
     "6064542e4dcf": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6390,6 +6436,12 @@
       "title": "One Young World Zirvesi 2027 Tokyo Katılım Fırsatları",
       "ts": "2026-11-21T17:26:05.925270+00:00"
     },
+    "79750c1eedbf": {
+      "reason": "",
+      "status": "queued",
+      "title": "Merck Innovation Cup Yaz Kampı 2027",
+      "ts": "2026-11-30T11:29:50.230222+00:00"
+    },
     "79818efb00a9": {
       "reason": "",
       "status": "published",
@@ -6582,6 +6634,12 @@
       "title": "Kültür ve Turizm Bakanlığı 162 Sözleşmeli Kütüphaneci Alımı",
       "ts": "2026-11-16T20:59:14.686209+00:00"
     },
+    "8629164b4fa8": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Hâkimler ve Savcılar Kurulu Personel Alımı Yapacak",
+      "ts": "2026-11-30T11:30:41.782296+00:00"
+    },
     "8640b59fba4f": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6667,10 +6725,10 @@
       "ts": "2026-11-25T04:53:45.304999+00:00"
     },
     "8b43360bb216": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Avrupa Konseyi 2027 Gençlik Delegeleri Programı",
-      "ts": "2026-11-16T11:04:28.930246+00:00"
+      "ts": "2026-11-30T11:29:21.969114+00:00"
     },
     "8b510b385226": {
       "reason": "",
@@ -6911,6 +6969,12 @@
       "status": "expired",
       "title": "İtalya'da Erasmus+ Gençlik Eğitimi Projesi",
       "ts": "2026-11-21T01:28:27.540717+00:00"
+    },
+    "9b5838af29f2": {
+      "reason": "Türkiye'ye kapalı: It specifically targets individuals between the ages of 19 and 30 who are interested in developing careers in finance an",
+      "status": "rejected",
+      "title": "ICMA Scholarship Programme 2027: Apply for Fully Funded International Capital Markets Diplomas for Young Professionals f",
+      "ts": "2026-11-30T11:30:55.408011+00:00"
     },
     "9b8b5a5dd29f": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7602,6 +7666,12 @@
       "title": "Anthropic AI Fluency for Students Çevrimiçi Kursu",
       "ts": "2026-11-15T10:44:34.731107+00:00"
     },
+    "cb8b794ff903": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alımı Duyurusu",
+      "ts": "2026-11-30T11:31:46.886021+00:00"
+    },
     "ccc0ad57ab44": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -7709,6 +7779,12 @@
       "status": "published",
       "title": "Pioneers In Progress Uzun Dönem Staj Programı",
       "ts": "2026-10-31T12:11:34.853611+00:00"
+    },
+    "d32fbb0b6c3d": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNICEF Çocuk Koruma Danışmanlığı Küresel Havuzu",
+      "ts": "2026-11-30T11:29:41.722752+00:00"
     },
     "d34da85b23ad": {
       "reason": "",
@@ -7824,6 +7900,12 @@
       "title": "Oyak Renault 4 Seasons Proje Stajyerliği",
       "ts": "2026-11-13T07:52:37.571165+00:00"
     },
+    "dd0635e731be": {
+      "reason": "",
+      "status": "queued",
+      "title": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı",
+      "ts": "2026-11-30T11:30:17.456601+00:00"
+    },
     "dd40b00aab0e": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -7891,10 +7973,10 @@
       "ts": "2026-11-24T10:55:20.648232+00:00"
     },
     "e056024b994d": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "University of Tokyo UTRIP Yaz Araştırma Stajı",
-      "ts": "2026-11-16T11:04:16.148640+00:00"
+      "ts": "2026-11-30T11:29:21.969093+00:00"
     },
     "e05bd07d94e4": {
       "reason": "bekleme süresi doldu",
@@ -7943,6 +8025,12 @@
       "status": "expired",
       "title": "AB Hibe Programlarına Yönelik Proje Hazırlama Eğitimi (Online)",
       "ts": "2026-11-17T03:46:54.669129+00:00"
+    },
+    "e573943e8b6a": {
+      "reason": "Türkiye'ye kapalı: Local residency in the location associated with the program.",
+      "status": "rejected",
+      "title": "SAP Young Professionals Program 2027: Free SAP Certification and Digital Consulting Training for Graduates in 13 Countri",
+      "ts": "2026-11-30T11:30:34.252650+00:00"
     },
     "e5f281395835": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8319,9 +8407,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "gaziantep'te erasmus gençlik değişimi beden farkındalığı",
-    "sosyal duygusal öğrenme uzmanlık programı farkındalık eğitimi",
-    "i talya'da youth work in the age of ai erasmus eğitim kursu",
     "enhancer pro hibe programları",
     "ready mix concrete uzun dönem staj programı trakya",
     "commencis cloud camp 2027",
@@ -8717,6 +8802,10 @@
     "i talya'da kısa dönem esc gönüllülük projesi beyond borders",
     "fransa misafir araştırmacı bursu 2027",
     "fas wildfire policy entrepreneurship fellowship 2027",
-    "unesco tayland eğitim i statistikleri uzmanı gönüllü programı"
+    "unesco tayland eğitim i statistikleri uzmanı gönüllü programı",
+    "unicef çocuk koruma danışmanlığı küresel havuzu",
+    "merck innovation cup yaz kampı 2027",
+    "13 yaşanabilir şehirler sempozyumu",
+    "bandırma onyedi eylül üniversitesi 4 b sözleşmeli personel alımı"
   ]
 }
