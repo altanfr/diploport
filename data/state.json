@@ -410,7 +410,12 @@
     "youthall.com/tr/LCWaikiki/lcw-dream-mimari-konsept-tasarim-yarismasi_75",
     "kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
     "taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2",
-    "careers4change.com"
+    "careers4change.com",
+    "dubaibusinessassociates.ae/apply-now",
+    "makina.mmo.org.tr/basvurular/ogrenci-uyelik",
+    "kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+    "cdc.gov/pef/php/participants/index.html",
+    "m3ep.eu"
   ],
   "outbox": [
     {
@@ -571,39 +576,6 @@
       "unclear_reason_tr": "Türkiye'den başvuru yapılıp yapılamayacağına dair bilgi metinde bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "03011450c78c": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.edx.org/school/lse",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "The LSE courses are open to learners worldwide.",
-      "fee_required": true,
-      "funding_tr": "Ücretsiz (sertifika için ücretli)",
-      "highlights_tr": [
-        "Dünya çapında herkese açık",
-        "Kendi hızında öğrenme",
-        "Sertifika için ücretli"
-      ],
-      "id": "03011450c78c",
-      "image_queries": [
-        "online learning",
-        "online courses education",
-        "education"
-      ],
-      "is_opportunity": true,
-      "message_id": 93,
-      "organization": "London School of Economics and Political Science",
-      "organization_domain": "lse.ac.uk",
-      "queued_at": "2026-11-24T10:54:52.042987+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/london-school-of-economics-free-online-courses/",
-      "summary_tr": "London School of Economics (LSE), dünya çapında insanlara çeşitli ücretsiz online dersler sunmaktadır. Dersler kendi hızınızda ilerler ve sertifika almak isteyenler küçük bir ücret ödemelidir.",
-      "title_tr": "London School of Economics Ücretsiz Online Dersleri 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "institution"
-    },
     "16624a3cd069": {
       "apply_link_id": 1,
       "apply_url": "https://one-future.org/switzerland2027/?ref=2",
@@ -631,6 +603,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "19cd5096b081": {
+      "apply_link_id": 1,
+      "apply_url": "https://makina.mmo.org.tr/basvurular/ogrenci-uyelik",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Makina Mühendisleri Odası (MMO) İstanbul Şubesi ile Türkiye Bilişim Vakfı bünyesindeki Başlangıç Noktası’nın iş birliğiyle hayata geçen, mühendislik öğrencileri ve yeni mezunlar için tasarlanmış 5 haftalık bir gelişim programıdır.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim ve staj imkanı",
+      "highlights_tr": [
+        "Mühendislik öğrencileri ve yeni mezunlara açık",
+        "5 haftalık teknik ve yetkinlik eğitimi",
+        "Mentorluk ve staj imkanı sunuluyor"
+      ],
+      "id": "19cd5096b081",
+      "is_opportunity": true,
+      "message_id": 157,
+      "organization": "Makina Mühendisleri Odası",
+      "organization_domain": "mmo.org.tr",
+      "queued_at": "2026-12-01T19:14:47.055569+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/turkiyebilisimvakfi/mmo-akademi-2027_22/",
+      "summary_tr": "Mühendislik öğrencileri ve yeni mezunlar için tasarlanan, 5 hafta sürecek teknik eğitimler, mentorluk ve staj fırsatları sunan bir gelişim programıdır.",
+      "title_tr": "MMO Akademi 2027 Gelişim Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
     },
     "1c97770b971f": {
       "apply_link_id": 1,
@@ -868,6 +868,39 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
+    "8b753b432ca4": {
+      "apply_link_id": 1,
+      "apply_url": "https://dubaibusinessassociates.ae/apply-now/",
+      "category": "egitim",
+      "country_tr": "Birleşik Arap Emirlikleri",
+      "deadline": "2027-04-01",
+      "eligibility_evidence": "First, the DBA program 2027 is open to applicants of all nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (konaklama, uçuş, vize ve aylık maaş dahil)",
+      "highlights_tr": [
+        "23-27 yaş arası adaylar için uygundur",
+        "9 ay süreli tam burslu eğitim",
+        "Lisans mezunu ve erken kariyer profesyonelleri"
+      ],
+      "id": "8b753b432ca4",
+      "image_queries": [
+        "Dubai skyline business district",
+        "UAE modern office architecture",
+        "young professionals working in office"
+      ],
+      "is_opportunity": true,
+      "message_id": 156,
+      "organization": "Falcon and Associates",
+      "organization_domain": "dubaibusinessassociates.ae",
+      "queued_at": "2026-12-01T19:14:18.077259+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/dubai-business-associates-program/",
+      "summary_tr": "Dubai Business Associates programı, yeni mezunlara Dubai'deki şirketlerde 9 aylık profesyonel eğitim, danışmanlık projeleri ve liderlik gelişimi fırsatı sunan tam burslu bir programdır.",
+      "title_tr": "Dubai Business Associates Program 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
     "96553bf8eb13": {
       "apply_link_id": 3,
       "apply_url": "https://www.iasociety.org/conferences/hivscience2027/take-part/scholarships",
@@ -955,6 +988,34 @@
       "title_tr": "UNDP Kamerun İçin Online Gönüllü Dijital Savunucular Arıyor",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "b367f436d8b3": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.cdc.gov/pef/php/participants/index.html",
+      "category": "is",
+      "country_tr": "ABD",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "İki yıllık tam zamanlı doktora sonrası program",
+        "Halk sağlığı ve ekonomi alanında uzmanlık",
+        "Atlanta, Georgia merkezli çalışma imkanı"
+      ],
+      "id": "b367f436d8b3",
+      "is_opportunity": true,
+      "message_id": 158,
+      "organization": "Centers for Disease Control and Prevention",
+      "organization_domain": "cdc.gov",
+      "queued_at": "2026-12-01T19:15:26.585952+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/",
+      "summary_tr": "ABD Hastalık Kontrol ve Önleme Merkezleri (CDC) tarafından sunulan, halk sağlığı müdahalelerinin ekonomik ve verimlilik analizine odaklanan iki yıllık, tam zamanlı doktora sonrası araştırma programı.",
+      "title_tr": "CDC Steven M. Teutsch Prevention Effectiveness Doktora Sonrası Bursu",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir.",
       "visual_kind": "institution"
     },
     "b6a665a77842": {
@@ -1432,85 +1493,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeTAVCKpqBhdswyZqXT_9xWHPHYF0khilwVW2btTgCHAPxyYA/viewform",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "",
-      "eligibility_evidence": "Katılımcı Ülkeler: Almanya, Kuzey Makedonya, Bulgaristan, İtalya, İspanya ve Türkiye",
-      "fee_required": false,
-      "funding_tr": "Erasmus+ kapsamında karşılanmaktadır",
-      "highlights_tr": [
-        "8 gün sürecek tiyatro odaklı eğitim",
-        "Türkiye'den 8 kişilik kontenjan",
-        "Kültürlerarası iletişim ve sosyal kapsayıcılık"
-      ],
-      "id": "9da11c96033c",
-      "is_opportunity": true,
-      "organization": "",
-      "organization_domain": "",
-      "queued_at": "2026-11-17T03:47:48.657545+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/almanya-osterholz-8-gun-erasmus-programi/",
-      "summary_tr": "Almanya'nın Osterholz-Scharmbeck şehrinde düzenlenecek olan tiyatro, kültürlerarası iletişim ve sosyal kapsayıcılık temalı 8 günlük Erasmus+ Gençlik Değişimi projesine Türkiye'den 7 katılımcı ve 1 grup lideri seçilecektir.",
-      "title_tr": "Almanya'da 8 Günlük Erasmus+ Gençlik Değişimi Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://emle.org/application-2/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "The Scholarship is open to all Nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, seyahat, vize, sigorta ve aylık 1400 EUR ödeme)",
-      "highlights_tr": [
-        "Aylık 1400 EUR burs desteği",
-        "Farklı ülkelerde eğitim imkanı",
-        "Hukuk veya ekonomi mezunlarına öncelik"
-      ],
-      "id": "8162981a9ca5",
-      "is_opportunity": true,
-      "organization": "Erasmus Commission",
-      "organization_domain": "emle.org",
-      "queued_at": "2026-11-17T13:15:36.968069+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/erasmus-mundus-emle-scholarship-2027/",
-      "summary_tr": "Erasmus Mundus kapsamında sunulan, Avrupa ve dünya genelindeki üniversitelerde bir yıl süren Hukuk ve Ekonomi alanında yüksek lisans programı ve tam burs imkanı.",
-      "title_tr": "Erasmus Mundus EMLE Hukuk ve Ekonomi Yüksek Lisans Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.dika.org.tr/duyuru/ajansimiza-dort-uzman-personel-alimi/322",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-18",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Mardin, Batman, Siirt ve Şırnak'ta görev",
-        "4 uzman personel alımı",
-        "Başvuru dönemi: 4-18 Aralık 2026"
-      ],
-      "id": "54f447688403",
-      "is_opportunity": true,
-      "organization": "Dicle Kalkınma Ajansı",
-      "organization_domain": "dika.org.tr",
-      "queued_at": "2026-11-17T13:16:18.284686+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/dicle-kalkinma-ajansi-dika-personel-alimi-duyurusu/",
-      "summary_tr": "Dicle Kalkınma Ajansı (DİKA), Mardin, Batman, Siirt ve Şırnak illerinde görevlendirilmek üzere 4 uzman personel alımı yapacağını duyurdu.",
-      "title_tr": "Dicle Kalkınma Ajansı (DİKA) Uzman Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
@@ -4376,6 +4358,59 @@
       "title_tr": "Sağlık Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Kariyer meslek pozisyonu",
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "8d02696b993b",
+      "is_opportunity": true,
+      "organization": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI",
+      "organization_domain": "yokak.gov.tr",
+      "queued_at": "2026-12-01T19:15:03.415468+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+      "summary_tr": "Yükseköğretim Kalite Kurulu Başkanlığı bünyesinde 5 adet Uzman Yardımcısı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://m3ep.eu/",
+      "category": "burs",
+      "country_tr": "Avrupa",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The Erasmus Mundus M3EP Scholarship in Europe is open to both EU and non-EU students.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "Tam burslu, 2 yıl süreli",
+        "Avrupa'daki 5 üniversitede eğitim",
+        "AB ve AB dışı öğrencilere açık"
+      ],
+      "id": "f56f1074907f",
+      "is_opportunity": true,
+      "organization": "Erasmus Mundus M3EP Program",
+      "organization_domain": "m3ep.eu",
+      "queued_at": "2026-12-01T19:16:04.416690+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-m3ep-scholarship-in-europe/",
+      "summary_tr": "Avrupa Birliği tarafından finanse edilen Erasmus Mundus M3EP Bursu, 2 yıllık tam burslu bir yüksek lisans programıdır. Çevre Ekonomisi ve Politikası alanında uzmanlaşmak isteyen uluslararası öğrencilere yöneliktir.",
+      "title_tr": "Erasmus Mundus M3EP Bursu 2027 Avrupa'da",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4446,10 +4481,10 @@
       "ts": "2026-11-18T04:16:14.385304+00:00"
     },
     "03011450c78c": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "London School of Economics Free Online Courses 2027 | LSE Online",
-      "ts": "2026-11-24T10:54:52.043004+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "London School of Economics Ücretsiz Online Dersleri 2027",
+      "ts": "2026-12-01T19:12:35.507494+00:00"
     },
     "035cb0daa2ff": {
       "reason": "son başvuru geçti",
@@ -4798,6 +4833,12 @@
       "status": "queued",
       "title": "University of Bergen Ücretsiz Online Kursları",
       "ts": "2026-11-22T15:15:41.873401+00:00"
+    },
+    "19cd5096b081": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "MMO Akademi 2027",
+      "ts": "2026-12-01T19:14:47.055582+00:00"
     },
     "1a09fc4eeebd": {
       "reason": "bekleme süresi doldu",
@@ -5639,6 +5680,12 @@
       "title": "Kurumsal İletişim Uzun Dönem Stajyeri",
       "ts": "2026-11-21T01:28:27.540742+00:00"
     },
+    "4d79173709e4": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Institut français İzmir 2026 Yeni Yıl Pazarı Düzenleniyor",
+      "ts": "2026-12-01T19:14:24.827233+00:00"
+    },
     "4db405661b62": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5748,10 +5795,10 @@
       "ts": "2026-11-21T17:26:36.482852+00:00"
     },
     "54f447688403": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Dicle Kalkınma Ajansı (DİKA) Uzman Personel Alımı",
-      "ts": "2026-11-17T13:16:18.284702+00:00"
+      "ts": "2026-12-01T19:12:35.507295+00:00"
     },
     "561e95f77dc4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6426,10 +6473,10 @@
       "ts": "2026-11-26T00:18:28.568735+00:00"
     },
     "8162981a9ca5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Erasmus Mundus EMLE Hukuk ve Ekonomi Yüksek Lisans Bursu",
-      "ts": "2026-11-17T13:15:36.968086+00:00"
+      "ts": "2026-12-01T19:12:35.507287+00:00"
     },
     "81ace53e56f6": {
       "reason": "bekleme süresi doldu",
@@ -6617,6 +6664,12 @@
       "title": "Mersin Üniversitesi Rektörlüğü - Bilişim Personel Alımı",
       "ts": "2026-11-26T00:18:08.899720+00:00"
     },
+    "8b753b432ca4": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "Dubai Business Associates Program 2027 | Fully Funded",
+      "ts": "2026-12-01T19:14:18.077270+00:00"
+    },
     "8bc83071844e": {
       "reason": "",
       "status": "queued",
@@ -6646,6 +6699,12 @@
       "status": "queued",
       "title": "Çekya'da Etik İletişim Eğitim Kursu",
       "ts": "2026-11-25T15:33:27.629992+00:00"
+    },
+    "8d02696b993b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
+      "ts": "2026-12-01T19:15:03.415489+00:00"
     },
     "8d6585902d2b": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -6845,6 +6904,12 @@
       "title": "The Brokerage Next Gen Talent Network 2026: Free UK Career Platform Offering Paid Work Experience, Internships, Apprenti",
       "ts": "2026-11-13T00:17:10.555433+00:00"
     },
+    "9ad9be53aced": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "HIV Science Geneva 2027 Conference in Switzerland (Fully Funded)",
+      "ts": "2026-12-01T19:12:58.048385+00:00"
+    },
     "9add69831c2e": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6888,10 +6953,10 @@
       "ts": "2026-11-10T23:14:22.263749+00:00"
     },
     "9da11c96033c": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Almanya'da 8 Günlük Erasmus+ Gençlik Değişimi Projesi",
-      "ts": "2026-11-17T03:47:48.657566+00:00"
+      "ts": "2026-12-01T19:12:35.507264+00:00"
     },
     "9dae5ac01ca9": {
       "reason": "",
@@ -7247,6 +7312,12 @@
       "title": "Asia Foundation Development Fellows Program 2027 (Fully Funded)",
       "ts": "2026-11-07T15:39:04.593897+00:00"
     },
+    "b367f436d8b3": {
+      "reason": "Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir.",
+      "status": "pending",
+      "title": "CDC Prevention Effectiveness Fellowship 2027: Fully Funded 2-Year Postdoctoral Fellowship in the United States",
+      "ts": "2026-12-01T19:15:26.585969+00:00"
+    },
     "b3c73ba15a34": {
       "reason": "Türkiye'ye kapalı: the individual Sustainability Essay Competition is open to eligible students from all 36 states and the Federal Capital ",
       "status": "rejected",
@@ -7462,6 +7533,12 @@
       "status": "expired",
       "title": "Obama Foundation Leaders Program 2027-2028",
       "ts": "2026-11-20T20:04:55.178021+00:00"
+    },
+    "c3004ed3b9c0": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Pegasus : 4 Euro Yurt Dışı Bileti Kampanyası",
+      "ts": "2026-12-01T19:14:06.993967+00:00"
     },
     "c337963fbb56": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -8021,6 +8098,12 @@
       "title": "Keyo People Campus Kampüs Temsilciliği Programı",
       "ts": "2026-11-13T07:52:37.571173+00:00"
     },
+    "eb29b142f8dc": {
+      "reason": "Türkiye'ye kapalı: The successful candidate must currently be based in Ghana.",
+      "status": "rejected",
+      "title": "YLabs Research Lead Ghana 2027: Paid 6-Month Research Consultancy for Experienced Ghana-Based Researchers in Youth Econo",
+      "ts": "2026-12-01T19:13:39.750170+00:00"
+    },
     "eb2badf96fd9": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8170,6 +8253,18 @@
       "status": "expired",
       "title": "Chatham House Araştırma Görevlisi Pozisyonu",
       "ts": "2026-11-24T10:52:10.748262+00:00"
+    },
+    "f56f1074907f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Erasmus Mundus M3EP Bursu 2027 Avrupa'da",
+      "ts": "2026-12-01T19:16:04.416709+00:00"
+    },
+    "f5bbc1db5a86": {
+      "reason": "Türkiye'ye kapalı: Must be currently enrolled in a four-year U.S. college for Fall 2026.",
+      "status": "rejected",
+      "title": "Broad Summer Research Program 2027 in USA (Fully Funded)",
+      "ts": "2026-12-01T19:15:18.955358+00:00"
     },
     "f5c40c24839f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8330,11 +8425,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "unicef 2026 ücretli staj programı",
-    "unhcr 2027 staj programı",
-    "bilkom digital leader genç yetenek programı",
-    "epfl yaz araştırma stajı programı 2027",
-    "daad heilbronn yapay zeka araştırma bursu",
     "öğretmenlere yönelik akran zorbalığı semineri",
     "sefine sky uzun dönem staj programı",
     "almanya'da roots of wellbeing erasmus gençlik değişimi",
@@ -8729,6 +8819,11 @@
     "lcw dream mimari konsept tasarım yarışması",
     "sağlık bakanlığı müfettiş yardımcılığı giriş sınavı",
     "rest and resilience fellowship 2027 almanya",
-    "social investment business head of partnerships pozisyonu"
+    "social investment business head of partnerships pozisyonu",
+    "dubai business associates program 2027",
+    "mmo akademi 2027 gelişim programı",
+    "yükseköğretim kalite kurulu uzman yardımcısı alımı",
+    "cdc steven m teutsch prevention effectiveness doktora sonrası bursu",
+    "erasmus mundus m3ep bursu 2027 avrupa'da"
   ]
 }

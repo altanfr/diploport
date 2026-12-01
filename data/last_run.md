@@ -1,18 +1,18 @@
-# Son çalışma (2026-12-01 04:52 TR)
+# Son çalışma (2026-12-01 22:12 TR)
 
-Kuyruk: 107 · Onay bekleyen: 23 · Hazırlanan: -
-Bulunan yeni ilan: 20 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 2 yeni / 6 kayıt · Opportunities For Youth: 10 yeni / 10 kayıt · Erasmusgram: 1 yeni / 8 kayıt · Opportunities Circle: 2 yeni / 10 kayıt · AB İlan: 2 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 1 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 28 kayıt
+Kuyruk: 106 · Onay bekleyen: 25 · Hazırlanan: -
+Bulunan yeni ilan: 29 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 2 yeni / 6 kayıt · Opportunities For Youth: 10 yeni / 10 kayıt · Erasmusgram: 1 yeni / 8 kayıt · Opportunities Circle: 3 yeni / 10 kayıt · AB İlan: 7 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 4 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 29 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| kuyrukta | Opportunities Corners | Trinity Leadership Fellowship 2027 (ABD) | kanıt: The Fellowship is open to all nationalities. · son tarih: 2027-01-20 · link: https://trinitychurchnyc.org/community/how-we-partner/leadership-development/trinity-leadership-fellows · görsel: kurum logosu aranacak (Trinity Church; stok foto yok) |
-| onayda | Opportunities For Youth | 2027 Hollanda L’Oréal-UNESCO Kadınlar Bilim İçin Araştırma Bursu | Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir. · son tarih: 2027-03-15 · link: https://lnkd.in/eC3FKGiH · görsel: kurum logosu aranacak (Netherlands Institute for Advanced Study in the Humanities and Social Sciences (NIAS-KNAW); stok foto yok) |
-| elendi | Erasmusgram | Almanya’da Üniversite Eğitimi: Şartlı Kabul ve Dil Hazırlığı İçin 5 Devlet Ünive | fırsat değil (haber/liste/reklam) |
-| kuyrukta | Opportunities Circle | Harvard Loeb Fellowship 2027-28 | kanıt: Applicants from all nationalities are eligible to apply. · son tarih: 2027-01-05 · link: https://loebfellowship.gsd.harvard.edu/apply-nominate/ · görsel: kurum logosu aranacak (Harvard Graduate School of Design; stok foto yok) |
-| elendi | AB İlan | FutureFoodS 2026 Uluslararası Ortak Çağrısı için Başvurular Açıldı | fırsat değil (haber/liste/reklam) |
-| kuyrukta | Youthall | LCW Dream Mimari Konsept Tasarım Yarışması | kanıt: Kaynak Türkiye merkezli (Youthall) · son tarih: 2026-12-31 · link: https://www.youthall.com/tr/LCWaikiki/lcw-dream-mimari-konsept-tasarim-yarismasi_75/ · görsel: kurum logosu aranacak (LC Waikiki; stok foto yok) |
-| kuyrukta | Kariyer Kapısı | Sağlık Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6 · görsel: kurum logosu aranacak (SAĞLIK BAKANLIĞI; stok foto yok) |
-| onayda | Opportunities Corners | Rest and Resilience Fellowship 2027 - Almanya | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2026-12-06 · link: https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/ |
-| onayda | Opportunities For Youth | Social Investment Business - Head of Partnerships Pozisyonu | İlan, başvuru sahiplerinin çalışma izni veya vatandaşlık durumu hakkında bir kısıtlama veya açıklama içermemektedir. · son tarih: 2027-01-06 · link: https://careers4change.com/ · görsel: kurum logosu aranacak (Social Investment Business; stok foto yok) |
-| elendi | Opportunities Circle | Ghent University Scholarships in Belgium 2027 / Fully Funded | Türkiye'ye kapalı: Applicants must have the nationality of one of the selected Global South countries listed by Ghent University. |
+| elendi | Opportunities Corners | HIV Science Geneva 2027 Conference in Switzerland (Fully Funded) | tekrar |
+| elendi | Opportunities For Youth | YLabs Research Lead Ghana 2027: Paid 6-Month Research Consultancy for Experience | Türkiye'ye kapalı: The successful candidate must currently be based in Ghana. |
+| elendi | Erasmusgram | Pegasus : 4 Euro Yurt Dışı Bileti Kampanyası | fırsat değil (haber/liste/reklam) |
+| onayda | Opportunities Circle | Dubai Business Associates Program 2027 | Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et. · son tarih: 2027-04-01 · link: https://dubaibusinessassociates.ae/apply-now/ · görsel: kurum logosu aranacak (Falcon and Associates; stok foto yok) |
+| elendi | AB İlan | Institut français İzmir 2026 Yeni Yıl Pazarı Düzenleniyor | fırsat değil (haber/liste/reklam) |
+| onayda | Youthall | MMO Akademi 2027 Gelişim Programı | Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et. · son tarih: 2026-12-31 · link: https://makina.mmo.org.tr/basvurular/ogrenci-uyelik · görsel: kurum logosu aranacak (Makina Mühendisleri Odası; stok foto yok) |
+| kuyrukta | Kariyer Kapısı | Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3 · görsel: kurum logosu aranacak (YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI; stok foto yok) |
+| elendi | Opportunities Corners | Broad Summer Research Program 2027 in USA (Fully Funded) | Türkiye'ye kapalı: Must be currently enrolled in a four-year U.S. college for Fall 2026. |
+| onayda | Opportunities For Youth | CDC Steven M. Teutsch Prevention Effectiveness Doktora Sonrası Bursu | Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir. · son tarih: 2027-01-08 · link: https://www.cdc.gov/pef/php/participants/index.html · görsel: kurum logosu aranacak (Centers for Disease Control and Prevention; stok foto yok) |
+| kuyrukta | Opportunities Circle | Erasmus Mundus M3EP Bursu 2027 Avrupa'da | kanıt: The Erasmus Mundus M3EP Scholarship in Europe is open to both EU and non-EU students. · son tarih: 2027-01-15 · link: https://m3ep.eu/ |
