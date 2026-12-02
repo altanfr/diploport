@@ -415,7 +415,12 @@
     "makina.mmo.org.tr/basvurular/ogrenci-uyelik",
     "kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
     "cdc.gov/pef/php/participants/index.html",
-    "m3ep.eu"
+    "m3ep.eu",
+    "iwm.at/calls/digital-humanism-fellowship",
+    "staffing-les.international.gc.ca/en/careers/consular-officer-istbl-e28ddfaa-en",
+    "youthall.com/tr/Akcansa/long-term-intern-risk-and-internal-audit_62",
+    "iienstitu.com/tr/online-egitimler/ingilizce-egitimi-a1-a2",
+    "kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
   ],
   "outbox": [
     {
@@ -517,65 +522,19 @@
       "source": "Opportunities Circle",
       "title": "Yenching Academy 2027 Yüksek Lisans Bursu",
       "ts": "2026-11-30T11:31:51.219334+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSemj1qqyh_Tet4GjJlaqPF0gb4Ded5LdHrDRW5vSLN03d5U-A/viewform",
+      "attempts": 0,
+      "caption": "Almanya'da Erasmus+ Gençlik Değişimi: Beyond Barriers\n\nAlmanya'nın Dortmund şehrinde düzenlenecek 10 günlük Erasmus+ Gençlik Değişimi projesi, sosyal kapsayıcılık, empati ve psikolojik iyi oluş konularına odaklanıyor.\n\n- 10 günlük uluslararası gençlik değişimi\n- Türkiye'den 5 katılımcı ve 1 grup lideri\n- Sosyal kapsayıcılık ve empati odaklı\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLSemj1qqyh_Tet4GjJlaqPF0gb4Ded5LdHrDRW5vSLN03d5U-A/viewform\nTüm fırsatlar: https://diploport.dev/#db89e5ef8212\n\nGörsel: Ender Vatan / Unsplash\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "db89e5ef8212",
+      "photo_query": "Dortmund Germany city",
+      "source": "Erasmusgram",
+      "title": "Almanya'da Erasmus+ Gençlik Değişimi: Beyond Barriers",
+      "ts": "2026-12-02T16:07:13.688949+00:00"
     }
   ],
   "pending": {
-    "006eff01e7d9": {
-      "apply_link_id": 1,
-      "apply_url": "https://jobdetails.nestle.com/job/Makati-Nestl%C3%A9-MILE-1224/1453709933/",
-      "category": "egitim",
-      "country_tr": "Filipinler",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "3 günlük yoğun liderlik kampı",
-        "Üniversite öğrencilerine özel",
-        "Gerçek iş vakaları ve mentorluk"
-      ],
-      "id": "006eff01e7d9",
-      "is_opportunity": true,
-      "message_id": 100,
-      "organization": "Nestlé",
-      "organization_domain": "nestle.com",
-      "queued_at": "2026-11-25T04:53:39.556746+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/nestle-mile-2027-apply-for-nestles-3-day-leadership-immersion-and-learning-experience-in-the-philippines-unlock-career-opportunities-with-a-global-company/",
-      "summary_tr": "Nestlé Filipinler tarafından düzenlenen, üniversite öğrencilerinin liderlik becerilerini geliştirmeyi ve iş dünyasını yakından tanımalarını hedefleyen 3 günlük yoğun bir eğitim programıdır.",
-      "title_tr": "Nestlé MILE 2027 Liderlik ve Öğrenme Deneyimi",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın sadece Filipinler'deki öğrenciler için mi yoksa uluslararası katılıma açık mı olduğu metinde belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
-    "01f8891e9b75": {
-      "apply_link_id": 4,
-      "apply_url": "https://lnkd.in/gtRgDADK",
-      "category": "is",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Deneyimli liderlik pozisyonları",
-        "Halk sağlığı ve sağlık sistemleri odaklı",
-        "Başvuru için resmi linkleri kontrol edin"
-      ],
-      "id": "01f8891e9b75",
-      "is_opportunity": true,
-      "message_id": 106,
-      "organization": "Vital Strategies",
-      "organization_domain": "",
-      "queued_at": "2026-11-25T15:33:40.292272+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/vital-strategies-vision-access-program-jobs-regional-deputy-directors-in-africa-and-asia-and-global-program-director-opportunities/",
-      "summary_tr": "Vital Strategies, göz sağlığına erişimi iyileştirmeyi amaçlayan Vision Access programı için Afrika ve Asya'da Bölge Direktörleri ve Küresel Program Direktörü arıyor. Deneyimli liderler başvurabilir.",
-      "title_tr": "Vital Strategies: Bölge Direktörleri ve Küresel Program Direktörü İş İlanları",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Türkiye'den başvuru yapılıp yapılamayacağına dair bilgi metinde bulunmamaktadır.",
-      "visual_kind": "institution"
-    },
     "16624a3cd069": {
       "apply_link_id": 1,
       "apply_url": "https://one-future.org/switzerland2027/?ref=2",
@@ -689,37 +648,32 @@
       "unclear_reason_tr": "İlan herhangi bir uyruk kısıtlamasından veya kabulünden bahsetmemektedir.",
       "visual_kind": "institution"
     },
-    "4875371e543d": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.chaberlin.org/en/news/call-for-applications-policy-fellow-predoc-postdoc/",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "",
-      "eligibility_evidence": "The announcement invites prospective fellows to start planning for 2027 and explore the possibility of joining CHA in Berlin for a visiting research experience.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
+    "45db0009e444": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+      "category": "burs",
+      "country_tr": "İsveç",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The European scholarship for international students aims to support exceptionally talented and highly skilled individuals.",
+      "fee_required": true,
+      "funding_tr": "Kısmen finanse edilir",
       "highlights_tr": [
-        "Doktora öncesi/sonrası araştırmacılara yönelik",
-        "Berlin'de iki aylık ziyaretçi bursu",
-        "İnsani yardım araştırmaları ve politikaları"
+        "Yüksek lisans öğrenim ücretlerini kapsar",
+        "Akademik başarı ve sürdürülebilirlik odaklı",
+        "Rekabetçi seçim süreci"
       ],
-      "id": "4875371e543d",
-      "image_queries": [
-        "Berlin Germany city",
-        "Germany humanitarian research",
-        "researchers discussing policy"
-      ],
+      "id": "45db0009e444",
       "is_opportunity": true,
-      "message_id": 105,
-      "organization": "Centre for Humanitarian Action (CHA)",
-      "organization_domain": "cha-berlin.de",
-      "queued_at": "2026-11-25T15:32:48.762641+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/visiting-fellowship-in-berlin-germany-2027-network-humanitarian-research-nhf-recruiting-two-policy-research-fellows-at-cha/",
-      "summary_tr": "Network Humanitarian Research (NHF), CHA bünyesinde iki doktora öncesi/sonrası araştırmacı için iki aylık ziyaretçi bursu arıyor. Berlin'de insani yardım araştırmaları ve politikaları üzerine odaklanılacaktır.",
-      "title_tr": "Berlin'de İnsani Yardım Araştırma Bursu 2027",
+      "message_id": 162,
+      "organization": "KTH Royal Institute of Technology",
+      "organization_domain": "kth.se",
+      "queued_at": "2026-12-02T16:06:55.590909+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/kth-scholarship-in-sweden/",
+      "summary_tr": "KTH Kraliyet Teknoloji Enstitüsü, uluslararası öğrencilere yönelik kısmen finanse edilen yüksek lisans bursu sunmaktadır. Burs, öğrenim ücretlerini kapsar ve sürdürülebilir kalkınmaya katkıda bulunma potansiyeli olan öğrencilere yöneliktir.",
+      "title_tr": "KTH Bursu 2027, İsveç'te Yüksek Lisans Eğitimi",
       "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "visual_kind": "scene"
     },
     "56c81b7e6481": {
@@ -962,34 +916,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "b22ad837d4f8": {
-      "apply_link_id": 1,
-      "apply_url": "https://app.unv.org/opportunities/1784888021274152",
-      "category": "gonulluluk",
-      "country_tr": "Online",
-      "deadline": "2026-12-03",
-      "eligibility_evidence": "The United Nations Development Programme (UNDP), in collaboration with the United Nations Volunteers (UNV) programme, is inviting applications for an exciting online volunteer opportunity",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz gönüllülük",
-      "highlights_tr": [
-        "12 hafta süreli online gönüllülük",
-        "Haftalık 1-5 saatlik esnek çalışma",
-        "En az lise mezunu olma şartı"
-      ],
-      "id": "b22ad837d4f8",
-      "is_opportunity": true,
-      "message_id": 99,
-      "organization": "United Nations Development Programme",
-      "organization_domain": "undp.org",
-      "queued_at": "2026-11-25T04:53:29.646609+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/undp-online-volunteer-opportunity-2026-100-digital-advocates-wanted-to-fight-gender-based-violence-in-cameroon-apply-for-this-12-week-international-volunteer-assignment/",
-      "summary_tr": "UNDP ve UNV, Kamerun'da toplumsal cinsiyete dayalı şiddetle mücadele kampanyası için 100 online gönüllü arıyor. 12 hafta sürecek programda haftalık 1-5 saatlik dijital içerik üretimi ve savunuculuk çalışmaları beklenmektedir.",
-      "title_tr": "UNDP Kamerun İçin Online Gönüllü Dijital Savunucular Arıyor",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "b367f436d8b3": {
       "apply_link_id": 1,
       "apply_url": "https://www.cdc.gov/pef/php/participants/index.html",
@@ -1046,33 +972,38 @@
       "unclear_reason_tr": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
       "visual_kind": "institution"
     },
-    "bf9c4786c8f7": {
-      "apply_link_id": 2,
-      "apply_url": "https://forms.monday.com/forms/12bd21a2ac16a98231d1808ba0e3ad58?r=use1",
-      "category": "diger",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2026-12-22",
-      "eligibility_evidence": "International initiative coordinated by Giving Women, based in Geneva, Switzerland",
+    "bc01867cf1d1": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.iwm.at/calls/digital-humanism-fellowship",
+      "category": "egitim",
+      "country_tr": "Avusturya",
+      "deadline": "2027-01-14",
+      "eligibility_evidence": "The IWM Digital Humanism Program is a paid fellowship.",
       "fee_required": false,
-      "funding_tr": "Ücretsiz profesyonel danışmanlık ve mentorluk",
+      "funding_tr": "Maaşlı",
       "highlights_tr": [
-        "Kadın odaklı sivil toplum kuruluşlarına açık",
-        "12 ay süren ücretsiz profesyonel mentorluk",
-        "Kurumsal kapasite ve strateji geliştirme desteği"
+        "Uluslararası burs programı",
+        "Aylık 2.750-3.400 EUR burs",
+        "Avusturya'da üç ay konaklama"
       ],
-      "id": "bf9c4786c8f7",
+      "id": "bc01867cf1d1",
+      "image_queries": [
+        "Vienna Austria city",
+        "Austria university students",
+        "students walking campus"
+      ],
       "is_opportunity": true,
-      "message_id": 101,
-      "organization": "Giving Women",
-      "organization_domain": "givingwomen.ch",
-      "queued_at": "2026-11-25T04:54:19.333222+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/24/giving-women-project-circle-2027-applications-open-for-grassroots-organisations-supporting-women-and-girls-receive-free-expert-guidance-and-capacity-building-support/",
-      "summary_tr": "Giving Women, kadın ve kız çocuklarını destekleyen taban örgütlerine stratejik destek, mentorluk ve kurumsal kapasite geliştirme alanlarında 12 aylık ücretsiz profesyonel danışmanlık sunmaktadır.",
-      "title_tr": "Giving Women Project Circle 2027 Kapasite Geliştirme Programı",
+      "message_id": 161,
+      "organization": "Institute for Human Sciences (IWM)",
+      "organization_domain": "iwm.at",
+      "queued_at": "2026-12-02T16:06:12.506829+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/digital-humanism-fellowship/",
+      "summary_tr": "Avusturya'daki Institute for Human Sciences (IWM) tarafından sunulan Digital Humanism Fellowship, dijitalleşmenin toplum üzerindeki etkilerini araştıran araştırmacılara yöneliktir. Burs, üç ay süreli olup Viyana'da gerçekleştirilecektir.",
+      "title_tr": "Digital Humanism Fellowship 2027-28 Avusturya'da",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
+      "visual_kind": "scene"
     },
     "c149a361ea84": {
       "apply_link_id": 1,
@@ -1186,34 +1117,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "f2d7b5e93044": {
-      "apply_link_id": 1,
-      "apply_url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
-      "category": "burs",
-      "country_tr": "Güney Afrika",
-      "deadline": "2026-12-10",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Kısmi burs (öğrenim ücreti ve akademik masraflar)",
-      "highlights_tr": [
-        "Yüksek lisans seviyesinde eğitim",
-        "Sosyal inovasyon ve sağlık odaklı",
-        "Öğrenim ücreti desteği sağlar"
-      ],
-      "id": "f2d7b5e93044",
-      "is_opportunity": true,
-      "message_id": 96,
-      "organization": "University of Cape Town",
-      "organization_domain": "uct.ac.za",
-      "queued_at": "2026-11-24T21:10:06.141682+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/healthy-futures-mastercard-scholarship/",
-      "summary_tr": "Güney Afrika'daki University of Cape Town'da MPhil in Inclusive Innovation programı için sunulan, sağlık sistemlerinde sosyal inovasyonu destekleyen kısmi bir yüksek lisans bursudur.",
-      "title_tr": "Healthy Futures Mastercard Bursu 2027 - Güney Afrika",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metin, bursun sadece Afrika kıtasındaki öğrencilere yönelik olduğunu ima eden ifadeler içermekte ancak Türkiye'nin uygunluğu konusunda net bir liste veya açıklama bulunmamaktadır.",
-      "visual_kind": "scene"
     },
     "f3069a13c678": {
       "apply_link_id": 1,
@@ -1494,192 +1397,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-01-09",
-      "eligibility_evidence": "The fellowship is available to journalists from all over the world.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (87.500$ burs, seyahat ve konaklama desteği)",
-      "highlights_tr": [
-        "9 aylık tam zamanlı araştırma programı",
-        "87.500$ stipend ve ek yan haklar",
-        "Bilim gazetecileri için profesyonel gelişim"
-      ],
-      "id": "caa345c5486f",
-      "is_opportunity": true,
-      "organization": "Massachusetts Institute of Technology",
-      "organization_domain": "mit.edu",
-      "queued_at": "2026-11-17T22:16:22.088137+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/knight-science-journalism-fellowship/",
-      "summary_tr": "MIT bünyesinde düzenlenen Knight Science Journalism Fellowship, bilim gazetecilerine 9 aylık bir araştırma ve mesleki gelişim imkanı sunan tam burslu bir programdır.",
-      "title_tr": "Knight Science Journalism Fellowship 2027 - MIT",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Eligibility to work in Turkiye.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "En az 3 ay çalışma süresi",
-        "Kış döneminde haftada en az 3 gün",
-        "İyi derecede İngilizce bilgisi"
-      ],
-      "id": "34da27eef738",
-      "is_opportunity": true,
-      "organization": "Shell",
-      "organization_domain": "shell.com.tr",
-      "queued_at": "2026-11-17T22:16:29.688815+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/",
-      "summary_tr": "Shell bünyesinde IT altyapısı, kurulum, destek ve ağ yapılandırma süreçlerinde görev alacak stajyer aranmaktadır. Adayların üniversite tarafından SGK desteği sağlanması gerekmektedir.",
-      "title_tr": "IT Infrastructure Stajı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=069150d6-ad89-4973-9410-25ae1fa56d67",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "df49766dec45",
-      "is_opportunity": true,
-      "organization": "SAHİL GÜVENLİK KOMUTANLIĞI",
-      "organization_domain": "sg.gov.tr",
-      "queued_at": "2026-11-17T22:16:45.159586+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=069150d6-ad89-4973-9410-25ae1fa56d67",
-      "summary_tr": "Sahil Güvenlik Komutanlığı bünyesinde sözleşmeli devlet memuru alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Sahil Güvenlik Komutanlığı 2026 Yılı Devlet Memuru Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://apply.evensfoundation.eu/",
-      "category": "hibe",
-      "country_tr": "İskoçya",
-      "deadline": "2026-12-03",
-      "eligibility_evidence": "The Digital Democracy Edinburgh 2027 Travel Stipend Program represents an outstanding opportunity for young people worldwide to participate in one of the leading international gatherings",
-      "fee_required": false,
-      "funding_tr": "300 Euro'ya kadar seyahat, konaklama ve kayıt masrafı desteği",
-      "highlights_tr": [
-        "Dünya genelinden gençlere açık",
-        "10 kişiye 300 Euro'ya kadar destek",
-        "Konferans tarihi: 11-12 Mart 2027"
-      ],
-      "id": "35a4616df660",
-      "is_opportunity": true,
-      "organization": "Evens Foundation",
-      "organization_domain": "evensfoundation.eu",
-      "queued_at": "2026-11-18T04:15:11.386619+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/17/digital-democracy-edinburgh-2027-travel-stipends-for-young-civic-technology-and-digital-democracy-leaders-worldwide/",
-      "summary_tr": "Evens Foundation, Edinburgh'da düzenlenecek Digital Democracy 2027 konferansına katılacak gençlere 300 Euro'ya kadar seyahat ve katılım desteği sunuyor.",
-      "title_tr": "Digital Democracy Edinburgh 2027 Seyahat Desteği",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://fikrintopragadegsin.typeform.com/to/ik9wMJFT",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-09",
-      "eligibility_evidence": "Anadolu Efes’in ana destekçiliği, Anadolu Meraları’nın yürütücülüğü ve Türk Sanayicileri ve İş İnsanları Derneğinin (TÜSİAD) iş birliğiyle hayata geçirilen Fikrin Toprağa Değsin Hızlandırma Programı için başvurular başladı.",
-      "fee_required": false,
-      "funding_tr": "Eğitim, mentorluk ve saha denemesi desteği",
-      "highlights_tr": [
-        "18-30 yaş arası üniversite öğrencileri ve mezunları",
-        "2-6 kişilik ekipler halinde başvuru zorunluluğu",
-        "6 ay süren eğitim ve mentorluk desteği"
-      ],
-      "id": "41e162b6e868",
-      "is_opportunity": true,
-      "organization": "Anadolu Efes",
-      "organization_domain": "anadoluefes.com.tr",
-      "queued_at": "2026-11-18T13:55:01.599793+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/fikrin-topraga-degsin-hizlandirma-programi-basvurulari-acildi/",
-      "summary_tr": "Tarım ve gıda sektöründe yenilikçi çözümler geliştiren 18-30 yaş arası genç ekiplere yönelik 6 aylık eğitim, mentorluk ve saha uygulama desteği sağlayan hızlandırma programı.",
-      "title_tr": "Fikrin Toprağa Değsin Hızlandırma Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/cimsa/cimsa-colab-undergraduate-project-mentorship-program_17/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "3. ve 4. sınıf lisans öğrencilerine açık",
-        "Sektör profesyonellerinden mentorluk desteği",
-        "Ar-Ge, sürdürülebilirlik ve üretim odaklı çalışma"
-      ],
-      "id": "fb93fd06c5d4",
-      "is_opportunity": true,
-      "organization": "Çimsa",
-      "organization_domain": "cimsa.com.tr",
-      "queued_at": "2026-11-18T13:55:30.215657+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/cimsa/cimsa-colab-undergraduate-project-mentorship-program_17/",
-      "summary_tr": "Çimsa, 3. ve 4. sınıf lisans öğrencilerinin bitirme veya dönem projelerini sektör profesyonellerinin mentorluğunda geliştirmelerine olanak tanıyan bir proje destek programı sunuyor.",
-      "title_tr": "Çimsa CoLAB Lisans Proje Mentorluk Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSemj1qqyh_Tet4GjJlaqPF0gb4Ded5LdHrDRW5vSLN03d5U-A/viewform",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "",
-      "eligibility_evidence": "Türkiye dahil 8 farklı ülkeden toplam 48 kişiyi bir araya getirecek.",
-      "fee_required": false,
-      "funding_tr": "Erasmus+ kapsamında karşılanır",
-      "highlights_tr": [
-        "10 günlük uluslararası gençlik değişimi",
-        "Türkiye'den 5 katılımcı ve 1 grup lideri",
-        "Sosyal kapsayıcılık ve empati odaklı"
-      ],
-      "id": "db89e5ef8212",
-      "image_queries": [
-        "Dortmund Germany city",
-        "Germany youth exchange",
-        "international students workshop"
-      ],
-      "is_opportunity": true,
-      "organization": "",
-      "organization_domain": "",
-      "queued_at": "2026-11-18T21:54:22.233706+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/almanya-dortmund-10-gun-genclik-degisimi/",
-      "summary_tr": "Almanya'nın Dortmund şehrinde düzenlenecek 10 günlük Erasmus+ Gençlik Değişimi projesi, sosyal kapsayıcılık, empati ve psikolojik iyi oluş konularına odaklanıyor.",
-      "title_tr": "Almanya'da Erasmus+ Gençlik Değişimi: Beyond Barriers",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6a34cb10-0ac0-41e0-a094-3ec83e29a644",
       "category": "is",
       "country_tr": "Türkiye",
@@ -1736,37 +1453,6 @@
       "title_tr": "Berlin'de 8 Günlük Erasmus+ Gençlik Değişimi",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 3,
-      "apply_url": "https://www.oceanculturelife.com/",
-      "category": "hibe",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Open to members of the Ocean Culture community worldwide",
-      "fee_required": false,
-      "funding_tr": "1.000£, 3.000£ veya 5.000£ hibe desteği",
-      "highlights_tr": [
-        "Dünya çapında tüm yaratıcı bireylere açık",
-        "Film, fotoğraf, yazı ve ses projeleri destekleniyor",
-        "Ücretsiz Ocean Culture topluluğuna üyelik şart"
-      ],
-      "id": "75a93ab1d438",
-      "image_queries": [
-        "ocean conservation photography",
-        "marine life storytelling",
-        "creative storytelling project"
-      ],
-      "is_opportunity": true,
-      "organization": "Ocean Culture",
-      "organization_domain": "oceanculture.life",
-      "queued_at": "2026-11-18T21:55:27.125632+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/18/ocean-culture-storytelling-grants-2027-apply-for-up-to-5000-to-fund-film-photography-writing-and-ocean-conservation-stories-worldwide/",
-      "summary_tr": "Ocean Culture, okyanus koruma ve farkındalık temalı film, fotoğraf, yazı veya ses projeleri için dünya çapındaki yaratıcı bireylere 5.000£'a kadar hibe desteği sağlıyor.",
-      "title_tr": "Ocean Culture 2027 Hikaye Anlatıcılığı Hibeleri",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_link_id": 1,
@@ -2598,31 +2284,6 @@
       "visual_kind": "institution"
     },
     {
-      "apply_url": "https://www.youthall.com/tr/TEI/jet-talent_12/",
-      "category": "yarisma",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Para ödülü, ulaşım ve konaklama karşılanır",
-      "highlights_tr": [
-        "İlgili bölümlerde 4. sınıf öğrencisi olma şartı",
-        "İyi seviyede İngilizce yeterliliği",
-        "Dereceye giren takımlara para ödülü"
-      ],
-      "id": "2305ed45472a",
-      "is_opportunity": true,
-      "organization": "TEI",
-      "organization_domain": "tei.com.tr",
-      "queued_at": "2026-11-24T21:09:26.196259+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/TEI/jet-talent_12/",
-      "summary_tr": "TEI tarafından düzenlenen Jet Talent Ideathon yarışması, üniversitelerin ilgili bölümlerinde 4. sınıf öğrencisi olan gençlere vaka çalışması, mentörlük ve işe alım fırsatları sunuyor.",
-      "title_tr": "TEI Jet Talent Ideathon Yarışması",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
       "category": "is",
       "country_tr": "Türkiye",
@@ -2674,33 +2335,6 @@
       "title_tr": "Siemens Türkiye Engelli Öğrenciler İçin Yarı Zamanlı Çalışma",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 3,
-      "apply_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38115",
-      "category": "is",
-      "country_tr": "Almanya",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "This vacancy is open to eligible external candidates as well as specified categories of existing UNDP and United Nations personnel, subject to the organization’s tiered recruitment approach.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Bonn, Almanya merkezli çalışma",
-        "Oracle Fusion ERP ve IAM deneyimi gereklidir",
-        "Bilgisayar Bilimleri veya ilgili alan mezuniyeti"
-      ],
-      "id": "5354643dfdb5",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "United Nations Development Programme",
-      "organization_domain": "undp.org",
-      "queued_at": "2026-11-25T04:53:54.506372+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/undp-support-analyst-job-2026-apply-for-the-identity-and-access-management-position-in-germany/",
-      "summary_tr": "Birleşmiş Milletler Kalkınma Programı (UNDP), Bonn'da görevlendirilmek üzere Kimlik ve Erişim Yönetimi (IDAM) ekibinde çalışacak bir Destek Analisti arıyor.",
-      "title_tr": "UNDP Destek Analisti Pozisyonu - Bonn, Almanya",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -3432,32 +3066,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://www.mfa.gr/turkey/tr/consulate-general-in-izmir/news/yunanistanin-izmir-baskonsoloslugunda-ozel-sekreter-pozisyonu-icin-ilan.html",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "İzmir'de çalışma imkanı",
-        "Tam zamanlı pozisyon",
-        "İki yıl süreli görev"
-      ],
-      "id": "83aaa4719f6d",
-      "is_opportunity": true,
-      "organization": "Yunanistan İzmir Başkonsolosluğu",
-      "organization_domain": "mfa.gr",
-      "queued_at": "2026-11-27T12:08:36.018177+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/yunanistan-izmir-baskonsoloslugu-ozel-sekreter-alimi/",
-      "summary_tr": "Yunanistan İzmir Başkonsolosluğu, iki yıl süreli ve tam zamanlı çalışacak özel sekreter pozisyonu için personel alımı yapacağını duyurdu.",
-      "title_tr": "Yunanistan İzmir Başkonsolosluğu Özel Sekreter Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc-Offg5X-kJCxdZpEMfuW9p9PEbG2ATMrelGpsIUnIVKGVug/viewform",
       "category": "gonulluluk",
       "country_tr": "Mısır",
@@ -3593,37 +3201,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Applicants must be international students from any country.",
-      "fee_required": false,
-      "funding_tr": "Yıllık 25.000$ burs desteği",
-      "highlights_tr": [
-        "Yıllık 25.000$ eğitim desteği",
-        "Uluslararası öğrencilere açık",
-        "Akademik başarı ve liderlik odaklı"
-      ],
-      "id": "8b510b385226",
-      "image_queries": [
-        "Boston University campus",
-        "USA university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "organization": "Boston University",
-      "organization_domain": "bu.edu",
-      "queued_at": "2026-11-27T21:17:21.858463+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/boston-university-presidential-scholarship/",
-      "summary_tr": "Boston Üniversitesi, akademik başarısı yüksek ve liderlik potansiyeli olan uluslararası öğrenciler için yıllık 25.000$ değerinde lisans bursu sunmaktadır.",
-      "title_tr": "Boston University Presidential Lisans Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -3866,32 +3443,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSef4QYeYFK7WqjH9yAo8EDbfNcWq8WSdYBSZu9DxR93WR2H0Q/viewform",
-      "category": "egitim",
-      "country_tr": "Portekiz",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Türkiye’den 10 Katılımcı Aranıyor!",
-      "fee_required": false,
-      "funding_tr": "Seyahat, konaklama ve geçim giderleri karşılanır",
-      "highlights_tr": [
-        "18 yaş ve üzeri başvuru imkanı",
-        "Tüm seyahat ve konaklama masrafları karşılanır",
-        "Youthpass sertifikası verilecektir"
-      ],
-      "id": "3d7e57f044cf",
-      "is_opportunity": true,
-      "organization": "İstanbul Nişantaşı Üniversitesi",
-      "organization_domain": "nisantasi.edu.tr",
-      "queued_at": "2026-11-28T20:54:37.449737+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/portekiz-12-gun-erasmus-projesi/",
-      "summary_tr": "İstanbul Nişantaşı Üniversitesi koordinatörlüğünde Portekiz'de düzenlenecek 12 günlük Erasmus+ eğitim programı, gençlik çalışmaları ve çevik öğrenme yöntemlerine odaklanıyor.",
-      "title_tr": "Portekiz'de 12 Günlük Erasmus+ Eğitim Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://volunteer.2027istanbul.org/",
       "category": "gonulluluk",
       "country_tr": "Türkiye",
@@ -3973,32 +3524,6 @@
       "title_tr": "İspanya'da Erasmus+ Eğitim Kursu: Guriezo",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.netherlandsandyou.nl/web/turkiye/vacancies-and-internships",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-01",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Ankara'da tam zamanlı çalışma",
-        "6 aylık geçici görev süresi",
-        "En az 10 yıllık mesleki deneyim şartı"
-      ],
-      "id": "e39870f059e9",
-      "is_opportunity": true,
-      "organization": "Hollanda Krallığı Ankara Büyükelçiliği",
-      "organization_domain": "netherlandsandyou.nl",
-      "queued_at": "2026-11-29T19:15:41.658427+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/hollanda-ankara-buyukelciligi-personel-alimi-yapacak/",
-      "summary_tr": "Hollanda Ankara Büyükelçiliği, Ekonomi Bölümü'nde Ocak-Haziran 2027 döneminde görev yapacak tam zamanlı bir Kıdemli Ekonomi Politikaları Danışmanı arıyor.",
-      "title_tr": "Hollanda Ankara Büyükelçiliği Kıdemli Ekonomi Politikaları Danışmanı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_link_id": 1,
@@ -4411,14 +3936,105 @@
       "title_tr": "Erasmus Mundus M3EP Bursu 2027 Avrupa'da",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://staffing-les.international.gc.ca/en/careers/consular-officer-istbl-e28ddfaa-en/",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-20",
+      "eligibility_evidence": "Türkiye'de yasal olarak ikamet etme ve çalışma hakkına sahip, ilanda belirtilen nitelikleri karşılayan adaylar başvurabilir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Türkiye'de yasal çalışma ve ikamet hakkı",
+        "İleri düzey İngilizce ve Türkçe",
+        "20 Aralık 2026'ya kadar başvuru"
+      ],
+      "id": "b4774d3c6d16",
+      "is_opportunity": true,
+      "organization": "Kanada İstanbul Başkonsolosluğu",
+      "organization_domain": "",
+      "queued_at": "2026-12-02T16:06:19.098749+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/kanada-baskonsoloslugu-personel-alimi/",
+      "summary_tr": "Kanada İstanbul Başkonsolosluğu, konsolosluk hizmetleri için Konsolosluk Görevlisi arıyor. Türkiye'de yasal çalışma ve ikamet hakkı olanlar başvurabilir. Görev yeri İstanbul.",
+      "title_tr": "Kanada İstanbul Başkonsolosluğu Personel Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.youthall.com/tr/Akcansa/long-term-intern-risk-and-internal-audit_62/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Büyükçekmece ofisinde çalışma",
+        "İşletme, Ekonomi, Finans, Muhasebe öğrencileri/mezunları",
+        "İyi derecede İngilizce"
+      ],
+      "id": "1118811d9be9",
+      "image_queries": [
+        "Büyükçekmece Istanbul skyline",
+        "Turkey office building",
+        "business internship"
+      ],
+      "is_opportunity": true,
+      "organization": "Youthall",
+      "organization_domain": "youthall.com",
+      "queued_at": "2026-12-02T16:06:26.056697+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/Akcansa/long-term-intern-risk-and-internal-audit_62/",
+      "summary_tr": "Bina malzemeleri sektöründe lider bir firma, Risk ve İç Denetim ekibi için stajyer arıyor. Öğrenciler veya yeni mezunlar, risk yönetimi ve iç denetim faaliyetlerine destek olacak.",
+      "title_tr": "Risk ve İç Denetim Stajyeri",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.iienstitu.com/tr/online-egitimler/ingilizce-egitimi-a1-a2",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Erişim 90 gün ücretsiz",
+      "highlights_tr": [
+        "A1-A2 seviye İngilizce eğitimi",
+        "90 gün ücretsiz erişim",
+        "Sertifika sınavı mevcut"
+      ],
+      "id": "c6362edfd6b3",
+      "image_queries": [
+        "online learning",
+        "english language course",
+        "education"
+      ],
+      "is_opportunity": true,
+      "organization": "IIENSTITU",
+      "organization_domain": "iienstitu.com",
+      "queued_at": "2026-12-02T16:06:48.336963+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ingilizce-a-1-ve-a-2-egitimi-ucretsiz-ve-sertifikali/",
+      "summary_tr": "Başlangıç seviyesindeki (A1-A2) katılımcılar için online İngilizce kursu. Mekân ve zaman sınırlaması olmadan, 90 gün boyunca ücretsiz erişim sağlanır. Kurs sonunda sertifika sınavı vardır.",
+      "title_tr": "Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
     "006eff01e7d9": {
-      "reason": "Programın sadece Filipinler'deki öğrenciler için mi yoksa uluslararası katılıma açık mı olduğu metinde belirtilmemiştir.",
-      "status": "pending",
-      "title": "Nestlé MILE 2027: Apply for Nestlé’s 3-Day Leadership Immersion and Learning Experience in the Philippines – Unlock Care",
-      "ts": "2026-11-25T04:53:39.556762+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Nestlé MILE 2027 Liderlik ve Öğrenme Deneyimi",
+      "ts": "2026-12-02T16:05:07.428650+00:00"
     },
     "010eb148041f": {
       "reason": "Türkiye'ye kapalı: Applicants must be US citizens and possess a valid US passport.",
@@ -4439,10 +4055,10 @@
       "ts": "2026-11-24T21:09:44.437647+00:00"
     },
     "01f8891e9b75": {
-      "reason": "Türkiye'den başvuru yapılıp yapılamayacağına dair bilgi metinde bulunmamaktadır.",
-      "status": "pending",
-      "title": "Vital Strategies Vision Access Program Jobs: Regional Deputy Directors in Africa and Asia and Global Program Director Op",
-      "ts": "2026-11-25T15:33:40.292293+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Vital Strategies: Bölge Direktörleri ve Küresel Program Direktörü İş İlanları",
+      "ts": "2026-12-02T16:05:07.428655+00:00"
     },
     "023321e14500": {
       "reason": "Türkiye'ye kapalı: The program is intended for eligible young people within the United States and its territories, rather than applicants f",
@@ -4690,6 +4306,12 @@
       "title": "Logo Yazılım LOG-in Winter Staj Programı",
       "ts": "2026-11-24T10:52:10.747991+00:00"
     },
+    "1118811d9be9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Risk ve İç Denetim Stajyeri",
+      "ts": "2026-12-02T16:06:26.056719+00:00"
+    },
     "119f78638187": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4870,6 +4492,12 @@
       "title": "TÜBİTAK 2244 Sanayi Doktora Programı 2026 Çağrısı",
       "ts": "2026-11-24T00:47:29.533218+00:00"
     },
+    "1b949a62354b": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Öğrenciler İçin Harçsız Pasaport Nasıl Alınır? Güncel Başvuru Rehberi",
+      "ts": "2026-12-02T16:06:05.131440+00:00"
+    },
     "1bd5aca751b2": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5015,10 +4643,10 @@
       "ts": "2026-11-27T02:48:50.751699+00:00"
     },
     "2305ed45472a": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "TEI Jet Talent Ideathon Yarışması",
-      "ts": "2026-11-24T21:09:26.196282+00:00"
+      "ts": "2026-12-02T16:05:07.428501+00:00"
     },
     "2314e1f963db": {
       "reason": "",
@@ -5285,10 +4913,10 @@
       "ts": "2026-11-16T20:59:14.686203+00:00"
     },
     "34da27eef738": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "IT Infrastructure Stajı",
-      "ts": "2026-11-17T22:16:29.688833+00:00"
+      "ts": "2026-12-02T16:05:07.428404+00:00"
     },
     "354cd17f23c1": {
       "reason": "Türkiye'ye kapalı: The stated eligibility requirement is US citizenship and possession of a US passport.",
@@ -5297,10 +4925,10 @@
       "ts": "2026-11-13T22:35:27.324130+00:00"
     },
     "35a4616df660": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Digital Democracy Edinburgh 2027 Seyahat Desteği",
-      "ts": "2026-11-18T04:15:11.386638+00:00"
+      "ts": "2026-12-02T16:05:07.428415+00:00"
     },
     "35edced7d461": {
       "reason": "Türkiye'ye kapalı: The programme is intended to help participants understand the different functions of a modern banking institution while ",
@@ -5417,10 +5045,10 @@
       "ts": "2026-11-21T01:29:27.258585+00:00"
     },
     "3d7e57f044cf": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Portekiz'de 12 Günlük Erasmus+ Eğitim Projesi",
-      "ts": "2026-11-28T20:54:37.449755+00:00"
+      "ts": "2026-12-02T16:05:07.428598+00:00"
     },
     "3d89b0d2c276": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5483,10 +5111,10 @@
       "ts": "2026-11-20T20:04:55.177989+00:00"
     },
     "41e162b6e868": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Fikrin Toprağa Değsin Hızlandırma Programı",
-      "ts": "2026-11-18T13:55:01.599812+00:00"
+      "ts": "2026-12-02T16:05:07.428420+00:00"
     },
     "41fbaa5f43c4": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -5566,6 +5194,12 @@
       "title": "Summer Internship 2027: Human Resources",
       "ts": "2026-11-04T15:26:42.088840+00:00"
     },
+    "45db0009e444": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
+      "status": "pending",
+      "title": "KTH Scholarship 2027 in Sweden | Study in Europe",
+      "ts": "2026-12-02T16:06:55.590929+00:00"
+    },
     "460fe6a3dd9f": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5609,10 +5243,10 @@
       "ts": "2026-11-26T19:35:10.952911+00:00"
     },
     "4875371e543d": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Visiting Fellowship in Berlin, Germany 2027: Network Humanitarian Research (NHF) Recruiting Two Policy Research Fellows ",
-      "ts": "2026-11-25T15:32:48.762661+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Berlin'de İnsani Yardım Araştırma Bursu 2027",
+      "ts": "2026-12-02T16:05:07.428665+00:00"
     },
     "488f290b72fe": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -5734,6 +5368,12 @@
       "title": "Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli (Şoför) Alımı",
       "ts": "2026-11-27T12:07:19.133817+00:00"
     },
+    "507f626ad187": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
+      "ts": "2026-12-02T16:07:03.598328+00:00"
+    },
     "50d48e122963": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -5771,10 +5411,10 @@
       "ts": "2026-11-24T10:52:10.747962+00:00"
     },
     "5354643dfdb5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "UNDP Destek Analisti Pozisyonu - Bonn, Almanya",
-      "ts": "2026-11-25T04:53:54.506394+00:00"
+      "ts": "2026-12-02T16:05:07.428510+00:00"
     },
     "536a82b273b9": {
       "reason": "bekleme süresi doldu",
@@ -5799,6 +5439,12 @@
       "status": "expired",
       "title": "Dicle Kalkınma Ajansı (DİKA) Uzman Personel Alımı",
       "ts": "2026-12-01T19:12:35.507295+00:00"
+    },
+    "55127f9ffc59": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
+      "ts": "2026-12-02T16:06:41.497625+00:00"
     },
     "561e95f77dc4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6311,10 +5957,10 @@
       "ts": "2026-12-01T01:52:14.635064+00:00"
     },
     "75a93ab1d438": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Ocean Culture 2027 Hikaye Anlatıcılığı Hibeleri",
-      "ts": "2026-11-18T21:55:27.125656+00:00"
+      "ts": "2026-12-02T16:05:07.428434+00:00"
     },
     "774081d58ee3": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6496,6 +6142,12 @@
       "title": "European Investment Bank (EIB) Careers 2026: Explore International Job Opportunities, Salaries, Employee Benefits and Ho",
       "ts": "2026-11-27T21:17:47.893425+00:00"
     },
+    "82a178531919": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Sefine Uzun Dönem Staj Programı",
+      "ts": "2026-12-02T16:07:09.977992+00:00"
+    },
     "82b2f63dc118": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6527,10 +6179,10 @@
       "ts": "2026-11-12T18:53:59.903601+00:00"
     },
     "83aaa4719f6d": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Yunanistan İzmir Başkonsolosluğu Özel Sekreter Alımı",
-      "ts": "2026-11-27T12:08:36.018201+00:00"
+      "ts": "2026-12-02T16:05:07.428566+00:00"
     },
     "842209e57e54": {
       "reason": "bekleme süresi doldu",
@@ -6653,10 +6305,10 @@
       "ts": "2026-11-30T11:29:21.969114+00:00"
     },
     "8b510b385226": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Boston University Presidential Lisans Bursu",
-      "ts": "2026-11-27T21:17:21.858476+00:00"
+      "ts": "2026-12-02T16:05:07.428582+00:00"
     },
     "8b73252d5782": {
       "reason": "",
@@ -7301,10 +6953,10 @@
       "ts": "2026-11-06T07:54:43.364830+00:00"
     },
     "b22ad837d4f8": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "UNDP Online Volunteer Opportunity 2026: 100 Digital Advocates Wanted to Fight Gender-Based Violence in Cameroon – Apply ",
-      "ts": "2026-11-25T04:53:29.646636+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "UNDP Kamerun İçin Online Gönüllü Dijital Savunucular Arıyor",
+      "ts": "2026-12-02T16:05:07.428681+00:00"
     },
     "b30430c23166": {
       "reason": "Türkiye'ye kapalı: The fellowship is open to applicants from the following countries and regions: Afghanistan (only applicants based in the",
@@ -7329,6 +6981,12 @@
       "status": "rejected",
       "title": "UNESCO Internship Programme 2027",
       "ts": "2026-11-23T12:22:01.700887+00:00"
+    },
+    "b4774d3c6d16": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kanada İstanbul Başkonsolosluğu Personel Alımı",
+      "ts": "2026-12-02T16:06:19.098775+00:00"
     },
     "b478d0878c9c": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7444,6 +7102,12 @@
       "title": "Trinity Leadership Fellowship 2027 (ABD)",
       "ts": "2026-12-01T01:52:33.569632+00:00"
     },
+    "bc01867cf1d1": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Digital Humanism Fellowship 2027-28 in Austria",
+      "ts": "2026-12-02T16:06:12.506846+00:00"
+    },
     "be0488b249a7": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7493,10 +7157,16 @@
       "ts": "2026-11-12T02:55:59.308856+00:00"
     },
     "bf9c4786c8f7": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Giving Women Project Circle 2027: Applications Open for Grassroots Organisations Supporting Women and Girls – Receive Fr",
-      "ts": "2026-11-25T04:54:19.333240+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Giving Women Project Circle 2027 Kapasite Geliştirme Programı",
+      "ts": "2026-12-02T16:05:07.428688+00:00"
+    },
+    "c07659b86534": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded)",
+      "ts": "2026-12-02T16:05:58.636071+00:00"
     },
     "c082d0e2270a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -7594,6 +7264,12 @@
       "title": "LCW Dream Mimari Konsept Tasarım Yarışması",
       "ts": "2026-12-01T01:53:05.587480+00:00"
     },
+    "c6362edfd6b3": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi",
+      "ts": "2026-12-02T16:06:48.336985+00:00"
+    },
     "c64ff63a6a94": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7637,10 +7313,10 @@
       "ts": "2026-11-27T21:15:29.873488+00:00"
     },
     "caa345c5486f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Knight Science Journalism Fellowship 2027 - MIT",
-      "ts": "2026-11-17T22:16:22.088158+00:00"
+      "ts": "2026-12-02T16:05:07.428391+00:00"
     },
     "caf1cd166127": {
       "reason": "bekleme süresi doldu",
@@ -7949,10 +7625,10 @@
       "ts": "2026-11-21T09:43:23.397385+00:00"
     },
     "df49766dec45": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Sahil Güvenlik Komutanlığı 2026 Yılı Devlet Memuru Alımı",
-      "ts": "2026-11-17T22:16:45.159602+00:00"
+      "ts": "2026-12-02T16:05:07.428410+00:00"
     },
     "dffa4556d32c": {
       "reason": "Türkiye'ye kapalı: Salary: $59,500–$80,750 annually for US-based candidates, depending on geographical pay zone.",
@@ -7997,10 +7673,10 @@
       "ts": "2026-11-13T07:52:37.571414+00:00"
     },
     "e39870f059e9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Hollanda Ankara Büyükelçiliği Kıdemli Ekonomi Politikaları Danışmanı",
-      "ts": "2026-11-29T19:15:41.658446+00:00"
+      "ts": "2026-12-02T16:05:07.428605+00:00"
     },
     "e3ab2862dfe6": {
       "reason": "",
@@ -8225,10 +7901,10 @@
       "ts": "2026-11-13T16:16:55.055017+00:00"
     },
     "f2d7b5e93044": {
-      "reason": "Metin, bursun sadece Afrika kıtasındaki öğrencilere yönelik olduğunu ima eden ifadeler içermekte ancak Türkiye'nin uygunluğu konusunda net bir liste veya açıklama bulunmamaktadır.",
-      "status": "pending",
-      "title": "Healthy Futures Mastercard Scholarship 2027 in South Africa",
-      "ts": "2026-11-24T21:10:06.141703+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Healthy Futures Mastercard Bursu 2027 - Güney Afrika",
+      "ts": "2026-12-02T16:05:07.428696+00:00"
     },
     "f302a0414afa": {
       "reason": "",
@@ -8369,10 +8045,10 @@
       "ts": "2026-11-19T03:20:13.735334+00:00"
     },
     "fb93fd06c5d4": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Çimsa CoLAB Lisans Proje Mentorluk Programı",
-      "ts": "2026-11-18T13:55:30.215697+00:00"
+      "ts": "2026-12-02T16:05:07.428425+00:00"
     },
     "fbe06e0388f2": {
       "reason": "",
@@ -8425,11 +8101,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "öğretmenlere yönelik akran zorbalığı semineri",
-    "sefine sky uzun dönem staj programı",
-    "almanya'da roots of wellbeing erasmus gençlik değişimi",
-    "bsh we power kadın mühendislik ve satış staj programı",
-    "stanford fisher family yaz bursiyerleri programı 2027",
     "oyak renault 4 seasons proje stajyerliği",
     "kamu i hale kurumu kamu i hale uzman yardımcılığı giriş sınavı",
     "keyo people campus kampüs temsilciliği programı",
@@ -8824,6 +8495,11 @@
     "mmo akademi 2027 gelişim programı",
     "yükseköğretim kalite kurulu uzman yardımcısı alımı",
     "cdc steven m teutsch prevention effectiveness doktora sonrası bursu",
-    "erasmus mundus m3ep bursu 2027 avrupa'da"
+    "erasmus mundus m3ep bursu 2027 avrupa'da",
+    "digital humanism fellowship 2027 28 avusturya'da",
+    "kanada i stanbul başkonsolosluğu personel alımı",
+    "risk ve i ç denetim stajyeri",
+    "ücretsiz ve sertifikalı online i ngilizce a1 a2 eğitimi",
+    "kth bursu 2027 i sveç'te yüksek lisans eğitimi"
   ]
 }

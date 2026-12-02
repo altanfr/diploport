@@ -1,18 +1,18 @@
-# Son çalışma (2026-12-01 22:12 TR)
+# Son çalışma (2026-12-02 19:05 TR)
 
-Kuyruk: 106 · Onay bekleyen: 25 · Hazırlanan: -
-Bulunan yeni ilan: 29 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 2 yeni / 6 kayıt · Opportunities For Youth: 10 yeni / 10 kayıt · Erasmusgram: 1 yeni / 8 kayıt · Opportunities Circle: 3 yeni / 10 kayıt · AB İlan: 7 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 4 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 29 kayıt
+Kuyruk: 95 · Onay bekleyen: 21 · Hazırlanan: db89e5ef8212
+Bulunan yeni ilan: 25 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: okunamadı: HTTP 403 · Erasmusgram: 5 yeni / 8 kayıt · Opportunities Circle: 4 yeni / 10 kayıt · AB İlan: 9 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 3 yeni / 18 kayıt · Kariyer Kapısı: 3 yeni / 30 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| elendi | Opportunities Corners | HIV Science Geneva 2027 Conference in Switzerland (Fully Funded) | tekrar |
-| elendi | Opportunities For Youth | YLabs Research Lead Ghana 2027: Paid 6-Month Research Consultancy for Experience | Türkiye'ye kapalı: The successful candidate must currently be based in Ghana. |
-| elendi | Erasmusgram | Pegasus : 4 Euro Yurt Dışı Bileti Kampanyası | fırsat değil (haber/liste/reklam) |
-| onayda | Opportunities Circle | Dubai Business Associates Program 2027 | Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et. · son tarih: 2027-04-01 · link: https://dubaibusinessassociates.ae/apply-now/ · görsel: kurum logosu aranacak (Falcon and Associates; stok foto yok) |
-| elendi | AB İlan | Institut français İzmir 2026 Yeni Yıl Pazarı Düzenleniyor | fırsat değil (haber/liste/reklam) |
-| onayda | Youthall | MMO Akademi 2027 Gelişim Programı | Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et. · son tarih: 2026-12-31 · link: https://makina.mmo.org.tr/basvurular/ogrenci-uyelik · görsel: kurum logosu aranacak (Makina Mühendisleri Odası; stok foto yok) |
-| kuyrukta | Kariyer Kapısı | Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3 · görsel: kurum logosu aranacak (YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI; stok foto yok) |
-| elendi | Opportunities Corners | Broad Summer Research Program 2027 in USA (Fully Funded) | Türkiye'ye kapalı: Must be currently enrolled in a four-year U.S. college for Fall 2026. |
-| onayda | Opportunities For Youth | CDC Steven M. Teutsch Prevention Effectiveness Doktora Sonrası Bursu | Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir. · son tarih: 2027-01-08 · link: https://www.cdc.gov/pef/php/participants/index.html · görsel: kurum logosu aranacak (Centers for Disease Control and Prevention; stok foto yok) |
-| kuyrukta | Opportunities Circle | Erasmus Mundus M3EP Bursu 2027 Avrupa'da | kanıt: The Erasmus Mundus M3EP Scholarship in Europe is open to both EU and non-EU students. · son tarih: 2027-01-15 · link: https://m3ep.eu/ |
+| elendi | Opportunities Corners | Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded) | tekrar |
+| elendi | Erasmusgram | Öğrenciler İçin Harçsız Pasaport Nasıl Alınır? Güncel Başvuru Rehberi | fırsat değil (haber/liste/reklam) |
+| onayda | Opportunities Circle | Digital Humanism Fellowship 2027-28 Avusturya'da | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-01-14 · link: https://www.iwm.at/calls/digital-humanism-fellowship · foto: Vienna Austria city / Austria university students / students walking campus |
+| kuyrukta | AB İlan | Kanada İstanbul Başkonsolosluğu Personel Alımı | kanıt: Türkiye'de yasal olarak ikamet etme ve çalışma hakkına sahip, ilanda belirtilen nitelikleri karşılayan adaylar başvurabilir. · son tarih: 2026-12-20 · link: https://staffing-les.international.gc.ca/en/careers/consular-officer-istbl-e28ddfaa-en/ · görsel: kurum logosu aranacak (Kanada İstanbul Başkonsolosluğu; stok foto yok) |
+| kuyrukta | Youthall | Risk ve İç Denetim Stajyeri | kanıt: Kaynak Türkiye merkezli (Youthall) · son tarih: - · link: https://www.youthall.com/tr/Akcansa/long-term-intern-risk-and-internal-audit_62/ · görsel: kurum logosu aranacak (Youthall; stok foto yok) |
+| elendi | Kariyer Kapısı | DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI | tekrar |
+| kuyrukta | Erasmusgram | Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: - · link: https://www.iienstitu.com/tr/online-egitimler/ingilizce-egitimi-a1-a2 · görsel: kurum logosu aranacak (IIENSTITU; stok foto yok) |
+| onayda | Opportunities Circle | KTH Bursu 2027, İsveç'te Yüksek Lisans Eğitimi | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var. · son tarih: 2027-01-15 · link: https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827 |
+| elendi | AB İlan | Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı | tekrar |
+| elendi | Youthall | Sefine Uzun Dönem Staj Programı | tekrar |
