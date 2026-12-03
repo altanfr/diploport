@@ -1,18 +1,18 @@
-# Son çalışma (2026-12-02 19:05 TR)
+# Son çalışma (2026-12-03 21:09 TR)
 
-Kuyruk: 95 · Onay bekleyen: 21 · Hazırlanan: db89e5ef8212
-Bulunan yeni ilan: 25 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: okunamadı: HTTP 403 · Erasmusgram: 5 yeni / 8 kayıt · Opportunities Circle: 4 yeni / 10 kayıt · AB İlan: 9 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 3 yeni / 18 kayıt · Kariyer Kapısı: 3 yeni / 30 kayıt
+Kuyruk: 92 · Onay bekleyen: 17 · Hazırlanan: aecd449abb52
+Bulunan yeni ilan: 35 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: 10 yeni / 10 kayıt · Erasmusgram: 6 yeni / 8 kayıt · Opportunities Circle: 5 yeni / 10 kayıt · AB İlan: 8 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 2 yeni / 18 kayıt · Kariyer Kapısı: 3 yeni / 31 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| elendi | Opportunities Corners | Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded) | tekrar |
-| elendi | Erasmusgram | Öğrenciler İçin Harçsız Pasaport Nasıl Alınır? Güncel Başvuru Rehberi | fırsat değil (haber/liste/reklam) |
-| onayda | Opportunities Circle | Digital Humanism Fellowship 2027-28 Avusturya'da | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-01-14 · link: https://www.iwm.at/calls/digital-humanism-fellowship · foto: Vienna Austria city / Austria university students / students walking campus |
-| kuyrukta | AB İlan | Kanada İstanbul Başkonsolosluğu Personel Alımı | kanıt: Türkiye'de yasal olarak ikamet etme ve çalışma hakkına sahip, ilanda belirtilen nitelikleri karşılayan adaylar başvurabilir. · son tarih: 2026-12-20 · link: https://staffing-les.international.gc.ca/en/careers/consular-officer-istbl-e28ddfaa-en/ · görsel: kurum logosu aranacak (Kanada İstanbul Başkonsolosluğu; stok foto yok) |
-| kuyrukta | Youthall | Risk ve İç Denetim Stajyeri | kanıt: Kaynak Türkiye merkezli (Youthall) · son tarih: - · link: https://www.youthall.com/tr/Akcansa/long-term-intern-risk-and-internal-audit_62/ · görsel: kurum logosu aranacak (Youthall; stok foto yok) |
-| elendi | Kariyer Kapısı | DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI | tekrar |
-| kuyrukta | Erasmusgram | Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: - · link: https://www.iienstitu.com/tr/online-egitimler/ingilizce-egitimi-a1-a2 · görsel: kurum logosu aranacak (IIENSTITU; stok foto yok) |
-| onayda | Opportunities Circle | KTH Bursu 2027, İsveç'te Yüksek Lisans Eğitimi | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var. · son tarih: 2027-01-15 · link: https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827 |
-| elendi | AB İlan | Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı | tekrar |
-| elendi | Youthall | Sefine Uzun Dönem Staj Programı | tekrar |
+| elendi | Opportunities Corners | Commonwealth Shared Scholarship 2027 in UK (Fully Funded) | Türkiye'ye kapalı: Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships |
+| onayda | Opportunities For Youth | Ghent Üniversitesi Doktora Bursları (Global South) | Türkiye'nin 'Global South' ülkeleri listesinde olup olmadığı belirtilmemiş. · son tarih: 2027-02-09 · link: https://www.ugent.be/nl/onderzoek/financiering/bof/dos/call.pdf |
+| elendi | Erasmusgram | Amerika : Obama Vakfı Ücretsiz Liderlik Programı | tekrar |
+| elendi | Opportunities Circle | Tsinghua University Amgen Scholars Program 2027 in China / Fully Funded | tekrar |
+| elendi | AB İlan | İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları Açıldı | tekrar |
+| kuyrukta | Youthall | Hukuk Stajyeri | kanıt: Kaynak Türkiye merkezli (Youthall) · son tarih: - · link: https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/ · görsel: kurum logosu aranacak (Youthall; stok foto yok) |
+| kuyrukta | Kariyer Kapısı | Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2 · görsel: kurum logosu aranacak (KARAYOLLARI GENEL MÜDÜRLÜĞÜ; stok foto yok) |
+| elendi | Opportunities For Youth | Washington Center for Equitable Growth Announces $30,000 Research Grants for Ear | Türkiye'ye kapalı: applicants should pay close attention to the eligibility conditions, particularly the requirement to be a pre-tenure sch |
+| kuyrukta | Erasmusgram | İsveç'te ESC Gönüllülük Projesi - Masraflar Karşılanıyor | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: - · link: https://www.angsbacka.com/volunteering/european-solidarity-corps/ · foto: Molkom Sweden nature / Sweden volunteering community / eco village volunteering |
+| onayda | Opportunities Circle | RESCO Erasmus Mundus Bursu 2027, Avrupa'da Eğitim | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-02-28 · link: https://resco-master.eu/admission/deadlines/ · foto: Europe university campus / Erasmus scholarship students / European education |
