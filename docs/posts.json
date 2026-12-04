@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.futurelearn.com/partners/bergen",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz",
+    "highlights_tr": [
+      "Dünyanın her yerinden katılıma açık",
+      "3-7 hafta arası esnek süre",
+      "Ücretsiz dijital sertifika imkanı"
+    ],
+    "id": "195f052dec81",
+    "image": "images/195f052dec81.jpg",
+    "organization": "University of Bergen",
+    "published_at": "2026-12-04T19:03:34.936787+00:00",
+    "summary_tr": "University of Bergen tarafından sunulan, sağlık, iklim değişikliği ve sürdürülebilirlik gibi alanlarda 7 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.",
+    "thumb": "images/t/195f052dec81.jpg",
+    "title_tr": "University of Bergen Ücretsiz Online Kursları"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e",
     "category": "is",
     "country_tr": "Türkiye",

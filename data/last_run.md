@@ -1,18 +1,19 @@
-# Son çalışma (2026-12-04 12:55 TR)
+# Son çalışma (2026-12-04 21:59 TR)
 
-Kuyruk: 92 · Onay bekleyen: 17 · Hazırlanan: 66fc3cd15d4c
-Bulunan yeni ilan: 29 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 8 yeni / 10 kayıt · Erasmusgram: 4 yeni / 8 kayıt · Opportunities Circle: 4 yeni / 10 kayıt · AB İlan: 7 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 1 yeni / 18 kayıt · Kariyer Kapısı: 5 yeni / 33 kayıt
+Kuyruk: 91 · Onay bekleyen: 19 · Hazırlanan: 195f052dec81
+Logosu bulunamadığı için bekleyen ilanlar (assets/org_logos/ altına logo eklenebilir): Gönüllü Hizmetler Derneği — Fransızca Konuşma Pratiği Atölyesi
+Bulunan yeni ilan: 25 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 2 yeni / 6 kayıt · Opportunities For Youth: 6 yeni / 10 kayıt · Erasmusgram: 2 yeni / 8 kayıt · Opportunities Circle: 3 yeni / 10 kayıt · AB İlan: 7 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 5 yeni / 34 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| onayda | Opportunities For Youth | Aspen Strategy Group Rising Leaders Program | Programın hangi ülkelerden başvuru kabul ettiğine dair açık bir bilgi metinde yer almamaktadır. · son tarih: - · link: https://aspeninstitute.tfaforms.net/5146878 · görsel: kurum logosu aranacak (Aspen Strategy Group; stok foto yok) |
-| kuyrukta | Erasmusgram | Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC) | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: - · link: https://youth.europa.eu/solidarity/opportunity/55447_en · foto: Poznan Poland city / Poland youth volunteers / international volunteers working |
-| kuyrukta | Opportunities Circle | Woven Toyota Japonya Staj Programı 2027 | kanıt: The paid internship in Japan is open to both Japanese and international students living outside Japan, allowing a diverse group of participants to apply. · son tarih: 2027-02-01 · link: https://jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo · görsel: kurum logosu aranacak (Woven by Toyota; stok foto yok) |
-| elendi | AB İlan | TOG X Starbucks Ortak Alan’da Aralık Ayı Etkinliklerine Davetlisiniz | tekrar |
-| kuyrukta | Youthall | GENÇimko Bahar Dönemi Staj Programı | kanıt: SANKO Holding iştiraki olan Çimko, Türkiye’nin farklı bölgelerindeki çimento fabrikaları ve hazır beton tesislerinde yaklaşık 1.600 çalışanıyla faaliyet gösteriyor · son tarih: - · link: https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/ · görsel: kurum logosu aranacak (Çimko; stok foto yok) |
-| elendi | Kariyer Kapısı | TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞM | tekrar |
-| elendi | Opportunities For Youth | EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank | Türkiye'ye kapalı: Target applicants: Primarily nationals of European Union Member States |
-| elendi | Erasmusgram | Singapur’da Burslu Yaz Stajı: 6.000 Singapur Doları Ödeme ve Japonya’da Sempozyu | tekrar |
-| elendi | Opportunities Circle | United Nations OHCHR Minorities Fellowship Program 2027 | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly) |
-| elendi | AB İlan | Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı Duyurusu | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| onayda | Opportunities Corners | China Youth Summit 2027 - Shenzhen | Katılım ücreti var. · son tarih: 2027-01-25 · link: https://www.chinayouthsummit.com/ · foto: Shenzhen city skyline / China university campus / international youth summit |
+| onayda | Opportunities For Youth | Columbia Journalism School 2027-2028 Lisansüstü Başvuruları | Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair bir bilgi bulunmamaktadır. · son tarih: - · link: https://apply.jrn.columbia.edu/apply/ · görsel: kurum logosu aranacak (Columbia Journalism School; stok foto yok) |
+| onayda | Erasmusgram | PTT ve Türk Telekom Vakfı 2026-2027 Öğrenim Desteği | Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et. · son tarih: 2026-12-31 · link: https://pttvakfi.org.tr/ · görsel: kurum logosu aranacak (PTT ve Türk Telekom Vakfı; stok foto yok) |
+| elendi | Opportunities Circle | EU Civil Society Fellowship 2027 | Türkiye'ye kapalı: Applicants must hold citizenship of one of the Eastern Partnership countries: Armenia, Azerbaijan, Belarus, Georgia, Mol |
+| kuyrukta | AB İlan | İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu | kanıt: Kaynak Türkiye merkezli (AB İlan) · son tarih: 2026-12-20 · link: https://www.salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556/ |
+| kuyrukta | Kariyer Kapısı | Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a · görsel: kurum logosu aranacak (EMNİYET GENEL MÜDÜRLÜĞÜ; stok foto yok) |
+| elendi | Opportunities Corners | KTH Scholarship in Sweden 2027 (Study in Sweden) | tekrar |
+| elendi | Opportunities For Youth | Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People | Türkiye'ye kapalı: Young people aged 18–35 who reside in or come from an Arctic state or European country and can participate in English-la |
+| elendi | Erasmusgram | İsviçre’de Kısa Dönem Yaz Programı 2027: Günlük 94 İsviçre Frangı Ödeme | tekrar |
+| elendi | Opportunities Circle | Nottingham Developing Solutions Masters Scholarship 2027 in UK | Türkiye'ye kapalı: Applicants must be domiciled in Africa, India, or one of the selected Commonwealth countries to apply for this Universit |

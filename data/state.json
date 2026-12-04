@@ -429,7 +429,12 @@
     "aspeninstitute.tfaforms.net/5146878",
     "youth.europa.eu/solidarity/opportunity/55447_en",
     "jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo",
-    "youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3"
+    "youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3",
+    "chinayouthsummit.com",
+    "apply.jrn.columbia.edu/apply",
+    "pttvakfi.org.tr",
+    "salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556",
+    "kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a"
   ],
   "outbox": [
     {
@@ -561,6 +566,16 @@
       "source": "Kariyer Kapısı",
       "title": "Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alımı",
       "ts": "2026-12-04T09:57:07.066620+00:00"
+    },
+    {
+      "apply_url": "https://www.futurelearn.com/partners/bergen",
+      "attempts": 0,
+      "caption": "University of Bergen Ücretsiz Online Kursları\n\nUniversity of Bergen tarafından sunulan, sağlık, iklim değişikliği ve sürdürülebilirlik gibi alanlarda 7 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.\n\n- Dünyanın her yerinden katılıma açık\n- 3-7 hafta arası esnek süre\n- Ücretsiz dijital sertifika imkanı\n\nBaşvuru: https://www.futurelearn.com/partners/bergen\nTüm fırsatlar: https://diploport.dev/#195f052dec81\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "195f052dec81",
+      "photo_query": "logo: University of Bergen (Vikipedi (en) sayfa logosu)",
+      "source": "Opportunities Circle",
+      "title": "University of Bergen Ücretsiz Online Kursları",
+      "ts": "2026-12-04T19:03:34.972820+00:00"
     }
   ],
   "pending": {
@@ -620,35 +635,6 @@
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
       "visual_kind": "institution"
     },
-    "3162d9589a39": {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfSpiga2DZU1rw7BfrDxhOHNjjCJKabl8QFCsovgWq-NhClgg/viewform?usp=send_form",
-      "category": "is",
-      "country_tr": "Kenya",
-      "deadline": "2026-12-11",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Nairobi, Kenya'da tam zamanlı çalışma",
-        "Ekonomik kalkınma alanında deneyim şart",
-        "Başvurular değerlendirme sürecine göre alınır"
-      ],
-      "id": "3162d9589a39",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 124,
-      "organization": "J-PAL Africa",
-      "organization_domain": "povertyactionlab.org",
-      "queued_at": "2026-11-27T12:06:48.587413+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/27/j-pal-africa-policy-manager-firms-livelihoods-job-2026-in-kenya-apply-for-a-senior-economic-development-role/",
-      "summary_tr": "J-PAL Africa, Nairobi merkezli çalışacak, ekonomik kalkınma ve politika geliştirme süreçlerini yönetecek deneyimli bir Politika Yöneticisi arıyor.",
-      "title_tr": "J-PAL Africa Politika Yöneticisi Pozisyonu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "İlan herhangi bir uyruk kısıtlamasından veya kabulünden bahsetmemektedir.",
-      "visual_kind": "institution"
-    },
     "45db0009e444": {
       "apply_link_id": 1,
       "apply_url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
@@ -677,6 +663,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "visual_kind": "scene"
     },
+    "561fff8ff090": {
+      "apply_link_id": 1,
+      "apply_url": "https://apply.jrn.columbia.edu/apply/",
+      "category": "egitim",
+      "country_tr": "ABD",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "New York'ta lisansüstü eğitim imkanı",
+        "Gazetecilik ve medya alanında uzmanlaşma",
+        "Online başvuru sistemi üzerinden kayıt"
+      ],
+      "id": "561fff8ff090",
+      "is_opportunity": true,
+      "message_id": 173,
+      "organization": "Columbia Journalism School",
+      "organization_domain": "journalism.columbia.edu",
+      "queued_at": "2026-12-04T19:01:15.011302+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+      "summary_tr": "Columbia Gazetecilik Okulu, 2027-2028 dönemi lisansüstü programları, Knight-Bagehot Bursu ve Kitap Atölyesi için başvuru portalını açtı.",
+      "title_tr": "Columbia Journalism School 2027-2028 Lisansüstü Başvuruları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair bir bilgi bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
     "56c81b7e6481": {
       "apply_link_id": 2,
       "apply_url": "https://lnkd.in/ek2mrC7s",
@@ -704,6 +718,68 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır.",
       "visual_kind": "institution"
+    },
+    "57621fbd6a5f": {
+      "apply_link_id": 1,
+      "apply_url": "https://pttvakfi.org.tr/",
+      "category": "burs",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Aylık 3.000 TL ile 5.250 TL arası geri ödemeli destek",
+      "highlights_tr": [
+        "Vakıf üyesi çocuğu olma şartı",
+        "Başarı sıralamasına göre destek",
+        "Geri ödemeli finansal destek"
+      ],
+      "id": "57621fbd6a5f",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 174,
+      "organization": "PTT ve Türk Telekom Vakfı",
+      "organization_domain": "pttvakfi.org.tr",
+      "queued_at": "2026-12-04T19:02:05.389533+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ptt-ve-turk-telekom-vakfi-egitim-destek-bursu/",
+      "summary_tr": "PTT ve Türk Telekom Vakfı, vakıf üyelerinin üniversite eğitimi alan çocuklarına yönelik 9 ay süreli geri ödemeli öğrenim desteği sağlamaktadır.",
+      "title_tr": "PTT ve Türk Telekom Vakfı 2026-2027 Öğrenim Desteği",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
+    "64509a8fa416": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.chinayouthsummit.com/",
+      "category": "yarisma",
+      "country_tr": "Çin",
+      "deadline": "2027-01-25",
+      "eligibility_evidence": "The summit welcomes applicants from all nationalities and academic backgrounds.",
+      "fee_required": true,
+      "funding_tr": "Konaklama, yemek, yerel ulaşım ve havaalanı desteği dahildir",
+      "highlights_tr": [
+        "11-40 yaş arası tüm milletlerden katılımcılara açık",
+        "4 günlük inovasyon ve proje yarışması",
+        "Konaklama ve yemek masrafları karşılanıyor"
+      ],
+      "id": "64509a8fa416",
+      "image_queries": [
+        "Shenzhen city skyline",
+        "China university campus",
+        "international youth summit"
+      ],
+      "is_opportunity": true,
+      "message_id": 172,
+      "organization": "Youth Break the Boundaries",
+      "organization_domain": "chinayouthsummit.com",
+      "queued_at": "2026-12-04T19:01:07.865766+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/china-youth-summit-2027/",
+      "summary_tr": "Shenzhen'de düzenlenecek olan China Youth Summit 2027, gençleri inovasyon ve sürdürülebilir kalkınma projeleri üzerine bir araya getiren uluslararası bir gençlik zirvesi ve yarışmasıdır.",
+      "title_tr": "China Youth Summit 2027 - Shenzhen",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
     },
     "64f2869d3268": {
       "apply_link_id": 2,
@@ -1318,58 +1394,6 @@
   "queue": [
     {
       "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55291_en",
-      "category": "gonulluluk",
-      "country_tr": "Brezilya",
-      "deadline": "2026-12-06",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek, ulaşım ve cep harçlığı karşılanır",
-      "highlights_tr": [
-        "6 ay süreli gönüllülük projesi",
-        "Konaklama, yemek ve ulaşım desteği",
-        "İyi düzeyde İspanyolca veya Portekizce şartı"
-      ],
-      "id": "f60865a3d9e5",
-      "is_opportunity": true,
-      "organization": "WeWorld",
-      "organization_domain": "weworld.it",
-      "queued_at": "2026-11-20T11:36:24.740482+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/brezilyada-esc-gonulluluk-projesi-firsati-2/",
-      "summary_tr": "WeWorld, Brezilya'nın Fortaleza kentinde 6 ay sürecek, toplumsal cinsiyet eşitliği ve sürdürülebilir kalkınma odaklı bir Avrupa Dayanışma Programı (ESC) gönüllülük projesi için katılımcı arıyor.",
-      "title_tr": "Brezilya'da ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/bilimvirusu/gelecegi-yeniliyoruz-sosyal-donusum-toplumsal-adalet-ve-katilim_15/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "8 kapsamlı eğitim ve 1 uygulama atölyesi",
-        "Hak temelli düşünme ve proje tasarımı",
-        "Online katılım imkanı"
-      ],
-      "id": "6869539c66fe",
-      "is_opportunity": true,
-      "organization": "Geleceği Yeniliyoruz",
-      "organization_domain": "",
-      "queued_at": "2026-11-20T11:37:13.072591+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/bilimvirusu/gelecegi-yeniliyoruz-sosyal-donusum-toplumsal-adalet-ve-katilim_15/",
-      "summary_tr": "Geleceği Yeniliyoruz programının dördüncü modülü olan Sosyal Dönüşüm: Toplumsal Adalet ve Katılım; insan hakları, toplumsal cinsiyet eşitliği ve sosyal girişimcilik gibi konularda eğitim ve proje atölyesi sunuyor.",
-      "title_tr": "Geleceği Yeniliyoruz: Sosyal Dönüşüm ve Toplumsal Adalet Modülü",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://apply.workable.com/asia-house/j/267FD33EF8",
       "category": "hibe",
       "country_tr": "Online",
@@ -1475,6 +1499,7 @@
       "title_tr": "Fransızca Konuşma Pratiği Atölyesi",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -1583,32 +1608,6 @@
       "source_url": "https://www.erasmusgram.com/yucel-kultur-vakfi-yabanci-dil-bursu/",
       "summary_tr": "Yücel Kültür Vakfı tarafından sağlanan yabancı dil bursu, öğrencilerin seçtikleri dil kursu ücretlerinin bir kısmını karşılamaktadır. Başvurular yıl boyunca devam etmektedir.",
       "title_tr": "Yücel Kültür Vakfı Yabancı Dil Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.futurelearn.com/partners/bergen",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Dünyanın her yerinden katılıma açık",
-        "3-7 hafta arası esnek süre",
-        "Ücretsiz dijital sertifika imkanı"
-      ],
-      "id": "195f052dec81",
-      "is_opportunity": true,
-      "organization": "University of Bergen",
-      "organization_domain": "uib.no",
-      "queued_at": "2026-11-22T15:15:41.873390+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/university-of-bergen-online-courses/",
-      "summary_tr": "University of Bergen tarafından sunulan, sağlık, iklim değişikliği ve sürdürülebilirlik gibi alanlarda 7 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.",
-      "title_tr": "University of Bergen Ücretsiz Online Kursları",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -3878,6 +3877,59 @@
       "title_tr": "GENÇimko Bahar Dönemi Staj Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556/",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "2026-12-20",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve seyahat masrafları Erasmus+ kapsamında karşılanır",
+      "highlights_tr": [
+        "ESC mentorlarına yönelik eğitim",
+        "24-28 Şubat 2027 tarihleri arasında",
+        "İspanya'da 5 günlük uluslararası kurs"
+      ],
+      "id": "33542b9b096d",
+      "is_opportunity": true,
+      "organization": "SALTO-YOUTH",
+      "organization_domain": "salto-youth.net",
+      "queued_at": "2026-12-04T19:02:29.277931+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ispanyada-erasmus-egitim-kursu-firsati-3/",
+      "summary_tr": "İspanya'nın Terrassa şehrinde düzenlenecek olan bu eğitim, Avrupa Dayanışma Programı (ESC) mentorlarının yetkinliklerini geliştirmeyi ve mentorluk süreçlerinde pratik araçlar edinmelerini sağlamayı amaçlamaktadır.",
+      "title_tr": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşı olma şartı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "55e94a2a13bb",
+      "is_opportunity": true,
+      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "egm.gov.tr",
+      "queued_at": "2026-12-04T19:03:01.925050+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde görevlendirilmek üzere sözleşmeli uçak pilotu alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4721,6 +4773,12 @@
       "title": "IOM’den Türkiye’deki STK’lara 125 Bin Avroya Kadar Proje Desteği",
       "ts": "2026-11-24T21:09:14.793724+00:00"
     },
+    "3075990a7668": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "İsviçre’de Kısa Dönem Yaz Programı 2027: Günlük 94 İsviçre Frangı Ödeme",
+      "ts": "2026-12-04T19:03:23.877121+00:00"
+    },
     "3114e2690125": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4728,10 +4786,10 @@
       "ts": "2026-11-25T04:53:01.087985+00:00"
     },
     "3162d9589a39": {
-      "reason": "İlan herhangi bir uyruk kısıtlamasından veya kabulünden bahsetmemektedir.",
-      "status": "pending",
-      "title": "J-PAL Africa Policy Manager, Firms & Livelihoods Job 2026 in Kenya – Apply for a Senior Economic Development Role",
-      "ts": "2026-11-27T12:06:48.587433+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "J-PAL Africa Politika Yöneticisi Pozisyonu",
+      "ts": "2026-12-04T18:59:52.744744+00:00"
     },
     "31a3cf802fdd": {
       "reason": "bekleme süresi doldu",
@@ -4762,6 +4820,12 @@
       "status": "published",
       "title": "Kuzey Makedonya'da Erasmus+ Gençlik Değişimi",
       "ts": "2026-11-16T11:06:22.006226+00:00"
+    },
+    "33542b9b096d": {
+      "reason": "",
+      "status": "queued",
+      "title": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
+      "ts": "2026-12-04T19:02:29.277952+00:00"
     },
     "343197cba53a": {
       "reason": "",
@@ -5351,11 +5415,23 @@
       "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
       "ts": "2026-12-02T16:06:41.497625+00:00"
     },
+    "55e94a2a13bb": {
+      "reason": "",
+      "status": "queued",
+      "title": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
+      "ts": "2026-12-04T19:03:01.925067+00:00"
+    },
     "561e95f77dc4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
       "title": "Polonya’da Uzun Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-11-10T01:30:47.431548+00:00"
+    },
+    "561fff8ff090": {
+      "reason": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair bir bilgi bulunmamaktadır.",
+      "status": "pending",
+      "title": "Columbia Journalism School Opens 2027–2028 Graduate Admissions: Apply for Graduate Journalism Programmes at Columbia Uni",
+      "ts": "2026-12-04T19:01:15.011321+00:00"
     },
     "56a1b38aff04": {
       "reason": "bekleme süresi doldu",
@@ -5380,6 +5456,12 @@
       "status": "rejected",
       "title": "Turistik Doğu Ekspresi 2026-2027: Tren Bileti Satışları Başlıyor",
       "ts": "2026-11-30T01:55:51.822119+00:00"
+    },
+    "57621fbd6a5f": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "PTT ve Türk Telekom Vakfı Eğitim Destek Bursu",
+      "ts": "2026-12-04T19:02:05.389549+00:00"
     },
     "578e6d05a3d0": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5422,6 +5504,12 @@
       "status": "published",
       "title": "Bilkom Digital Leader Genç Yetenek Programı",
       "ts": "2026-11-02T18:25:11.672417+00:00"
+    },
+    "5a4092be4c5e": {
+      "reason": "Türkiye'ye kapalı: Applicants must be domiciled in Africa, India, or one of the selected Commonwealth countries to apply for this Universit",
+      "status": "rejected",
+      "title": "Nottingham Developing Solutions Masters Scholarship 2027 in UK",
+      "ts": "2026-12-04T19:03:29.812571+00:00"
     },
     "5a430c8beb8d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5579,6 +5667,12 @@
       "title": "Central Bank of Kenya Internship Program 2026: Apply for a One-Year Banking and Financial Sector Internship",
       "ts": "2026-11-25T04:54:28.261022+00:00"
     },
+    "64509a8fa416": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
+      "ts": "2026-12-04T19:01:07.865782+00:00"
+    },
     "647b747ef73d": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -5676,10 +5770,10 @@
       "ts": "2026-11-25T15:33:47.282498+00:00"
     },
     "6869539c66fe": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Geleceği Yeniliyoruz: Sosyal Dönüşüm ve Toplumsal Adalet Modülü",
-      "ts": "2026-11-20T11:37:13.072614+00:00"
+      "ts": "2026-12-04T18:59:52.744451+00:00"
     },
     "68a2f9b7fca4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6311,6 +6405,12 @@
       "title": "46. İstanbul Film Festivali Film Başvuruları",
       "ts": "2026-11-26T00:16:32.419559+00:00"
     },
+    "900b7b4dbe66": {
+      "reason": "Türkiye'ye kapalı: Applicants must hold citizenship of one of the Eastern Partnership countries: Armenia, Azerbaijan, Belarus, Georgia, Mol",
+      "status": "rejected",
+      "title": "EU Civil Society Fellowship 2027",
+      "ts": "2026-12-04T19:02:14.109928+00:00"
+    },
     "900cd1adb7cb": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6887,6 +6987,12 @@
       "title": "Satış Yöneticisi (Adana)",
       "ts": "2026-11-06T07:54:43.364830+00:00"
     },
+    "b1bba8c81a5b": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+      "ts": "2026-12-04T19:03:10.004407+00:00"
+    },
     "b22ad837d4f8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7066,6 +7172,12 @@
       "status": "rejected",
       "title": "Google Student Researcher Internship 2026-27 | Paid Internships",
       "ts": "2026-11-24T00:49:21.289963+00:00"
+    },
+    "be737b46a455": {
+      "reason": "Türkiye'ye kapalı: Young people aged 18–35 who reside in or come from an Arctic state or European country and can participate in English-la",
+      "status": "rejected",
+      "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the A",
+      "ts": "2026-12-04T19:03:16.732761+00:00"
     },
     "be8c3aac8640": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -7914,10 +8026,10 @@
       "ts": "2026-11-12T02:56:18.957777+00:00"
     },
     "f60865a3d9e5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Brezilya'da ESC Gönüllülük Projesi",
-      "ts": "2026-11-20T11:36:24.740502+00:00"
+      "ts": "2026-12-04T18:59:52.744427+00:00"
     },
     "f71cb8b35a49": {
       "reason": "son başvuru geçti",
@@ -8072,11 +8184,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "hyundai ideathon mimari tasarım fikir yarışması",
-    "i stanbul kalkınma ajansı 5 uzman personel alımı",
-    "pioneers in progress uzun dönem pazarlama stajı",
-    "milli saraylar i daresi başkanlığı sözleşmeli müze görevlisi alımı",
-    "faspe fellowship 2027 berlin ve polonya'da etik çalışma programı",
     "i spanya'da erasmus eğitim kursu sosyal kapsayıcılık ve spor",
     "boehringer ingelheim i nsan kaynakları stajyeri",
     "burdur mehmet akif ersoy üniversitesi sözleşmeli bilişim personeli",
@@ -8471,6 +8578,11 @@
     "aspen strategy group rising leaders program",
     "polonya poznań kısa dönem avrupa dayanışma programı esc",
     "woven toyota japonya staj programı 2027",
-    "gençimko bahar dönemi staj programı"
+    "gençimko bahar dönemi staj programı",
+    "china youth summit 2027 shenzhen",
+    "columbia journalism school 2027 2028 lisansüstü başvuruları",
+    "ptt ve türk telekom vakfı 2026 2027 öğrenim desteği",
+    "i spanya'da volu m empower mentorluk eğitim kursu",
+    "emniyet genel müdürlüğü sözleşmeli pilot alımı"
   ]
 }
