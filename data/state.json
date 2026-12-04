@@ -425,7 +425,11 @@
     "youthall.com/tr/BurganBank/hukuk-stajyeri_75",
     "kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
     "angsbacka.com/volunteering/european-solidarity-corps",
-    "resco-master.eu/admission/deadlines"
+    "resco-master.eu/admission/deadlines",
+    "aspeninstitute.tfaforms.net/5146878",
+    "youth.europa.eu/solidarity/opportunity/55447_en",
+    "jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo",
+    "youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3"
   ],
   "outbox": [
     {
@@ -547,6 +551,16 @@
       "source": "Youthall",
       "title": "EF Education First İstanbul Satış ve Pazarlama Stajı",
       "ts": "2026-12-03T18:11:52.038359+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e",
+      "attempts": 0,
+      "caption": "Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alımı\n\nAdli Tıp Kurumu Başkanlığı tarafından yayımlanan 2026/2 sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e\nTüm fırsatlar: https://diploport.dev/#66fc3cd15d4c\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "66fc3cd15d4c",
+      "photo_query": "logo: Adli Tıp Kurumu (Vikipedi (tr) sayfa logosu)",
+      "source": "Kariyer Kapısı",
+      "title": "Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alımı",
+      "ts": "2026-12-04T09:57:07.066620+00:00"
     }
   ],
   "pending": {
@@ -717,34 +731,6 @@
       "title_tr": "Social Investment Business - Head of Partnerships Pozisyonu",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "İlan, başvuru sahiplerinin çalışma izni veya vatandaşlık durumu hakkında bir kısıtlama veya açıklama içermemektedir.",
-      "visual_kind": "institution"
-    },
-    "6c7005890feb": {
-      "apply_link_id": 1,
-      "apply_url": "https://higher.gs.com/campus?EXPERIENCE_LEVEL=Seasonal&LOCATION=Singapore%7CHong+Kong%7CTokyo%7CSydney%7CBeijing%7CSeoul%7CTaipei&page=1&sort=RELEVANCEGoldman+Sachs+Internship+2027+offers+hands-on+experience%2C+mentorship%2C+and+international+opportunities+for+students+and+graduates.",
-      "category": "staj",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "Goldman Sachs Internship offers off-cycle internships to students and graduates from around the world.",
-      "fee_required": false,
-      "funding_tr": "Ücretli staj",
-      "highlights_tr": [
-        "Lisans ve yeni mezun öğrencilere açık",
-        "3-12 ay arası staj süresi",
-        "Finans sektöründe profesyonel mentorluk"
-      ],
-      "id": "6c7005890feb",
-      "is_opportunity": true,
-      "message_id": 119,
-      "organization": "Goldman Sachs",
-      "organization_domain": "goldmansachs.com",
-      "queued_at": "2026-11-26T19:35:37.108713+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/goldman-sachs-internship/",
-      "summary_tr": "Goldman Sachs, dünya genelindeki lisans ve yeni mezun öğrencilere yönelik 3-12 ay süreli, finans sektöründe pratik deneyim ve mentorluk sağlayan dönem dışı staj programları sunmaktadır.",
-      "title_tr": "Goldman Sachs 2027 Dönem Dışı Staj Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "86c47676bfb4": {
@@ -956,6 +942,34 @@
       "title_tr": "2027 Hollanda L’Oréal-UNESCO Kadınlar Bilim İçin Araştırma Bursu",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
+      "visual_kind": "institution"
+    },
+    "b9fea5405100": {
+      "apply_link_id": 1,
+      "apply_url": "https://aspeninstitute.tfaforms.net/5146878",
+      "category": "egitim",
+      "country_tr": "ABD",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Bir yıllık liderlik geliştirme programı",
+        "Aspen Güvenlik Forumlarına katılım imkanı",
+        "Dış politika uzmanları ile doğrudan etkileşim"
+      ],
+      "id": "b9fea5405100",
+      "is_opportunity": true,
+      "message_id": 169,
+      "organization": "Aspen Strategy Group",
+      "organization_domain": "aspeninstitute.org",
+      "queued_at": "2026-12-04T09:55:53.105165+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/03/aspen-strategy-group-rising-leaders-program-a-year-long-leadership-development-opportunity-for-emerging-foreign-policy-and-national-security-leaders/",
+      "summary_tr": "Aspen Strategy Group tarafından düzenlenen bu bir yıllık program, ulusal güvenlik ve dış politika alanında çalışan genç profesyonellerin liderlik becerilerini geliştirmeyi ve profesyonel ağlarını genişletmeyi amaçlamaktadır.",
+      "title_tr": "Aspen Strategy Group Rising Leaders Program",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın hangi ülkelerden başvuru kabul ettiğine dair açık bir bilgi metinde yer almamaktadır.",
       "visual_kind": "institution"
     },
     "bc01867cf1d1": {
@@ -1304,33 +1318,6 @@
   "queue": [
     {
       "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55261_en",
-      "category": "gonulluluk",
-      "country_tr": "Fransa",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve ulaşım karşılanır",
-      "highlights_tr": [
-        "Konaklama, yemek ve ulaşım ücretsiz",
-        "Engelli bireylerle sosyal çalışmalar",
-        "AB proje yönetimi deneyimi"
-      ],
-      "id": "95ed379ceaa3",
-      "is_opportunity": true,
-      "organization": "CRM",
-      "organization_domain": "",
-      "queued_at": "2026-11-19T21:28:02.148430+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/fransa-mulhouse-kisa-donem-erasmus-projesi/",
-      "summary_tr": "Fransa'nın Mulhouse şehrindeki rehabilitasyon merkezinde engelli bireylerle sosyal etkinlikler ve AB proje yönetimi üzerine kısa dönem ESC gönüllülük fırsatı.",
-      "title_tr": "Fransa, Mulhouse: Kısa Dönem Erasmus+ ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://youth.europa.eu/solidarity/opportunity/55291_en",
       "category": "gonulluluk",
       "country_tr": "Brezilya",
@@ -1354,33 +1341,6 @@
       "title_tr": "Brezilya'da ESC Gönüllülük Projesi",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "66fc3cd15d4c",
-      "is_opportunity": true,
-      "organization": "ADLİ TIP KURUMU BAŞKANLIĞI",
-      "organization_domain": "atk.gov.tr",
-      "queued_at": "2026-11-20T11:36:48.744440+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e",
-      "summary_tr": "Adli Tıp Kurumu Başkanlığı tarafından yayımlanan 2026/2 sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://www.youthall.com/tr/bilimvirusu/gelecegi-yeniliyoruz-sosyal-donusum-toplumsal-adalet-ve-katilim_15/",
@@ -2612,34 +2572,6 @@
       "visual_kind": "institution"
     },
     {
-      "apply_link_id": 3,
-      "apply_url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2zWeD09UYE-9zF6kFubccP_1g7sT-6tBqgRmZzatWPlUOFRUUTFEMUVDMjhJWU1HQTg5RVMzNU9FQS4u",
-      "category": "diger",
-      "country_tr": "Online",
-      "deadline": "2026-12-03",
-      "eligibility_evidence": "The Global Youth Network for Human Rights is open to all young people interested in human rights, regardless of their: Background or identity",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Dünya genelinde tüm gençlere açık",
-        "Deneyim veya kurum üyeliği gerekmiyor",
-        "Anket katılımı 5-15 dakika sürüyor"
-      ],
-      "id": "6b85451952d0",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "United Nations Office of the High Commissioner for Human Rights",
-      "organization_domain": "ohchr.org",
-      "queued_at": "2026-11-26T19:36:18.767998+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/26/un-global-youth-network-for-human-rights-join-a-worldwide-network-and-share-your-views-on-human-rights-cities/",
-      "summary_tr": "BM İnsan Hakları Yüksek Komiserliği (OHCHR), gençleri küresel ağa katılmaya ve yerel yönetimlerde insan hakları üzerine düzenlenen anket ile görüşlerini paylaşmaya davet ediyor.",
-      "title_tr": "BM Küresel İnsan Hakları Gençlik Ağı ve İnsan Hakları Şehirleri Anketi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://youth.europa.eu/solidarity/opportunity/55340_en",
       "category": "gonulluluk",
@@ -3859,6 +3791,93 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55447_en",
+      "category": "gonulluluk",
+      "country_tr": "Polonya",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek, ulaşım ve cep harçlığı karşılanır",
+      "highlights_tr": [
+        "3 hafta süreli gönüllülük projesi",
+        "Konaklama, yemek ve ulaşım desteği",
+        "Kültürlerarası atölye ve etkinlikler"
+      ],
+      "id": "279747010caf",
+      "image_queries": [
+        "Poznan Poland city",
+        "Poland youth volunteers",
+        "international volunteers working"
+      ],
+      "is_opportunity": true,
+      "organization": "",
+      "organization_domain": "",
+      "queued_at": "2026-12-04T09:55:59.500438+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/polonya-poznan-kisa-donem-erasmus-projesi/",
+      "summary_tr": "Polonya'nın Poznań şehrinde 3 hafta sürecek, kültürlerarası iletişim ve yaratıcı atölye çalışmaları odaklı kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
+      "title_tr": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo",
+      "category": "staj",
+      "country_tr": "Japonya",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "The paid internship in Japan is open to both Japanese and international students living outside Japan, allowing a diverse group of participants to apply.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (uçak bileti, konaklama ve maaş dahil)",
+      "highlights_tr": [
+        "Lisans, Yüksek Lisans veya Doktora öğrencileri için",
+        "3 ay süreli tam zamanlı staj",
+        "Uçak bileti, konaklama ve maaş karşılanıyor"
+      ],
+      "id": "fa2f009a8665",
+      "image_queries": [
+        "Tokyo Japan technology office",
+        "Japan university students engineering",
+        "students working in office"
+      ],
+      "is_opportunity": true,
+      "organization": "Woven by Toyota",
+      "organization_domain": "woven.toyota",
+      "queued_at": "2026-12-04T09:56:07.006133+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/woven-toyota-japan-internship/",
+      "summary_tr": "Woven by Toyota, mühendislik ve bilgisayar bilimleri öğrencileri için Tokyo'da 3 aylık tam kapsamlı staj programı sunuyor. Program ulaşım, konaklama ve maaş desteği içermektedir.",
+      "title_tr": "Woven Toyota Japonya Staj Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "SANKO Holding iştiraki olan Çimko, Türkiye’nin farklı bölgelerindeki çimento fabrikaları ve hazır beton tesislerinde yaklaşık 1.600 çalışanıyla faaliyet gösteriyor",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Üniversite son sınıf öğrencileri için",
+        "Haftada 5 gün çalışma süresi",
+        "Narlı, Adıyaman ve Bartın lokasyonları"
+      ],
+      "id": "26243880caa4",
+      "is_opportunity": true,
+      "organization": "Çimko",
+      "organization_domain": "cimko.com.tr",
+      "queued_at": "2026-12-04T09:56:22.129075+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
+      "summary_tr": "Çimko, üniversite son sınıf öğrencileri için Şubat-Mayıs 2027 dönemini kapsayan, Narlı, Adıyaman ve Bartın lokasyonlarında gerçekleştirilecek bir bahar dönemi staj programı düzenliyor.",
+      "title_tr": "GENÇimko Bahar Dönemi Staj Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4396,6 +4415,12 @@
       "title": "Fransa’da Erasmus+ Eğitim Kursu Fırsatı",
       "ts": "2026-11-05T18:43:18.005163+00:00"
     },
+    "1e87e40d35df": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Singapur’da Burslu Yaz Stajı: 6.000 Singapur Doları Ödeme ve Japonya’da Sempozyum Fırsatı",
+      "ts": "2026-12-04T09:56:50.833234+00:00"
+    },
     "1ea678681203": {
       "reason": "",
       "status": "queued",
@@ -4528,6 +4553,12 @@
       "title": "TÜBİTAK 4004-Doğa Eğitimi ve Bilim Okulları Destekleme Programı 20. Dönem Çağrısı Başvuruları Başladı",
       "ts": "2026-11-16T21:00:44.385732+00:00"
     },
+    "26243880caa4": {
+      "reason": "",
+      "status": "queued",
+      "title": "GENÇimko Bahar Dönemi Staj Programı",
+      "ts": "2026-12-04T09:56:22.129093+00:00"
+    },
     "2641a653ed64": {
       "reason": "Türkiye'ye kapalı: Applications are open to eligible young Tanzanians aged between 15 and 24 years",
       "status": "rejected",
@@ -4551,6 +4582,12 @@
       "status": "published",
       "title": "İtalya'da Youth Work in the Age of AI Erasmus+ Eğitim Kursu",
       "ts": "2026-11-07T15:39:54.146899+00:00"
+    },
+    "279747010caf": {
+      "reason": "",
+      "status": "queued",
+      "title": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
+      "ts": "2026-12-04T09:55:59.500455+00:00"
     },
     "27b1a060f399": {
       "reason": "bekleme süresi doldu",
@@ -5116,6 +5153,12 @@
       "title": "Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alımı Yapacak",
       "ts": "2026-11-27T02:49:59.202893+00:00"
     },
+    "48b18a9c8795": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+      "ts": "2026-12-04T09:56:36.836155+00:00"
+    },
     "4964de0862b8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5464,6 +5507,12 @@
       "title": "Mısır Hükûmeti Bursları",
       "ts": "2026-11-27T21:15:29.873497+00:00"
     },
+    "60a49036148a": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TOG X Starbucks Ortak Alan’da Aralık Ayı Etkinliklerine Davetlisiniz",
+      "ts": "2026-12-04T09:56:13.883464+00:00"
+    },
     "60fc631f5b84": {
       "reason": "Türkiye'ye kapalı: Be a citizen of Armenia, Azerbaijan, Belarus, Georgia, Moldova, or Ukraine.",
       "status": "rejected",
@@ -5693,10 +5742,10 @@
       "ts": "2026-11-17T03:46:54.668975+00:00"
     },
     "6b85451952d0": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "BM Küresel İnsan Hakları Gençlik Ağı ve İnsan Hakları Şehirleri Anketi",
-      "ts": "2026-11-26T19:36:18.768018+00:00"
+      "ts": "2026-12-04T09:55:21.196268+00:00"
     },
     "6c461f707486": {
       "reason": "bekleme süresi doldu",
@@ -5705,10 +5754,10 @@
       "ts": "2026-11-21T17:26:05.925258+00:00"
     },
     "6c7005890feb": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Goldman Sachs Internship 2027",
-      "ts": "2026-11-26T19:35:37.108732+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Goldman Sachs 2027 Dönem Dışı Staj Programı",
+      "ts": "2026-12-04T09:55:21.196438+00:00"
     },
     "6cf6c684d4af": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6268,6 +6317,12 @@
       "title": "Nanyang President’s Graduate Scholarship (NPGS) 2027–2028",
       "ts": "2026-11-20T03:06:15.153418+00:00"
     },
+    "901c03a0ef59": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı Duyurusu",
+      "ts": "2026-12-04T09:57:05.600475+00:00"
+    },
     "90315cde71f6": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -6353,10 +6408,10 @@
       "ts": "2026-11-19T21:27:26.708839+00:00"
     },
     "95ed379ceaa3": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Fransa, Mulhouse: Kısa Dönem Erasmus+ ESC Gönüllülük Projesi",
-      "ts": "2026-11-19T21:28:02.148451+00:00"
+      "ts": "2026-12-04T09:55:21.196117+00:00"
     },
     "9620e2d42ee9": {
       "reason": "bekleme süresi doldu",
@@ -6970,6 +7025,12 @@
       "title": "Sabancı Vakfı, Fark Yaratanlar Programı Kapsamında Türkiye’nin Fark Yaratanları’nı Arıyor!",
       "ts": "2026-11-02T20:05:06.618182+00:00"
     },
+    "b9fea5405100": {
+      "reason": "Programın hangi ülkelerden başvuru kabul ettiğine dair açık bir bilgi metinde yer almamaktadır.",
+      "status": "pending",
+      "title": "Aspen Strategy Group Rising Leaders Program: A Year-Long Leadership Development Opportunity for Emerging Foreign Policy ",
+      "ts": "2026-12-04T09:55:53.105183+00:00"
+    },
     "ba06c92b04f0": {
       "reason": "",
       "status": "queued",
@@ -7137,6 +7198,12 @@
       "status": "rejected",
       "title": "KOSGEB Yeşil Sanayi Destek Programı İlan Edildi",
       "ts": "2026-11-17T13:16:24.805539+00:00"
+    },
+    "c574c90175db": {
+      "reason": "Türkiye'ye kapalı: Target applicants: Primarily nationals of European Union Member States",
+      "status": "rejected",
+      "title": "EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Transport and Ro",
+      "ts": "2026-12-04T09:56:42.336873+00:00"
     },
     "c574f771d3fc": {
       "reason": "son başvuru geçti",
@@ -7912,6 +7979,12 @@
       "title": "Almanya’da Uzun Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-11-27T12:07:31.866320+00:00"
     },
+    "fa2f009a8665": {
+      "reason": "",
+      "status": "queued",
+      "title": "Woven Toyota Japonya Staj Programı 2027",
+      "ts": "2026-12-04T09:56:07.006153+00:00"
+    },
     "fa6ef29ed62d": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7947,6 +8020,12 @@
       "status": "queued",
       "title": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı",
       "ts": "2026-11-16T11:05:01.595117+00:00"
+    },
+    "fc429d15ac4b": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly)",
+      "status": "rejected",
+      "title": "United Nations OHCHR Minorities Fellowship Program 2027",
+      "ts": "2026-12-04T09:56:59.402646+00:00"
     },
     "fcd078c82efe": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7993,10 +8072,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "mevlana kalkınma ajansı i nşaat mühendisi alımı",
-    "unitar saha ziyaretleri ve çevrimiçi eğitim programı 2027",
-    "pioneers in progress uzun dönem staj programı",
-    "orta karadeniz kalkınma ajansı oka personel alımı",
     "hyundai ideathon mimari tasarım fikir yarışması",
     "i stanbul kalkınma ajansı 5 uzman personel alımı",
     "pioneers in progress uzun dönem pazarlama stajı",
@@ -8392,6 +8467,10 @@
     "hukuk stajyeri",
     "karayolları genel müdürlüğü sözleşmeli personel alımı",
     "i sveç'te esc gönüllülük projesi masraflar karşılanıyor",
-    "resco erasmus mundus bursu 2027 avrupa'da eğitim"
+    "resco erasmus mundus bursu 2027 avrupa'da eğitim",
+    "aspen strategy group rising leaders program",
+    "polonya poznań kısa dönem avrupa dayanışma programı esc",
+    "woven toyota japonya staj programı 2027",
+    "gençimko bahar dönemi staj programı"
   ]
 }
