@@ -441,7 +441,12 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
     "survey.ohchr.org/967788?lang=en",
     "wto.wd103.myworkdayjobs.com/en-US/External/details/Internships-in-the-Intellectual-Property--Government-Procurement-and-Competition-Division_JR104483",
-    "kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c"
+    "kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+    "futurelearn.com/partners/durham-university",
+    "kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+    "globed.eu/how-to-apply",
+    "kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
+    "milliteknolojiakademisi.gov.tr/programlar"
   ],
   "outbox": [
     {
@@ -583,6 +588,16 @@
       "source": "Opportunities Circle",
       "title": "University of Bergen Ücretsiz Online Kursları",
       "ts": "2026-12-04T19:03:34.972820+00:00"
+    },
+    {
+      "apply_url": "https://www.yucelkulturvakfi.org/yabanci-dil-burslari",
+      "attempts": 0,
+      "caption": "Yücel Kültür Vakfı Yabancı Dil Bursu\n\nYücel Kültür Vakfı tarafından sağlanan yabancı dil bursu, öğrencilerin seçtikleri dil kursu ücretlerinin bir kısmını karşılamaktadır. Başvurular yıl boyunca devam etmektedir.\n\n- Üniversite öğrencisi olma şartı yok\n- Yıl boyu başvuru imkanı\n- Kendi seçtiğiniz dil okulunda eğitim\n\nBaşvuru: https://www.yucelkulturvakfi.org/yabanci-dil-burslari\nTüm fırsatlar: https://diploport.dev/#c23111b46e55\n\n#diploport #fırsat #türkgençler #burs #yurtdışıburs #üniversiteöğrencisi",
+      "id": "c23111b46e55",
+      "photo_query": "logo: yucelkulturvakfi.org (web sitesi (yucelkulturvakfi.org))",
+      "source": "Erasmusgram",
+      "title": "Yücel Kültür Vakfı Yabancı Dil Bursu",
+      "ts": "2026-12-05T10:38:42.671961+00:00"
     }
   ],
   "pending": {
@@ -641,6 +656,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
       "visual_kind": "institution"
+    },
+    "1eaa33f7aa58": {
+      "apply_link_id": 1,
+      "apply_url": "https://globed.eu/how-to-apply/",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-02-12",
+      "eligibility_evidence": "The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED) is offering an exciting opportunity for international graduates to pursue an advanced postgraduate degree",
+      "fee_required": false,
+      "funding_tr": "Tam burs",
+      "highlights_tr": [
+        "23 adet tam burslu kontenjan",
+        "İspanya, İngiltere, Kıbrıs ve Almanya'da eğitim",
+        "Uluslararası staj ve saha çalışması imkanı"
+      ],
+      "id": "1eaa33f7aa58",
+      "image_queries": [
+        "European university campus",
+        "Europe international students",
+        "students studying library"
+      ],
+      "is_opportunity": true,
+      "message_id": 181,
+      "organization": "GLOBED",
+      "organization_domain": "globed.eu",
+      "queued_at": "2026-12-05T10:38:01.815301+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+      "summary_tr": "GLOBED, eğitim politikaları ve küresel kalkınma üzerine 2 yıllık, 4 farklı Avrupa üniversitesinde gerçekleşen tam burslu bir yüksek lisans programıdır.",
+      "title_tr": "Erasmus Mundus GLOBED Eğitim Politikaları Yüksek Lisans Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "45db0009e444": {
       "apply_link_id": 1,
@@ -753,6 +801,34 @@
       "title_tr": "PTT ve Türk Telekom Vakfı 2026-2027 Öğrenim Desteği",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
+    "5a46e0ecc441": {
+      "apply_link_id": 1,
+      "apply_url": "https://milliteknolojiakademisi.gov.tr/programlar",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2026-12-20",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim",
+      "highlights_tr": [
+        "Lisans 3. ve 4. sınıf öğrencilerine açık",
+        "Sektör profesyonellerinden mentorluk desteği",
+        "Başarılı adaylara staj imkanı"
+      ],
+      "id": "5a46e0ecc441",
+      "is_opportunity": true,
+      "message_id": 182,
+      "organization": "T.C. Sanayi ve Teknoloji Bakanlığı",
+      "organization_domain": "milliteknolojiakademisi.gov.tr",
+      "queued_at": "2026-12-05T10:38:40.158524+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/milli-teknoloji-uzmanlik-programlari-icin-basvurular-devam-ediyor/",
+      "summary_tr": "T.C. Sanayi ve Teknoloji Bakanlığı tarafından düzenlenen Otonom Sürüş ve Çip Tasarımı alanlarında teorik ve uygulamalı çevrim içi uzmanlık eğitimleri.",
+      "title_tr": "Milli Teknoloji Uzmanlık Programları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ReadTimeout); tarayıcıda kontrol et.",
       "visual_kind": "institution"
     },
     "64509a8fa416": {
@@ -1449,32 +1525,6 @@
       "source_url": "https://www.youthall.com/tr/aselsan/a-yetenek-3_10/",
       "summary_tr": "ASELSAN tarafından düzenlenen a Yetenek 3 programı, ilgili mühendislik bölümlerinde 3. sınıf öğrencisi olan genç yeteneklere 4 aylık profesyonel deneyim, eğitim ve mentörlük imkanı sunmaktadır.",
       "title_tr": "ASELSAN a Yetenek 3 Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.yucelkulturvakfi.org/yabanci-dil-burslari",
-      "category": "burs",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Ücretin bir bölümü karşılanır",
-      "highlights_tr": [
-        "Üniversite öğrencisi olma şartı yok",
-        "Yıl boyu başvuru imkanı",
-        "Kendi seçtiğiniz dil okulunda eğitim"
-      ],
-      "id": "c23111b46e55",
-      "is_opportunity": true,
-      "organization": "Yücel Kültür Vakfı",
-      "organization_domain": "yucelkulturvakfi.org",
-      "queued_at": "2026-11-21T23:08:57.957610+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/yucel-kultur-vakfi-yabanci-dil-bursu/",
-      "summary_tr": "Yücel Kültür Vakfı tarafından sağlanan yabancı dil bursu, öğrencilerin seçtikleri dil kursu ücretlerinin bir kısmını karşılamaktadır. Başvurular yıl boyunca devam etmektedir.",
-      "title_tr": "Yücel Kültür Vakfı Yabancı Dil Bursu",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -3963,6 +4013,87 @@
       "title_tr": "YTB Alan Uzmanı Alım İlanı 2026",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.futurelearn.com/partners/durham-university",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Dünyanın her yerinden katılıma açık",
+        "3-6 hafta süren esnek programlar",
+        "Haftalık 2-4 saat çalışma süresi"
+      ],
+      "id": "e3c58f9ca51d",
+      "is_opportunity": true,
+      "organization": "Durham University",
+      "organization_domain": "durham.ac.uk",
+      "queued_at": "2026-12-05T10:37:28.461761+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/durham-university-online-courses/",
+      "summary_tr": "Durham Üniversitesi tarafından sunulan, davranış bilimleri, veri bilimi ve arkeoloji gibi alanları kapsayan 15 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.",
+      "title_tr": "Durham University Ücretsiz Online Kurslar",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "97b9b97dacf6",
+      "is_opportunity": true,
+      "organization": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
+      "organization_domain": "iuc.edu.tr",
+      "queued_at": "2026-12-05T10:37:53.008886+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+      "summary_tr": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü bünyesinde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
+      "category": "egitim",
+      "country_tr": "Yurt dışı",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "SPK personeline yönelik eğitim",
+        "2027 yılı yurt dışı programı",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "0f0bfa158a06",
+      "is_opportunity": true,
+      "organization": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
+      "organization_domain": "spk.gov.tr",
+      "queued_at": "2026-12-05T10:38:15.250022+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
+      "summary_tr": "Sermaye Piyasası Kurulu tarafından 2027 yılında yurt dışına yetiştirilmek amacıyla gönderilecek personel için açılan eğitim programı duyurusudur.",
+      "title_tr": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4218,6 +4349,12 @@
       "title": "İsveç'te ESC Gönüllülük Projesi - Masraflar Karşılanıyor",
       "ts": "2026-12-03T18:11:42.555372+00:00"
     },
+    "0f0bfa158a06": {
+      "reason": "",
+      "status": "queued",
+      "title": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
+      "ts": "2026-12-05T10:38:15.250041+00:00"
+    },
     "0fb54108476d": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -4458,6 +4595,12 @@
       "title": "WHO Launches Together for Science and Health: A Global Movement Inviting Organizations to Strengthen Trust in Science an",
       "ts": "2026-11-14T17:58:00.558700+00:00"
     },
+    "1c687d4174c7": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Dünya Ekonomik Forumu (WEF) 2027 Raporu: Geleceğin Meslekleri ve En Çok Aranan Beceriler",
+      "ts": "2026-12-05T10:37:36.770684+00:00"
+    },
     "1c7bfb57a8c4": {
       "reason": "",
       "status": "queued",
@@ -4511,6 +4654,12 @@
       "status": "queued",
       "title": "13. Yaşanabilir Şehirler Sempozyumu",
       "ts": "2026-11-30T11:30:02.574703+00:00"
+    },
+    "1eaa33f7aa58": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Devel",
+      "ts": "2026-12-05T10:38:01.815319+00:00"
     },
     "1ed92e8e9a6e": {
       "reason": "Türkiye'ye kapalı: Not eligible if completing a bachelor’s degree at institutions outside the U.S., or if they are exchange students.",
@@ -4919,6 +5068,12 @@
       "status": "rejected",
       "title": "GCB Bank Eaglet Management Trainee Programme 2026: Apply for a 24-Month Graduate Development Opportunity in Ghana",
       "ts": "2026-11-05T02:25:04.653696+00:00"
+    },
+    "36c1d8596299": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "FAO 2027 Tarım ve Gıda Sistemlerinde İnovasyon Ödülü",
+      "ts": "2026-12-05T10:38:08.215994+00:00"
     },
     "36e6b091b696": {
       "reason": "Türkiye'ye kapalı: The announcement specifically emphasizes that applicants must be local to one of the listed countries.",
@@ -5574,6 +5729,12 @@
       "title": "New Graduates 2027: Purchases Manager",
       "ts": "2026-11-05T18:43:51.066890+00:00"
     },
+    "5a46e0ecc441": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ReadTimeout); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "Milli Teknoloji Uzmanlık Programları için Başvurular Devam Ediyor",
+      "ts": "2026-12-05T10:38:40.158543+00:00"
+    },
     "5af3ba4b1bbe": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5747,6 +5908,12 @@
       "status": "expired",
       "title": "MCW Young Leaders Fellowship 2027 (ABD)",
       "ts": "2026-11-19T21:27:26.708810+00:00"
+    },
+    "64ab7bc0e033": {
+      "reason": "Türkiye'ye kapalı: Applicants must: Hold a passport from an African country or have long-term residence in an African country.",
+      "status": "rejected",
+      "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, Mar",
+      "ts": "2026-12-05T10:37:22.555597+00:00"
     },
     "64f2869d3268": {
       "reason": "İlan, başvuru sahiplerinin çalışma izni veya vatandaşlık durumu hakkında bir kısıtlama veya açıklama içermemektedir.",
@@ -6617,6 +6784,12 @@
       "status": "rejected",
       "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
       "ts": "2026-12-03T18:10:36.337031+00:00"
+    },
+    "97b9b97dacf6": {
+      "reason": "",
+      "status": "queued",
+      "title": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel Alımı",
+      "ts": "2026-12-05T10:37:53.008905+00:00"
     },
     "984b86faeb90": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7842,6 +8015,12 @@
       "title": "Geleceğini Kuran Genç Kadınlar Kariyer Danışmanlığı",
       "ts": "2026-11-17T13:17:09.349732+00:00"
     },
+    "e3c58f9ca51d": {
+      "reason": "",
+      "status": "queued",
+      "title": "Durham University Ücretsiz Online Kurslar",
+      "ts": "2026-12-05T10:37:28.461779+00:00"
+    },
     "e4a654486ed3": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8232,6 +8411,12 @@
       "title": "Davetlisiniz: Türetici Yaşam Kooperatifi “Sosyal Ekonomi’de Ne Yapıyoruz?” Söyleşisi",
       "ts": "2026-11-10T17:47:59.290080+00:00"
     },
+    "fcdb29da5c42": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
+      "ts": "2026-12-05T10:37:15.101147+00:00"
+    },
     "fce6f1db14d4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8277,11 +8462,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "kurumsal i letişim ve i ç tasarım uzun dönem stajyeri",
-    "orman genel müdürlüğü müfettiş yardımcılığı giriş sınavı",
-    "almanya'da uzun dönem esc gönüllülük projesi",
-    "marmara üniversitesi sözleşmeli personel alımı",
-    "galatasaray üniversitesi sözleşmeli bilişim personeli alımı",
     "tarım ve orman bakanlığı sözleşmeli bilişim personeli alımı",
     "erasmus planthealth3 yüksek lisans bursu 2027 29",
     "i spanya alicante erasmus gençlik değişimi",
@@ -8676,6 +8856,11 @@
     "tüba sözleşmeli uzman personel alımı",
     "ohchr 2027 azınlıklar burs programı",
     "wto 2027 staj programı fikri mülkiyet ve kamu alımları",
-    "ytb alan uzmanı alım i lanı 2026"
+    "ytb alan uzmanı alım i lanı 2026",
+    "durham university ücretsiz online kurslar",
+    "i stanbul üniversitesi cerrahpaşa sözleşmeli personel alımı",
+    "erasmus mundus globed eğitim politikaları yüksek lisans bursu",
+    "sermaye piyasası kurulu yurt dışı eğitim programı",
+    "milli teknoloji uzmanlık programları"
   ]
 }

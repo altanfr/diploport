@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.yucelkulturvakfi.org/yabanci-dil-burslari",
+    "category": "burs",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretin bir bölümü karşılanır",
+    "highlights_tr": [
+      "Üniversite öğrencisi olma şartı yok",
+      "Yıl boyu başvuru imkanı",
+      "Kendi seçtiğiniz dil okulunda eğitim"
+    ],
+    "id": "c23111b46e55",
+    "image": "images/c23111b46e55.jpg",
+    "organization": "Yücel Kültür Vakfı",
+    "published_at": "2026-12-05T10:38:42.634608+00:00",
+    "summary_tr": "Yücel Kültür Vakfı tarafından sağlanan yabancı dil bursu, öğrencilerin seçtikleri dil kursu ücretlerinin bir kısmını karşılamaktadır. Başvurular yıl boyunca devam etmektedir.",
+    "thumb": "images/t/c23111b46e55.jpg",
+    "title_tr": "Yücel Kültür Vakfı Yabancı Dil Bursu"
+  },
+  {
     "apply_url": "https://www.futurelearn.com/partners/bergen",
     "category": "egitim",
     "country_tr": "Online",
