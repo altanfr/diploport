@@ -446,7 +446,10 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
     "globed.eu/how-to-apply",
     "kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-    "milliteknolojiakademisi.gov.tr/programlar"
+    "milliteknolojiakademisi.gov.tr/programlar",
+    "youth.europa.eu/solidarity/register_en",
+    "scholarship.hec.gov.pk",
+    "ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4"
   ],
   "outbox": [
     {
@@ -601,6 +604,39 @@
     }
   ],
   "pending": {
+    "07199822c0ed": {
+      "apply_link_id": 2,
+      "apply_url": "https://scholarship.hec.gov.pk/",
+      "category": "burs",
+      "country_tr": "Pakistan ve diğer ülkeler",
+      "deadline": "",
+      "eligibility_evidence": "The international scholarship offers international students the opportunity to study at Pakistani universities while Pakistani students can also pursue a semester abroad at universities around the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (harç, aylık ödenek, konaklama ve uçak bileti)",
+      "highlights_tr": [
+        "19-25 yaş arası lisans öğrencileri için",
+        "Tam burslu değişim programı",
+        "Akademik başarı ve liderlik potansiyeli şartı"
+      ],
+      "id": "07199822c0ed",
+      "image_queries": [
+        "Pakistani university campus",
+        "Pakistan student exchange",
+        "international student exchange"
+      ],
+      "is_opportunity": true,
+      "message_id": 185,
+      "organization": "Higher Education Commission",
+      "organization_domain": "hec.gov.pk",
+      "queued_at": "2026-12-05T19:15:07.200775+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/hec-undergraduate-semester-exchange-program/",
+      "summary_tr": "HEC, lisans öğrencileri için Pakistan'da veya yurt dışında bir dönemlik tam burslu değişim programı sunmaktadır. Program, akademik değişimi ve kültürel etkileşimi teşvik etmeyi amaçlamaktadır.",
+      "title_tr": "HEC Lisans Dönem Değişim Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "16624a3cd069": {
       "apply_link_id": 1,
       "apply_url": "https://one-future.org/switzerland2027/?ref=2",
@@ -1503,31 +1539,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://www.youthall.com/tr/aselsan/a-yetenek-3_10/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Asgari ücretin yarısı, yemek ve servis imkanı",
-      "highlights_tr": [
-        "Haftada 1 gün çalışma",
-        "Asgari ücretin yarısı ödeme",
-        "Teknik ve kişisel gelişim eğitimleri"
-      ],
-      "id": "54c03f8b0de1",
-      "is_opportunity": true,
-      "organization": "ASELSAN",
-      "organization_domain": "aselsan.com",
-      "queued_at": "2026-11-21T17:26:36.482834+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/aselsan/a-yetenek-3_10/",
-      "summary_tr": "ASELSAN tarafından düzenlenen a Yetenek 3 programı, ilgili mühendislik bölümlerinde 3. sınıf öğrencisi olan genç yeteneklere 4 aylık profesyonel deneyim, eğitim ve mentörlük imkanı sunmaktadır.",
-      "title_tr": "ASELSAN a Yetenek 3 Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.anthropic.com/careers/jobs?office=4049620008",
@@ -4094,6 +4105,66 @@
       "title_tr": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/register_en",
+      "category": "gonulluluk",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "Participants must be 18 to 30 years old and reside in an EU country, Iceland, Liechtenstein, North Macedonia or Türkiye.",
+      "fee_required": false,
+      "funding_tr": "Tam kapsamlı (yol, konaklama, yemek ve harçlık)",
+      "highlights_tr": [
+        "18-30 yaş arası gençler için uygundur",
+        "Yol, konaklama ve yemek masrafları karşılanır",
+        "Yerel ve uluslararası gönüllülük imkanları"
+      ],
+      "id": "d290a4020b66",
+      "image_queries": [
+        "volunteers working community",
+        "Europe youth volunteering",
+        "young people teamwork"
+      ],
+      "is_opportunity": true,
+      "organization": "European Commission",
+      "organization_domain": "youth.europa.eu",
+      "queued_at": "2026-12-05T19:14:37.951537+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
+      "summary_tr": "Avrupa Dayanışma Programı (ESC), gençlerin yerel veya uluslararası projelerde gönüllü olarak yer almasına, insani yardım faaliyetlerine katılmasına ve kendi dayanışma projelerini hayata geçirmesine olanak tanıyan tam destekli bir programdır.",
+      "title_tr": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-11",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Ankara'da çalışma imkanı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözlü sınav (mülakat) ile alım"
+      ],
+      "id": "cb6e118c1d7f",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Ankara Kalkınma Ajansı",
+      "organization_domain": "ankaraka.org.tr",
+      "queued_at": "2026-12-05T19:15:15.969914+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ankara-kalkinma-ajansi-uzman-ve-destek-personeli-alimi-yapacak-2/",
+      "summary_tr": "Ankara Kalkınma Ajansı, Ankara'da görevlendirilmek üzere 1 uzman ve 1 destek personeli alımı yapacaktır. Başvurular 25 Aralık 2026 - 11 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden alınacaktır.",
+      "title_tr": "Ankara Kalkınma Ajansı Uzman ve Destek Personeli Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4235,6 +4306,12 @@
       "title": "AFS Global STEM Academies 2027 Bursu",
       "ts": "2026-11-22T21:44:30.248324+00:00"
     },
+    "07199822c0ed": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "HEC Undergraduate Semester Exchange Program 2027 | Fully Funded",
+      "ts": "2026-12-05T19:15:07.200789+00:00"
+    },
     "073a959984db": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -4264,6 +4341,12 @@
       "status": "expired",
       "title": "New Economy Leaders Academy 2027 Liderlik ve Mentorluk Programı",
       "ts": "2026-11-27T02:48:50.751688+00:00"
+    },
+    "09374f565f8d": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Trinity Leadership Fellows Program in USA 2027 | Fully Funded",
+      "ts": "2026-12-05T19:14:51.348524+00:00"
     },
     "093f17f46a64": {
       "reason": "bekleme süresi doldu",
@@ -5477,6 +5560,12 @@
       "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and ",
       "ts": "2026-11-26T09:31:25.003389+00:00"
     },
+    "4b3cb6afb6a5": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Kosova : Kısa Dönem 3 Tane Erasmus+ Projesi",
+      "ts": "2026-12-05T19:14:45.216926+00:00"
+    },
     "4c1f3ff57bf3": {
       "reason": "",
       "status": "queued",
@@ -5610,10 +5699,10 @@
       "ts": "2026-11-20T03:06:15.153428+00:00"
     },
     "54c03f8b0de1": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "ASELSAN a Yetenek 3 Programı",
-      "ts": "2026-11-21T17:26:36.482852+00:00"
+      "ts": "2026-12-05T19:14:09.006314+00:00"
     },
     "54f447688403": {
       "reason": "bekleme süresi doldu",
@@ -7649,6 +7738,18 @@
       "title": "Anthropic AI Fluency for Students Çevrimiçi Kursu",
       "ts": "2026-11-15T10:44:34.731107+00:00"
     },
+    "cb16c1ba04df": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
+      "ts": "2026-12-05T19:14:31.617827+00:00"
+    },
+    "cb6e118c1d7f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ankara Kalkınma Ajansı Uzman ve Destek Personeli Alımı",
+      "ts": "2026-12-05T19:15:15.969928+00:00"
+    },
     "cb8b794ff903": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -7756,6 +7857,12 @@
       "status": "rejected",
       "title": "2026 U.S. Senators-Elect Resume Collection: Comprehensive Guide to Applying for Career Opportunities in New U.S. Senate ",
       "ts": "2026-11-26T00:18:14.518595+00:00"
+    },
+    "d290a4020b66": {
+      "reason": "",
+      "status": "queued",
+      "title": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri",
+      "ts": "2026-12-05T19:14:37.951552+00:00"
     },
     "d31682b3c6e6": {
       "reason": "",
@@ -7984,6 +8091,12 @@
       "status": "rejected",
       "title": "Erasmus+ UK 2026: Over £400 Million in Funding for International Study, Training, Youth and Sports Opportunities Across ",
       "ts": "2026-11-21T09:43:42.763667+00:00"
+    },
+    "e1f53463e67d": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "BM Minorities Fellowship Programme 2027 Başvuruları Açıldı",
+      "ts": "2026-12-05T19:14:58.559435+00:00"
     },
     "e29ed9b23db2": {
       "reason": "",
@@ -8462,9 +8575,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "tarım ve orman bakanlığı sözleşmeli bilişim personeli alımı",
-    "erasmus planthealth3 yüksek lisans bursu 2027 29",
-    "i spanya alicante erasmus gençlik değişimi",
     "universal youth leadership summit malezya 2027",
     "youthall grafik tasarım stajyeri",
     "otokoç otomotiv uzun dönem genel stajyer i lanı",
@@ -8861,6 +8971,9 @@
     "i stanbul üniversitesi cerrahpaşa sözleşmeli personel alımı",
     "erasmus mundus globed eğitim politikaları yüksek lisans bursu",
     "sermaye piyasası kurulu yurt dışı eğitim programı",
-    "milli teknoloji uzmanlık programları"
+    "milli teknoloji uzmanlık programları",
+    "european solidarity corps gönüllülük ve dayanışma projeleri",
+    "hec lisans dönem değişim programı 2027",
+    "ankara kalkınma ajansı uzman ve destek personeli alımı"
   ]
 }
