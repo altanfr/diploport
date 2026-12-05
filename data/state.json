@@ -434,7 +434,14 @@
     "apply.jrn.columbia.edu/apply",
     "pttvakfi.org.tr",
     "salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556",
-    "kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a"
+    "kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+    "wipo.int/en/web/working-at-wipo/young-experts-program",
+    "culturalvistas.org/our-programs/internships-fellowships/robertson-foundation-global-governance-leadership-lab",
+    "insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici",
+    "kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+    "survey.ohchr.org/967788?lang=en",
+    "wto.wd103.myworkdayjobs.com/en-US/External/details/Internships-in-the-Intellectual-Property--Government-Procurement-and-Competition-Division_JR104483",
+    "kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c"
   ],
   "outbox": [
     {
@@ -1110,6 +1117,34 @@
       "unclear_reason_tr": "İlan, adayların belirli ülkelerde ikamet etme veya çalışma iznine sahip olma zorunluluğu olup olmadığını belirtmemiştir.",
       "visual_kind": "institution"
     },
+    "c20c49eaafa1": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.wipo.int/en/web/working-at-wipo/young-experts-program",
+      "category": "staj",
+      "country_tr": "İsviçre",
+      "deadline": "2026-12-17",
+      "eligibility_evidence": "WIPO accepts applications from nationals of both WIPO member and non-member states.",
+      "fee_required": false,
+      "funding_tr": "Aylık 5.000 CHF burs ve sağlık sigortası desteği",
+      "highlights_tr": [
+        "30 yaş sınırı",
+        "Aylık 5.000 CHF burs",
+        "En az 2 yıl iş deneyimi şartı"
+      ],
+      "id": "c20c49eaafa1",
+      "is_opportunity": true,
+      "message_id": 178,
+      "organization": "World Intellectual Property Organization",
+      "organization_domain": "wipo.int",
+      "queued_at": "2026-12-05T01:46:14.829478+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
+      "summary_tr": "WIPO'nun Cenevre'deki merkezinde gerçekleşen, fikri mülkiyet alanında uzmanlaşmak isteyen genç profesyonellere yönelik 24 aylık profesyonel gelişim programıdır.",
+      "title_tr": "WIPO Young Experts Program 2027-2028",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "e353f92db1a0": {
       "apply_link_id": 1,
       "apply_url": "https://resco-master.eu/admission/deadlines/",
@@ -1392,174 +1427,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://apply.workable.com/asia-house/j/267FD33EF8",
-      "category": "hibe",
-      "country_tr": "Online",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "Importantly, the programme is open to applicants of all nationalities and from all geographical locations.",
-      "fee_required": false,
-      "funding_tr": "24.000 Sterlin burs",
-      "highlights_tr": [
-        "12 ay süreli araştırma programı",
-        "24.000 Sterlin değerinde burs",
-        "Tüm dünyadan başvurulara açık"
-      ],
-      "id": "1af09e8408f0",
-      "is_opportunity": true,
-      "organization": "Asia House",
-      "organization_domain": "asiahouse.org",
-      "queued_at": "2026-11-20T20:05:23.822895+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/20/asia-house-fellowship-2027-2028-apply-for-a-fully-funded-12-month-research-fellowship-with-a-24000-stipend/",
-      "summary_tr": "Asia House, Asya ve Orta Doğu üzerine odaklanan, 12 ay sürecek ve 24.000 Sterlin burs imkanı sunan uzaktan çalışma modeline sahip bir araştırma programı için başvuruları kabul ediyor.",
-      "title_tr": "Asia House 2027/2028 Araştırma Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html",
-      "category": "staj",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-16",
-      "eligibility_evidence": "The ETH SSRF programme is open to Bachelor’s and Master’s students from all over the world.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (4.000 CHF burs, konaklama, seyahat ve vize masrafları)",
-      "highlights_tr": [
-        "Lisans ve yüksek lisans öğrencilerine açık",
-        "2 ay süreli (Temmuz-Ağustos 2027)",
-        "4.000 CHF burs ve tüm masraflar karşılanıyor"
-      ],
-      "id": "9220b9bd1202",
-      "image_queries": [
-        "ETH Zurich campus",
-        "Switzerland university students",
-        "research laboratory students"
-      ],
-      "is_opportunity": true,
-      "organization": "ETH Zurich",
-      "organization_domain": "ethz.ch",
-      "queued_at": "2026-11-20T20:05:34.053572+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/eth-student-summer-research-fellowship/",
-      "summary_tr": "ETH Zurich bünyesinde bilgisayar bilimi ve ilgili alanlarda lisans ve yüksek lisans öğrencilerine yönelik 2 aylık tam kapsamlı yaz araştırma stajı ve burs programı.",
-      "title_tr": "ETH Zurich Yaz Araştırma Bursu ve Staj Programı 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/etstur/kariyere-erken-rezervasyon_15/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Tercihen İstanbul Anadolu yakasında ikamet ediyorsan",
-      "fee_required": false,
-      "funding_tr": "Kahvaltı, öğle yemeği ve sosyal imkanlar",
-      "highlights_tr": [
-        "Üniversite 2, 3 veya 4. sınıf öğrencileri için",
-        "İstanbul Anadolu yakasında ikamet tercihi",
-        "Turizm sektöründe profesyonel eğitim imkanı"
-      ],
-      "id": "56ea7ba6911c",
-      "is_opportunity": true,
-      "organization": "ETS",
-      "organization_domain": "etstur.com",
-      "queued_at": "2026-11-20T20:05:50.281210+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/etstur/kariyere-erken-rezervasyon_15/",
-      "summary_tr": "ETS'nin turizm sektörüne yönelik staj programı; üniversite öğrencilerine eğitim içerikleri, online eğitim fırsatları ve çeşitli sosyal imkanlar sunmaktadır.",
-      "title_tr": "ETS Kariyere Erken Rezervasyon Staj Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc9ixbotSwEfPfPwH3cD3WIQz0kMs-_d4EUYEEpFUUHHrVSAg/viewform",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "A2 ve B1+ Fransızca seviyesi gereklidir",
-        "İstanbul'da yüz yüze eğitim",
-        "Her salı 17.00-18.00 saatleri arasında"
-      ],
-      "id": "7a66decdcbc9",
-      "is_opportunity": true,
-      "organization": "Gönüllü Hizmetler Derneği",
-      "organization_domain": "",
-      "queued_at": "2026-11-20T20:06:53.532248+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/a2-b1-seviye-fransizca-konusma-pratigi-atolyesi/",
-      "summary_tr": "Gönüllü Hizmetler Derneği tarafından İstanbul'da düzenlenen, A2 ve B1+ seviyesinde Fransızca bilenlere yönelik ücretsiz yüz yüze konuşma pratiği atölyesi.",
-      "title_tr": "Fransızca Konuşma Pratiği Atölyesi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_alerted": true,
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://jobs.smartrecruiters.com/OECD/744000161803898-temporary-junior-policy-analyst-research-and-statistics-?trid=3b3fd07c-0791-4ac8-9ea8-cc2477730cb5",
-      "category": "is",
-      "country_tr": "Fransa",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Temporary appointments are open to applicants irrespective of nationality.",
-      "fee_required": false,
-      "funding_tr": "Aylık 3.240 Euro maaş",
-      "highlights_tr": [
-        "İleri düzey üniversite derecesi şart",
-        "En az 1 yıl araştırma deneyimi gerekli",
-        "İngilizce veya Fransızca akıcılığı şart"
-      ],
-      "id": "4459916101cb",
-      "is_opportunity": true,
-      "organization": "Organisation for Economic Co-operation and Development",
-      "organization_domain": "oecd.org",
-      "queued_at": "2026-11-21T01:28:55.836317+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/20/oecd-temporary-junior-policy-analyst-research-and-statistics-2027-in-france-apply-for-an-international-education-policy-research-job-in-paris/",
-      "summary_tr": "OECD, Paris'teki Eğitim ve Beceriler Direktörlüğü bünyesinde eğitim politikası araştırmaları, istatistiksel analiz ve raporlama yapacak geçici Junior Politika Analistleri arıyor.",
-      "title_tr": "OECD Geçici Genç Politika Analisti Pozisyonu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfh-t7TYUQYZTTgHhWMm67tg9J6Nj_HWIifoPhuLvZ8MUmWIA/viewform",
-      "category": "egitim",
-      "country_tr": "Portekiz",
-      "deadline": "",
-      "eligibility_evidence": "Katılımcı Ülkeler: 🇵🇹 Portekiz, 🇧🇪 Belçika, 🇪🇸 İspanya, 🇹🇷 Türkiye, 🇨🇾 Kıbrıs ve 🇭🇷 Hırvatistan",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve 580 Euro'ya kadar ulaşım desteği",
-      "highlights_tr": [
-        "18-30 yaş arası katılımcılar için",
-        "Konaklama ve yemek masrafları karşılanıyor",
-        "580 Euro'ya kadar ulaşım desteği"
-      ],
-      "id": "09546f056e56",
-      "image_queries": [
-        "Evora Portugal city",
-        "Portugal youth exchange",
-        "international youth workshop"
-      ],
-      "is_opportunity": true,
-      "organization": "",
-      "organization_domain": "",
-      "queued_at": "2026-11-21T01:29:48.838498+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/portekiz-evora-8-gun-genclik-degisimi/",
-      "summary_tr": "Portekiz'in Évora şehrinde 13-20 Aralık 2026 tarihleri arasında düzenlenecek, Avrupa Birliği değerleri ve aktif vatandaşlık konularına odaklanan 8 günlük Erasmus+ Gençlik Değişimi projesi.",
-      "title_tr": "Portekiz, Évora: 8 Günlük Erasmus+ Gençlik Değişimi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_url": "https://www.youthall.com/tr/aselsan/a-yetenek-3_10/",
       "category": "staj",
@@ -3930,6 +3797,172 @@
       "title_tr": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://culturalvistas.org/our-programs/internships-fellowships/robertson-foundation-global-governance-leadership-lab",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "Preference will be given to public service leaders operating outside the United States and/or non-U.S. citizens.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "Tamamen çevrim içi program",
+        "Kamu hizmeti profesyonellerine özel",
+        "Uluslararası iş birliği ve mentorluk"
+      ],
+      "id": "48af58570999",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Robertson Foundation for Government",
+      "organization_domain": "rfgov.org",
+      "queued_at": "2026-12-05T01:46:21.034732+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/rfg-global-governance-leadership-lab/",
+      "summary_tr": "Kamu hizmeti profesyonellerine yönelik, 16 hafta süren, liderlik becerilerini geliştirmeyi ve politika iş birliğini hedefleyen çevrim içi bir programdır.",
+      "title_tr": "RFG Global Governance Leadership Lab 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Uluslararası Af Örgütü Türkiye Şubesi tarafından düzenlenen “Pusula: Gençlerle İnsan Hakları Festivali” katılımlarınızı bekliyor.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "18-30 yaş arası gençlere açık",
+        "Tamamen çevrimiçi atölyeler",
+        "İnsan hakları odaklı eğitim"
+      ],
+      "id": "22218bb3adad",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Uluslararası Af Örgütü Türkiye Şubesi",
+      "organization_domain": "amnesty.org.tr",
+      "queued_at": "2026-12-05T01:46:30.116610+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/pusula-genclerle-insan-haklari-festivali-katilimlarinizi-bekliyor/",
+      "summary_tr": "Uluslararası Af Örgütü Türkiye Şubesi tarafından düzenlenen, 18-30 yaş arası gençlere yönelik insan hakları temalı çevrimiçi atölye festivali.",
+      "title_tr": "Pusula: Gençlerle İnsan Hakları Festivali",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "46b86475c643",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE BİLİMLER AKADEMİSİ BAŞKANLIĞI (TÜBA)",
+      "organization_domain": "tuba.gov.tr",
+      "queued_at": "2026-12-05T01:46:49.066082+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+      "summary_tr": "Türkiye Bilimler Akademisi Başkanlığı (TÜBA) bünyesinde sözleşmeli uzman personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "TÜBA Sözleşmeli Uzman Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://survey.ohchr.org/967788?lang=en",
+      "category": "egitim",
+      "country_tr": "İsviçre",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "The programme is intended for eligible minority human rights defenders from different countries and regions around the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (uçak bileti, konaklama, yaşam masrafları ve sigorta)",
+      "highlights_tr": [
+        "İngilizce dil yetkinliği gereklidir",
+        "Azınlık grubuna mensup olma şartı vardır",
+        "Kurumsal aday gösterme mektubu zorunludur"
+      ],
+      "id": "40f91a64cc70",
+      "image_queries": [
+        "Geneva Switzerland United Nations",
+        "Switzerland human rights conference",
+        "international students meeting"
+      ],
+      "is_opportunity": true,
+      "organization": "Office of the United Nations High Commissioner for Human Rights",
+      "organization_domain": "ohchr.org",
+      "queued_at": "2026-12-05T01:46:58.136372+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
+      "summary_tr": "Birleşmiş Milletler İnsan Hakları Yüksek Komiserliği (OHCHR) tarafından düzenlenen bu program, azınlık hakları savunucularına uluslararası insan hakları mekanizmaları konusunda uzmanlık eğitimi sunmaktadır.",
+      "title_tr": "OHCHR 2027 Azınlıklar Burs Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://wto.wd103.myworkdayjobs.com/en-US/External/details/Internships-in-the-Intellectual-Property--Government-Procurement-and-Competition-Division_JR104483",
+      "category": "staj",
+      "country_tr": "İsviçre",
+      "deadline": "2026-12-13",
+      "eligibility_evidence": "The internship programme is open to eligible postgraduate students from WTO member states and countries or customs territories engaged in accession negotiations.",
+      "fee_required": false,
+      "funding_tr": "Günlük 60 CHF ödenek",
+      "highlights_tr": [
+        "Lisansüstü öğrencilere açık",
+        "6 ay süreli tam zamanlı staj",
+        "İleri düzey İngilizce şartı"
+      ],
+      "id": "76d234630269",
+      "is_opportunity": true,
+      "organization": "World Trade Organization",
+      "organization_domain": "wto.org",
+      "queued_at": "2026-12-05T01:47:29.100276+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+      "summary_tr": "Dünya Ticaret Örgütü (WTO), Cenevre'deki merkezinde lisansüstü öğrencileri için 6 ay süreli, Fikri Mülkiyet, Kamu Alımları ve Rekabet Politikası alanlarında staj imkanı sunuyor.",
+      "title_tr": "WTO 2027 Staj Programı: Fikri Mülkiyet ve Kamu Alımları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Sözleşmeli personel statüsü",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "fdd30d11e1fc",
+      "is_opportunity": true,
+      "organization": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+      "organization_domain": "ytb.gov.tr",
+      "queued_at": "2026-12-05T01:47:41.925443+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+      "summary_tr": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB) bünyesinde sözleşmeli alan uzmanı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "YTB Alan Uzmanı Alım İlanı 2026",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4108,10 +4141,10 @@
       "ts": "2026-11-17T22:16:02.556729+00:00"
     },
     "09546f056e56": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Portekiz, Évora: 8 Günlük Erasmus+ Gençlik Değişimi",
-      "ts": "2026-11-21T01:29:48.838516+00:00"
+      "ts": "2026-12-05T01:45:50.331172+00:00"
     },
     "099418aa1fe4": {
       "reason": "bekleme süresi doldu",
@@ -4390,10 +4423,10 @@
       "ts": "2026-10-30T00:48:44.059536+00:00"
     },
     "1af09e8408f0": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Asia House 2027/2028 Araştırma Bursu",
-      "ts": "2026-11-20T20:05:23.822916+00:00"
+      "ts": "2026-12-05T01:45:50.331115+00:00"
     },
     "1b1ca32a3a4a": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -4550,6 +4583,12 @@
       "status": "rejected",
       "title": "Swedish Institute SI Global Scholarship 2027 (Fully Funded)",
       "ts": "2026-10-29T09:47:22.767455+00:00"
+    },
+    "22218bb3adad": {
+      "reason": "",
+      "status": "queued",
+      "title": "Pusula: Gençlerle İnsan Hakları Festivali",
+      "ts": "2026-12-05T01:46:30.116624+00:00"
     },
     "22349d20505b": {
       "reason": "",
@@ -5055,6 +5094,12 @@
       "title": "ŞEKAV 2026-2027 Eğitim Yılı Burs Programı",
       "ts": "2026-11-27T02:48:50.751616+00:00"
     },
+    "40f91a64cc70": {
+      "reason": "",
+      "status": "queued",
+      "title": "OHCHR 2027 Azınlıklar Burs Programı",
+      "ts": "2026-12-05T01:46:58.136384+00:00"
+    },
     "415a59cdb88b": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5134,10 +5179,10 @@
       "ts": "2026-11-27T21:15:29.873646+00:00"
     },
     "4459916101cb": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "OECD Geçici Genç Politika Analisti Pozisyonu",
-      "ts": "2026-11-21T01:28:55.836338+00:00"
+      "ts": "2026-12-05T01:45:50.331168+00:00"
     },
     "455ec206e4ec": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5168,6 +5213,12 @@
       "status": "expired",
       "title": "Çimsa Global Build-On Plus Staj Programı",
       "ts": "2026-11-24T10:52:10.747949+00:00"
+    },
+    "46b86475c643": {
+      "reason": "",
+      "status": "queued",
+      "title": "TÜBA Sözleşmeli Uzman Personel Alımı",
+      "ts": "2026-12-05T01:46:49.066093+00:00"
     },
     "476f3a945d79": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -5216,6 +5267,12 @@
       "status": "rejected",
       "title": "Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alımı Yapacak",
       "ts": "2026-11-27T02:49:59.202893+00:00"
+    },
+    "48af58570999": {
+      "reason": "",
+      "status": "queued",
+      "title": "RFG Global Governance Leadership Lab 2027",
+      "ts": "2026-12-05T01:46:21.034743+00:00"
     },
     "48b18a9c8795": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5446,10 +5503,10 @@
       "ts": "2026-11-30T01:55:58.165345+00:00"
     },
     "56ea7ba6911c": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "ETS Kariyere Erken Rezervasyon Staj Programı",
-      "ts": "2026-11-20T20:05:50.281229+00:00"
+      "ts": "2026-12-05T01:45:50.331159+00:00"
     },
     "573fdc725932": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -5588,6 +5645,12 @@
       "status": "rejected",
       "title": "Generation Regen Challenge 2027 by BMO: $200,000 Funding for Young Leaders and Regenerative Agriculture Organisations in",
       "ts": "2026-11-30T11:31:39.098166+00:00"
+    },
+    "5f725b45f8d6": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Tarım ve Orman Bakanlığı 406 Sözleşmeli Personel Alımı Duyurusu",
+      "ts": "2026-12-05T01:47:07.214883+00:00"
     },
     "6064542e4dcf": {
       "reason": "bekleme süresi doldu",
@@ -5895,6 +5958,12 @@
       "title": "Alman Federal Meclisi 2028 Uluslararası Parlamento Bursu Bilgilendirme",
       "ts": "2026-12-03T18:09:45.068666+00:00"
     },
+    "70b7f8ce68b0": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "TÜBİTAK 4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Açıldı",
+      "ts": "2026-12-05T01:47:35.410103+00:00"
+    },
     "70c2eb3f09a3": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -5973,6 +6042,12 @@
       "title": "Ocean Culture 2027 Hikaye Anlatıcılığı Hibeleri",
       "ts": "2026-12-02T16:05:07.428434+00:00"
     },
+    "76d234630269": {
+      "reason": "",
+      "status": "queued",
+      "title": "WTO 2027 Staj Programı: Fikri Mülkiyet ve Kamu Alımları",
+      "ts": "2026-12-05T01:47:29.100288+00:00"
+    },
     "774081d58ee3": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6034,10 +6109,10 @@
       "ts": "2026-11-09T06:14:49.310292+00:00"
     },
     "7a66decdcbc9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Fransızca Konuşma Pratiği Atölyesi",
-      "ts": "2026-11-20T20:06:53.532266+00:00"
+      "ts": "2026-12-05T01:45:50.331163+00:00"
     },
     "7ad102b9787d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6484,16 +6559,22 @@
       "ts": "2026-12-01T01:52:59.077016+00:00"
     },
     "9220b9bd1202": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "ETH Zurich Yaz Araştırma Bursu ve Staj Programı 2027",
-      "ts": "2026-11-20T20:05:34.053599+00:00"
+      "ts": "2026-12-05T01:45:50.331153+00:00"
     },
     "9334670a82e0": {
       "reason": "",
       "status": "queued",
       "title": "Institut français Türkiye'de Staj Fırsatı",
       "ts": "2026-11-27T21:16:49.887237+00:00"
+    },
+    "9380f780c548": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
+      "ts": "2026-12-05T01:47:17.309783+00:00"
     },
     "944605f639d0": {
       "reason": "Türkiye'ye kapalı: Applicants must hold the nationality of one of the eligible countries listed in the selection criteria of the Eric Bleum",
@@ -7250,6 +7331,12 @@
       "status": "expired",
       "title": "Doğu Karadeniz Kalkınma Ajansı (DOKA) Uzman Alımı",
       "ts": "2026-11-18T21:53:41.150141+00:00"
+    },
+    "c20c49eaafa1": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply",
+      "ts": "2026-12-05T01:46:14.829490+00:00"
     },
     "c23111b46e55": {
       "reason": "",
@@ -8163,6 +8250,12 @@
       "title": "NUS Amgen Scholars Program 2027 - Singapur",
       "ts": "2026-11-17T22:16:02.556753+00:00"
     },
+    "fdd30d11e1fc": {
+      "reason": "",
+      "status": "queued",
+      "title": "YTB Alan Uzmanı Alım İlanı 2026",
+      "ts": "2026-12-05T01:47:41.925456+00:00"
+    },
     "ff6568bdf019": {
       "reason": "Türkiye'ye kapalı: Applicants must be nationals of one of the 44 Least Developed Countries listed by the programme.",
       "status": "rejected",
@@ -8184,13 +8277,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i spanya'da erasmus eğitim kursu sosyal kapsayıcılık ve spor",
-    "boehringer ingelheim i nsan kaynakları stajyeri",
-    "burdur mehmet akif ersoy üniversitesi sözleşmeli bilişim personeli",
-    "undp tayland i letişim stajı",
-    "henkel step up inclusive uzun dönemli staj programı",
-    "etstur pricing data entry assistant specialist",
-    "i şkur sözleşmeli bilişim personeli alımı",
     "kurumsal i letişim ve i ç tasarım uzun dönem stajyeri",
     "orman genel müdürlüğü müfettiş yardımcılığı giriş sınavı",
     "almanya'da uzun dönem esc gönüllülük projesi",
@@ -8583,6 +8669,13 @@
     "columbia journalism school 2027 2028 lisansüstü başvuruları",
     "ptt ve türk telekom vakfı 2026 2027 öğrenim desteği",
     "i spanya'da volu m empower mentorluk eğitim kursu",
-    "emniyet genel müdürlüğü sözleşmeli pilot alımı"
+    "emniyet genel müdürlüğü sözleşmeli pilot alımı",
+    "wipo young experts program 2027 2028",
+    "rfg global governance leadership lab 2027",
+    "pusula gençlerle i nsan hakları festivali",
+    "tüba sözleşmeli uzman personel alımı",
+    "ohchr 2027 azınlıklar burs programı",
+    "wto 2027 staj programı fikri mülkiyet ve kamu alımları",
+    "ytb alan uzmanı alım i lanı 2026"
   ]
 }
