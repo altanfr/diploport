@@ -449,7 +449,10 @@
     "milliteknolojiakademisi.gov.tr/programlar",
     "youth.europa.eu/solidarity/register_en",
     "scholarship.hec.gov.pk",
-    "ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4"
+    "ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4",
+    "jobs.smartrecruiters.com/OECD/744000101644285-internship-programme?trid=3a10f6c1-93d5-487a-b74c-e0ddec17241a",
+    "abdigm.meb.gov.tr/www/cin-hukmeti039nin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911/tr",
+    "fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29"
   ],
   "outbox": [
     {
@@ -601,6 +604,16 @@
       "source": "Erasmusgram",
       "title": "Yücel Kültür Vakfı Yabancı Dil Bursu",
       "ts": "2026-12-05T10:38:42.671961+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7b5gHsik5Pm1TslNhbmDcgGuaMGTcxKviB8auHTswqpN-8A/viewform?usp=send_form",
+      "attempts": 0,
+      "caption": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş\n\nCOP31 sonrası iklim politikalarında kadınların rolü, adil geçiş ve yerel siyasetteki deneyimlerin tartışılacağı çevrimiçi bir buluşmadır.\n\n- 24 Kasım 2026 tarihinde gerçekleşecek\n- Zoom üzerinden çevrimiçi katılım\n- İklim adaleti ve kadın hakları odaklı\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLSe7b5gHsik5Pm1TslNhbmDcgGuaMGTcxKviB8auHTswqpN-8A/viewform?usp=send_form\nTüm fırsatlar: https://diploport.dev/#c08adbdbc064\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "c08adbdbc064",
+      "photo_query": "logo: www.fempact.com (web sitesi (www.fempact.com))",
+      "source": "AB İlan",
+      "title": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
+      "ts": "2026-12-06T10:17:25.482998+00:00"
     }
   ],
   "pending": {
@@ -1557,33 +1570,6 @@
       "summary_tr": "Türk Akreditasyon Kurumu Genel Sekreterliği bünyesinde sözleşmeli koruma ve güvenlik görevlisi alımı için giriş sınavı düzenlenmektedir.",
       "title_tr": "Türk Akreditasyon Kurumu Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7b5gHsik5Pm1TslNhbmDcgGuaMGTcxKviB8auHTswqpN-8A/viewform?usp=send_form",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "24 Kasım 2026 Salı, 19.30–20.30 (Türkiye saati)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "24 Kasım 2026 tarihinde gerçekleşecek",
-        "Zoom üzerinden çevrimiçi katılım",
-        "İklim adaleti ve kadın hakları odaklı"
-      ],
-      "id": "c08adbdbc064",
-      "is_opportunity": true,
-      "organization": "FEMPACT",
-      "organization_domain": "",
-      "queued_at": "2026-11-23T12:22:17.444833+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/cop31in-ardindan-kadinlar-iklim-adaleti-ve-adil-gecis/",
-      "summary_tr": "COP31 sonrası iklim politikalarında kadınların rolü, adil geçiş ve yerel siyasetteki deneyimlerin tartışılacağı çevrimiçi bir buluşmadır.",
-      "title_tr": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -4132,6 +4118,84 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://jobs.smartrecruiters.com/OECD/744000101644285-internship-programme?trid=3a10f6c1-93d5-487a-b74c-e0ddec17241a",
+      "category": "staj",
+      "country_tr": "Fransa",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Most internships are located in Paris, France, and are offered to nationals of OECD member countries.",
+      "fee_required": false,
+      "funding_tr": "Aylık yaklaşık 1.000 Euro yaşam desteği",
+      "highlights_tr": [
+        "Aylık yaklaşık 1.000 Euro ödeme",
+        "1-6 ay arası staj süresi",
+        "İngilizce veya Fransızca yetkinliği şart"
+      ],
+      "id": "4b35840e79dc",
+      "is_opportunity": true,
+      "organization": "OECD",
+      "organization_domain": "oecd.org",
+      "queued_at": "2026-12-06T10:16:59.814730+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/oecd-internship-in-france/",
+      "summary_tr": "OECD, Paris'teki merkezinde veya uzaktan çalışma imkanıyla öğrencilere yönelik ücretli staj programı sunmaktadır. Program, öğrencilerin uluslararası bir ortamda araştırma ve analiz becerilerini geliştirmelerini hedefler.",
+      "title_tr": "OECD 2027 Staj Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://abdigm.meb.gov.tr/www/cin-hukmeti039nin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911/tr",
+      "category": "burs",
+      "country_tr": "Çin",
+      "deadline": "2026-12-23",
+      "eligibility_evidence": "Çin Halk Cumhuriyeti Hükümeti tarafından İslam İşbirliği Teşkilatı (İİT) üyesi ülkelerin vatandaşlarına yönelik 2027-2028 akademik yılı burs programı başvuruları başladı.",
+      "fee_required": false,
+      "funding_tr": "Öğrenim ücreti, konaklama, yaşam ödeneği ve sağlık sigortası",
+      "highlights_tr": [
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "Yaş sınırı kategorilere göre 25-50 arası",
+        "Sözlü sınav 25 Aralık 2026'da Ankara'da"
+      ],
+      "id": "2bb03a8ef324",
+      "is_opportunity": true,
+      "organization": "Millî Eğitim Bakanlığı",
+      "organization_domain": "meb.gov.tr",
+      "queued_at": "2026-12-06T10:17:07.667113+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/cin-hukumeti-2027-2028-iit-burs-programi-basvurulari-acildi/",
+      "summary_tr": "Çin Hükümeti tarafından İİT üyesi ülke vatandaşlarına yönelik lisans, lisansüstü ve araştırmacı seviyelerinde burs programı. Başvurular MEB üzerinden yapılmaktadır.",
+      "title_tr": "Çin Hükümeti 2027-2028 İİT Burs Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz katılım",
+      "highlights_tr": [
+        "7 Aralık 2026 tarihinde gerçekleşecek",
+        "İngilizce dilinde çevrim içi etkinlik",
+        "ABD'de eğitim ve vize süreçleri hakkında bilgi"
+      ],
+      "id": "52cc8481d8ce",
+      "is_opportunity": true,
+      "organization": "Brooklyn College",
+      "organization_domain": "brooklyn.edu",
+      "queued_at": "2026-12-06T10:17:20.574049+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/brooklyn-college-new-yorkta-egitim-ucretsiz-webinari/",
+      "summary_tr": "Brooklyn College tarafından düzenlenen bu çevrim içi etkinlikte, New York'ta üniversite eğitimi, başvuru süreçleri, maliyetler ve uluslararası öğrenciler için çalışma imkanları hakkında bilgilendirme yapılacaktır.",
+      "title_tr": "Brooklyn College New York'ta Eğitim Webinarı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4939,6 +5003,12 @@
       "title": "ETH Zurich Yaz Araştırma Bursu 2027",
       "ts": "2026-11-16T20:59:14.686214+00:00"
     },
+    "2bb03a8ef324": {
+      "reason": "",
+      "status": "queued",
+      "title": "Çin Hükümeti 2027-2028 İİT Burs Programı",
+      "ts": "2026-12-06T10:17:07.667134+00:00"
+    },
     "2bc696a32358": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -5527,6 +5597,12 @@
       "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and ",
       "ts": "2026-11-26T09:31:25.003389+00:00"
     },
+    "4b35840e79dc": {
+      "reason": "",
+      "status": "queued",
+      "title": "OECD 2027 Staj Programı",
+      "ts": "2026-12-06T10:16:59.814749+00:00"
+    },
     "4b3cb6afb6a5": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -5634,6 +5710,12 @@
       "status": "rejected",
       "title": "Africa Climate Collaborative Young Leaders’ Committee 2026: Apply to Join a 15-Member Team of African Climate Leaders",
       "ts": "2026-11-18T04:16:21.373381+00:00"
+    },
+    "52cc8481d8ce": {
+      "reason": "",
+      "status": "queued",
+      "title": "Brooklyn College New York'ta Eğitim Webinarı",
+      "ts": "2026-12-06T10:17:20.574069+00:00"
     },
     "52ff6e17902d": {
       "reason": "bekleme süresi doldu",
@@ -8542,9 +8624,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "universal youth leadership summit malezya 2027",
-    "youthall grafik tasarım stajyeri",
-    "otokoç otomotiv uzun dönem genel stajyer i lanı",
     "diplomosaic yapay zekâ çağında siber diplomasi eğitimi",
     "vidyasirimedhi institute vistec yüksek lisans ve doktora bursu",
     "govai yaz araştırma bursu 2027 londra",
@@ -8941,6 +9020,9 @@
     "milli teknoloji uzmanlık programları",
     "european solidarity corps gönüllülük ve dayanışma projeleri",
     "hec lisans dönem değişim programı 2027",
-    "ankara kalkınma ajansı uzman ve destek personeli alımı"
+    "ankara kalkınma ajansı uzman ve destek personeli alımı",
+    "oecd 2027 staj programı",
+    "çin hükümeti 2027 2028 i i t burs programı",
+    "brooklyn college new york'ta eğitim webinarı"
   ]
 }

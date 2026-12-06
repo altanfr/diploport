@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7b5gHsik5Pm1TslNhbmDcgGuaMGTcxKviB8auHTswqpN-8A/viewform?usp=send_form",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz",
+    "highlights_tr": [
+      "24 Kasım 2026 tarihinde gerçekleşecek",
+      "Zoom üzerinden çevrimiçi katılım",
+      "İklim adaleti ve kadın hakları odaklı"
+    ],
+    "id": "c08adbdbc064",
+    "image": "images/c08adbdbc064.jpg",
+    "organization": "FEMPACT",
+    "published_at": "2026-12-06T10:17:25.442059+00:00",
+    "summary_tr": "COP31 sonrası iklim politikalarında kadınların rolü, adil geçiş ve yerel siyasetteki deneyimlerin tartışılacağı çevrimiçi bir buluşmadır.",
+    "thumb": "images/t/c08adbdbc064.jpg",
+    "title_tr": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş"
+  },
+  {
     "apply_url": "https://www.yucelkulturvakfi.org/yabanci-dil-burslari",
     "category": "burs",
     "country_tr": "Türkiye",
