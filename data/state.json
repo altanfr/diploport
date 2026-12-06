@@ -928,39 +928,6 @@
       "unclear_reason_tr": "İlan, başvuru sahiplerinin çalışma izni veya vatandaşlık durumu hakkında bir kısıtlama veya açıklama içermemektedir.",
       "visual_kind": "institution"
     },
-    "86c47676bfb4": {
-      "apply_link_id": 1,
-      "apply_url": "https://ait.ac.th/apply-online/",
-      "category": "burs",
-      "country_tr": "Tayland",
-      "deadline": "2026-12-10",
-      "eligibility_evidence": "The AIT Scholarships are available to candidates from all nationalities, making them truly inclusive and open to individuals from around the world.",
-      "fee_required": true,
-      "funding_tr": "Kısmi burs",
-      "highlights_tr": [
-        "Tüm milletlerden öğrencilere açık",
-        "Yüksek lisans ve doktora seviyesi",
-        "İngilizce yeterlilik şartı aranıyor"
-      ],
-      "id": "86c47676bfb4",
-      "image_queries": [
-        "Asian Institute of Technology campus",
-        "Thailand university students",
-        "international students studying abroad"
-      ],
-      "is_opportunity": true,
-      "message_id": 134,
-      "organization": "Asian Institute of Technology",
-      "organization_domain": "ait.ac.th",
-      "queued_at": "2026-11-28T20:54:43.832865+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/ait-scholarships-in-thailand/",
-      "summary_tr": "Tayland'daki Asian Institute of Technology (AIT) bünyesinde sunulan yüksek lisans ve doktora programları için uluslararası öğrencilere yönelik kısmi burs imkanı.",
-      "title_tr": "AIT 2027 Yüksek Lisans ve Doktora Bursları",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "institution"
-    },
     "8b753b432ca4": {
       "apply_link_id": 1,
       "apply_url": "https://dubaibusinessassociates.ae/apply-now/",
@@ -6563,10 +6530,10 @@
       "ts": "2026-11-24T10:52:10.748248+00:00"
     },
     "86c47676bfb4": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "AIT Scholarships 2027 | Study in Thailand",
-      "ts": "2026-11-28T20:54:43.832884+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "AIT 2027 Yüksek Lisans ve Doktora Bursları",
+      "ts": "2026-12-06T01:39:42.631601+00:00"
     },
     "86ca8e8f911f": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
