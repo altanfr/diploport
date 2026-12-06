@@ -452,7 +452,10 @@
     "ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4",
     "jobs.smartrecruiters.com/OECD/744000101644285-internship-programme?trid=3a10f6c1-93d5-487a-b74c-e0ddec17241a",
     "abdigm.meb.gov.tr/www/cin-hukmeti039nin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911/tr",
-    "fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29"
+    "fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
+    "bezosscholars.org/apply",
+    "globalugrad.org/apply",
+    "bsg.ox.ac.uk/study/dphil"
   ],
   "outbox": [
     {
@@ -649,34 +652,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "16624a3cd069": {
-      "apply_link_id": 1,
-      "apply_url": "https://one-future.org/switzerland2027/?ref=2",
-      "category": "egitim",
-      "country_tr": "İsviçre",
-      "deadline": "2027-02-20",
-      "eligibility_evidence": "Applicants from all countries are eligible.",
-      "fee_required": true,
-      "funding_tr": "Tam ve kısmi burslu seçenekler",
-      "highlights_tr": [
-        "17-47 yaş arası başvuru imkanı",
-        "Cenevre'de 4 günlük konferans",
-        "Dil yeterlilik belgesi zorunlu değil"
-      ],
-      "id": "16624a3cd069",
-      "is_opportunity": true,
-      "message_id": 141,
-      "organization": "One Future Conference Inc.",
-      "organization_domain": "one-future.org",
-      "queued_at": "2026-11-29T19:12:28.347676+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
-      "summary_tr": "Cenevre'de düzenlenecek olan One Future Konferansı, genç liderleri, öğrencileri ve profesyonelleri bir araya getiriyor. Program, katılımcılara ulaşım, konaklama ve yemek gibi çeşitli finansal destekler sunmaktadır.",
-      "title_tr": "One Future Conference İsviçre 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
     },
     "19cd5096b081": {
       "apply_link_id": 1,
@@ -1180,6 +1155,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
+    "bf8e5b3ecda3": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.bsg.ox.ac.uk/study/dphil",
+      "category": "burs",
+      "country_tr": "İngiltere",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "The precise stipend, tuition fee coverage, duration of funding, nationality eligibility, and full formal entry requirements are not specified in the supplied announcement.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (detaylar belirtilmemiş)",
+      "highlights_tr": [
+        "Kamu politikası alanında doktora araştırması",
+        "Nicel araştırma ve nedensel çıkarım yetkinliği",
+        "Care Quality Commission ile iş birliği"
+      ],
+      "id": "bf8e5b3ecda3",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 194,
+      "organization": "University of Oxford",
+      "organization_domain": "ox.ac.uk",
+      "queued_at": "2026-12-06T19:16:51.423663+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+      "summary_tr": "Oxford Üniversitesi, İngiltere'deki yerel yönetim sosyal bakım hizmetlerinde denetim ve kurumsal öğrenme üzerine odaklanan, ESRC destekli tam kapsamlı bir doktora (DPhil) araştırma bursu sunmaktadır.",
+      "title_tr": "University of Oxford Kamu Politikası Doktora Bursu",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde bursun hangi ülke vatandaşlarına açık olduğu belirtilmemiştir.",
+      "visual_kind": "institution"
+    },
     "c149a361ea84": {
       "apply_link_id": 1,
       "apply_url": "https://equalitynow.bamboohr.com/careers/75",
@@ -1236,6 +1240,67 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "cda38dfe0764": {
+      "apply_link_id": 3,
+      "apply_url": "https://bezosscholars.org/apply/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-12",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Bir yıllık liderlik ve gelişim programı",
+        "Okuldan bir eğitimci ile ortak başvuru",
+        "Toplumsal değişim projesi geliştirme"
+      ],
+      "id": "cda38dfe0764",
+      "is_opportunity": true,
+      "message_id": 192,
+      "organization": "Bezos Family Foundation",
+      "organization_domain": "bezosscholars.org",
+      "queued_at": "2026-12-06T19:15:38.604762+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
+      "summary_tr": "Bezos Scholars Program, genç liderlerin toplumsal değişim projeleri geliştirmelerine ve eğitimci mentorluğu ile liderlik becerilerini güçlendirmelerine olanak tanıyan bir yıllık bir gelişim programıdır.",
+      "title_tr": "Bezos Scholars Program 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde programın hangi ülkelerden başvuru kabul ettiğine dair net bir coğrafi kısıtlama veya liste bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
+    "e046b2982c30": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.globalugrad.org/apply/",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-01-11",
+      "eligibility_evidence": "Students must have citizenship in at least one of the UGRAD participating countries and currently reside there.",
+      "fee_required": false,
+      "funding_tr": "Tam burs",
+      "highlights_tr": [
+        "Tam burslu değişim programı",
+        "Bir dönemlik lisans eğitimi",
+        "18 yaş ve üzeri öğrenciler için"
+      ],
+      "id": "e046b2982c30",
+      "image_queries": [
+        "university campus USA",
+        "USA student exchange",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "message_id": 193,
+      "organization": "U.S. Department of State",
+      "organization_domain": "state.gov",
+      "queued_at": "2026-12-06T19:16:37.457867+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/global-undergraduate-exchange-program-2027-in-usa-global-ugrad/",
+      "summary_tr": "Global UGRAD, ABD'deki üniversitelerde bir dönemlik lisans eğitimi sağlayan, ABD Dışişleri Bakanlığı tarafından finanse edilen tam burslu bir değişim programıdır.",
+      "title_tr": "Global Undergraduate Exchange Program 2027 ABD",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde Türkiye'nin katılımcı ülkeler listesinde olup olmadığı belirtilmemiştir.",
+      "visual_kind": "scene"
     },
     "e353f92db1a0": {
       "apply_link_id": 1,
@@ -4517,6 +4582,12 @@
       "title": "Türkiye Şeker Fabrikaları A.Ş. Sözleşmeli Mühendis ve Tekniker Alımı Yapacak",
       "ts": "2026-11-06T21:29:22.592042+00:00"
     },
+    "128f7b83ca74": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+      "ts": "2026-12-06T19:15:31.709453+00:00"
+    },
     "12e5521357c5": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -4584,10 +4655,10 @@
       "ts": "2026-11-18T13:55:56.126326+00:00"
     },
     "16624a3cd069": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "One Future Conference Switzerland 2027 (Fully Funded)",
-      "ts": "2026-11-29T19:12:28.347693+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "One Future Conference İsviçre 2027",
+      "ts": "2026-12-06T19:15:06.752812+00:00"
     },
     "1697d270e90c": {
       "reason": "bekleme süresi doldu",
@@ -5470,6 +5541,12 @@
       "status": "pending",
       "title": "KTH Scholarship 2027 in Sweden | Study in Europe",
       "ts": "2026-12-02T16:06:55.590929+00:00"
+    },
+    "45f9445874de": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Rockefeller University Summer Fellowship 2027 in USA",
+      "ts": "2026-12-06T19:15:44.726960+00:00"
     },
     "460fe6a3dd9f": {
       "reason": "bekleme süresi doldu",
@@ -6443,6 +6520,12 @@
       "title": "SVRI Doktora ve Doktora Sonrası Araştırma Bursu",
       "ts": "2026-11-25T04:54:07.774703+00:00"
     },
+    "7c639c8f43a3": {
+      "reason": "Türkiye'ye kapalı: The recruitment is open to individuals in six Nigerian states and locations: Lagos, Kano, the Federal Capital Territory ",
+      "status": "rejected",
+      "title": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian Stat",
+      "ts": "2026-12-06T19:16:12.522239+00:00"
+    },
     "7c8d8300e79e": {
       "reason": "Türkiye'ye kapalı: The Community Solutions Program is open to the following countries:",
       "status": "rejected",
@@ -7031,6 +7114,12 @@
       "title": "Almanya'da ESC Gönüllülük Projesi",
       "ts": "2026-11-10T23:14:22.263749+00:00"
     },
+    "9d254985f586": {
+      "reason": "Türkiye'ye kapalı: Teams must be based in the United States or its territories.",
+      "status": "rejected",
+      "title": "Smithsonian Science Education Leadership Summit 2027: Apply by December 6 to Build a K-12 STEM Teacher Recruitment and R",
+      "ts": "2026-12-06T19:16:57.270514+00:00"
+    },
     "9da11c96033c": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7607,6 +7696,12 @@
       "title": "University of Nebraska at Omaha'da Kamu Yönetimi Doktora Programı",
       "ts": "2026-11-12T02:55:59.308856+00:00"
     },
+    "bf8e5b3ecda3": {
+      "reason": "Metinde bursun hangi ülke vatandaşlarına açık olduğu belirtilmemiştir.",
+      "status": "pending",
+      "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult So",
+      "ts": "2026-12-06T19:16:51.423686+00:00"
+    },
     "bf9c4786c8f7": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7846,6 +7941,12 @@
       "status": "rejected",
       "title": "Portekiz’de Erasmus+ Gençlik Çalışanları Programına 10 Katılımcı",
       "ts": "2026-11-20T20:06:15.351477+00:00"
+    },
+    "cda38dfe0764": {
+      "reason": "Metinde programın hangi ülkelerden başvuru kabul ettiğine dair net bir coğrafi kısıtlama veya liste bulunmamaktadır.",
+      "status": "pending",
+      "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
+      "ts": "2026-12-06T19:15:38.604807+00:00"
     },
     "ce2239287f5d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8116,6 +8217,12 @@
       "status": "rejected",
       "title": "Lead Associate, Knowledge and Communications Job at Save the Children 2026 – Apply for a Full-Time International Develop",
       "ts": "2026-11-24T10:55:20.648232+00:00"
+    },
+    "e046b2982c30": {
+      "reason": "Metinde Türkiye'nin katılımcı ülkeler listesinde olup olmadığı belirtilmemiştir.",
+      "status": "pending",
+      "title": "Global Undergraduate Exchange Program 2027 in USA | Global UGRAD",
+      "ts": "2026-12-06T19:16:37.457888+00:00"
     },
     "e056024b994d": {
       "reason": "bekleme süresi doldu",
@@ -8624,9 +8731,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "diplomosaic yapay zekâ çağında siber diplomasi eğitimi",
-    "vidyasirimedhi institute vistec yüksek lisans ve doktora bursu",
-    "govai yaz araştırma bursu 2027 londra",
     "dublin city university ücretsiz online kurslar",
     "caltech yaz araştırma programı surf 2027",
     "visit finland'dan 16 kişiye ücretsiz finlandiya seyahati",
@@ -9023,6 +9127,9 @@
     "ankara kalkınma ajansı uzman ve destek personeli alımı",
     "oecd 2027 staj programı",
     "çin hükümeti 2027 2028 i i t burs programı",
-    "brooklyn college new york'ta eğitim webinarı"
+    "brooklyn college new york'ta eğitim webinarı",
+    "bezos scholars program 2027",
+    "global undergraduate exchange program 2027 abd",
+    "university of oxford kamu politikası doktora bursu"
   ]
 }
