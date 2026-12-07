@@ -457,7 +457,12 @@
     "globalugrad.org/apply",
     "bsg.ox.ac.uk/study/dphil",
     "esade.my.site.com/TX_SiteLogin?startURL=%2FTargetX_Portal__PB",
-    "lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg"
+    "lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg",
+    "worldpressinstitute.org/fellowships",
+    "youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52",
+    "kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+    "fellowship.sites.openaifoundation.org/apply",
+    "urbanleadersfellowship.org"
   ],
   "outbox": [
     {
@@ -619,9 +624,47 @@
       "source": "AB İlan",
       "title": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
       "ts": "2026-12-06T10:17:25.482998+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
+      "attempts": 0,
+      "caption": "İçişleri Bakanlığı 4/B Sözleşmeli Personel Alımı\n\nİçişleri Bakanlığı merkez ve taşra teşkilatında görevlendirilmek üzere 4/B sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293\nTüm fırsatlar: https://diploport.dev/#1f41993dc1b8\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "1f41993dc1b8",
+      "photo_query": "logo: İçişleri Bakanlığı (Azerbaycan) (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "İçişleri Bakanlığı 4/B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-07T11:32:19.472287+00:00"
     }
   ],
   "pending": {
+    "05d0a5809dc3": {
+      "apply_link_id": 1,
+      "apply_url": "https://fellowship.sites.openaifoundation.org/apply",
+      "category": "is",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "The inaugural cohort brings together dozens of nonprofit organisations from around the world, creating opportunities for Fellows to work in different sectors and geographical contexts.",
+      "fee_required": false,
+      "funding_tr": "Tam zamanlı maaşlı pozisyon",
+      "highlights_tr": [
+        "İki yıllık tam zamanlı maaşlı çalışma",
+        "OpenAI uzmanlarından teknik mentorluk",
+        "En az iki yıl teknik deneyim şartı"
+      ],
+      "id": "05d0a5809dc3",
+      "is_opportunity": true,
+      "message_id": 200,
+      "organization": "OpenAI Foundation",
+      "organization_domain": "openaifoundation.org",
+      "queued_at": "2026-12-07T11:31:10.447499+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/07/openai-foundation-fellowship-a-paid-two-year-opportunity-for-ai-engineers-to-build-technology-that-improves-lives/",
+      "summary_tr": "OpenAI Foundation, yazılım mühendisleri ve yapay zeka uzmanları için kar amacı gütmeyen kuruluşlarda iki yıllık tam zamanlı çalışma imkanı sunan bir fellowship programıdır.",
+      "title_tr": "OpenAI Foundation Fellowship: Yapay Zeka Mühendisleri İçin Program",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "07199822c0ed": {
       "apply_link_id": 2,
       "apply_url": "https://scholarship.hec.gov.pk/",
@@ -772,34 +815,6 @@
       "unclear_reason_tr": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair bir bilgi bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "56c81b7e6481": {
-      "apply_link_id": 2,
-      "apply_url": "https://lnkd.in/ek2mrC7s",
-      "category": "diger",
-      "country_tr": "ABD",
-      "deadline": "2026-12-11",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "5.000 USD burs",
-      "highlights_tr": [
-        "6 ay süreli, haftalık 5 saatlik çalışma",
-        "5.000 USD burs desteği",
-        "FAS bünyesinde mentorluk ve eğitim imkanı"
-      ],
-      "id": "56c81b7e6481",
-      "is_opportunity": true,
-      "message_id": 146,
-      "organization": "Federation of American Scientists",
-      "organization_domain": "fas.org",
-      "queued_at": "2026-11-30T01:55:58.165324+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/29/fas-wildfire-policy-entrepreneurship-fellowship-2027-5000-stipend-for-professionals-advancing-state-level-wildfire-resilience-solutions/",
-      "summary_tr": "Federation of American Scientists (FAS) tarafından düzenlenen bu 6 aylık yarı zamanlı program, profesyonellerin orman yangını direnci konusundaki fikirlerini politika çözümlerine dönüştürmelerine destek olmayı amaçlamaktadır.",
-      "title_tr": "FAS Wildfire Policy Entrepreneurship Fellowship 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır.",
-      "visual_kind": "institution"
-    },
     "57621fbd6a5f": {
       "apply_link_id": 1,
       "apply_url": "https://pttvakfi.org.tr/",
@@ -855,6 +870,34 @@
       "title_tr": "Milli Teknoloji Uzmanlık Programları",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ReadTimeout); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
+    "60d14c6e1254": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.urbanleadersfellowship.org/",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Ücretli program",
+      "highlights_tr": [
+        "Politika ve toplumsal etki odaklı",
+        "Lisansüstü öğrenciler ve profesyoneller için",
+        "ABD'de 10 farklı şehirde çalışma imkanı"
+      ],
+      "id": "60d14c6e1254",
+      "is_opportunity": true,
+      "message_id": 201,
+      "organization": "Urban Leaders Fellowship",
+      "organization_domain": "urbanleadersfellowship.org",
+      "queued_at": "2026-12-07T11:32:15.320531+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/07/urban-leaders-fellowship-2027-apply-for-a-paid-summer-fellowship-to-drive-policy-change-and-transform-communities/",
+      "summary_tr": "Urban Leaders Fellowship, politika geliştirme ve toplumsal etki alanlarında çalışan profesyoneller ve lisansüstü öğrenciler için ABD'de düzenlenen ücretli bir yaz programıdır.",
+      "title_tr": "Urban Leaders Fellowship 2027 Yaz Dönemi Programı",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın başvuru için vatandaşlık veya ikamet şartları metinde belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "64509a8fa416": {
@@ -1010,39 +1053,6 @@
       "title_tr": "Ghent Üniversitesi Doktora Bursları (Global South)",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Türkiye'nin 'Global South' ülkeleri listesinde olup olmadığı belirtilmemiş.",
-      "visual_kind": "scene"
-    },
-    "96553bf8eb13": {
-      "apply_link_id": 3,
-      "apply_url": "https://www.iasociety.org/conferences/hivscience2027/take-part/scholarships",
-      "category": "burs",
-      "country_tr": "İsviçre",
-      "deadline": "2027-01-20",
-      "eligibility_evidence": "The opportunity is aimed at individuals engaged in HIV research, prevention, treatment, care, advocacy, community health, and related work who would benefit from participating in international scientific discussions.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (yol ve katılım masrafları)",
-      "highlights_tr": [
-        "HIV alanında çalışma veya eğitim şartı",
-        "Cenevre'de uluslararası bilimsel konferans",
-        "2 Aralık'ta ücretsiz bilgilendirme webinarı"
-      ],
-      "id": "96553bf8eb13",
-      "image_queries": [
-        "Geneva Switzerland city",
-        "Switzerland scientific conference",
-        "international medical conference"
-      ],
-      "is_opportunity": true,
-      "message_id": 145,
-      "organization": "International AIDS Society",
-      "organization_domain": "iasociety.org",
-      "queued_at": "2026-11-30T01:55:32.875476+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
-      "summary_tr": "HIV alanında çalışan, gönüllülük yapan veya eğitim gören kişilere yönelik, Cenevre'de düzenlenecek HIVR4P 2027 ve IAS 2027 konferanslarına katılım için sağlanan tam destekli burs programıdır.",
-      "title_tr": "HIV Science 2027 Konferans Katılım Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
     "b367f436d8b3": {
@@ -1562,33 +1572,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "1f41993dc1b8",
-      "is_opportunity": true,
-      "organization": "İÇİŞLERİ BAKANLIĞI",
-      "organization_domain": "icisleri.gov.tr",
-      "queued_at": "2026-11-23T12:23:02.723020+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
-      "summary_tr": "İçişleri Bakanlığı merkez ve taşra teşkilatında görevlendirilmek üzere 4/B sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "İçişleri Bakanlığı 4/B Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2",
       "category": "is",
@@ -4159,6 +4142,89 @@
       "title_tr": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://worldpressinstitute.org/fellowships/",
+      "category": "diger",
+      "country_tr": "ABD",
+      "deadline": "2027-02-15",
+      "eligibility_evidence": "Applicants can have any nationality.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (Ulaşım, konaklama ve günlük harcırah dahil)",
+      "highlights_tr": [
+        "En az 5 yıl tam zamanlı gazetecilik deneyimi şartı",
+        "İleri düzeyde İngilizce yeterliliği gereklidir",
+        "Ulaşım, konaklama ve günlük harcırah karşılanır"
+      ],
+      "id": "32b0c48dfab8",
+      "image_queries": [
+        "USA newsroom journalism",
+        "USA media office",
+        "journalists working office"
+      ],
+      "is_opportunity": true,
+      "organization": "World Press Institute",
+      "organization_domain": "worldpressinstitute.org",
+      "queued_at": "2026-12-07T11:27:41.822543+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/world-press-institute-fellowship/",
+      "summary_tr": "World Press Institute tarafından düzenlenen bu program, ABD dışındaki ülkelerde çalışan gazetecilere ABD'deki medya kuruluşlarını ve gazetecilik uygulamalarını yerinde inceleme fırsatı sunan tam burslu bir programdır.",
+      "title_tr": "World Press Institute 2027 Gazetecilik Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "2027-03-30",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücretli staj",
+      "highlights_tr": [
+        "6 haftalık tasarım stajı",
+        "İstanbul lokasyonlu",
+        "Figma ve tasarım araçları deneyimi"
+      ],
+      "id": "f02d24d8c4b0",
+      "is_opportunity": true,
+      "organization": "Commencis",
+      "organization_domain": "commencis.com",
+      "queued_at": "2026-12-07T11:29:33.155372+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52/",
+      "summary_tr": "İstanbul'da gerçekleşecek 6 haftalık tasarım odaklı yaz stajı programı. Katılımcılar gerçek projelerde yer alacak, mentorluk desteği alacak ve tasarım süreçlerini deneyimleyecekler.",
+      "title_tr": "Commencis Future Commencer Yaz Stajı Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel alımı"
+      ],
+      "icon": "landmark",
+      "id": "f94317b787de",
+      "is_opportunity": true,
+      "organization": "ANKARA KALKINMA AJANSI",
+      "organization_domain": "ankaraka.org.tr",
+      "queued_at": "2026-12-07T11:29:59.140929+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "summary_tr": "Ankara Kalkınma Ajansı tarafından sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Ankara Kalkınma Ajansı Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4299,6 +4365,12 @@
       "status": "expired",
       "title": "AFS Global STEM Academies 2027 Bursu",
       "ts": "2026-11-22T21:44:30.248324+00:00"
+    },
+    "05d0a5809dc3": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "OpenAI Foundation Fellowship: A Paid Two-Year Opportunity for AI Engineers to Build Technology That Improves Lives",
+      "ts": "2026-12-07T11:31:10.447518+00:00"
     },
     "07199822c0ed": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
@@ -4870,6 +4942,12 @@
       "title": "Tüplügaz Satış Yöneticisi (Ege Bölge)",
       "ts": "2026-11-26T00:17:52.717472+00:00"
     },
+    "2471cf915958": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
+      "ts": "2026-12-07T11:32:09.292998+00:00"
+    },
     "255b1a20120d": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -5086,6 +5164,12 @@
       "title": "Afield Nature Communities Fund 2026: Apply for Up to £60,000 to Lead a Two-Year Community-Led Nature Project in London",
       "ts": "2026-11-20T11:36:07.929012+00:00"
     },
+    "32b0c48dfab8": {
+      "reason": "",
+      "status": "queued",
+      "title": "World Press Institute 2027 Gazetecilik Bursu",
+      "ts": "2026-12-07T11:27:41.822566+00:00"
+    },
     "3319c88778df": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5295,6 +5379,12 @@
       "status": "expired",
       "title": "Morgan Stanley Sürdürülebilir Finans Fellowship Programı 2027",
       "ts": "2026-11-13T22:34:34.616242+00:00"
+    },
+    "3e25bf52264e": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "EABC Consultancy 2026: Apply for Climate Risk, Energy Efficiency and Green Investment Assessment Across East Africa",
+      "ts": "2026-12-07T11:27:35.672569+00:00"
     },
     "3e41d917364f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5765,10 +5855,10 @@
       "ts": "2026-11-14T22:18:36.825114+00:00"
     },
     "56c81b7e6481": {
-      "reason": "Metinde başvuru için vatandaşlık veya ikamet şartlarına dair bir kısıtlama ya da açıklama bulunmamaktadır.",
-      "status": "pending",
-      "title": "FAS Wildfire Policy Entrepreneurship Fellowship 2027: $5,000 Stipend for Professionals Advancing State-Level Wildfire Re",
-      "ts": "2026-11-30T01:55:58.165345+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "FAS Wildfire Policy Entrepreneurship Fellowship 2027",
+      "ts": "2026-12-07T11:26:58.349297+00:00"
     },
     "56ea7ba6911c": {
       "reason": "bekleme süresi doldu",
@@ -5937,6 +6027,12 @@
       "status": "rejected",
       "title": "TOG X Starbucks Ortak Alan’da Aralık Ayı Etkinliklerine Davetlisiniz",
       "ts": "2026-12-04T09:56:13.883464+00:00"
+    },
+    "60d14c6e1254": {
+      "reason": "Programın başvuru için vatandaşlık veya ikamet şartları metinde belirtilmemiştir.",
+      "status": "pending",
+      "title": "Urban Leaders Fellowship 2027: Apply for a Paid Summer Fellowship to Drive Policy Change and Transform Communities",
+      "ts": "2026-12-07T11:32:15.320550+00:00"
     },
     "60fc631f5b84": {
       "reason": "Türkiye'ye kapalı: Be a citizen of Armenia, Azerbaijan, Belarus, Georgia, Moldova, or Ukraine.",
@@ -6905,10 +7001,10 @@
       "ts": "2026-11-26T00:16:32.419812+00:00"
     },
     "96553bf8eb13": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
-      "ts": "2026-11-30T01:55:32.875497+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "HIV Science 2027 Konferans Katılım Bursu",
+      "ts": "2026-12-07T11:26:58.349319+00:00"
     },
     "96ea0a38469d": {
       "reason": "Türkiye'ye kapalı: Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships",
@@ -7660,6 +7756,12 @@
       "title": "Doğu Karadeniz Kalkınma Ajansı (DOKA) Uzman Alımı",
       "ts": "2026-11-18T21:53:41.150141+00:00"
     },
+    "c1a7ab334c9f": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Almanya’da ESC Gönüllülük Projesi Fırsatı",
+      "ts": "2026-12-07T11:31:26.709271+00:00"
+    },
     "c20c49eaafa1": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "status": "pending",
@@ -7821,6 +7923,12 @@
       "status": "rejected",
       "title": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alımı Duyurusu",
       "ts": "2026-11-30T11:31:46.886021+00:00"
+    },
+    "cc0e6b3f38f8": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Mısır’da Erasmus+ Eğitim Kursuna Davetlisiniz",
+      "ts": "2026-12-07T11:29:27.155242+00:00"
     },
     "ccc0ad57ab44": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -8230,6 +8338,12 @@
       "title": "SAP Young Professionals Program 2027: Free SAP Certification and Digital Consulting Training for Graduates in 13 Countri",
       "ts": "2026-11-30T11:30:34.252650+00:00"
     },
+    "e5e88ba30b6f": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Future Commencer Summer Internship Program",
+      "ts": "2026-12-07T11:31:32.892114+00:00"
+    },
     "e5f281395835": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8404,6 +8518,12 @@
       "title": "Selçuk Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
       "ts": "2026-11-27T02:49:38.408465+00:00"
     },
+    "f02d24d8c4b0": {
+      "reason": "",
+      "status": "queued",
+      "title": "Commencis Future Commencer Yaz Stajı Programı",
+      "ts": "2026-12-07T11:29:33.155395+00:00"
+    },
     "f0aef4d3310d": {
       "reason": "",
       "status": "queued",
@@ -8529,6 +8649,12 @@
       "status": "expired",
       "title": "Erase Indifference Challenge 2026",
       "ts": "2026-11-26T19:35:10.953206+00:00"
+    },
+    "f94317b787de": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ankara Kalkınma Ajansı Personel Alımı",
+      "ts": "2026-12-07T11:29:59.140951+00:00"
     },
     "f969288f4d9b": {
       "reason": "son başvuru geçti",
@@ -8659,11 +8785,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "visit finland'dan 16 kişiye ücretsiz finlandiya seyahati",
-    "aydın adnan menderes üniversitesi eski hükümlü tarım i şçisi alımı",
-    "ayfn japonya kış kültür kampı 2027",
-    "oxford pershing square yüksek lisans bursu 2027 2028",
-    "tübi tak bütünleşik algılama ve haberleşme kış okulu",
     "abbvie uzun dönem staj programı",
     "jandarma ve sahil güvenlik akademisi devlet memuru alımı",
     "yıldız teknik üniversitesi sözleşmeli bilişim personeli alımı",
@@ -9058,6 +9179,11 @@
     "global undergraduate exchange program 2027 abd",
     "university of oxford kamu politikası doktora bursu",
     "esade business school mres phd yönetim bilimleri programı",
-    "lse bloomberg philanthropies kamu hizmeti bursu 2027 28"
+    "lse bloomberg philanthropies kamu hizmeti bursu 2027 28",
+    "world press institute 2027 gazetecilik bursu",
+    "commencis future commencer yaz stajı programı",
+    "ankara kalkınma ajansı personel alımı",
+    "openai foundation fellowship yapay zeka mühendisleri i çin program",
+    "urban leaders fellowship 2027 yaz dönemi programı"
   ]
 }

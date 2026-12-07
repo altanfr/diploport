@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
+    "category": "is",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Maaşlı",
+    "highlights_tr": [
+      "Türkiye Cumhuriyeti vatandaşlarına açık",
+      "Kariyer Kapısı üzerinden başvuru",
+      "Sözleşmeli personel statüsü"
+    ],
+    "id": "1f41993dc1b8",
+    "image": "images/1f41993dc1b8.jpg",
+    "organization": "İÇİŞLERİ BAKANLIĞI",
+    "published_at": "2026-12-07T11:32:19.443428+00:00",
+    "summary_tr": "İçişleri Bakanlığı merkez ve taşra teşkilatında görevlendirilmek üzere 4/B sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+    "thumb": "images/t/1f41993dc1b8.jpg",
+    "title_tr": "İçişleri Bakanlığı 4/B Sözleşmeli Personel Alımı"
+  },
+  {
     "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7b5gHsik5Pm1TslNhbmDcgGuaMGTcxKviB8auHTswqpN-8A/viewform?usp=send_form",
     "category": "egitim",
     "country_tr": "Online",
