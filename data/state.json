@@ -455,7 +455,9 @@
     "fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
     "bezosscholars.org/apply",
     "globalugrad.org/apply",
-    "bsg.ox.ac.uk/study/dphil"
+    "bsg.ox.ac.uk/study/dphil",
+    "esade.my.site.com/TX_SiteLogin?startURL=%2FTargetX_Portal__PB",
+    "lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg"
   ],
   "outbox": [
     {
@@ -916,6 +918,39 @@
       "unclear_reason_tr": "İlan, başvuru sahiplerinin çalışma izni veya vatandaşlık durumu hakkında bir kısıtlama veya açıklama içermemektedir.",
       "visual_kind": "institution"
     },
+    "6b7e3b991849": {
+      "apply_link_id": 2,
+      "apply_url": "https://esade.my.site.com/TX_SiteLogin?startURL=%2FTargetX_Portal__PB",
+      "category": "burs",
+      "country_tr": "İspanya",
+      "deadline": "2027-01-22",
+      "eligibility_evidence": "Esade Business School provides an international academic environment for teaching and research.",
+      "fee_required": false,
+      "funding_tr": "Tam burs ve yaşam masrafları için aylık ödenek",
+      "highlights_tr": [
+        "12 adet tam burs imkanı",
+        "İngilizce eğitim dili",
+        "Yıllık 17.406€ - 20.364€ arası yaşam ödeneği"
+      ],
+      "id": "6b7e3b991849",
+      "image_queries": [
+        "Barcelona university campus",
+        "Spain university students",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "message_id": 197,
+      "organization": "Esade Business School",
+      "organization_domain": "esade.edu",
+      "queued_at": "2026-12-07T01:51:40.316802+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/07/esade-mres-phd-in-management-sciences-2027-in-spain-fully-funded-doctoral-programme-with-12-talent-scholarships/",
+      "summary_tr": "Esade Business School, yönetim bilimleri alanında 2 yıl MRes ve 3 yıl doktora aşamasından oluşan, tam burslu araştırma odaklı doktora programı için başvuruları kabul ediyor.",
+      "title_tr": "Esade Business School MRes/PhD Yönetim Bilimleri Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "8b753b432ca4": {
       "apply_link_id": 1,
       "apply_url": "https://dubaibusinessassociates.ae/apply-now/",
@@ -1006,34 +1041,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
       "summary_tr": "HIV alanında çalışan, gönüllülük yapan veya eğitim gören kişilere yönelik, Cenevre'de düzenlenecek HIVR4P 2027 ve IAS 2027 konferanslarına katılım için sağlanan tam destekli burs programıdır.",
       "title_tr": "HIV Science 2027 Konferans Katılım Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
-    "a8b053689bb4": {
-      "apply_link_id": 1,
-      "apply_url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-      "category": "diger",
-      "country_tr": "Almanya",
-      "deadline": "2026-12-06",
-      "eligibility_evidence": "The program will run from May 1 to October 31, 2027.",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "6 ay süreli tam kapsamlı burs",
-        "Berlin'de konaklama ve yaşam desteği",
-        "Gazeteciler için psikososyal destek"
-      ],
-      "id": "a8b053689bb4",
-      "is_opportunity": true,
-      "message_id": 152,
-      "organization": "taz Panter Foundation",
-      "organization_domain": "taz.de",
-      "queued_at": "2026-12-01T01:54:56.174841+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/rest-and-resilience-fellowship-in-germany-2027/",
-      "summary_tr": "Berlin'de 6 ay sürecek, gazetecilerin mesleki gelişimine ve kişisel iyileşmesine odaklanan, tüm masrafların karşılandığı bir fellowship programıdır.",
-      "title_tr": "Rest and Resilience Fellowship 2027 - Almanya",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
@@ -1182,35 +1189,6 @@
       "title_tr": "University of Oxford Kamu Politikası Doktora Bursu",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde bursun hangi ülke vatandaşlarına açık olduğu belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
-    "c149a361ea84": {
-      "apply_link_id": 1,
-      "apply_url": "https://equalitynow.bamboohr.com/careers/75",
-      "category": "is",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "However, applicants should consult each individual vacancy announcement to confirm the permitted working locations, geographical restrictions, and any country-specific employment requirements.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Beş farklı profesyonel pozisyon",
-        "Tamamen uzaktan çalışma imkanı",
-        "İnsan hakları odaklı çalışma"
-      ],
-      "id": "c149a361ea84",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 142,
-      "organization": "Equality Now",
-      "organization_domain": "equalitynow.org",
-      "queued_at": "2026-11-29T19:15:54.166454+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/29/equality-now-is-recruiting-for-five-remote-global-opportunities-in-communications-fundraising-legal-equality-and-digital-rights/",
-      "summary_tr": "Equality Now; iletişim, hukuk, dijital haklar ve kaynak geliştirme alanlarında beş farklı uzaktan çalışma pozisyonu için başvuru kabul etmektedir.",
-      "title_tr": "Equality Now Uzaktan Çalışma Fırsatları",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "İlan, adayların belirli ülkelerde ikamet etme veya çalışma iznine sahip olma zorunluluğu olup olmadığını belirtmemiştir.",
       "visual_kind": "institution"
     },
     "c20c49eaafa1": {
@@ -1584,59 +1562,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.anthropic.com/careers/jobs?office=4049620008",
-      "category": "is",
-      "country_tr": "Almanya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Yüksek maaşlı profesyonel iş pozisyonu",
-      "highlights_tr": [
-        "Münih ofisinde hibrit çalışma modeli",
-        "Uygun adaylar için vize sponsorluğu desteği",
-        "Deneyimli profesyoneller için yüksek maaş paketleri"
-      ],
-      "id": "b7889ba2234e",
-      "is_opportunity": true,
-      "organization": "Anthropic",
-      "organization_domain": "anthropic.com",
-      "queued_at": "2026-11-22T21:44:59.554077+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/almanya-munih-vize-sponsorlu-9-is-pozisyonu/",
-      "summary_tr": "Yapay zeka şirketi Anthropic, Münih ofisi için çeşitli teknik ve ticari pozisyonlarda uluslararası adaylara iş imkanı sunuyor. Uygun adaylar için vize sponsorluğu desteği sağlanabiliyor.",
-      "title_tr": "Anthropic Almanya Münih Ofisi İş İlanları",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3d77e559-3036-4ce5-8131-0d7adae39f48",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Sözleşmeli personel statüsü",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Türkiye Cumhuriyeti vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "182441921d08",
-      "is_opportunity": true,
-      "organization": "TÜRK AKREDİTASYON KURUMU GENEL SEKRETERLİĞİ",
-      "organization_domain": "turkak.org.tr",
-      "queued_at": "2026-11-22T21:45:21.893161+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3d77e559-3036-4ce5-8131-0d7adae39f48",
-      "summary_tr": "Türk Akreditasyon Kurumu Genel Sekreterliği bünyesinde sözleşmeli koruma ve güvenlik görevlisi alımı için giriş sınavı düzenlenmektedir.",
-      "title_tr": "Türk Akreditasyon Kurumu Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
       "category": "is",
@@ -2793,33 +2718,6 @@
       "visual_kind": "institution"
     },
     {
-      "apply_link_id": 6,
-      "apply_url": "https://volteuropa.org/vacancies-ep-office",
-      "category": "staj",
-      "country_tr": "Belçika",
-      "deadline": "2026-12-06",
-      "eligibility_evidence": "Volt Europa is a political movement active in more than 30 countries across Europe.",
-      "fee_required": false,
-      "funding_tr": "Aylık 1.856 Euro brüt ödenek",
-      "highlights_tr": [
-        "Lisans mezuniyeti şartı",
-        "Aylık 1.856 Euro brüt ödenek",
-        "İngilizce C1 seviyesi zorunlu"
-      ],
-      "id": "d99f1eb29402",
-      "is_opportunity": true,
-      "organization": "Volt Europa",
-      "organization_domain": "volteuropa.org",
-      "queued_at": "2026-11-27T21:17:13.525825+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/27/volt-europa-european-parliament-traineeships-2027-four-paid-policy-communications-and-ai-trainee-positions-in-brussels/",
-      "summary_tr": "Volt Europa, Brüksel'deki Avrupa Parlamentosu delegasyonunda politika, iletişim ve yapay zeka alanlarında 5 ay sürecek, ücretli dört farklı staj pozisyonu sunmaktadır.",
-      "title_tr": "Volt Europa Avrupa Parlamentosu Staj Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfqksba6ge_ZWwHACQqiQhkw06u7WOcATOFpVRzCbd4MbxiLg/viewform?usp=send_form",
       "category": "is",
@@ -2923,32 +2821,6 @@
       "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
       "summary_tr": "Gelir İdaresi Başkanlığı bünyesinde sözleşmeli koruma ve güvenlik görevlisi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
       "title_tr": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 3,
-      "apply_url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Global-Affairs-Associate-34135/1459453533/",
-      "category": "staj",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-06",
-      "eligibility_evidence": "The ICRC also emphasizes that it values diversity, is committed to maintaining an inclusive working environment, and welcomes applications from all qualified candidates.",
-      "fee_required": false,
-      "funding_tr": "Aylık 3.957 CHF maaş",
-      "highlights_tr": [
-        "12 ay süreli tam zamanlı staj",
-        "İngilizce ve Arapça dil şartı",
-        "Yüksek lisans mezuniyeti gereklidir"
-      ],
-      "id": "8e421e8c9454",
-      "is_opportunity": true,
-      "organization": "International Committee of the Red Cross",
-      "organization_domain": "icrc.org",
-      "queued_at": "2026-11-28T03:53:38.621536+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/27/begin-your-humanitarian-career-in-geneva-inside-the-icrc-global-affairs-associate-traineeship/",
-      "summary_tr": "ICRC, Cenevre'de 12 ay sürecek, silahlı grupların analizi ve insani strateji üzerine odaklanan tam zamanlı bir staj programı sunmaktadır.",
-      "title_tr": "ICRC Global Affairs Associate Traineeship",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -4261,6 +4133,32 @@
       "title_tr": "Brooklyn College New York'ta Eğitim Webinarı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 3,
+      "apply_url": "https://lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-03-24",
+      "eligibility_evidence": "Applicants from all nationalities and geographical locations can apply, provided they work in the public sector, have at least 10 years of professional experience",
+      "fee_required": false,
+      "funding_tr": "Tam eğitim ücreti bursu",
+      "highlights_tr": [
+        "En az 10 yıl kamu sektörü deneyimi şartı",
+        "Hibrit eğitim formatı",
+        "Tam eğitim ücreti desteği"
+      ],
+      "id": "ba951e5bbca9",
+      "is_opportunity": true,
+      "organization": "London School of Economics and Political Science",
+      "organization_domain": "lse.ac.uk",
+      "queued_at": "2026-12-07T01:51:46.624271+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+      "summary_tr": "LSE'de Executive MSc in Cities programı için kamu sektörü çalışanlarına yönelik 10 adet tam burslu yüksek lisans fırsatı. En az 10 yıl deneyim şartı aranmaktadır.",
+      "title_tr": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4691,10 +4589,10 @@
       "ts": "2026-11-18T13:53:55.725158+00:00"
     },
     "182441921d08": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Türk Akreditasyon Kurumu Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
-      "ts": "2026-11-22T21:45:21.893182+00:00"
+      "ts": "2026-12-07T01:51:09.425525+00:00"
     },
     "182624f6840b": {
       "reason": "bekleme süresi doldu",
@@ -6280,6 +6178,12 @@
       "title": "Terra Future Labs Girişimcilik Programı",
       "ts": "2026-11-17T03:46:54.668975+00:00"
     },
+    "6b7e3b991849": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Esade MRes/PhD in Management Sciences 2027 in Spain | Fully Funded Doctoral Programme with 12 Talent Scholarships",
+      "ts": "2026-12-07T01:51:40.316822+00:00"
+    },
     "6b85451952d0": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -6736,6 +6640,12 @@
       "title": "Galatasaray Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
       "ts": "2026-11-13T22:34:34.615990+00:00"
     },
+    "88b536775de3": {
+      "reason": "Türkiye'ye kapalı: The scholarship programme is open to eligible graduates and postgraduates from Sub-Saharan Africa.",
+      "status": "rejected",
+      "title": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa | Master’s and PhD Funding, Monthly Stipends and Stud",
+      "ts": "2026-12-07T01:51:30.574475+00:00"
+    },
     "89ab8af4accc": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6851,10 +6761,10 @@
       "ts": "2026-11-11T21:54:35.103817+00:00"
     },
     "8e421e8c9454": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "ICRC Global Affairs Associate Traineeship",
-      "ts": "2026-11-28T03:53:38.621553+00:00"
+      "ts": "2026-12-07T01:51:09.425613+00:00"
     },
     "8ef31ab7cfcf": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7005,6 +6915,12 @@
       "status": "rejected",
       "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
       "ts": "2026-12-03T18:10:36.337031+00:00"
+    },
+    "97ad684c557e": {
+      "reason": "Türkiye'ye kapalı: Although the fellowship is largely remote, participants must reside in the United States throughout the programme and at",
+      "status": "rejected",
+      "title": "Data & Society New Futures Fellowship 2027: Earn a US$10,000 Stipend Through a Remote AI Policy Research Fellowship",
+      "ts": "2026-12-07T01:52:02.018576+00:00"
     },
     "97b9b97dacf6": {
       "reason": "",
@@ -7277,10 +7193,10 @@
       "ts": "2026-11-05T10:48:22.550429+00:00"
     },
     "a8b053689bb4": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Rest and Resilience Fellowship in Germany 2027 (Fully Funded)",
-      "ts": "2026-12-01T01:54:56.174861+00:00"
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "Rest and Resilience Fellowship 2027 - Almanya",
+      "ts": "2026-12-07T01:51:09.425721+00:00"
     },
     "a8dc58a4938c": {
       "reason": "Türkiye'ye kapalı: Applicants must be female citizens of one of the ten eligible countries in Africa and Asia (Bangladesh, Kenya, Indonesia",
@@ -7565,10 +7481,10 @@
       "ts": "2026-11-11T21:53:54.523227+00:00"
     },
     "b7889ba2234e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Anthropic Almanya Münih Ofisi İş İlanları",
-      "ts": "2026-11-22T21:44:59.554093+00:00"
+      "ts": "2026-12-07T01:51:09.425509+00:00"
     },
     "b78af6d38188": {
       "reason": "",
@@ -7623,6 +7539,12 @@
       "status": "queued",
       "title": "Rocket Up 2027: Kadın Girişimciler İçin Avrupa Pazarına Açılma",
       "ts": "2026-11-28T03:53:08.292733+00:00"
+    },
+    "ba951e5bbca9": {
+      "reason": "",
+      "status": "queued",
+      "title": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
+      "ts": "2026-12-07T01:51:46.624292+00:00"
     },
     "bb0202a353f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -7727,10 +7649,10 @@
       "ts": "2026-11-23T12:22:17.444849+00:00"
     },
     "c149a361ea84": {
-      "reason": "İlan, adayların belirli ülkelerde ikamet etme veya çalışma iznine sahip olma zorunluluğu olup olmadığını belirtmemiştir.",
-      "status": "pending",
-      "title": "Equality Now Is Recruiting for Five Remote Global Opportunities in Communications, Fundraising, Legal Equality and Digit",
-      "ts": "2026-11-29T19:15:54.166471+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Equality Now Uzaktan Çalışma Fırsatları",
+      "ts": "2026-12-07T01:51:09.425735+00:00"
     },
     "c159003011e5": {
       "reason": "bekleme süresi doldu",
@@ -8117,10 +8039,10 @@
       "ts": "2026-11-18T13:56:58.881407+00:00"
     },
     "d99f1eb29402": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Volt Europa Avrupa Parlamentosu Staj Programı",
-      "ts": "2026-11-27T21:17:13.525840+00:00"
+      "ts": "2026-12-07T01:51:09.425601+00:00"
     },
     "db89e5ef8212": {
       "reason": "",
@@ -8614,6 +8536,12 @@
       "title": "EJN 2027 Gazetecilik Bursu - ABD",
       "ts": "2026-10-30T00:47:16.306782+00:00"
     },
+    "f96f6d3542da": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 2 aday link: reddit.com, google.com)",
+      "status": "rejected",
+      "title": "Google Student Researcher Program 2027: PhD Research Opportunity in the USA with Compensation of $118,000–$157,000",
+      "ts": "2026-12-07T01:51:55.186478+00:00"
+    },
     "f97758a59aaa": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly)",
       "status": "rejected",
@@ -8731,8 +8659,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "dublin city university ücretsiz online kurslar",
-    "caltech yaz araştırma programı surf 2027",
     "visit finland'dan 16 kişiye ücretsiz finlandiya seyahati",
     "aydın adnan menderes üniversitesi eski hükümlü tarım i şçisi alımı",
     "ayfn japonya kış kültür kampı 2027",
@@ -9130,6 +9056,8 @@
     "brooklyn college new york'ta eğitim webinarı",
     "bezos scholars program 2027",
     "global undergraduate exchange program 2027 abd",
-    "university of oxford kamu politikası doktora bursu"
+    "university of oxford kamu politikası doktora bursu",
+    "esade business school mres phd yönetim bilimleri programı",
+    "lse bloomberg philanthropies kamu hizmeti bursu 2027 28"
   ]
 }
