@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.siemens.com/tr-tr/",
+    "category": "is",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretli",
+    "highlights_tr": [
+      "En az %40 engel raporu şartı",
+      "2., 3. veya 4. sınıf lisans/lisansüstü öğrencisi",
+      "Haftada 2-3 gün çalışma imkanı"
+    ],
+    "id": "1c7bfb57a8c4",
+    "image": "images/1c7bfb57a8c4.jpg",
+    "organization": "Siemens Türkiye",
+    "published_at": "2026-12-08T13:12:19.411184+00:00",
+    "summary_tr": "Siemens Türkiye, İstanbul, Ankara ve Kocaeli'deki departmanlarında görevlendirilmek üzere, en az %40 engel raporu bulunan lisans veya lisansüstü öğrencileri için yarı zamanlı yetenek havuzu oluşturuyor.",
+    "thumb": "images/t/1c7bfb57a8c4.jpg",
+    "title_tr": "Siemens Türkiye Engelli Öğrenciler İçin Yarı Zamanlı Çalışma"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
     "category": "is",
     "country_tr": "Türkiye",
