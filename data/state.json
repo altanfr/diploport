@@ -462,7 +462,14 @@
     "youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52",
     "kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "fellowship.sites.openaifoundation.org/apply",
-    "urbanleadersfellowship.org"
+    "urbanleadersfellowship.org",
+    "kindlingglobalsummit.com/apply?ref=OC8WBU",
+    "ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+    "kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+    "lnkd.in/grBWEtu4.",
+    "afs.typeform.com/to/DbBiCb5G?typeform-source=www.youthassembly.org",
+    "kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+    "kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows/frequently-asked-questions-predoctoral"
   ],
   "outbox": [
     {
@@ -787,6 +794,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "visual_kind": "scene"
     },
+    "4e5eed7dbb99": {
+      "apply_link_id": 1,
+      "apply_url": "https://kindlingglobalsummit.com/apply?ref=OC8WBU",
+      "category": "egitim",
+      "country_tr": "Malezya",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The KINDLING Global Summit 2027 is open to applicants from all countries and nationalities.",
+      "fee_required": true,
+      "funding_tr": "Tam ve kısmi burs imkanları mevcuttur",
+      "highlights_tr": [
+        "18 yaş ve üzeri herkes başvurabilir",
+        "Tam ve kısmi burs seçenekleri mevcut",
+        "Kuala Lumpur'da 4 günlük liderlik zirvesi"
+      ],
+      "id": "4e5eed7dbb99",
+      "is_opportunity": true,
+      "message_id": 204,
+      "organization": "OPPNERGY",
+      "organization_domain": "kindlingglobalsummit.com",
+      "queued_at": "2026-12-08T01:53:59.383541+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+      "summary_tr": "Kuala Lumpur'da düzenlenecek olan KINDLING Global Summit 2027, genç liderleri, öğrencileri ve girişimcileri bir araya getirerek BM Sürdürülebilir Kalkınma Amaçları üzerine projeler geliştirmelerini hedefleyen 4 günlük bir programdır.",
+      "title_tr": "KINDLING Global Summit 2027 - Malezya",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
+    },
     "561fff8ff090": {
       "apply_link_id": 1,
       "apply_url": "https://apply.jrn.columbia.edu/apply/",
@@ -1083,34 +1118,6 @@
       "unclear_reason_tr": "Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir.",
       "visual_kind": "institution"
     },
-    "b6a665a77842": {
-      "apply_link_id": 2,
-      "apply_url": "https://lnkd.in/eC3FKGiH",
-      "category": "burs",
-      "country_tr": "Hollanda",
-      "deadline": "2027-03-15",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Araştırma dönemi desteği",
-      "highlights_tr": [
-        "Doktora sonrası 3-10 yıl deneyim şartı",
-        "Yaşam Bilimleri ve STEM alanları",
-        "Amsterdam'da bir dönemlik araştırma imkanı"
-      ],
-      "id": "b6a665a77842",
-      "is_opportunity": true,
-      "message_id": 151,
-      "organization": "Netherlands Institute for Advanced Study in the Humanities and Social Sciences (NIAS-KNAW)",
-      "organization_domain": "nias.knaw.nl",
-      "queued_at": "2026-12-01T01:52:40.500017+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
-      "summary_tr": "Hollanda'da NIAS-KNAW bünyesinde, doktora sonrası 3-10 yıl deneyime sahip kadın araştırmacılara yönelik bir dönemlik araştırma bursu programıdır.",
-      "title_tr": "2027 Hollanda L’Oréal-UNESCO Kadınlar Bilim İçin Araştırma Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
     "b9fea5405100": {
       "apply_link_id": 1,
       "apply_url": "https://aspeninstitute.tfaforms.net/5146878",
@@ -1255,6 +1262,35 @@
       "title_tr": "Bezos Scholars Program 2027",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde programın hangi ülkelerden başvuru kabul ettiğine dair net bir coğrafi kısıtlama veya liste bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
+    "d868bd3caef2": {
+      "apply_link_id": 1,
+      "apply_url": "https://lnkd.in/grBWEtu4.",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2026-12-16",
+      "eligibility_evidence": "Girls Who Code is offering its Pathways programme as a free online learning opportunity for eligible high school girls and non-binary students.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Lise öğrencileri için ücretsiz online eğitim",
+        "Kodlama deneyimi gerekmiyor",
+        "5 farklı teknoloji alanında uzmanlaşma imkanı"
+      ],
+      "id": "d868bd3caef2",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 205,
+      "organization": "Girls Who Code",
+      "organization_domain": "girlswhocode.com",
+      "queued_at": "2026-12-08T01:55:14.548498+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
+      "summary_tr": "Girls Who Code tarafından düzenlenen, lise çağındaki kız ve non-binary öğrencilere yönelik 7 haftalık ücretsiz online kodlama ve teknoloji eğitim programıdır.",
+      "title_tr": "Girls Who Code Pathways İlkbahar 2027 Online Kodlama Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "e046b2982c30": {
@@ -1572,147 +1608,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli bilişim personeli pozisyonu"
-      ],
-      "icon": "landmark",
-      "id": "47ad7a03e60c",
-      "is_opportunity": true,
-      "organization": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "aybu.edu.tr",
-      "queued_at": "2026-11-23T12:23:46.588379+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a75fb51f-19e0-4d1e-95fe-1e52774310c2",
-      "summary_tr": "Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü bünyesinde sözleşmeli bilişim personeli alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
-      "category": "burs",
-      "country_tr": "Fransa",
-      "deadline": "2027-01-06",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "Yüksek lisans için 29, doktora için 35 yaş sınırı",
-        "Başvurular Fransız üniversiteleri üzerinden yapılır",
-        "Fransa'da lisansüstü eğitim imkanı"
-      ],
-      "id": "d7a2c2af354f",
-      "image_queries": [
-        "Paris university campus",
-        "France international students",
-        "students studying library"
-      ],
-      "is_opportunity": true,
-      "organization": "Ministère de l'Europe et des Affaires étrangères",
-      "organization_domain": "campusfrance.org",
-      "queued_at": "2026-11-23T12:24:02.016914+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/eiffel-burs-programi-2027-fransada-yuksek-lisans-ve-doktora-firsati/",
-      "summary_tr": "Fransa Dışişleri Bakanlığı tarafından yürütülen Eiffel Burs Programı, başarılı uluslararası öğrencilere Fransa'da yüksek lisans ve doktora eğitimi desteği sunmaktadır.",
-      "title_tr": "Eiffel Burs Programı 2027: Fransa’da Yüksek Lisans ve Doktora",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://training.vbc.ac.at/how-to-apply/",
-      "category": "staj",
-      "country_tr": "Avusturya",
-      "deadline": "2027-01-11",
-      "eligibility_evidence": "Applicants from any gender, race, religion and nationality can apply.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (konaklama, ulaşım, aylık harçlık ve sigorta dahil)",
-      "highlights_tr": [
-        "Yaşam bilimleri öğrencileri için 9 haftalık araştırma",
-        "Konaklama, ulaşım ve aylık 820 Euro harçlık desteği",
-        "Lisans veya yüksek lisans öğrencisi olma şartı"
-      ],
-      "id": "1f6ba3eeb89e",
-      "image_queries": [
-        "Vienna BioCenter laboratory",
-        "Austria university research lab",
-        "science students in laboratory"
-      ],
-      "is_opportunity": true,
-      "organization": "Vienna BioCenter",
-      "organization_domain": "vbc.ac.at",
-      "queued_at": "2026-11-24T00:48:42.025661+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/vienna-biocenter-summer-school/",
-      "summary_tr": "Vienna BioCenter, yaşam bilimleri alanında lisans veya yüksek lisans öğrencileri için 9 haftalık tam kapsamlı bir yaz araştırma programı sunmaktadır.",
-      "title_tr": "Vienna BioCenter Yaz Okulu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/news/young-people-driving-solidarity-discover-new-european-solidarity-corps-call-2027_en",
-      "category": "gonulluluk",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Proje bazlı finansman desteği",
-      "highlights_tr": [
-        "18-30 yaş arası gençler için uygun",
-        "Gönüllülük ve dayanışma projeleri",
-        "Uluslararası deneyim ve beceri gelişimi"
-      ],
-      "id": "0a9a978c4288",
-      "is_opportunity": true,
-      "organization": "Avrupa Komisyonu",
-      "organization_domain": "europa.eu",
-      "queued_at": "2026-11-24T00:49:29.228140+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/avrupa-dayanisma-programi-esc-2027-yili-teklif-cagrisi-ve-program-rehberi-yayinlandi/",
-      "summary_tr": "Avrupa Dayanışma Programı (ESC) 2027 yılı teklif çağrısı kapsamında gençler, gönüllülük faaliyetlerine katılabilir veya kendi yerel dayanışma projelerini geliştirerek finansman desteği alabilirler.",
-      "title_tr": "Avrupa Dayanışma Programı (ESC) 2027 Gönüllülük Çağrısı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
-      "category": "burs",
-      "country_tr": "Hollanda",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "Applicants must be from non-EU/EEA countries and must hold a non-EU/EEU passport to be eligible for the Radboud University Scholarship 2027 for international students.",
-      "fee_required": false,
-      "funding_tr": "Kısmi burs (öğrenim ücreti indirimi, vize, oturum ve sigorta)",
-      "highlights_tr": [
-        "AB/EEA dışı ülke vatandaşlarına açık",
-        "Yüksek lisans programları için geçerli",
-        "Öğrenim ücreti indirimi ve vize desteği"
-      ],
-      "id": "edaaab22fd7f",
-      "is_opportunity": true,
-      "organization": "Radboud University",
-      "organization_domain": "ru.nl",
-      "queued_at": "2026-11-24T00:49:41.795833+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/radboud-scholarship-program/",
-      "summary_tr": "Hollanda'daki Radboud Üniversitesi, AB/EEA dışından gelen başarılı yüksek lisans öğrencileri için kısmi burs imkanı sunmaktadır. Burs, öğrenim ücreti indirimi ile vize, oturum izni ve sağlık sigortası masraflarını kapsamaktadır.",
-      "title_tr": "Radboud Üniversitesi Yüksek Lisans Burs Programı 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://training.vbc.ac.at/summer-school/",
@@ -2172,32 +2067,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/volunteering-for-all-norway-2027.15539/",
-      "category": "egitim",
-      "country_tr": "Norveç",
-      "deadline": "2026-12-07",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Eğitim kursu Bergen, Norveç'te gerçekleşecek",
-        "Avrupa Dayanışma Programı (ESC) kapsamında",
-        "Son başvuru tarihi 7 Aralık 2026"
-      ],
-      "id": "6859c86979c6",
-      "is_opportunity": true,
-      "organization": "SALTO-YOUTH",
-      "organization_domain": "salto-youth.net",
-      "queued_at": "2026-11-25T15:33:47.282478+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/norvecte-erasmus-egitim-kursu-firsati-2/",
-      "summary_tr": "Norveç'in Bergen şehrinde 1-5 Şubat 2027 tarihleri arasında düzenlenecek bu eğitim kursu, daha az imkâna sahip gençlere yönelik gönüllülük projeleri hakkında bilgi vermeyi amaçlamaktadır. Avrupa Dayanışma Programı (ESC) kapsamında kapsayıcı gönüllülük faaliyetlerine odaklanacaktır.",
-      "title_tr": "Norveç'te Erasmus+ Kapsayıcı Gönüllülük Eğitim Kursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -2698,33 +2567,6 @@
       "summary_tr": "Gelir İdaresi Başkanlığı bünyesinde sözleşmeli destek personeli (hizmetli) alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
       "title_tr": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alımı",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfqksba6ge_ZWwHACQqiQhkw06u7WOcATOFpVRzCbd4MbxiLg/viewform?usp=send_form",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-07",
-      "eligibility_evidence": "İleri düzeyde İngilizce ve Türkçe bilen öğrencilerin başvurabileceği ilan kapsamında",
-      "fee_required": false,
-      "funding_tr": "Ücretli",
-      "highlights_tr": [
-        "Gelibolu'da çalışma imkanı",
-        "İleri düzeyde İngilizce ve Türkçe şartı",
-        "Sözlü tercümanlık ve destek personeli rolleri"
-      ],
-      "id": "7811337879be",
-      "is_opportunity": true,
-      "organization": "Avustralya Çanakkale Konsolosluğu",
-      "organization_domain": "",
-      "queued_at": "2026-11-27T21:17:29.993093+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/avustralya-konsoloslugundan-2027-anzak-gunu-icin-ogrenci-alimi/",
-      "summary_tr": "Avustralya Çanakkale Konsolosluğu, 25 Nisan 2027'de Gelibolu'da düzenlenecek Anzak Günü törenlerinde görev alacak, ileri düzeyde İngilizce ve Türkçe bilen öğrenciler arıyor.",
-      "title_tr": "Avustralya Çanakkale Konsolosluğu Anzak Günü Çalışma Fırsatı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -4225,6 +4067,150 @@
       "title_tr": "Ankara Kalkınma Ajansı Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+      "category": "burs",
+      "country_tr": "Fransa",
+      "deadline": "2026-12-15",
+      "eligibility_evidence": "The ENS International Selection Scholarships 2027 is open to students from all over the world.",
+      "fee_required": false,
+      "funding_tr": "Aylık 1000 Euro burs ve kampüste konaklama",
+      "highlights_tr": [
+        "26 yaş altı olma şartı",
+        "Aylık 1000 Euro burs desteği",
+        "3 yıl süreli yüksek lisans programı"
+      ],
+      "id": "5ed3c8faf27a",
+      "image_queries": [
+        "Paris university campus",
+        "France university students",
+        "students studying library"
+      ],
+      "is_opportunity": true,
+      "organization": "École Normale Supérieure",
+      "organization_domain": "ens.psl.eu",
+      "queued_at": "2026-12-08T01:54:16.979710+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/ens-international-selection-scholarships/",
+      "summary_tr": "École Normale Supérieure (ENS) tarafından Paris'te sunulan, fen veya sosyal bilimler alanlarında yüksek lisans eğitimi için verilen, aylık burs ve konaklama imkanı sağlayan uluslararası bir programdır.",
+      "title_tr": "ENS International Selection Yüksek Lisans Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı kadrolu pozisyon",
+      "highlights_tr": [
+        "A Grubu kariyer meslek pozisyonu",
+        "T.C. vatandaşlarına özel",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "84d20f2012ec",
+      "is_opportunity": true,
+      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "organization_domain": "ktb.gov.tr",
+      "queued_at": "2026-12-08T01:54:59.743155+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "summary_tr": "Kültür ve Turizm Bakanlığı bünyesinde A Grubu kariyer meslek statüsünde 20 Kültür ve Turizm Uzman Yardımcısı alımı yapılacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla gerçekleştirilmektedir.",
+      "title_tr": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://afs.typeform.com/to/DbBiCb5G?typeform-source=www.youthassembly.org",
+      "category": "burs",
+      "country_tr": "ABD ve İsviçre",
+      "deadline": "2026-12-15",
+      "eligibility_evidence": "Candidates from all countries around the world can apply.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs (katılım ücreti, ulaşım desteği ve konaklama)",
+      "highlights_tr": [
+        "18-35 yaş arası gençlere açık",
+        "İngilizce dil yetkinliği gereklidir",
+        "Sağlık ve iklim alanında çalışma şartı"
+      ],
+      "id": "1033f67bced3",
+      "image_queries": [
+        "New York City skyline",
+        "USA university students",
+        "international youth conference"
+      ],
+      "is_opportunity": true,
+      "organization": "AFS Intercultural Programs",
+      "organization_domain": "afs.org",
+      "queued_at": "2026-12-08T01:55:33.045849+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/astrazeneca-young-health-programme-scholarships/",
+      "summary_tr": "AstraZeneca ve AFS Intercultural Programs, sağlık eşitliği ve iklim değişikliği alanlarında çalışan genç liderlere ABD ve İsviçre'deki AFS Gençlik Meclisi etkinliklerine katılmaları için burs desteği sunmaktadır.",
+      "title_tr": "AstraZeneca Young Health Programme Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "A Grubu kariyer meslek ilanı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "9cadfde36302",
+      "is_opportunity": true,
+      "organization": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "kgm.gov.tr",
+      "queued_at": "2026-12-08T01:57:00.335495+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+      "summary_tr": "Karayolları Genel Müdürlüğü bünyesinde görevlendirilmek üzere Müfettiş Yardımcılığı giriş sınavı düzenlenmektedir. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla yapılmaktadır.",
+      "title_tr": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows/frequently-asked-questions-predoctoral",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "However, applicants from all backgrounds and academic disciplines are welcome.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (yaşam masrafları, eğitim ücreti, sağlık sigortası ve ulaşım desteği)",
+      "highlights_tr": [
+        "İki yıllık tam zamanlı araştırma deneyimi",
+        "Akademik kariyer ve doktora hazırlığı için ideal",
+        "Tüm disiplinlerden yeni mezunlara açık"
+      ],
+      "id": "f4062e34eb5b",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Stanford University",
+      "organization_domain": "stanford.edu",
+      "queued_at": "2026-12-08T01:57:22.115083+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+      "summary_tr": "Stanford Üniversitesi King Center, yeni mezunlar için iki yıllık, tam zamanlı ve tam kapsamlı bir doktora öncesi araştırma bursu programı sunmaktadır.",
+      "title_tr": "Stanford King Center Doktora Öncesi Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4457,10 +4443,10 @@
       "ts": "2026-11-16T11:05:41.304086+00:00"
     },
     "0a9a978c4288": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Avrupa Dayanışma Programı (ESC) 2027 Gönüllülük Çağrısı",
-      "ts": "2026-11-24T00:49:29.228152+00:00"
+      "ts": "2026-12-08T01:53:24.956795+00:00"
     },
     "0ae1f90d4e4d": {
       "reason": "şirket/KOBİ hibesi, gençlere yönelik değil",
@@ -4521,6 +4507,12 @@
       "status": "expired",
       "title": "University of Richmond Lisans Burs Programı 2027",
       "ts": "2026-11-28T20:53:49.866731+00:00"
+    },
+    "1033f67bced3": {
+      "reason": "",
+      "status": "queued",
+      "title": "AstraZeneca Young Health Programme Bursu 2027",
+      "ts": "2026-12-08T01:55:33.045869+00:00"
     },
     "107a2621e7fd": {
       "reason": "Türkiye'ye kapalı: Confirm that you are the founder, co-founder, or senior-most decision-maker of an organisation that serves people in Pak",
@@ -4835,10 +4827,10 @@
       "ts": "2026-11-23T12:23:02.723037+00:00"
     },
     "1f6ba3eeb89e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Vienna BioCenter Yaz Okulu 2027",
-      "ts": "2026-11-24T00:48:42.025674+00:00"
+      "ts": "2026-12-08T01:53:24.956791+00:00"
     },
     "1f71f4627775": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5579,10 +5571,10 @@
       "ts": "2026-12-03T18:11:04.127395+00:00"
     },
     "47ad7a03e60c": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
-      "ts": "2026-11-23T12:23:46.588392+00:00"
+      "ts": "2026-12-08T01:53:24.956766+00:00"
     },
     "48299a758094": {
       "reason": "Türkiye'ye kapalı: Applicants must be US citizens or hold valid visas that allow them to receive paid work during the summer.",
@@ -5715,6 +5707,12 @@
       "status": "expired",
       "title": "UTRIP Yaz Stajı 2027 - Japonya",
       "ts": "2026-11-26T19:35:10.952904+00:00"
+    },
+    "4e5eed7dbb99": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+      "ts": "2026-12-08T01:53:59.383555+00:00"
     },
     "4e9a4be369e7": {
       "reason": "",
@@ -5992,6 +5990,12 @@
       "title": "Humboldt Residency Programme 2027: Almanya'da Araştırma Programı",
       "ts": "2026-11-20T03:06:15.153380+00:00"
     },
+    "5ed3c8faf27a": {
+      "reason": "",
+      "status": "queued",
+      "title": "ENS International Selection Yüksek Lisans Bursu 2027",
+      "ts": "2026-12-08T01:54:16.979723+00:00"
+    },
     "5ee0d91f06c3": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6203,10 +6207,10 @@
       "ts": "2026-11-24T10:52:10.747968+00:00"
     },
     "6859c86979c6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Norveç'te Erasmus+ Kapsayıcı Gönüllülük Eğitim Kursu",
-      "ts": "2026-11-25T15:33:47.282498+00:00"
+      "ts": "2026-12-08T01:53:24.956827+00:00"
     },
     "6869539c66fe": {
       "reason": "bekleme süresi doldu",
@@ -6315,6 +6319,12 @@
       "status": "expired",
       "title": "TEV-DAAD Almanya Yüksek Lisans Bursu",
       "ts": "2026-11-20T20:04:55.177814+00:00"
+    },
+    "6f5c34a3f41b": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Türkiye Bilimler Akademisi (TÜBA) 5 TÜBA Uzmanı Alımı Yapacak",
+      "ts": "2026-12-08T01:55:54.957319+00:00"
     },
     "6f6f5318a853": {
       "reason": "bekleme süresi doldu",
@@ -6461,10 +6471,10 @@
       "ts": "2026-11-17T03:47:56.713327+00:00"
     },
     "7811337879be": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Avustralya Çanakkale Konsolosluğu Anzak Günü Çalışma Fırsatı",
-      "ts": "2026-11-27T21:17:29.993108+00:00"
+      "ts": "2026-12-08T01:53:24.956853+00:00"
     },
     "794fc7d24d45": {
       "reason": "bekleme süresi doldu",
@@ -6586,6 +6596,12 @@
       "title": "University of Gothenburg Ekonomi Doktora Pozisyonları",
       "ts": "2026-11-27T21:15:29.873869+00:00"
     },
+    "80f876dbe687": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Türkiye 2025 Sivil Toplum Raporu Tanıtım Toplantısı",
+      "ts": "2026-12-08T01:54:34.999200+00:00"
+    },
     "814a78dad81f": {
       "reason": "",
       "status": "queued",
@@ -6669,6 +6685,12 @@
       "status": "rejected",
       "title": "Santander Research Grants 2026-2027: Apply for One of 50 £1,000 Awards for UK Postgraduate Students and University Staff",
       "ts": "2026-11-26T00:18:40.075428+00:00"
+    },
+    "84d20f2012ec": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
+      "ts": "2026-12-08T01:54:59.743175+00:00"
     },
     "8529ed92dfdc": {
       "reason": "bekleme süresi doldu",
@@ -7120,6 +7142,12 @@
       "title": "Leadership & Peace Summit Morocco 2027",
       "ts": "2026-11-24T00:47:29.533336+00:00"
     },
+    "9cadfde36302": {
+      "reason": "",
+      "status": "queued",
+      "title": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı",
+      "ts": "2026-12-08T01:57:00.335508+00:00"
+    },
     "9cd5e42b6401": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -7281,6 +7309,12 @@
       "status": "rejected",
       "title": "Asia Foundation Development Fellows Program 2027 | Funded",
       "ts": "2026-11-21T09:43:32.025931+00:00"
+    },
+    "a77af0facbb6": {
+      "reason": "Türkiye'ye kapalı: Eligible Nationalities: Nationals of ECA member States, including eligible Africans in the diaspora",
+      "status": "rejected",
+      "title": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Experienc",
+      "ts": "2026-12-08T01:54:07.337068+00:00"
     },
     "a84f71057241": {
       "reason": "",
@@ -7553,10 +7587,10 @@
       "ts": "2026-11-08T23:41:47.697541+00:00"
     },
     "b6a665a77842": {
-      "reason": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
-      "status": "pending",
-      "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with 3",
-      "ts": "2026-12-01T01:52:40.500036+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "2027 Hollanda L’Oréal-UNESCO Kadınlar Bilim İçin Araştırma Bursu",
+      "ts": "2026-12-08T01:53:24.956956+00:00"
     },
     "b6aa71da7dd6": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8111,10 +8145,10 @@
       "ts": "2026-11-18T13:55:46.390501+00:00"
     },
     "d7a2c2af354f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Eiffel Burs Programı 2027: Fransa’da Yüksek Lisans ve Doktora",
-      "ts": "2026-11-23T12:24:02.016928+00:00"
+      "ts": "2026-12-08T01:53:24.956784+00:00"
     },
     "d7bb1e4791ab": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8133,6 +8167,12 @@
       "status": "rejected",
       "title": "Queen Elizabeth Commonwealth Scholarships 2027 – Fully Funded Master’s Scholarships in 8 Commonwealth Countries | Apply ",
       "ts": "2026-11-27T12:08:49.085134+00:00"
+    },
+    "d868bd3caef2": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Girls Who Code Pathways Spring 2027: Apply for a FREE 7-Week Online Coding Programme in Data Science, Artificial Intelli",
+      "ts": "2026-12-08T01:55:14.548517+00:00"
     },
     "d965cb027e63": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -8471,10 +8511,10 @@
       "ts": "2026-11-21T23:08:28.025931+00:00"
     },
     "edaaab22fd7f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Radboud Üniversitesi Yüksek Lisans Burs Programı 2027",
-      "ts": "2026-11-24T00:49:41.795845+00:00"
+      "ts": "2026-12-08T01:53:24.956800+00:00"
     },
     "edcb3e8997a7": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8571,6 +8611,12 @@
       "status": "published",
       "title": "Almanya'da Uzun Dönem ESC Gönüllülük Projesi",
       "ts": "2026-11-02T18:25:57.575666+00:00"
+    },
+    "f4062e34eb5b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Stanford King Center Doktora Öncesi Araştırma Bursu",
+      "ts": "2026-12-08T01:57:22.115095+00:00"
     },
     "f4bd68191c7a": {
       "reason": "bekleme süresi doldu",
@@ -8785,13 +8831,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "abbvie uzun dönem staj programı",
-    "jandarma ve sahil güvenlik akademisi devlet memuru alımı",
-    "yıldız teknik üniversitesi sözleşmeli bilişim personeli alımı",
-    "max planck mpiib yaz stajı 2027",
-    "asr ı saadet derneği 2026 2027 eğitim dönemi bursu",
-    "new york times gazetecilik bursu ve fellowship programı 2026",
-    "marc de montalembert 2027 araştırma ödülü",
     "birbirini geliştiren kadınlar programı",
     "kültür ve turizm bakanlığı 162 sözleşmeli kütüphaneci alımı",
     "eth zurich yaz araştırma bursu 2027",
@@ -9184,6 +9223,13 @@
     "commencis future commencer yaz stajı programı",
     "ankara kalkınma ajansı personel alımı",
     "openai foundation fellowship yapay zeka mühendisleri i çin program",
-    "urban leaders fellowship 2027 yaz dönemi programı"
+    "urban leaders fellowship 2027 yaz dönemi programı",
+    "kindling global summit 2027 malezya",
+    "ens international selection yüksek lisans bursu 2027",
+    "kültür ve turizm bakanlığı uzman yardımcılığı sınavı",
+    "girls who code pathways i lkbahar 2027 online kodlama programı",
+    "astrazeneca young health programme bursu 2027",
+    "karayolları genel müdürlüğü müfettiş yardımcılığı giriş sınavı",
+    "stanford king center doktora öncesi araştırma bursu"
   ]
 }
