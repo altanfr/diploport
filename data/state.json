@@ -475,7 +475,15 @@
     "youthall.com/tr/MARKAPARK/genc-yetenek-programi-magaza-satis-danismani-ogrenci-yeni-mezun_20",
     "isdb.org/scholarships",
     "istanbulphotoawards.com/competitor",
-    "beykozkundura.com"
+    "beykozkundura.com",
+    "docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
+    "whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions",
+    "kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+    "kariyer.baykartech.com/tr/staj",
+    "kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+    "platform.eig.ist/activities/a11",
+    "genclikcalismalari.org/ilan/esc-1646-avusturya-gonulluluk-faaliyeti-katilimci-cagrisi",
+    "kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f"
   ],
   "outbox": [
     {
@@ -721,34 +729,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "19cd5096b081": {
-      "apply_link_id": 1,
-      "apply_url": "https://makina.mmo.org.tr/basvurular/ogrenci-uyelik",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Makina Mühendisleri Odası (MMO) İstanbul Şubesi ile Türkiye Bilişim Vakfı bünyesindeki Başlangıç Noktası’nın iş birliğiyle hayata geçen, mühendislik öğrencileri ve yeni mezunlar için tasarlanmış 5 haftalık bir gelişim programıdır.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim ve staj imkanı",
-      "highlights_tr": [
-        "Mühendislik öğrencileri ve yeni mezunlara açık",
-        "5 haftalık teknik ve yetkinlik eğitimi",
-        "Mentorluk ve staj imkanı sunuluyor"
-      ],
-      "id": "19cd5096b081",
-      "is_opportunity": true,
-      "message_id": 157,
-      "organization": "Makina Mühendisleri Odası",
-      "organization_domain": "mmo.org.tr",
-      "queued_at": "2026-12-01T19:14:47.055569+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/turkiyebilisimvakfi/mmo-akademi-2027_22/",
-      "summary_tr": "Mühendislik öğrencileri ve yeni mezunlar için tasarlanan, 5 hafta sürecek teknik eğitimler, mentorluk ve staj fırsatları sunan bir gelişim programıdır.",
-      "title_tr": "MMO Akademi 2027 Gelişim Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
     "1eaa33f7aa58": {
       "apply_link_id": 1,
       "apply_url": "https://globed.eu/how-to-apply/",
@@ -780,6 +760,34 @@
       "title_tr": "Erasmus Mundus GLOBED Eğitim Politikaları Yüksek Lisans Bursu",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
+    },
+    "3e9411a0966a": {
+      "apply_link_id": 1,
+      "apply_url": "https://platform.eig.ist/activities/a11",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "2026-12-13",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": true,
+      "funding_tr": "Konaklama, kahvaltı ve öğle yemeği karşılanır",
+      "highlights_tr": [
+        "Erasmus+ KA1 eğitim projesi",
+        "Konaklama ve yemek desteği",
+        "Dijital inovasyon ve girişimcilik"
+      ],
+      "id": "3e9411a0966a",
+      "is_opportunity": true,
+      "message_id": 213,
+      "organization": "YouthProAktiv",
+      "organization_domain": "",
+      "queued_at": "2026-12-09T00:42:13.578609+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ispanya-madrid-5-gun/",
+      "summary_tr": "Madrid'de düzenlenecek 5 günlük Erasmus+ KA1 projesi; dijital pazarlama, sosyal medya yönetimi ve girişimcilik konularında uygulamalı eğitim imkanı sunuyor.",
+      "title_tr": "Madrid, İspanya: 5 Günlük Erasmus+ Dijital İnovasyon Eğitimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
     },
     "45db0009e444": {
@@ -1017,6 +1025,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "79fd608c7d20": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions/",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "The summer fellowship also welcomes international students from various parts of the world.",
+      "fee_required": false,
+      "funding_tr": "Haftalık burs, konaklama ve seyahat desteği",
+      "highlights_tr": [
+        "Haftalık 743 dolar burs desteği",
+        "10-12 hafta süreli araştırma programı",
+        "Lisans öğrencilerine açık uluslararası program"
+      ],
+      "id": "79fd608c7d20",
+      "is_opportunity": true,
+      "message_id": 212,
+      "organization": "Woods Hole Oceanographic Institution",
+      "organization_domain": "whoi.edu",
+      "queued_at": "2026-12-09T00:41:11.401173+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/woods-hole-summer-student-fellowship-in-the-usa/",
+      "summary_tr": "Woods Hole Oşinografi Enstitüsü tarafından düzenlenen bu program, lisans öğrencilerine okyanus bilimleri ve mühendislik alanlarında 10-12 haftalık tam kapsamlı bir araştırma deneyimi sunmaktadır.",
+      "title_tr": "Woods Hole Yaz Öğrenci Bursu ve Araştırma Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "7d11cfaf8faf": {
       "apply_link_id": 2,
       "apply_url": "https://www.universityofgalway.ie/galwayphd/",
@@ -1045,39 +1081,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "8b753b432ca4": {
-      "apply_link_id": 1,
-      "apply_url": "https://dubaibusinessassociates.ae/apply-now/",
-      "category": "egitim",
-      "country_tr": "Birleşik Arap Emirlikleri",
-      "deadline": "2027-04-01",
-      "eligibility_evidence": "First, the DBA program 2027 is open to applicants of all nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (konaklama, uçuş, vize ve aylık maaş dahil)",
-      "highlights_tr": [
-        "23-27 yaş arası adaylar için uygundur",
-        "9 ay süreli tam burslu eğitim",
-        "Lisans mezunu ve erken kariyer profesyonelleri"
-      ],
-      "id": "8b753b432ca4",
-      "image_queries": [
-        "Dubai skyline business district",
-        "UAE modern office architecture",
-        "young professionals working in office"
-      ],
-      "is_opportunity": true,
-      "message_id": 156,
-      "organization": "Falcon and Associates",
-      "organization_domain": "dubaibusinessassociates.ae",
-      "queued_at": "2026-12-01T19:14:18.077259+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/dubai-business-associates-program/",
-      "summary_tr": "Dubai Business Associates programı, yeni mezunlara Dubai'deki şirketlerde 9 aylık profesyonel eğitim, danışmanlık projeleri ve liderlik gelişimi fırsatı sunan tam burslu bir programdır.",
-      "title_tr": "Dubai Business Associates Program 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
     "8dc95d30d1ab": {
       "apply_link_id": 3,
       "apply_url": "https://www.ugent.be/nl/onderzoek/financiering/bof/dos/call.pdf",
@@ -1105,34 +1108,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Türkiye'nin 'Global South' ülkeleri listesinde olup olmadığı belirtilmemiş.",
       "visual_kind": "scene"
-    },
-    "b367f436d8b3": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.cdc.gov/pef/php/participants/index.html",
-      "category": "is",
-      "country_tr": "ABD",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "İki yıllık tam zamanlı doktora sonrası program",
-        "Halk sağlığı ve ekonomi alanında uzmanlık",
-        "Atlanta, Georgia merkezli çalışma imkanı"
-      ],
-      "id": "b367f436d8b3",
-      "is_opportunity": true,
-      "message_id": 158,
-      "organization": "Centers for Disease Control and Prevention",
-      "organization_domain": "cdc.gov",
-      "queued_at": "2026-12-01T19:15:26.585952+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/",
-      "summary_tr": "ABD Hastalık Kontrol ve Önleme Merkezleri (CDC) tarafından sunulan, halk sağlığı müdahalelerinin ekonomik ve verimlilik analizine odaklanan iki yıllık, tam zamanlı doktora sonrası araştırma programı.",
-      "title_tr": "CDC Steven M. Teutsch Prevention Effectiveness Doktora Sonrası Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir.",
-      "visual_kind": "institution"
     },
     "b9fea5405100": {
       "apply_link_id": 1,
@@ -1657,33 +1632,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı kadrolu pozisyon",
-      "highlights_tr": [
-        "A Grubu kariyer meslek statüsü",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "01b14b3f7260",
-      "is_opportunity": true,
-      "organization": "REKABET KURUMU BAŞKANLIĞI",
-      "organization_domain": "rekabet.gov.tr",
-      "queued_at": "2026-11-24T21:09:44.437621+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-      "summary_tr": "Rekabet Kurumu Başkanlığı bünyesinde A Grubu kariyer meslek statüsünde Rekabet Uzman Yardımcısı alımı için giriş sınavı düzenlenecektir.",
-      "title_tr": "Rekabet Kurumu Rekabet Uzman Yardımcılığı Giriş Sınavı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 2,
       "apply_url": "https://www.svri.org/svri-early-career-research-fellowships/",
@@ -4163,6 +4111,177 @@
       "title_tr": "İstanbul CinéCollective Kapasite Geliştirme Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
+      "category": "egitim",
+      "country_tr": "Letonya",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Erasmus+ kapsamında ücretsiz",
+      "highlights_tr": [
+        "İngilizce çalışma dili",
+        "Youthpass sertifikası verilecek",
+        "Konaklama ve eğitim ücretsiz"
+      ],
+      "id": "5551085692ac",
+      "image_queries": [
+        "Daugavpils Latvia city",
+        "Latvia university students",
+        "international youth exchange"
+      ],
+      "is_opportunity": true,
+      "organization": "Miromida",
+      "organization_domain": "",
+      "queued_at": "2026-12-09T00:41:05.126454+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/letonya-daugavpils-7-gun-erasmus-projesi/",
+      "summary_tr": "Letonya'nın Daugavpils şehrinde düzenlenecek olan InclusionPils Erasmus+ eğitim programı, sosyal kapsayıcılık üzerine saha deneyimi ve atölye çalışmaları sunuyor.",
+      "title_tr": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "b7aa7462e831",
+      "is_opportunity": true,
+      "organization": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "sivas.edu.tr",
+      "queued_at": "2026-12-09T00:41:38.851674+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+      "summary_tr": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü tarafından yayımlanan sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://kariyer.baykartech.com/tr/staj/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "Türkiye’nin önde gelen savunma sanayii ve teknoloji şirketlerinden Baykar, 2027 yaz dönemi staj programı kapsamında üniversite öğrencilerine mesleki deneyim kazanma fırsatı sunuyor.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Üniversite lisans öğrencileri için",
+        "Tercihen 3. veya 4. sınıf öğrencisi olmak",
+        "Teknik değerlendirme ve mülakat süreci"
+      ],
+      "id": "cf52eafd8c14",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Baykar",
+      "organization_domain": "baykartech.com",
+      "queued_at": "2026-12-09T00:41:46.441831+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/baykar-yaz-donemi-staj-basvurulari-basladi/",
+      "summary_tr": "Baykar, üniversite öğrencilerine yönelik 2027 yaz dönemi staj programı başvurularını başlattı. Mühendislik, işletme, hukuk ve diğer ilgili bölümlerden öğrenciler başvurabilir.",
+      "title_tr": "Baykar 2027 Yaz Dönemi Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "4/B sözleşmeli personel statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Türkiye Cumhuriyeti vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "587f4385946a",
+      "is_opportunity": true,
+      "organization": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "alanya.edu.tr",
+      "queued_at": "2026-12-09T00:42:04.099918+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+      "summary_tr": "Alanya Alaaddin Keykubat Üniversitesi bünyesinde 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Alanya Alaaddin Keykubat Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://genclikcalismalari.org/ilan/esc-1646-avusturya-gonulluluk-faaliyeti-katilimci-cagrisi/",
+      "category": "gonulluluk",
+      "country_tr": "Avusturya",
+      "deadline": "2026-12-11",
+      "eligibility_evidence": "Projeye, Türkiye Cumhuriyeti vatandaşı olan 18-30 yaş arası (bu yaşlar dahil) herkes başvurabilir.",
+      "fee_required": false,
+      "funding_tr": "ESC kapsamında konaklama, yemek ve yol masrafları karşılanır",
+      "highlights_tr": [
+        "18-30 yaş arası başvuru imkanı",
+        "6 ay süreli gönüllülük projesi",
+        "Viyana, Avusturya'da gerçekleşecek"
+      ],
+      "id": "877d407878b9",
+      "image_queries": [
+        "Vienna Austria city",
+        "Austria youth volunteers",
+        "volunteers working together"
+      ],
+      "is_opportunity": true,
+      "organization": "Pi Gençlik Derneği",
+      "organization_domain": "genclikcalismalari.org",
+      "queued_at": "2026-12-09T00:42:22.935211+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/avusturyada-6-aylik-esc-gonulluluk-projesi-firsati/",
+      "summary_tr": "Avusturya'nın Viyana şehrinde 1 Mayıs - 31 Ekim 2027 tarihleri arasında gerçekleşecek 6 aylık ESC gönüllülük projesi için 18-30 yaş arası Türkiye Cumhuriyeti vatandaşı katılımcılar aranmaktadır.",
+      "title_tr": "Avusturya'da 6 Aylık ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "T.C. vatandaşı olma şartı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Devlet kurumunda çalışma imkanı"
+      ],
+      "icon": "landmark",
+      "id": "f80025b37633",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "tcdd.gov.tr",
+      "queued_at": "2026-12-09T00:42:31.876851+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+      "summary_tr": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü bünyesinde 3 kişilik müfettiş yardımcısı kadrosu için personel alımı yapılacaktır.",
+      "title_tr": "TCDD Müfettiş Yardımcısı Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4185,10 +4304,10 @@
       "ts": "2026-11-16T11:04:38.598371+00:00"
     },
     "01b14b3f7260": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Rekabet Kurumu Rekabet Uzman Yardımcılığı Giriş Sınavı",
-      "ts": "2026-11-24T21:09:44.437647+00:00"
+      "ts": "2026-12-09T00:40:40.821727+00:00"
     },
     "01f8891e9b75": {
       "reason": "bekleme süresi doldu",
@@ -4647,10 +4766,10 @@
       "ts": "2026-11-22T15:15:41.873401+00:00"
     },
     "19cd5096b081": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "MMO Akademi 2027",
-      "ts": "2026-12-01T19:14:47.055582+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "MMO Akademi 2027 Gelişim Programı",
+      "ts": "2026-12-09T00:40:40.821932+00:00"
     },
     "1a09fc4eeebd": {
       "reason": "bekleme süresi doldu",
@@ -5348,6 +5467,12 @@
       "title": "NUS Amgen Scholars Program 2027 in Singapore and Japan",
       "ts": "2026-11-04T15:26:26.864994+00:00"
     },
+    "3e9411a0966a": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "İspanya, Madrid: 5 Gün Erasmus+ Projesi",
+      "ts": "2026-12-09T00:42:13.578632+00:00"
+    },
     "3ecd04da5332": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -5798,6 +5923,12 @@
       "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
       "ts": "2026-12-02T16:06:41.497625+00:00"
     },
+    "5551085692ac": {
+      "reason": "",
+      "status": "queued",
+      "title": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
+      "ts": "2026-12-09T00:41:05.126479+00:00"
+    },
     "55e94a2a13bb": {
       "reason": "",
       "status": "queued",
@@ -5863,6 +5994,12 @@
       "status": "rejected",
       "title": "University of Gothenburg Opens Applications for Up to Six Fully Funded PhD Positions in Economics in Sweden for 2027",
       "ts": "2026-11-26T19:35:30.853219+00:00"
+    },
+    "587f4385946a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Alanya Alaaddin Keykubat Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-09T00:42:04.099940+00:00"
     },
     "591dc6cbbb02": {
       "reason": "bekleme süresi doldu",
@@ -5959,6 +6096,12 @@
       "status": "expired",
       "title": "Humboldt Residency Programme 2027: Almanya'da Araştırma Programı",
       "ts": "2026-11-20T03:06:15.153380+00:00"
+    },
+    "5e8467e9ed12": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı Duyurusu",
+      "ts": "2026-12-09T00:41:52.706742+00:00"
     },
     "5ed3c8faf27a": {
       "reason": "",
@@ -6470,6 +6613,12 @@
       "title": "Orta Anadolu Kalkınma Ajansı Personel Alımı 2026",
       "ts": "2026-11-09T06:14:49.310292+00:00"
     },
+    "79fd608c7d20": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Woods Hole Summer Student Fellowship 2027 in the USA | Fully Funded",
+      "ts": "2026-12-09T00:41:11.401195+00:00"
+    },
     "7a66decdcbc9": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6722,6 +6871,12 @@
       "title": "New Graduates 2027: Finance Manager",
       "ts": "2026-11-04T21:54:47.641432+00:00"
     },
+    "877d407878b9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Avusturya'da 6 Aylık ESC Gönüllülük Projesi",
+      "ts": "2026-12-09T00:42:22.935232+00:00"
+    },
     "87bcf262b071": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6801,10 +6956,10 @@
       "ts": "2026-11-26T00:18:08.899720+00:00"
     },
     "8b753b432ca4": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: SSLError); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "Dubai Business Associates Program 2027 | Fully Funded",
-      "ts": "2026-12-01T19:14:18.077270+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Dubai Business Associates Program 2027",
+      "ts": "2026-12-09T00:40:40.821957+00:00"
     },
     "8bc83071844e": {
       "reason": "",
@@ -7515,10 +7670,10 @@
       "ts": "2026-11-07T15:39:04.593897+00:00"
     },
     "b367f436d8b3": {
-      "reason": "Metin, uluslararası başvuru sahipleri için vize ve çalışma izni gereklilikleri konusunda net bir bilgi vermemekte, adayları resmi sayfaya yönlendirmektedir.",
-      "status": "pending",
-      "title": "CDC Prevention Effectiveness Fellowship 2027: Fully Funded 2-Year Postdoctoral Fellowship in the United States",
-      "ts": "2026-12-01T19:15:26.585969+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "CDC Steven M. Teutsch Prevention Effectiveness Doktora Sonrası Bursu",
+      "ts": "2026-12-09T00:40:40.821966+00:00"
     },
     "b3c73ba15a34": {
       "reason": "Türkiye'ye kapalı: the individual Sustainability Essay Competition is open to eligible students from all 36 states and the Federal Capital ",
@@ -7603,6 +7758,12 @@
       "status": "queued",
       "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
       "ts": "2026-12-03T18:11:25.794404+00:00"
+    },
+    "b7aa7462e831": {
+      "reason": "",
+      "status": "queued",
+      "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-09T00:41:38.851698+00:00"
     },
     "b8bdbe35dc5a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8018,6 +8179,12 @@
       "title": "Ohio State University Summer Research Opportunities Program (SROP) 2027: $6,000 Stipend, Free On-Campus Housing, Travel ",
       "ts": "2026-11-27T21:15:53.436141+00:00"
     },
+    "cf52eafd8c14": {
+      "reason": "",
+      "status": "queued",
+      "title": "Baykar 2027 Yaz Dönemi Staj Programı",
+      "ts": "2026-12-09T00:41:46.441852+00:00"
+    },
     "cfa02720b0d4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8191,6 +8358,12 @@
       "status": "expired",
       "title": "Volt Europa Avrupa Parlamentosu Staj Programı",
       "ts": "2026-12-07T01:51:09.425601+00:00"
+    },
+    "da19bd733ec9": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alımı Yapacak",
+      "ts": "2026-12-09T00:41:17.677407+00:00"
     },
     "db89e5ef8212": {
       "reason": "",
@@ -8672,6 +8845,12 @@
       "title": "ClimaFii Alliance Southeast Asia Program 2027: USD 20,000 Grants and Up to USD 50,000 Catalytic Loans for Climate-Focuse",
       "ts": "2026-11-29T19:15:15.074611+00:00"
     },
+    "f80025b37633": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Müfettiş Yardımcısı Alımı",
+      "ts": "2026-12-09T00:42:31.876873+00:00"
+    },
     "f8ca5d4840e8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8837,14 +9016,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "di ti b 2026 2027 eğitim öğretim dönemi öğrenim yardımı",
-    "british american tobacco türkiye üretim stajı",
-    "dokuz eylül üniversitesi sözleşmeli personel alımı",
-    "atina'da kısa dönem esc gönüllülük projesi",
-    "atatürk kültür dil ve tarih yüksek kurumu 2027 burs desteği",
-    "almanya osnabrück'te uzun dönem esc gönüllülük projesi",
-    "oxford ertegun lisansüstü burs programı 2027",
-    "tev fransa büyükelçiliği yüksek lisans bursu",
     "nus amgen scholars program 2027 singapur",
     "terra future labs girişimcilik programı",
     "zafer kalkınma ajansı uzman personel alımı",
@@ -9236,6 +9407,14 @@
     "genç yetenek programı mağaza satış danışmanı",
     "islamic development bank isdb 2027 burs programı",
     "istanbul photo awards 2027 fotoğraf yarışması",
-    "i stanbul cinécollective kapasite geliştirme programı"
+    "i stanbul cinécollective kapasite geliştirme programı",
+    "letonya'da inclusionpils erasmus eğitim programı",
+    "woods hole yaz öğrenci bursu ve araştırma programı 2027",
+    "sivas bilim ve teknoloji üniversitesi sözleşmeli personel alımı",
+    "baykar 2027 yaz dönemi staj programı",
+    "alanya alaaddin keykubat üniversitesi sözleşmeli personel alımı",
+    "madrid i spanya 5 günlük erasmus dijital i novasyon eğitimi",
+    "avusturya'da 6 aylık esc gönüllülük projesi",
+    "tcdd müfettiş yardımcısı alımı"
   ]
 }
