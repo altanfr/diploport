@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://careers.microsoft.com/v2/global/en/datacenteracademy.html",
+    "category": "egitim",
+    "country_tr": "Çok ülkeli",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Belirtilmemiş",
+    "highlights_tr": [
+      "Ücretsiz BT eğitimi ve pratik deneyim",
+      "Mentorluk ve kariyer fırsatları",
+      "Dünya çapında katılımcı kurumlar"
+    ],
+    "id": "345990a0e1d4",
+    "image": "images/345990a0e1d4.jpg",
+    "organization": "Microsoft",
+    "published_at": "2026-12-09T12:46:29.431887+00:00",
+    "summary_tr": "Microsoft Datacenter Academy, BT, bulut bilişim ve veri merkezi operasyonlarında kariyer hedefleyenlere yönelik ücretsiz eğitim, mentorluk ve staj fırsatları sunar. Program, pratik laboratuvar deneyimi ve sektörle bağlantı kurma imkanı sağlar.",
+    "thumb": "images/t/345990a0e1d4.jpg",
+    "title_tr": "Microsoft Datacenter Academy ile Ücretsiz BT Eğitimi"
+  },
+  {
     "apply_url": "https://www.siemens.com/tr-tr/",
     "category": "is",
     "country_tr": "Türkiye",

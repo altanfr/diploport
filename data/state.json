@@ -483,7 +483,12 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
     "platform.eig.ist/activities/a11",
     "genclikcalismalari.org/ilan/esc-1646-avusturya-gonulluluk-faaliyeti-katilimci-cagrisi",
-    "kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f"
+    "kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+    "jobs.greenclimate.fund/en/sites/CX_1001/jobs?_gl=1%2Arsgwbq%2A_ga%2ANDg3MTk4MDExLjE3ODg2OTE5NTM.%2A_ga_1G93H3NSBL%2AczE3OTY4MTgzMzUkbzIkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw%2A_ga_R4E8SRK8JR%2AczE3OTY4MTgzMzUkbzMkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw&keyword=internship&mode=location",
+    "youth.europa.eu/solidarity/opportunity/55520_en",
+    "youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1",
+    "kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+    "genclikcalismalari.org/ilan/esc-1648-litvanya-gonulluluk-faaliyeti-katilimci-cagrisi"
   ],
   "outbox": [
     {
@@ -665,6 +670,16 @@
       "source": "Youthall",
       "title": "Siemens Türkiye Engelli Öğrenciler İçin Yarı Zamanlı Çalışma",
       "ts": "2026-12-08T13:12:19.445326+00:00"
+    },
+    {
+      "apply_url": "https://careers.microsoft.com/v2/global/en/datacenteracademy.html",
+      "attempts": 0,
+      "caption": "Microsoft Datacenter Academy ile Ücretsiz BT Eğitimi\n\nMicrosoft Datacenter Academy, BT, bulut bilişim ve veri merkezi operasyonlarında kariyer hedefleyenlere yönelik ücretsiz eğitim, mentorluk ve staj fırsatları sunar. Program, pratik laboratuvar deneyimi ve sektörle bağlantı kurma imkanı sağlar.\n\n- Ücretsiz BT eğitimi ve pratik deneyim\n- Mentorluk ve kariyer fırsatları\n- Dünya çapında katılımcı kurumlar\n\nBaşvuru: https://careers.microsoft.com/v2/global/en/datacenteracademy.html\nTüm fırsatlar: https://diploport.dev/#345990a0e1d4\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "345990a0e1d4",
+      "photo_query": "logo: Microsoft (Vikipedi (tr) sayfa logosu)",
+      "source": "Opportunities For Youth",
+      "title": "Microsoft Datacenter Academy ile Ücretsiz BT Eğitimi",
+      "ts": "2026-12-09T12:46:29.462998+00:00"
     }
   ],
   "pending": {
@@ -1633,33 +1648,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://www.svri.org/svri-early-career-research-fellowships/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "Applications are open to eligible researchers from low- and middle-income countries",
-      "fee_required": false,
-      "funding_tr": "17.000$ - 20.500$ arası destek",
-      "highlights_tr": [
-        "Doktora ve doktora sonrası araştırmacılar için",
-        "2 yıla kadar süreli araştırma desteği",
-        "Kadın ve çocuklara yönelik şiddet odaklı"
-      ],
-      "id": "7bc29adf8325",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Sexual Violence Research Initiative",
-      "organization_domain": "svri.org",
-      "queued_at": "2026-11-25T04:54:07.774682+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/svri-early-career-research-fellowships-2027-fully-funded-doctoral-and-postdoctoral-research-opportunities-worth-up-to-20500-for-researchers-in-low-and-middle-income-countries/",
-      "summary_tr": "SVRI, düşük ve orta gelirli ülkelerdeki araştırmacılar için kadın ve çocuklara yönelik şiddet üzerine doktora ve doktora sonrası araştırma bursları sunmaktadır.",
-      "title_tr": "SVRI Doktora ve Doktora Sonrası Araştırma Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://www.emjm-imaging.eu/application-and-admission/",
       "category": "egitim",
@@ -1735,37 +1723,6 @@
       "title_tr": "Norm Holding DigiConnect Online Gelişim Programı 2027 Kış",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://careers.microsoft.com/v2/global/en/datacenteracademy.html",
-      "category": "egitim",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "The Datacenter Academy operates through a network of participating institutions and locations worldwide",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Ücretsiz BT eğitimi ve pratik deneyim",
-        "Mentorluk ve kariyer fırsatları",
-        "Dünya çapında katılımcı kurumlar"
-      ],
-      "id": "345990a0e1d4",
-      "image_queries": [
-        "Microsoft datacenter interior",
-        "Worldwide IT training",
-        "Technology education"
-      ],
-      "is_opportunity": true,
-      "organization": "Microsoft",
-      "organization_domain": "microsoft.com",
-      "queued_at": "2026-11-25T15:33:14.587872+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/25/microsoft-datacenter-academy-2026-free-it-training-hands-on-datacenter-experience-mentorship-internships-scholarships-and-career-opportunities/",
-      "summary_tr": "Microsoft Datacenter Academy, BT, bulut bilişim ve veri merkezi operasyonlarında kariyer hedefleyenlere yönelik ücretsiz eğitim, mentorluk ve staj fırsatları sunar. Program, pratik laboratuvar deneyimi ve sektörle bağlantı kurma imkanı sağlar.",
-      "title_tr": "Microsoft Datacenter Academy ile Ücretsiz BT Eğitimi",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -4282,6 +4239,151 @@
       "title_tr": "TCDD Müfettiş Yardımcısı Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://jobs.greenclimate.fund/en/sites/CX_1001/jobs?_gl=1%2Arsgwbq%2A_ga%2ANDg3MTk4MDExLjE3ODg2OTE5NTM.%2A_ga_1G93H3NSBL%2AczE3OTY4MTgzMzUkbzIkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw%2A_ga_R4E8SRK8JR%2AczE3OTY4MTgzMzUkbzMkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw&keyword=internship&mode=location",
+      "category": "staj",
+      "country_tr": "Güney Kore",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "The GCF aims to attract candidates from diverse backgrounds and nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (aylık 1600 USD, uçak bileti ve sağlık sigortası)",
+      "highlights_tr": [
+        "Aylık 1600 USD maaş ve ulaşım desteği",
+        "6 ay süreli staj imkanı",
+        "Yüksek lisans ve doktora öğrencilerine açık"
+      ],
+      "id": "58378450ce8f",
+      "is_opportunity": true,
+      "organization": "Green Climate Fund",
+      "organization_domain": "greenclimate.fund",
+      "queued_at": "2026-12-09T12:41:56.767247+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/gcf-internship-2027-south-korea/",
+      "summary_tr": "Güney Kore'nin Incheon şehrinde bulunan Green Climate Fund merkezinde 6 ay sürecek, yüksek lisans ve doktora öğrencilerine veya yeni mezunlara yönelik tam kapsamlı staj programı.",
+      "title_tr": "Green Climate Fund (GCF) 2027 Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55520_en",
+      "category": "gonulluluk",
+      "country_tr": "Portekiz",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Türk vatandaşlarının Yeşil Pasaport, AB Pasaportu veya geçerli Schengen vizesine sahip olması gerekmektedir.",
+      "fee_required": false,
+      "funding_tr": "Konaklama ve temel imkanlar karşılanır",
+      "highlights_tr": [
+        "Yaş aralığı: 18-30",
+        "Proje yeri: Barcelos, Portekiz",
+        "Son başvuru tarihi: 31 Aralık 2026"
+      ],
+      "id": "3f95dbed2938",
+      "image_queries": [
+        "Barcelos Portugal city street",
+        "Portugal European volunteers outdoors",
+        "volunteers working in community garden"
+      ],
+      "is_opportunity": true,
+      "organization": "IAFA",
+      "organization_domain": "",
+      "queued_at": "2026-12-09T12:45:35.209763+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/portekizde-uzun-donem-esc-gonulluluk-projesi-basvurularinizi-bekliyor/",
+      "summary_tr": "Portekiz'in Barcelos kentinde düzenlenecek 38 günlük ESC gönüllülük projesi katılımcılarını bekliyor.",
+      "title_tr": "Portekiz'de Uzun Dönem ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "İlk dönemde Türkiye genelinde 30-40 marka elçisiyle başlıyoruz.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "6 aylık kampüs elçiliği programı",
+        "Türkiye genelinde 30-40 elçi",
+        "Kahve ve ikram ayrıcalıkları"
+      ],
+      "id": "667c867b6a24",
+      "is_opportunity": true,
+      "organization": "Nevada Coffee",
+      "organization_domain": "",
+      "queued_at": "2026-12-09T12:45:41.498294+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
+      "summary_tr": "Nevada Coffee'nin 6 aylık kampüs elçiliği programı, üniversite öğrencilerine pazarlama ve iletişim süreçlerini deneyimleme fırsatı sunar.",
+      "title_tr": "Nevada Kampüs Elçiliği Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaş",
+      "highlights_tr": [
+        "Munzur Üniversitesi kadrosu",
+        "4-B sözleşmeli pozisyon",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "84f69475909b",
+      "is_opportunity": true,
+      "organization": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "munzur.edu.tr",
+      "queued_at": "2026-12-09T12:46:00.482995+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+      "summary_tr": "Munzur Üniversitesi Rektörlüğü tarafından 4-B sözleşmeli personel alımı yapılacağı duyuruldu. Başvurular Kariyer Kapısı üzerinden alınmaktadır.",
+      "title_tr": "Munzur Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://genclikcalismalari.org/ilan/esc-1648-litvanya-gonulluluk-faaliyeti-katilimci-cagrisi/",
+      "category": "gonulluluk",
+      "country_tr": "Litvanya",
+      "deadline": "2026-12-11",
+      "eligibility_evidence": "Projeye, Türkiye Cumhuriyeti vatandaşı olan 18-30 yaş arası (bu yaşlar dahil) herkes başvurabilir.",
+      "fee_required": false,
+      "funding_tr": "Tam burs",
+      "highlights_tr": [
+        "Yaş aralığı: 18-30",
+        "Süre: 24.01.2027 – 24.01.2028",
+        "Yer: Vilnius, Litvanya"
+      ],
+      "id": "e759216ede9f",
+      "image_queries": [
+        "Vilnius Lithuania city street",
+        "Lithuania volunteers working",
+        "European volunteers smiling"
+      ],
+      "is_opportunity": true,
+      "organization": "Pi Gençlik Derneği",
+      "organization_domain": "pigenclikdernegi.org",
+      "queued_at": "2026-12-09T12:46:19.834685+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/litvanyada-uzun-donem-esc-gonulluluk-projesi-katilimci-cagrisi-2/",
+      "summary_tr": "Litvanya'nın Vilnius şehrinde gerçekleştirilecek 1 yıllık European Solidarity Corps gönüllülük projesi için katılımcı aranmaktadır.",
+      "title_tr": "Litvanya'da Uzun Dönem ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4542,6 +4644,12 @@
       "status": "expired",
       "title": "Michigan Justice Fund Program Manager Pozisyonu",
       "ts": "2026-11-20T03:06:15.153580+00:00"
+    },
+    "0c1d3b3c5cad": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Karayolları Genel Müdürlüğü Müfettiş Yardımcısı Alımı Yapacak",
+      "ts": "2026-12-09T12:46:06.589951+00:00"
     },
     "0c635f447437": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -5491,6 +5599,12 @@
       "title": "Özkaraduman İnşaat Burs Başvuru Duyurusu",
       "ts": "2026-10-29T09:48:17.218454+00:00"
     },
+    "3f95dbed2938": {
+      "reason": "",
+      "status": "queued",
+      "title": "Portekiz'de Uzun Dönem ESC Gönüllülük Projesi",
+      "ts": "2026-12-09T12:45:35.209787+00:00"
+    },
     "405630d9298e": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -5598,6 +5712,12 @@
       "status": "expired",
       "title": "OECD Geçici Genç Politika Analisti Pozisyonu",
       "ts": "2026-12-05T01:45:50.331168+00:00"
+    },
+    "449f91fe7d3c": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcısı Alımı Duyurusu",
+      "ts": "2026-12-09T12:46:12.787363+00:00"
     },
     "455ec206e4ec": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5748,6 +5868,12 @@
       "status": "rejected",
       "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and ",
       "ts": "2026-11-26T09:31:25.003389+00:00"
+    },
+    "4a8881e01918": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Organizasyonel Güçlenme Fonu’nun Üçüncü Dönemi Başvuruları Açıldı",
+      "ts": "2026-12-09T12:46:26.066759+00:00"
     },
     "4b35840e79dc": {
       "reason": "",
@@ -5994,6 +6120,12 @@
       "status": "rejected",
       "title": "University of Gothenburg Opens Applications for Up to Six Fully Funded PhD Positions in Economics in Sweden for 2027",
       "ts": "2026-11-26T19:35:30.853219+00:00"
+    },
+    "58378450ce8f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Green Climate Fund (GCF) 2027 Staj Programı",
+      "ts": "2026-12-09T12:41:56.767268+00:00"
     },
     "587f4385946a": {
       "reason": "",
@@ -6276,6 +6408,12 @@
       "status": "expired",
       "title": "WHO/Europe Sosyal Medya, Yapay Zeka ve Gençlik Ruh Sağlığı Topluluğu",
       "ts": "2026-12-01T01:52:14.635371+00:00"
+    },
+    "667c867b6a24": {
+      "reason": "",
+      "status": "queued",
+      "title": "Nevada Kampüs Elçiliği Programı",
+      "ts": "2026-12-09T12:45:41.498315+00:00"
     },
     "6684ea835adb": {
       "reason": "bekleme süresi doldu",
@@ -6644,10 +6782,10 @@
       "ts": "2026-11-28T03:52:45.269715+00:00"
     },
     "7bc29adf8325": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "SVRI Doktora ve Doktora Sonrası Araştırma Bursu",
-      "ts": "2026-11-25T04:54:07.774703+00:00"
+      "ts": "2026-12-09T12:41:19.936518+00:00"
     },
     "7c639c8f43a3": {
       "reason": "Türkiye'ye kapalı: The recruitment is open to individuals in six Nigerian states and locations: Lagos, Kano, the Federal Capital Territory ",
@@ -6822,6 +6960,12 @@
       "status": "queued",
       "title": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
       "ts": "2026-12-08T01:54:59.743175+00:00"
+    },
+    "84f69475909b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Munzur Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-09T12:46:00.483018+00:00"
     },
     "8529ed92dfdc": {
       "reason": "bekleme süresi doldu",
@@ -8287,6 +8431,12 @@
       "title": "2027 Burak Özgüner Öğrenci Teşvik Bursu",
       "ts": "2026-11-27T21:15:29.873516+00:00"
     },
+    "d5e5ec64414e": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "WIPO Young Experts Program 2027-28 in Switzerland | Fully Funded",
+      "ts": "2026-12-09T12:45:28.349658+00:00"
+    },
     "d757d2a29201": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8574,6 +8724,12 @@
       "status": "rejected",
       "title": "University of Ghana–University of Manchester Fully Funded Dual PhD Scholarships 2027 in Development Studies: 9 Scholarsh",
       "ts": "2026-11-25T04:54:34.035713+00:00"
+    },
+    "e759216ede9f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Litvanya'da Uzun Dönem ESC Gönüllülük Projesi",
+      "ts": "2026-12-09T12:46:19.834707+00:00"
     },
     "e7739ad2c3aa": {
       "reason": "Türkiye'ye kapalı: However, an important eligibility restriction applies: applicants must be United States citizens or permanent residents ",
@@ -9016,11 +9172,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "nus amgen scholars program 2027 singapur",
-    "terra future labs girişimcilik programı",
-    "zafer kalkınma ajansı uzman personel alımı",
-    "new generation leaders summit 2027 tayland",
-    "berlin school of economics doktora programı 2027",
     "procter gamble i nsan kaynakları yöneticisi i şe alım",
     "karabağlar belediyesi çevre mühendisi alımı",
     "ayfn kış kore kültür kampı 2027 tam burslu",
@@ -9415,6 +9566,11 @@
     "alanya alaaddin keykubat üniversitesi sözleşmeli personel alımı",
     "madrid i spanya 5 günlük erasmus dijital i novasyon eğitimi",
     "avusturya'da 6 aylık esc gönüllülük projesi",
-    "tcdd müfettiş yardımcısı alımı"
+    "tcdd müfettiş yardımcısı alımı",
+    "green climate fund gcf 2027 staj programı",
+    "portekiz'de uzun dönem esc gönüllülük projesi",
+    "nevada kampüs elçiliği programı",
+    "munzur üniversitesi sözleşmeli personel alımı",
+    "litvanya'da uzun dönem esc gönüllülük projesi"
   ]
 }
