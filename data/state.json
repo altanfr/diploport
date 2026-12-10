@@ -496,7 +496,14 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
     "headwayinstitute.org/global-youth-convention-2027-berlin/ref/90",
     "icdf.org.tw/wSite/ct?xItem=12507&ctNode=31564&mp=2",
-    "apply.mykaleidoscope.com/program/OWUSS27"
+    "apply.mykaleidoscope.com/program/OWUSS27",
+    "nexuspolicyinstitute.org/nexus-youth-exchange-2027",
+    "economicsandpeace.org/training/iep-ambassador-program",
+    "app.casc.cam.ac.uk/fas_live/default.aspx?ReturnUrl=%2Ffas_live%2F%3Fcmp%3D14557%26ckck%3D508361881%26furl%3Dcrasshecf%2F&cmp=14557&ckck=508361881&furl=crasshecf%2F",
+    "youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9",
+    "unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
+    "education-programmes.web.cern.ch/teacher-programme-faq",
+    "mastergeotech.info/how-to-apply/on-line-application"
   ],
   "outbox": [
     {
@@ -1049,6 +1056,39 @@
       "unclear_reason_tr": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair açık bir ifade bulunmamaktadır; sadece Kuzey Amerika bursu ve Avrupa/Avustralya burslarının verilmeyeceği belirtilmiştir.",
       "visual_kind": "institution"
     },
+    "798d060b4366": {
+      "apply_link_id": 1,
+      "apply_url": "https://mastergeotech.info/how-to-apply/on-line-application/",
+      "category": "burs",
+      "country_tr": "Almanya, Portekiz, İspanya",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "The Erasmus Mundus scholarship is designed for international students interested in geographic information systems, geoinformatics, geography, environmental planning, and related fields.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (aylık 1.400€ ödenek, okul ücreti ve sigorta dahil)",
+      "highlights_tr": [
+        "18 ay süreli tam burslu yüksek lisans programı",
+        "Aylık 1.400€ yaşam ödeneği ve okul ücreti muafiyeti",
+        "Almanya, Portekiz ve İspanya'da eğitim imkanı"
+      ],
+      "id": "798d060b4366",
+      "image_queries": [
+        "European university campus",
+        "Germany university students",
+        "students studying together"
+      ],
+      "is_opportunity": true,
+      "message_id": 227,
+      "organization": "Erasmus Mundus",
+      "organization_domain": "mastergeotech.info",
+      "queued_at": "2026-12-10T19:38:17.795997+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-geotech-scholarship/",
+      "summary_tr": "Erasmus Mundus GEOTECH programı, Almanya, Portekiz ve İspanya'daki üniversitelerde Coğrafi Bilgi Teknolojileri alanında 18 aylık tam burslu yüksek lisans imkanı sunmaktadır.",
+      "title_tr": "Erasmus Mundus GEOTECH Yüksek Lisans Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
+    },
     "79fd608c7d20": {
       "apply_link_id": 1,
       "apply_url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions/",
@@ -1105,32 +1145,66 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "8dc95d30d1ab": {
+    "7e317cf99d38": {
       "apply_link_id": 3,
-      "apply_url": "https://www.ugent.be/nl/onderzoek/financiering/bof/dos/call.pdf",
-      "category": "burs",
-      "country_tr": "Belçika",
-      "deadline": "2027-02-09",
-      "eligibility_evidence": "Ghent University awards 15 PhD sandwich scholarships annually to outstanding candidates from selected Global South countries.",
+      "apply_url": "https://www.economicsandpeace.org/training/iep-ambassador-program/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "The programme welcomes individuals from around the world.",
       "fee_required": false,
-      "funding_tr": "Tam burs",
+      "funding_tr": "Ücretsiz",
       "highlights_tr": [
-        "48 ay süreli doktora araştırması",
-        "Belçika ve kendi ülkesinde araştırma",
-        "Global South ülkeleri için"
+        "6 haftalık online eğitim programı",
+        "Her seviyeden katılımcıya açık",
+        "Uluslararası barış elçileri ağına katılım"
       ],
-      "id": "8dc95d30d1ab",
+      "id": "7e317cf99d38",
+      "image_queries": [],
       "is_opportunity": true,
-      "message_id": 165,
-      "organization": "Ghent University",
-      "organization_domain": "ugent.be",
-      "queued_at": "2026-12-03T18:10:42.541819+00:00",
+      "message_id": 224,
+      "organization": "Institute for Economics & Peace",
+      "organization_domain": "economicsandpeace.org",
+      "queued_at": "2026-12-10T19:37:08.968317+00:00",
       "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
-      "summary_tr": "Ghent Üniversitesi, Global South ülkelerinden adaylar için 2027 yılı doktora bursları başvurularını kabul ediyor. Burs, Belçika'da doktora araştırması yapma ve ev sahibi ülkede ortak üniversite ile işbirliği yapma fırsatı sunuyor.",
-      "title_tr": "Ghent Üniversitesi Doktora Bursları (Global South)",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Türkiye'nin 'Global South' ülkeleri listesinde olup olmadığı belirtilmemiş.",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/10/iep-ambassador-program-join-a-global-movement-for-peacebuilding-and-community-impact-through-a-six-week-international-programme/",
+      "summary_tr": "Institute for Economics & Peace tarafından düzenlenen, katılımcılara barış araştırmaları, metodolojileri ve iletişim becerileri kazandırmayı amaçlayan 6 haftalık uluslararası bir eğitim programıdır.",
+      "title_tr": "IEP Ambassador Program: Barış İnşası ve Toplumsal Etki Eğitimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "88eba801001c": {
+      "apply_link_id": 1,
+      "apply_url": "https://education-programmes.web.cern.ch/teacher-programme-faq/",
+      "category": "egitim",
+      "country_tr": "İsviçre",
+      "deadline": "2027-01-11",
+      "eligibility_evidence": "CERN welcomes teachers from around the world who are interested in learning more about particle physics and engineering and who can participate fully in the programme.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "STEM branşlarında aktif öğretmenlik şartı",
+        "İyi derecede İngilizce bilgisi gereklidir",
+        "İki haftalık yoğun profesyonel gelişim"
+      ],
+      "id": "88eba801001c",
+      "image_queries": [
+        "CERN laboratory facility",
+        "Switzerland science research",
+        "teachers in laboratory"
+      ],
+      "is_opportunity": true,
+      "message_id": 226,
+      "organization": "CERN",
+      "organization_domain": "cern.ch",
+      "queued_at": "2026-12-10T19:38:03.720727+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/10/cern-international-high-school-teacher-programme-2027-apply-for-a-two-week-professional-development-experience-in-particle-physics-and-engineering-in-switzerland/",
+      "summary_tr": "CERN, STEM branşlarında görev yapan lise öğretmenlerine yönelik iki haftalık profesyonel gelişim programı düzenliyor. Program, parçacık fiziği ve mühendislik konularında atölye ve laboratuvar çalışmaları içeriyor.",
+      "title_tr": "CERN Uluslararası Lise Öğretmenleri Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
     "b0c8fcbea5da": {
@@ -1374,35 +1448,68 @@
       "unclear_reason_tr": "Metinde Türkiye'nin katılımcı ülkeler listesinde olup olmadığı belirtilmemiştir.",
       "visual_kind": "scene"
     },
-    "e353f92db1a0": {
+    "e70ecf10ffad": {
       "apply_link_id": 1,
-      "apply_url": "https://resco-master.eu/admission/deadlines/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-02-28",
-      "eligibility_evidence": "This international scholarship is funded by the European Commission under the Erasmus+ Programme.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu, aylık 1400€",
+      "apply_url": "https://www.nexuspolicyinstitute.org/nexus-youth-exchange-2027",
+      "category": "egitim",
+      "country_tr": "İtalya",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all nationalities can explore the program.",
+      "fee_required": true,
+      "funding_tr": "Tam ve kısmi burs imkanları",
       "highlights_tr": [
-        "Tam burslu, 24 ay boyunca 1400€/ay",
-        "Macaristan, İspanya, Portekiz, Fransa'da eğitim",
-        "4 farklı Avrupa üniversitesinden 4 master derecesi"
+        "16 yaş ve üzeri herkes başvurabilir",
+        "Ulaşım, konaklama ve yemek desteği",
+        "Liderlik ve kültürel değişim odaklı"
       ],
-      "id": "e353f92db1a0",
+      "id": "e70ecf10ffad",
       "image_queries": [
-        "Europe university campus",
-        "Erasmus scholarship students",
-        "European education"
+        "Milan Italy city",
+        "Italy youth exchange",
+        "international students meeting"
       ],
       "is_opportunity": true,
-      "message_id": 166,
-      "organization": "Erasmus Mundus",
-      "organization_domain": "ec.europa.eu",
-      "queued_at": "2026-12-03T18:11:49.158873+00:00",
+      "message_id": 223,
+      "organization": "Nexus Public Policy Institute",
+      "organization_domain": "nexuspolicyinstitute.org",
+      "queued_at": "2026-12-10T19:37:02.209927+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/nexus-youth-exchange-2027/",
+      "summary_tr": "Nexus Public Policy Institute tarafından Milano'da düzenlenen 4 günlük uluslararası gençlik değişimi ve liderlik programı.",
+      "title_tr": "Nexus Youth Exchange 2027 - İtalya",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
+    },
+    "f8029a4a3c36": {
+      "apply_link_id": 3,
+      "apply_url": "https://app.casc.cam.ac.uk/fas_live/default.aspx?ReturnUrl=%2Ffas_live%2F%3Fcmp%3D14557%26ckck%3D508361881%26furl%3Dcrasshecf%2F&cmp=14557&ckck=508361881&furl=crasshecf%2F",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "If you are an international student aspiring to build a leading career, then the Cambridge Early Career Fellowships 2027 is an exciting opportunity.",
+      "fee_required": false,
+      "funding_tr": "2500 Sterlin tutarında kısmi burs",
+      "highlights_tr": [
+        "2500 Sterlin tutarında destek",
+        "Akademik araştırma odaklı",
+        "Uluslararası başvuruya açık"
+      ],
+      "id": "f8029a4a3c36",
+      "image_queries": [
+        "University of Cambridge campus",
+        "UK university library",
+        "academic research library"
+      ],
+      "is_opportunity": true,
+      "message_id": 225,
+      "organization": "University of Cambridge",
+      "organization_domain": "cam.ac.uk",
+      "queued_at": "2026-12-10T19:37:31.863790+00:00",
       "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/resco-erasmus-mundus-scholarship/",
-      "summary_tr": "RESCO Erasmus Mundus Bursu, Avrupa'da 2 yıl süreli, tam burslu bir yüksek lisans programıdır. Öğrenciler Macaristan, İspanya, Portekiz ve Fransa'da eğitim alacak ve staj yapacaktır.",
-      "title_tr": "RESCO Erasmus Mundus Bursu 2027, Avrupa'da Eğitim",
+      "source_url": "https://www.opportunitiescircle.com/cambridge-early-career-fellowships/",
+      "summary_tr": "Cambridge Üniversitesi bünyesinde, sanat, beşeri ve sosyal bilimler alanlarında çalışan araştırmacılara yönelik 2500 Sterlin destek sağlayan bir araştırma bursu programıdır.",
+      "title_tr": "Cambridge Early Career Fellowships 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
@@ -1689,83 +1796,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://www.youthall.com/tr/sanipak/sanipak-kampus-elcisi-programi_18/",
-      "category": "diger",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Mentörlük, eğitim ve sertifika imkanı",
-      "highlights_tr": [
-        "Üniversite 2. ve 3. sınıf öğrencileri için",
-        "Profesyonellerle network ve mentörlük",
-        "Program sonunda katılım sertifikası"
-      ],
-      "id": "2b6a9790d8a8",
-      "is_opportunity": true,
-      "organization": "Sanipak",
-      "organization_domain": "sanipak.com.tr",
-      "queued_at": "2026-11-26T09:30:21.280792+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/sanipak/sanipak-kampus-elcisi-programi_18/",
-      "summary_tr": "Sanipak, üniversitelerin 2. ve 3. sınıflarında okuyan, kulüp faaliyetlerinde aktif öğrencileri kampüs elçisi olarak arıyor.",
-      "title_tr": "Sanipak Kampüs Elçisi Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://whoacademy.org/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "The WHO Academy aims to build a healthier world by making world-class health education accessible to people regardless of their geographical location.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Dünya genelinde herkese açık",
-        "Tamamen ücretsiz online eğitim",
-        "Kanser önleme ve halk sağlığı odaklı"
-      ],
-      "id": "8a2d59964f97",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "World Health Organization",
-      "organization_domain": "who.int",
-      "queued_at": "2026-11-26T09:31:00.684897+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/26/who-academy-free-online-courses-2026-enroll-in-free-who-training-courses-and-gain-global-health-skills/",
-      "summary_tr": "Dünya Sağlık Örgütü (WHO) Akademisi, halk sağlığı, kanser önleme ve sağlık sistemleri gibi konularda dünya genelindeki öğrencilere ve profesyonellere yönelik ücretsiz online eğitimler sunmaktadır.",
-      "title_tr": "WHO Academy Ücretsiz Online Sağlık Kursları",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/BurganBank/burgan-finansal-kiralama-muhasebe-stajyeri_74/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Hafta içi 5 gün devam zorunluluğu",
-        "En az 6 ay süreli staj",
-        "Yeni mezunlar için uygun"
-      ],
-      "id": "7f5dede02a05",
-      "is_opportunity": true,
-      "organization": "Burgan Finansal Kiralama",
-      "organization_domain": "",
-      "queued_at": "2026-11-26T19:35:50.428291+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/BurganBank/burgan-finansal-kiralama-muhasebe-stajyeri_74/",
-      "summary_tr": "Burgan Finansal Kiralama bünyesinde, muhasebe biriminde görev alacak, hafta içi 5 gün devam edebilecek uzun dönem stajyer aranıyor.",
-      "title_tr": "Burgan Finansal Kiralama Muhasebe Stajyeri",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://youth.europa.eu/solidarity/opportunity/55340_en",
@@ -4253,6 +4283,63 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ulaşım masrafları karşılanır",
+      "highlights_tr": [
+        "Üniversite 3. ve 4. sınıf öğrencilerine açık",
+        "İstanbul'da yüz yüze gerçekleşecek",
+        "Sürdürülebilirlik odaklı vaka analizi"
+      ],
+      "id": "c12623df0df7",
+      "is_opportunity": true,
+      "organization": "TSKB",
+      "organization_domain": "tskb.com.tr",
+      "queued_at": "2026-12-10T19:37:50.793678+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/",
+      "summary_tr": "TSKB tarafından düzenlenen, üniversite öğrencilerinin sürdürülebilirlik konularında vaka analizi yapacağı ve profesyonellerle bir araya geleceği bir günlük atölye çalışmasıdır.",
+      "title_tr": "14. TSKB Sürdürülebilirlik Atölyesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2027-02-07",
+      "eligibility_evidence": "The Youth Empowerment Fellowship Türkiye 2027 is open to applicants from all countries.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (uçak bileti, konaklama ve yemekler dahil)",
+      "highlights_tr": [
+        "17-50 yaş arası başvuruya açık",
+        "Dil belgesi (IELTS/TOEFL) şartı yok",
+        "Ulaşım ve konaklama desteği sağlanıyor"
+      ],
+      "id": "5479eb7b9365",
+      "image_queries": [
+        "Istanbul city skyline",
+        "Turkey youth conference",
+        "international youth summit"
+      ],
+      "is_opportunity": true,
+      "organization": "UNU Global Health",
+      "organization_domain": "unu.edu",
+      "queued_at": "2026-12-10T19:37:57.003395+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/yef-turkiye-2027/",
+      "summary_tr": "İstanbul'da düzenlenecek olan Youth Empowerment Fellowship, 120 genç lideri, öğrenciyi ve profesyoneli bir araya getiren 4 günlük uluslararası bir programdır.",
+      "title_tr": "Youth Empowerment Fellowship Türkiye 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4537,6 +4624,12 @@
       "status": "queued",
       "title": "İsveç'te ESC Gönüllülük Projesi - Masraflar Karşılanıyor",
       "ts": "2026-12-03T18:11:42.555372+00:00"
+    },
+    "0e7dcc3a1a61": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Polonya , Starogard Gdanski : Kısa Dönem Erasmus+ Projesi",
+      "ts": "2026-12-10T19:38:10.179621+00:00"
     },
     "0f0bfa158a06": {
       "reason": "",
@@ -5079,10 +5172,10 @@
       "ts": "2026-11-16T20:59:14.686189+00:00"
     },
     "2b6a9790d8a8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Sanipak Kampüs Elçisi Programı",
-      "ts": "2026-11-26T09:30:21.280805+00:00"
+      "ts": "2026-12-10T19:36:41.265419+00:00"
     },
     "2b6f06743729": {
       "reason": "bekleme süresi doldu",
@@ -5906,6 +5999,12 @@
       "title": "Türkiye Şeker Fabrikaları A.Ş. Sözleşmeli Mühendis ve Tekniker Alımı",
       "ts": "2026-11-19T12:55:54.872162+00:00"
     },
+    "5479eb7b9365": {
+      "reason": "",
+      "status": "queued",
+      "title": "Youth Empowerment Fellowship Türkiye 2027",
+      "ts": "2026-12-10T19:37:57.003433+00:00"
+    },
     "5484b42a3419": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6632,6 +6731,12 @@
       "title": "Hyundai Ideathon Mimari Tasarım Fikir Yarışması",
       "ts": "2026-11-01T13:14:50.352836+00:00"
     },
+    "798d060b4366": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Erasmus Mundus GEOTECH Scholarship 2027 in Europe",
+      "ts": "2026-12-10T19:38:17.796016+00:00"
+    },
     "79f8ad5822c1": {
       "reason": "",
       "status": "published",
@@ -6710,6 +6815,12 @@
       "title": "Istanbul Photo Awards 2027 Fotoğraf Yarışması",
       "ts": "2026-12-08T13:12:04.224844+00:00"
     },
+    "7e317cf99d38": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "IEP Ambassador Program: Join a Global Movement for Peacebuilding and Community Impact Through a Six-Week International P",
+      "ts": "2026-12-10T19:37:08.968337+00:00"
+    },
     "7e64af0459a8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6735,10 +6846,10 @@
       "ts": "2026-11-21T01:29:19.067539+00:00"
     },
     "7f5dede02a05": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Burgan Finansal Kiralama Muhasebe Stajyeri",
-      "ts": "2026-11-26T19:35:50.428310+00:00"
+      "ts": "2026-12-10T19:36:41.265447+00:00"
     },
     "7ffbe6fb4e3b": {
       "reason": "bekleme süresi doldu",
@@ -6938,6 +7049,12 @@
       "title": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa | Master’s and PhD Funding, Monthly Stipends and Stud",
       "ts": "2026-12-07T01:51:30.574475+00:00"
     },
+    "88eba801001c": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "CERN International High-School Teacher Programme 2027: Apply for a Two-Week Professional Development Experience in Parti",
+      "ts": "2026-12-10T19:38:03.720747+00:00"
+    },
     "89ab8af4accc": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6951,10 +7068,10 @@
       "ts": "2026-12-01T01:52:14.635078+00:00"
     },
     "8a2d59964f97": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "WHO Academy Ücretsiz Online Sağlık Kursları",
-      "ts": "2026-11-26T09:31:00.684910+00:00"
+      "ts": "2026-12-10T19:36:41.265440+00:00"
     },
     "8a7bfe2b280f": {
       "reason": "Türkiye'ye kapalı: The startup must have its headquarters or operations in one of the following countries: France, Germany, Portugal, Spain",
@@ -7047,10 +7164,10 @@
       "ts": "2026-11-26T19:36:10.954704+00:00"
     },
     "8dc95d30d1ab": {
-      "reason": "Türkiye'nin 'Global South' ülkeleri listesinde olup olmadığı belirtilmemiş.",
-      "status": "pending",
-      "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Oppo",
-      "ts": "2026-12-03T18:10:42.541839+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Ghent Üniversitesi Doktora Bursları (Global South)",
+      "ts": "2026-12-10T19:36:41.265719+00:00"
     },
     "8e011d739f29": {
       "reason": "",
@@ -7982,6 +8099,12 @@
       "title": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
       "ts": "2026-11-23T12:22:17.444849+00:00"
     },
+    "c12623df0df7": {
+      "reason": "",
+      "status": "queued",
+      "title": "14. TSKB Sürdürülebilirlik Atölyesi",
+      "ts": "2026-12-10T19:37:50.793698+00:00"
+    },
     "c149a361ea84": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8084,6 +8207,12 @@
       "title": "LCW Dream Mimari Konsept Tasarım Yarışması",
       "ts": "2026-12-01T01:53:05.587480+00:00"
     },
+    "c5cc73120636": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Romanya’da ESC Gönüllülük Projesi Katılımcı Çağrısı",
+      "ts": "2026-12-10T19:37:44.210096+00:00"
+    },
     "c6362edfd6b3": {
       "reason": "",
       "status": "queued",
@@ -8125,6 +8254,12 @@
       "status": "rejected",
       "title": "KYOTO University Amgen Scholars Internship 2027 | Fully Funded",
       "ts": "2026-11-09T17:27:31.070351+00:00"
+    },
+    "ca2e6991ac62": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TEV İtalya Yurt Dışı Bursu: 26.335 Euro Eğitim Desteği",
+      "ts": "2026-12-10T19:37:23.972714+00:00"
     },
     "ca7b65d3e9b1": {
       "reason": "bekleme süresi doldu",
@@ -8577,10 +8712,10 @@
       "ts": "2026-11-11T06:05:16.301153+00:00"
     },
     "e353f92db1a0": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "RESCO Erasmus Mundus Scholarship 2027 in Europe | Fully Funded",
-      "ts": "2026-12-03T18:11:49.158894+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "RESCO Erasmus Mundus Bursu 2027, Avrupa'da Eğitim",
+      "ts": "2026-12-10T19:36:41.265737+00:00"
     },
     "e385ac26dfa0": {
       "reason": "bekleme süresi doldu",
@@ -8641,6 +8776,12 @@
       "status": "rejected",
       "title": "BBC Writers Open Call 2026–2027: Submit Your Original Drama or Comedy-Drama Script for BBC Writing Development Opportuni",
       "ts": "2026-11-17T03:48:11.043779+00:00"
+    },
+    "e70ecf10ffad": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
+      "ts": "2026-12-10T19:37:02.209949+00:00"
     },
     "e722d24486fd": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 1 aday link: reddit.com)",
@@ -8936,6 +9077,12 @@
       "title": "TCDD Müfettiş Yardımcısı Alımı",
       "ts": "2026-12-09T00:42:31.876873+00:00"
     },
+    "f8029a4a3c36": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Cambridge Early Career Fellowships 2027",
+      "ts": "2026-12-10T19:37:31.863809+00:00"
+    },
     "f8ca5d4840e8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9101,13 +9248,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "tübi tak 2247 c star lisans ve öğretmen burs programı",
-    "güneşin çocuklarını üşütmeyelim derneği bursu",
-    "27 i zmir uluslararası kısa film festivali",
-    "almanya'da esc gönüllülük projesi",
-    "crg uluslararası doktora programı 2027",
-    "ila talks uluslararası gönüllüler yılı ücretsiz webinar serisi",
-    "university of vienna hukuk fakültesi burs programı 2027",
     "university of nebraska at omaha'da kamu yönetimi doktora programı",
     "nyu küresel burs programları 2027 2028",
     "tog x starbucks ortak alan kasım ayı atölyeleri",
@@ -9500,6 +9640,13 @@
     "bursa teknik üniversitesi sözleşmeli destek personeli alımı",
     "global youth convention 2027 berlin",
     "taiwan icdf 2027 tam burslu lisans yüksek lisans ve doktora programı",
-    "our world underwater scholarship society owuss 2027 programları"
+    "our world underwater scholarship society owuss 2027 programları",
+    "nexus youth exchange 2027 i talya",
+    "iep ambassador program barış i nşası ve toplumsal etki eğitimi",
+    "cambridge early career fellowships 2027",
+    "14 tskb sürdürülebilirlik atölyesi",
+    "youth empowerment fellowship türkiye 2027",
+    "cern uluslararası lise öğretmenleri programı 2027",
+    "erasmus mundus geotech yüksek lisans bursu 2027"
   ]
 }
