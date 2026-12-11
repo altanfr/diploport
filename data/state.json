@@ -503,7 +503,12 @@
     "youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9",
     "unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
     "education-programmes.web.cern.ch/teacher-programme-faq",
-    "mastergeotech.info/how-to-apply/on-line-application"
+    "mastergeotech.info/how-to-apply/on-line-application",
+    "arboretum.harvard.edu/research/programs-and-opportunities/ashton-award-for-student-research",
+    "kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+    "kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+    "tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu",
+    "kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087"
   ],
   "outbox": [
     {
@@ -695,6 +700,16 @@
       "source": "Opportunities For Youth",
       "title": "Microsoft Datacenter Academy ile Ücretsiz BT Eğitimi",
       "ts": "2026-12-09T12:46:29.462998+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc-Offg5X-kJCxdZpEMfuW9p9PEbG2ATMrelGpsIUnIVKGVug/viewform",
+      "attempts": 0,
+      "caption": "Mısır, İskenderiye: 30 Günlük Avrupa Dayanışma Programı (ESC)\n\nMısır'ın İskenderiye şehrinde Bubinga Agency ev sahipliğinde gerçekleşecek 30 günlük ESC gönüllülük projesi; kültürlerarası iletişim, sosyal medya ve yerel topluluk etkinliklerini kapsıyor.\n\n- 18-30 yaş arası gençler için\n- 30 gün süreli gönüllülük projesi\n- Konaklama ve yemek masrafları karşılanıyor\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLSc-Offg5X-kJCxdZpEMfuW9p9PEbG2ATMrelGpsIUnIVKGVug/viewform\nTüm fırsatlar: https://diploport.dev/#2056826ff38d\n\nGörsel: ammar sabaa / Unsplash\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "2056826ff38d",
+      "photo_query": "Alexandria Egypt city",
+      "source": "Erasmusgram",
+      "title": "Mısır, İskenderiye: 30 Günlük Avrupa Dayanışma Programı (ESC)",
+      "ts": "2026-12-11T10:12:32.997149+00:00"
     }
   ],
   "pending": {
@@ -819,6 +834,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "4bc3aad2d65f": {
+      "apply_link_id": 1,
+      "apply_url": "https://arboretum.harvard.edu/research/programs-and-opportunities/ashton-award-for-student-research/",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-01-25",
+      "eligibility_evidence": "This international award is open to all nationalities and is not limited to just US citizens or the Universities in the USA.",
+      "fee_required": false,
+      "funding_tr": "4000$",
+      "highlights_tr": [
+        "Tüm uluslara açık",
+        "Lisans ve lisansüstü öğrencileri",
+        "4000$ burs imkanı"
+      ],
+      "id": "4bc3aad2d65f",
+      "image_queries": [
+        "Arnold Arboretum Harvard University",
+        "USA university research",
+        "forest biology research"
+      ],
+      "is_opportunity": true,
+      "message_id": 230,
+      "organization": "Arnold Arboretum of Harvard University",
+      "organization_domain": "harvard.edu",
+      "queued_at": "2026-12-11T10:11:26.821079+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/ashton-award-for-student-research/",
+      "summary_tr": "Ashton Araştırma Bursu, Asya tropikal orman biyolojisi üzerine çalışan lisans ve lisansüstü öğrencilerine yöneliktir. Burs, araştırma masrafları için 4000$ sağlar.",
+      "title_tr": "Ashton Araştırma Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "institution"
     },
     "4e5eed7dbb99": {
       "apply_link_id": 1,
@@ -1239,34 +1287,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
-    },
-    "b9fea5405100": {
-      "apply_link_id": 1,
-      "apply_url": "https://aspeninstitute.tfaforms.net/5146878",
-      "category": "egitim",
-      "country_tr": "ABD",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Bir yıllık liderlik geliştirme programı",
-        "Aspen Güvenlik Forumlarına katılım imkanı",
-        "Dış politika uzmanları ile doğrudan etkileşim"
-      ],
-      "id": "b9fea5405100",
-      "is_opportunity": true,
-      "message_id": 169,
-      "organization": "Aspen Strategy Group",
-      "organization_domain": "aspeninstitute.org",
-      "queued_at": "2026-12-04T09:55:53.105165+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/03/aspen-strategy-group-rising-leaders-program-a-year-long-leadership-development-opportunity-for-emerging-foreign-policy-and-national-security-leaders/",
-      "summary_tr": "Aspen Strategy Group tarafından düzenlenen bu bir yıllık program, ulusal güvenlik ve dış politika alanında çalışan genç profesyonellerin liderlik becerilerini geliştirmeyi ve profesyonel ağlarını genişletmeyi amaçlamaktadır.",
-      "title_tr": "Aspen Strategy Group Rising Leaders Program",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın hangi ülkelerden başvuru kabul ettiğine dair açık bir bilgi metinde yer almamaktadır.",
-      "visual_kind": "institution"
     },
     "bf8e5b3ecda3": {
       "apply_link_id": 1,
@@ -1798,113 +1818,6 @@
   "queue": [
     {
       "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55340_en",
-      "category": "gonulluluk",
-      "country_tr": "Polonya",
-      "deadline": "2026-12-14",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek desteği ve cep harçlığı karşılanır",
-      "highlights_tr": [
-        "1 Nisan - 30 Eylül 2027 tarihleri arasında",
-        "Konaklama, yemek ve ulaşım desteği sağlanıyor",
-        "Doğa koruma ve çevre eğitimi alanında çalışma"
-      ],
-      "id": "2314e1f963db",
-      "is_opportunity": true,
-      "organization": "Świętokrzyskie ve Nida Nehri Peyzaj Parkları Kompleksi",
-      "organization_domain": "",
-      "queued_at": "2026-11-26T19:36:43.720929+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/katilimci-cagrisi-polonyada-6-aylik-esc-gonulluluk-projesi/",
-      "summary_tr": "Polonya'da bulunan Çevre Eğitimi Merkezi'nde doğa koruma, biyoçeşitlilik araştırmaları ve çevre eğitimi alanlarında 6 ay boyunca görev alacak 4 gönüllü aranıyor.",
-      "title_tr": "Polonya’da 6 Aylık ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.ifturquie.org/haber/programme-assistant-de-langue-turque-en-france-2027/",
-      "category": "staj",
-      "country_tr": "Fransa",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "Ortaöğretim ve yükseköğrenim eğitiminin büyük bölümünü Türkiye’de tamamlamış olmak;",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "20-35 yaş aralığı",
-        "En az B1 düzeyinde Fransızca",
-        "1 Ekim 2027 - 30 Nisan 2028 arası"
-      ],
-      "id": "320c1306d93b",
-      "is_opportunity": true,
-      "organization": "Institut Français Türkiye",
-      "organization_domain": "ifturquie.org",
-      "queued_at": "2026-11-27T02:49:13.441255+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/fransada-turkce-dil-asistanligi-programina-katilma-firsati/",
-      "summary_tr": "Fransa'daki okullarda Türkçe dil asistanlığı yapmak isteyen, 20-35 yaş arası, lisans 3. veya 4. sınıf öğrencisi adaylar için başvuru süreci başladı.",
-      "title_tr": "Fransa'da Türkçe Dil Asistanlığı Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Sözleşmeli bilişim personeli pozisyonu",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Türkiye Cumhuriyeti vatandaşlarına açık"
-      ],
-      "icon": "landmark",
-      "id": "efdffad15290",
-      "is_opportunity": true,
-      "organization": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "selcuk.edu.tr",
-      "queued_at": "2026-11-27T02:49:38.408448+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
-      "summary_tr": "Selçuk Üniversitesi Rektörlüğü bünyesinde sözleşmeli bilişim personeli alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Selçuk Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.eit.europa.eu/our-activities/opportunities/catalyse-neb-2027-open-call",
-      "category": "hibe",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "Avrupa Birliği üye ülkelerinde, programa uygun denizaşırı ülkelerde veya Horizon Europe Programı’nın 3. Sütunu kapsamında ilişkili üçüncü ülkelerde kurulmuş olmak.",
-      "fee_required": false,
-      "funding_tr": "22.000 avro hibe",
-      "highlights_tr": [
-        "22.000 avro hibe desteği",
-        "Birebir mentorluk ve atölye çalışmaları",
-        "1 Ocak 2022 sonrası kurulmuş startup şartı"
-      ],
-      "id": "8bc83071844e",
-      "is_opportunity": true,
-      "organization": "European Institute of Innovation and Technology",
-      "organization_domain": "eit.europa.eu",
-      "queued_at": "2026-11-27T02:49:46.240057+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/catalyse-neb-2027-hibe-programi-girisimlere-22-000-avro-destek/",
-      "summary_tr": "EIT bünyesindeki New European Bauhaus topluluğu tarafından yürütülen program, sürdürülebilirlik odaklı girişimlere 22.000 avro hibe ve mentorluk desteği sağlıyor.",
-      "title_tr": "Catalyse NEB 2027 Hızlandırma Programı ve Hibe Desteği",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
       "category": "burs",
       "country_tr": "Almanya",
@@ -1963,38 +1876,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc-Offg5X-kJCxdZpEMfuW9p9PEbG2ATMrelGpsIUnIVKGVug/viewform",
-      "category": "gonulluluk",
-      "country_tr": "Mısır",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve yerel ulaşım karşılanır",
-      "highlights_tr": [
-        "18-30 yaş arası gençler için",
-        "30 gün süreli gönüllülük projesi",
-        "Konaklama ve yemek masrafları karşılanıyor"
-      ],
-      "id": "2056826ff38d",
-      "image_queries": [
-        "Alexandria Egypt city",
-        "Egypt youth volunteering",
-        "volunteers working together"
-      ],
-      "is_opportunity": true,
-      "organization": "Bubinga Agency",
-      "organization_domain": "",
-      "queued_at": "2026-11-27T21:16:03.702185+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/misir-iskenderiye-1-ay-erasmus-projesi/",
-      "summary_tr": "Mısır'ın İskenderiye şehrinde Bubinga Agency ev sahipliğinde gerçekleşecek 30 günlük ESC gönüllülük projesi; kültürlerarası iletişim, sosyal medya ve yerel topluluk etkinliklerini kapsıyor.",
-      "title_tr": "Mısır, İskenderiye: 30 Günlük Avrupa Dayanışma Programı (ESC)",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://www.amazon.jobs/en-gb/jobs/10602219/data-engineer-internship",
       "category": "staj",
       "country_tr": "Birleşik Krallık",
@@ -2016,32 +1897,6 @@
       "source_url": "https://www.opportunitiescircle.com/amazon-data-engineer-internship/",
       "summary_tr": "Amazon, Birleşik Krallık'ta bilgisayar mühendisliği veya ilgili teknik alanlarda lisans/yüksek lisans öğrencileri için ücretli veri mühendisliği staj programı sunmaktadır.",
       "title_tr": "Amazon 2027 Veri Mühendisliği Stajı (Birleşik Krallık)",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.ifturquie.org/fr/qui-sommes-nous/nos-offres-demploi-et-de-stage/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-10",
-      "eligibility_evidence": "Institut français Türkiye (Fransız Kültür Merkezi) İstanbul şubesi, Mart 2027’de Frankofoni ayı kapsamında düzenlenecek 2027 Frankofon Film Festivali’nin hazırlık ve organizasyon çalışmalarına destek vermek üzere stajyer alımı yapacak.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "İstanbul'da 6 ay tam zamanlı staj",
-        "Film festivali organizasyonunda deneyim",
-        "Görsel-işitsel proje yönetimi desteği"
-      ],
-      "id": "9334670a82e0",
-      "is_opportunity": true,
-      "organization": "Institut français Türkiye",
-      "organization_domain": "ifturquie.org",
-      "queued_at": "2026-11-27T21:16:49.887222+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/institut-francais-turkiyeden-ogrencilere-2027-staj-firsati/",
-      "summary_tr": "Institut français Türkiye, İstanbul şubesinde 2027 Frankofon Film Festivali hazırlıklarında görev alacak tam zamanlı stajyer arıyor. Staj süresi 6 aydır.",
-      "title_tr": "Institut français Türkiye'de Staj Fırsatı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -2482,34 +2337,6 @@
       "summary_tr": "UNESCO Tayland bünyesinde, eğitim verileri analizi ve istatistiksel raporlama süreçlerinde görev alacak uluslararası bir gönüllü uzman aranmaktadır. 12 aylık tam zamanlı ve yerinde bir görevdir.",
       "title_tr": "UNESCO Tayland Eğitim İstatistikleri Uzmanı Gönüllü Programı",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://jobs.unicef.org/jobs/global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153",
-      "category": "is",
-      "country_tr": "Online",
-      "deadline": "2026-12-10",
-      "eligibility_evidence": "UNICEF Opens Global Consultancy Opportunities for Child Protection Experts Worldwide",
-      "fee_required": false,
-      "funding_tr": "Ücretli danışmanlık sözleşmeleri",
-      "highlights_tr": [
-        "2027-2030 dönemi için küresel danışmanlık havuzu",
-        "Çocuk koruma alanında uzmanlık gerektirir",
-        "Uzaktan çalışma imkanı"
-      ],
-      "id": "d32fbb0b6c3d",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "UNICEF",
-      "organization_domain": "unicef.org",
-      "queued_at": "2026-11-30T11:29:41.722729+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/11/30/unicef-global-roster-2027-2030-international-child-protection-consultant-opportunities-in-violence-prevention-and-response-solutions-remote-based/",
-      "summary_tr": "UNICEF, 2027-2030 yılları arasında çocuk koruma alanında uzman danışmanlar için küresel bir havuz oluşturuyor. Seçilen uzmanlar, ihtiyaç duyulduğunda çeşitli projelerde görevlendirilecektir.",
-      "title_tr": "UNICEF Çocuk Koruma Danışmanlığı Küresel Havuzu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -4340,6 +4167,124 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Başvuru Kariyer Kapısı üzerinden",
+        "Son başvuru tarihi belirtilmemiş"
+      ],
+      "icon": "landmark",
+      "id": "e44f195b2ba6",
+      "is_opportunity": true,
+      "organization": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+      "organization_domain": "tika.gov.tr",
+      "queued_at": "2026-12-11T10:11:52.435391+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+      "summary_tr": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA), sözleşmeli alan uzmanı alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle yapılacaktır.",
+      "title_tr": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Sözleşmeli personel alımı",
+        "Başvurular Kariyer Kapısı üzerinden",
+        "Türkiye Cumhuriyeti vatandaşlarına açık"
+      ],
+      "icon": "landmark",
+      "id": "473e94252169",
+      "is_opportunity": true,
+      "organization": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "",
+      "queued_at": "2026-12-11T10:12:11.241339+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+      "summary_tr": "Marmara Üniversitesi Rektörlüğü, Türkiye Cumhuriyeti vatandaşlarına yönelik sözleşmeli personel alımı yapacaktır. Başvuru şartları ve detaylar Kariyer Kapısı üzerinden öğrenilebilir.",
+      "title_tr": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "35 yaşını doldurmamış olmak",
+        "KPSS P48 puan türünden en az 70 puan",
+        "Sınav yeri: Ankara"
+      ],
+      "id": "157e89c4abb8",
+      "is_opportunity": true,
+      "organization": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+      "organization_domain": "tcdd.gov.tr",
+      "queued_at": "2026-12-11T10:12:23.779680+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/tcdd-genel-mudurlugu-mufettis-yardimcisi-alimi-duyurusu/",
+      "summary_tr": "TCDD, Teftiş Kurulu Başkanlığı bünyesinde görevlendirilmek üzere 3 Müfettiş Yardımcısı alımı yapacaktır. Yazılı giriş sınavı 24 Ocak 2027'de Ankara'da yapılacaktır.",
+      "title_tr": "TCDD Müfettiş Yardımcısı Alımı Sınav Duyurusu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 0,
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Sözleşmeli personel alımı",
+        "Psikolog pozisyonu",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "d1a1fb2c968b",
+      "image_queries": [
+        "Çanakkale Onsekiz Mart University campus",
+        "Turkey university psychology",
+        "university campus"
+      ],
+      "is_opportunity": true,
+      "organization": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "comu.edu.tr",
+      "queued_at": "2026-12-11T10:12:30.690516+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
+      "summary_tr": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü, 657 sayılı Kanun'un 4/B maddesine göre sözleşmeli personel (psikolog) alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle gerçekleştirilecektir.",
+      "title_tr": "Çanakkale Onsekiz Mart Üniversitesi'ne Sözleşmeli Psikolog Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4763,6 +4708,12 @@
       "title": "Almanya’da Uzun Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-11-18T13:55:56.126326+00:00"
     },
+    "157e89c4abb8": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Müfettiş Yardımcısı Alımı Sınav Duyurusu",
+      "ts": "2026-12-11T10:12:23.779696+00:00"
+    },
     "16624a3cd069": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5052,10 +5003,10 @@
       "ts": "2026-12-02T16:05:07.428501+00:00"
     },
     "2314e1f963db": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Polonya’da 6 Aylık ESC Gönüllülük Projesi",
-      "ts": "2026-11-26T19:36:43.720948+00:00"
+      "ts": "2026-12-11T10:09:31.289467+00:00"
     },
     "236d325023ec": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5292,10 +5243,10 @@
       "ts": "2026-11-25T04:53:01.088001+00:00"
     },
     "320c1306d93b": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Fransa'da Türkçe Dil Asistanlığı Programı",
-      "ts": "2026-11-27T02:49:13.441271+00:00"
+      "ts": "2026-12-11T10:09:31.289487+00:00"
     },
     "32812191855b": {
       "reason": "Türkiye'ye kapalı: Eligible applicants must be aged 18 or over, have the right to reside in the United Kingdom, and live in or serve a comm",
@@ -5735,6 +5686,12 @@
       "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027 in Washington, DC, USA | Stipend and Relocation Support",
       "ts": "2026-12-08T13:11:45.093447+00:00"
     },
+    "473e94252169": {
+      "reason": "",
+      "status": "queued",
+      "title": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
+      "ts": "2026-12-11T10:12:11.241356+00:00"
+    },
     "476f3a945d79": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -5854,6 +5811,12 @@
       "status": "rejected",
       "title": "Kosova : Kısa Dönem 3 Tane Erasmus+ Projesi",
       "ts": "2026-12-05T19:14:45.216926+00:00"
+    },
+    "4bc3aad2d65f": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "Ashton Award for Student Research 2027",
+      "ts": "2026-12-11T10:11:26.821097+00:00"
     },
     "4c1f3ff57bf3": {
       "reason": "",
@@ -6539,6 +6502,12 @@
       "title": "Polonya’da Uzun Dönem ESC Gönüllülük Projesi Katılımcı Çağrısı",
       "ts": "2026-11-21T01:29:57.386871+00:00"
     },
+    "6e1f1dc0d798": {
+      "reason": "Türkiye'ye kapalı: Applicants must currently live in Canada.",
+      "status": "rejected",
+      "title": "UNICEF Canada Youth Advocacy Program 2027",
+      "ts": "2026-12-11T10:11:57.928729+00:00"
+    },
     "6e7a6c7f9e00": {
       "reason": "Türkiye'ye kapalı: The CitizensNYC Community Leaders Grants 2027 programme is now accepting applications from New York City residents and g",
       "status": "rejected",
@@ -7007,6 +6976,12 @@
       "title": "Young Security Conference 2026/2027 in Germany (Fully Funded)",
       "ts": "2026-11-05T18:43:30.958304+00:00"
     },
+    "86dd7666b5e7": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
+      "ts": "2026-12-11T10:11:33.477690+00:00"
+    },
     "86f9affb387b": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7116,10 +7091,10 @@
       "ts": "2026-12-09T00:40:40.821957+00:00"
     },
     "8bc83071844e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Catalyse NEB 2027 Hızlandırma Programı ve Hibe Desteği",
-      "ts": "2026-11-27T02:49:46.240073+00:00"
+      "ts": "2026-12-11T10:09:31.289503+00:00"
     },
     "8bc8bed8fbb9": {
       "reason": "",
@@ -7283,11 +7258,17 @@
       "title": "ETH Zurich Yaz Araştırma Bursu ve Staj Programı 2027",
       "ts": "2026-12-05T01:45:50.331153+00:00"
     },
+    "92ad70fc0afc": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "28DIGITAL Küresel Teknoloji Liderliği ve Diplomasi Programı Başvurularınızı Bekliyor",
+      "ts": "2026-12-11T10:12:04.443927+00:00"
+    },
     "9334670a82e0": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Institut français Türkiye'de Staj Fırsatı",
-      "ts": "2026-11-27T21:16:49.887237+00:00"
+      "ts": "2026-12-11T10:09:31.289520+00:00"
     },
     "9380f780c548": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -7974,10 +7955,10 @@
       "ts": "2026-11-02T20:05:06.618182+00:00"
     },
     "b9fea5405100": {
-      "reason": "Programın hangi ülkelerden başvuru kabul ettiğine dair açık bir bilgi metinde yer almamaktadır.",
-      "status": "pending",
-      "title": "Aspen Strategy Group Rising Leaders Program: A Year-Long Leadership Development Opportunity for Emerging Foreign Policy ",
-      "ts": "2026-12-04T09:55:53.105183+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Aspen Strategy Group Rising Leaders Program",
+      "ts": "2026-12-11T10:09:31.289744+00:00"
     },
     "ba06c92b04f0": {
       "reason": "",
@@ -8417,6 +8398,12 @@
       "title": "Sanofi Foundation Climate Action and Youth Resilience Grant 2026: Apply for €50,000–€100,000 Funding for Youth-Led Clima",
       "ts": "2026-11-23T12:21:54.342036+00:00"
     },
+    "d1a1fb2c968b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Çanakkale Onsekiz Mart Üniversitesi'ne Sözleşmeli Psikolog Alımı",
+      "ts": "2026-12-11T10:12:30.690533+00:00"
+    },
     "d1db6dc982b1": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8442,10 +8429,10 @@
       "ts": "2026-10-31T12:11:34.853611+00:00"
     },
     "d32fbb0b6c3d": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "UNICEF Çocuk Koruma Danışmanlığı Küresel Havuzu",
-      "ts": "2026-11-30T11:29:41.722752+00:00"
+      "ts": "2026-12-11T10:09:31.289557+00:00"
     },
     "d34da85b23ad": {
       "reason": "bekleme süresi doldu",
@@ -8572,6 +8559,12 @@
       "status": "rejected",
       "title": "Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alımı Yapacak",
       "ts": "2026-12-09T00:41:17.677407+00:00"
+    },
+    "da3c34bbee50": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Almanya , Stuttgart : Uzun Dönem Erasmus+ Projesi",
+      "ts": "2026-12-11T10:11:20.358418+00:00"
     },
     "db89e5ef8212": {
       "reason": "",
@@ -8740,6 +8733,12 @@
       "status": "queued",
       "title": "Durham University Ücretsiz Online Kurslar",
       "ts": "2026-12-05T10:37:28.461779+00:00"
+    },
+    "e44f195b2ba6": {
+      "reason": "",
+      "status": "queued",
+      "title": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
+      "ts": "2026-12-11T10:11:52.435408+00:00"
     },
     "e4a654486ed3": {
       "reason": "bekleme süresi doldu",
@@ -8952,10 +8951,10 @@
       "ts": "2026-12-03T18:09:45.068828+00:00"
     },
     "efdffad15290": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Selçuk Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
-      "ts": "2026-11-27T02:49:38.408465+00:00"
+      "ts": "2026-12-11T10:09:31.289495+00:00"
     },
     "f02d24d8c4b0": {
       "reason": "",
@@ -9248,11 +9247,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "university of nebraska at omaha'da kamu yönetimi doktora programı",
-    "nyu küresel burs programları 2027 2028",
-    "tog x starbucks ortak alan kasım ayı atölyeleri",
-    "türkiye şeker fabrikaları a ş sözleşmeli mühendis ve tekniker alımı",
-    "mcw young leaders fellowship 2027 abd",
     "fransa'da erasmus eğitim kursu ezilenlerin tiyatrosu",
     "erasmus mundus emmir 2027 yüksek lisans bursu",
     "santa fe institute ucr yaz araştırma programı 2027",
@@ -9647,6 +9641,11 @@
     "14 tskb sürdürülebilirlik atölyesi",
     "youth empowerment fellowship türkiye 2027",
     "cern uluslararası lise öğretmenleri programı 2027",
-    "erasmus mundus geotech yüksek lisans bursu 2027"
+    "erasmus mundus geotech yüksek lisans bursu 2027",
+    "ashton araştırma bursu 2027",
+    "ti ka sözleşmeli alan uzmanı alım i lanı",
+    "marmara üniversitesi rektörlüğü sözleşmeli personel alımı",
+    "tcdd müfettiş yardımcısı alımı sınav duyurusu",
+    "çanakkale onsekiz mart üniversitesi'ne sözleşmeli psikolog alımı"
   ]
 }
