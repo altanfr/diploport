@@ -515,7 +515,11 @@
     "jobs.greenclimate.fund/en/sites/CX_1001?_gl=1%2Amd8mfc%2A_ga%2ANzk4NjM4MzIwLjE3OTY4ODE5NzY.%2A_ga_1G93H3NSBL%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajUkbDAkaDA.%2A_ga_R4E8SRK8JR%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajYkbDAkaDA.",
     "salto-youth.net/tools/european-training-calendar/training/human-seeds-a-training-for-trainers-in-peace-education-and-mediation.15601",
     "whoacademy.org/learning/course-v1:WHOA+0137_PHC_EN+2026",
-    "ogrencidestek.ibb.istanbul"
+    "ogrencidestek.ibb.istanbul",
+    "yenchingglobalsymposium.com/apply27",
+    "mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
+    "kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+    "imsoglo.eu/admission-application"
   ],
   "outbox": [
     {
@@ -748,72 +752,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "07199822c0ed": {
-      "apply_link_id": 2,
-      "apply_url": "https://scholarship.hec.gov.pk/",
-      "category": "burs",
-      "country_tr": "Pakistan ve diğer ülkeler",
-      "deadline": "",
-      "eligibility_evidence": "The international scholarship offers international students the opportunity to study at Pakistani universities while Pakistani students can also pursue a semester abroad at universities around the world.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (harç, aylık ödenek, konaklama ve uçak bileti)",
-      "highlights_tr": [
-        "19-25 yaş arası lisans öğrencileri için",
-        "Tam burslu değişim programı",
-        "Akademik başarı ve liderlik potansiyeli şartı"
-      ],
-      "id": "07199822c0ed",
-      "image_queries": [
-        "Pakistani university campus",
-        "Pakistan student exchange",
-        "international student exchange"
-      ],
-      "is_opportunity": true,
-      "message_id": 185,
-      "organization": "Higher Education Commission",
-      "organization_domain": "hec.gov.pk",
-      "queued_at": "2026-12-05T19:15:07.200775+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/hec-undergraduate-semester-exchange-program/",
-      "summary_tr": "HEC, lisans öğrencileri için Pakistan'da veya yurt dışında bir dönemlik tam burslu değişim programı sunmaktadır. Program, akademik değişimi ve kültürel etkileşimi teşvik etmeyi amaçlamaktadır.",
-      "title_tr": "HEC Lisans Dönem Değişim Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "1eaa33f7aa58": {
-      "apply_link_id": 1,
-      "apply_url": "https://globed.eu/how-to-apply/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-02-12",
-      "eligibility_evidence": "The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED) is offering an exciting opportunity for international graduates to pursue an advanced postgraduate degree",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "23 adet tam burslu kontenjan",
-        "İspanya, İngiltere, Kıbrıs ve Almanya'da eğitim",
-        "Uluslararası staj ve saha çalışması imkanı"
-      ],
-      "id": "1eaa33f7aa58",
-      "image_queries": [
-        "European university campus",
-        "Europe international students",
-        "students studying library"
-      ],
-      "is_opportunity": true,
-      "message_id": 181,
-      "organization": "GLOBED",
-      "organization_domain": "globed.eu",
-      "queued_at": "2026-12-05T10:38:01.815301+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
-      "summary_tr": "GLOBED, eğitim politikaları ve küresel kalkınma üzerine 2 yıllık, 4 farklı Avrupa üniversitesinde gerçekleşen tam burslu bir yüksek lisans programıdır.",
-      "title_tr": "Erasmus Mundus GLOBED Eğitim Politikaları Yüksek Lisans Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
     "3e9411a0966a": {
       "apply_link_id": 1,
       "apply_url": "https://platform.eig.ist/activities/a11",
@@ -902,34 +840,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
-    },
-    "5a46e0ecc441": {
-      "apply_link_id": 1,
-      "apply_url": "https://milliteknolojiakademisi.gov.tr/programlar",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim",
-      "highlights_tr": [
-        "Lisans 3. ve 4. sınıf öğrencilerine açık",
-        "Sektör profesyonellerinden mentorluk desteği",
-        "Başarılı adaylara staj imkanı"
-      ],
-      "id": "5a46e0ecc441",
-      "is_opportunity": true,
-      "message_id": 182,
-      "organization": "T.C. Sanayi ve Teknoloji Bakanlığı",
-      "organization_domain": "milliteknolojiakademisi.gov.tr",
-      "queued_at": "2026-12-05T10:38:40.158524+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/milli-teknoloji-uzmanlik-programlari-icin-basvurular-devam-ediyor/",
-      "summary_tr": "T.C. Sanayi ve Teknoloji Bakanlığı tarafından düzenlenen Otonom Sürüş ve Çip Tasarımı alanlarında teorik ve uygulamalı çevrim içi uzmanlık eğitimleri.",
-      "title_tr": "Milli Teknoloji Uzmanlık Programları",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ReadTimeout); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
     },
     "60d14c6e1254": {
       "apply_link_id": 2,
@@ -1790,58 +1700,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.ipam.ucla.edu/programs/student-research-programs/research-in-industrial-projects-for-students-rips-2027-los-angeles/",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-02-08",
-      "eligibility_evidence": "This internship in the USA is open to undergraduates, recent graduates, and international students.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (staj ücreti, yol ve konaklama dahil)",
-      "highlights_tr": [
-        "9 hafta süreli tam burslu staj",
-        "Matematik, istatistik ve bilgisayar bilimleri",
-        "Lisans öğrencileri ve yeni mezunlar için"
-      ],
-      "id": "9dae5ac01ca9",
-      "is_opportunity": true,
-      "organization": "Institute for Pure and Applied Mathematics",
-      "organization_domain": "ipam.ucla.edu",
-      "queued_at": "2026-11-28T12:55:30.982677+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/rips-summer-internship-2027/",
-      "summary_tr": "UCLA bünyesindeki IPAM tarafından düzenlenen RIPS, lisans ve yeni mezun öğrencilere matematik, istatistik ve bilgisayar bilimleri alanlarında 9 haftalık tam burslu bir araştırma stajı sunuyor.",
-      "title_tr": "RIPS 2027 Yaz Staj Programı - ABD",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://fulbright.org.tr/burs/17/Fulbright-E%C4%9Fitimde-M%C3%BCkemmeliyet-ve-Ba%C5%9Far%C4%B1-Program%C4%B1",
-      "category": "burs",
-      "country_tr": "Amerika Birleşik Devletleri",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "Türkiye Fulbright Eğitim Komisyonu tarafından yürütülen Fulbright Eğitimde Mükemmeliyet ve Başarı Programı (TEA) için başvurular açıldı.",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "6 haftalık mesleki gelişim",
-        "ABD'de eğitim fırsatı",
-        "İngilizce öğretmenlerine özel"
-      ],
-      "id": "a3b28478b1b5",
-      "is_opportunity": true,
-      "organization": "Türkiye Fulbright Eğitim Komisyonu",
-      "organization_domain": "fulbright.org.tr",
-      "queued_at": "2026-11-28T12:56:01.769310+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/fulbright-2027-egitimde-mukemmeliyet-ve-basari-bursu-tea/",
-      "summary_tr": "Ankara, İstanbul veya Mersin'de görev yapan ortaokul ve lise İngilizce öğretmenlerine yönelik ABD'de 6 haftalık mesleki gelişim burs programıdır.",
-      "title_tr": "Fulbright Eğitimde Mükemmeliyet ve Başarı Programı (TEA)",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.newsroom.hlf-foundation.org/news/article/the-application-process-for-the-14th-heidelberg-laureate-forum-has-begun/",
@@ -4090,6 +3948,116 @@
       "title_tr": "İspanya'da Barış Eğitimi ve Arabuluculuk Kursu",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.yenchingglobalsymposium.com/apply27",
+      "category": "egitim",
+      "country_tr": "Çin",
+      "deadline": "2027-01-11",
+      "eligibility_evidence": "The Program is open to all the Nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (Uçak, konaklama, yemek ve ulaşım dahil)",
+      "highlights_tr": [
+        "Mayıs 1996 sonrası doğumlu olma şartı",
+        "Lisans mezunu veya son sınıf öğrencisi olma",
+        "IELTS veya TOEFL şartı aranmıyor"
+      ],
+      "id": "e9a754959642",
+      "is_opportunity": true,
+      "organization": "Yenching Global Symposium",
+      "organization_domain": "yenchingglobalsymposium.com",
+      "queued_at": "2026-12-12T20:41:17.427539+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
+      "summary_tr": "Çin'in Hainan şehrinde gerçekleşecek olan Yenching Global Symposium 2027, tüm ülkelerden genç liderleri bir araya getiren tam burslu bir konferanstır.",
+      "title_tr": "Yenching Global Symposium 2027 - Çin",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Üniversite öğrencileri için uygun",
+        "İyi derecede İngilizce bilgisi",
+        "MS Office programlarına hakimiyet"
+      ],
+      "id": "e473564bcaec",
+      "is_opportunity": true,
+      "organization": "Mavi",
+      "organization_domain": "mavi.com",
+      "queued_at": "2026-12-12T20:41:51.950707+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/en/Mavi/foreign-trade-intern_37/",
+      "summary_tr": "Mavi, Sourcing ve Tedarik Zinciri departmanında görevlendirilmek üzere Dış Ticaret Stajyeri arıyor.",
+      "title_tr": "Mavi Dış Ticaret Stajyeri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "B Grubu memur alımı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "26af3f7d914c",
+      "is_opportunity": true,
+      "organization": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
+      "organization_domain": "ndk.gov.tr",
+      "queued_at": "2026-12-12T20:42:08.217356+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+      "summary_tr": "Nükleer Düzenleme Kurumu Başkanlığı tarafından B Grubu memur alımı için giriş sınavı düzenlenecektir. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla yapılacaktır.",
+      "title_tr": "Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://imsoglo.eu/admission-application/",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "The Erasmus IMSOGLO Scholarship is open to international students from all over the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (aylık 1400 euro ödenek, eğitim ve sigorta masrafları dahil)",
+      "highlights_tr": [
+        "Aylık 1400 euro yaşam desteği",
+        "2 yıl süreli tam burslu program",
+        "Uluslararası öğrencilere açık"
+      ],
+      "id": "a362652fece5",
+      "image_queries": [
+        "European university campus",
+        "Europe university students",
+        "students studying outdoors"
+      ],
+      "is_opportunity": true,
+      "organization": "IMSOGLO",
+      "organization_domain": "imsoglo.eu",
+      "queued_at": "2026-12-12T20:42:38.371041+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/",
+      "summary_tr": "Toprak ve Küresel Değişim alanında Avrupa'da 2 yıllık tam burslu yüksek lisans programı. Belçika, Avusturya, Almanya ve Danimarka'daki üniversitelerde eğitim imkanı sunar.",
+      "title_tr": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4238,10 +4206,10 @@
       "ts": "2026-12-07T11:31:10.447518+00:00"
     },
     "07199822c0ed": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "HEC Undergraduate Semester Exchange Program 2027 | Fully Funded",
-      "ts": "2026-12-05T19:15:07.200789+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "HEC Lisans Dönem Değişim Programı 2027",
+      "ts": "2026-12-12T20:40:23.876071+00:00"
     },
     "073a959984db": {
       "reason": "son başvuru geçti",
@@ -4718,10 +4686,10 @@
       "ts": "2026-11-30T11:30:02.574703+00:00"
     },
     "1eaa33f7aa58": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Devel",
-      "ts": "2026-12-05T10:38:01.815319+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Erasmus Mundus GLOBED Eğitim Politikaları Yüksek Lisans Bursu",
+      "ts": "2026-12-12T20:40:23.876077+00:00"
     },
     "1ed92e8e9a6e": {
       "reason": "Türkiye'ye kapalı: Not eligible if completing a bachelor’s degree at institutions outside the U.S., or if they are exchange students.",
@@ -4872,6 +4840,12 @@
       "status": "rejected",
       "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for Applicatio",
       "ts": "2026-11-06T00:18:10.387650+00:00"
+    },
+    "26af3f7d914c": {
+      "reason": "",
+      "status": "queued",
+      "title": "Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı",
+      "ts": "2026-12-12T20:42:08.217374+00:00"
     },
     "270e1cf8df6a": {
       "reason": "",
@@ -5461,6 +5435,12 @@
       "title": "Summer Internship 2027: Human Resources",
       "ts": "2026-11-04T15:26:42.088840+00:00"
     },
+    "45ac66783bc3": {
+      "reason": "resmî başvuru linki bulunamadı (seçilen link reddedildi: HTTP 404; sayfada 5 aday link: yenchingglobalsymposium.com, reddit.com)",
+      "status": "rejected",
+      "title": "Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All Nationalities",
+      "ts": "2026-12-12T20:41:23.903116+00:00"
+    },
     "45db0009e444": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5628,6 +5608,12 @@
       "status": "rejected",
       "title": "Kosova : Kısa Dönem 3 Tane Erasmus+ Projesi",
       "ts": "2026-12-05T19:14:45.216926+00:00"
+    },
+    "4bc03418db11": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Kentler Arası Ağ Geliştirme Hibe Programı Altıncı Açık Çağrısı Başvuruları Açılıyor",
+      "ts": "2026-12-12T20:41:44.829698+00:00"
     },
     "4bc3aad2d65f": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
@@ -5930,10 +5916,10 @@
       "ts": "2026-11-05T18:43:51.066890+00:00"
     },
     "5a46e0ecc441": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ReadTimeout); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "Milli Teknoloji Uzmanlık Programları için Başvurular Devam Ediyor",
-      "ts": "2026-12-05T10:38:40.158543+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Milli Teknoloji Uzmanlık Programları",
+      "ts": "2026-12-12T20:40:23.876086+00:00"
     },
     "5af3ba4b1bbe": {
       "reason": "bekleme süresi doldu",
@@ -5988,6 +5974,12 @@
       "status": "expired",
       "title": "Humboldt Residency Programme 2027: Almanya'da Araştırma Programı",
       "ts": "2026-11-20T03:06:15.153380+00:00"
+    },
+    "5e32908c65d7": {
+      "reason": "Türkiye'ye kapalı: Eligible candidates must be African women scientists under the age of 45, hold a PhD in life sciences, and conduct resea",
+      "status": "rejected",
+      "title": "UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa: Receive a $25,000 Research Gran",
+      "ts": "2026-12-12T20:42:15.844126+00:00"
     },
     "5e8467e9ed12": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7280,10 +7272,10 @@
       "ts": "2026-12-01T19:12:35.507264+00:00"
     },
     "9dae5ac01ca9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "RIPS 2027 Yaz Staj Programı - ABD",
-      "ts": "2026-11-28T12:55:30.982696+00:00"
+      "ts": "2026-12-12T20:40:23.875891+00:00"
     },
     "9e01cd88d970": {
       "reason": "bekleme süresi doldu",
@@ -7357,11 +7349,17 @@
       "title": "Erasmus Mundus EMMIR 2027 Yüksek Lisans Bursu",
       "ts": "2026-11-12T18:52:43.528162+00:00"
     },
-    "a3b28478b1b5": {
+    "a362652fece5": {
       "reason": "",
       "status": "queued",
+      "title": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
+      "ts": "2026-12-12T20:42:38.371063+00:00"
+    },
+    "a3b28478b1b5": {
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Fulbright Eğitimde Mükemmeliyet ve Başarı Programı (TEA)",
-      "ts": "2026-11-28T12:56:01.769328+00:00"
+      "ts": "2026-12-12T20:40:23.875903+00:00"
     },
     "a3dff2a05e20": {
       "reason": "Türkiye'ye kapalı: Students from Asia can apply from here (Enrolled in an Asian university pursuing a bachelor’s degree).",
@@ -7968,6 +7966,12 @@
       "status": "rejected",
       "title": "Pegasus : 4 Euro Yurt Dışı Bileti Kampanyası",
       "ts": "2026-12-01T19:14:06.993967+00:00"
+    },
+    "c334287c813c": {
+      "reason": "Türkiye'ye kapalı: Applicants must be citizens and residents of one of the 16 eligible countries: Australia, Argentina, Costa Rica, Finland",
+      "status": "rejected",
+      "title": "TechLeaders Exchange Program 2027 in USA | Fully Funded",
+      "ts": "2026-12-12T20:41:38.341043+00:00"
     },
     "c337963fbb56": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -8587,6 +8591,12 @@
       "title": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
       "ts": "2026-12-11T10:11:52.435408+00:00"
     },
+    "e473564bcaec": {
+      "reason": "",
+      "status": "queued",
+      "title": "Mavi Dış Ticaret Stajyeri",
+      "ts": "2026-12-12T20:41:51.950726+00:00"
+    },
     "e4a654486ed3": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8688,6 +8698,12 @@
       "status": "published",
       "title": "BSH WE Power Kadın Mühendislik ve Satış Staj Programı",
       "ts": "2026-11-10T17:49:30.799800+00:00"
+    },
+    "e9a754959642": {
+      "reason": "",
+      "status": "queued",
+      "title": "Yenching Global Symposium 2027 - Çin",
+      "ts": "2026-12-12T20:41:17.427555+00:00"
     },
     "ea14ddd7543c": {
       "reason": "",
@@ -8803,6 +8819,12 @@
       "title": "Yale Bernstein İnsan Hakları Araştırma Bursu 2027",
       "ts": "2026-12-03T18:09:45.068828+00:00"
     },
+    "ef196d4e4ca5": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Erasmus Dil Sınavı Örnekleri 2027 – 30 Üniversitenin Çıkmış Soruları, PDF ve Cevap Anahtarları",
+      "ts": "2026-12-12T20:41:30.631449+00:00"
+    },
     "efdffad15290": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8856,6 +8878,12 @@
       "status": "expired",
       "title": "Stockholm School of Economics 2027 Doktora Pozisyonları",
       "ts": "2026-12-03T18:09:45.068832+00:00"
+    },
+    "f3d92c9db02f": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Portekiz , Oliveira de Azeméis : Kısa Dönem Erasmus+ Projesi",
+      "ts": "2026-12-12T20:42:29.705009+00:00"
     },
     "f3e9a405a88c": {
       "reason": "",
@@ -9112,10 +9140,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "sosyal güvenlik kurumu sosyal güvenlik denetmen yardımcılığı alımı",
-    "youth climate justice fund i nsan ve kültür müdürü pozisyonu",
-    "nanyang president's graduate scholarship npgs 2027 2028",
-    "cern beamline for schools 2027 fizik deneyi yarışması",
     "everyday english ücretsiz online kursu 2027",
     "hurford youth fellowship 2027 abd",
     "eth zurich excellence bursu ve fırsat programı esop 2027",
@@ -9511,6 +9535,10 @@
     "green climate fund staj programı güney kore 2027",
     "i spanya'da barış eğitimi ve arabuluculuk kursu",
     "who academy temel sağlık hizmetleri yaklaşımı çevrimiçi kursu",
-    "i bb üniversite öğrencileri kira ve fatura desteği"
+    "i bb üniversite öğrencileri kira ve fatura desteği",
+    "yenching global symposium 2027 çin",
+    "mavi dış ticaret stajyeri",
+    "nükleer düzenleme kurumu personel alımı giriş sınavı",
+    "erasmus mundus imsoglo yüksek lisans bursu 2027"
   ]
 }
