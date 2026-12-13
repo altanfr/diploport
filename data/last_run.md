@@ -1,18 +1,19 @@
-# Son çalışma (2026-12-12 23:40 TR)
+# Son çalışma (2026-12-13 12:04 TR)
 
-Kuyruk: 84 · Onay bekleyen: 24 · Hazırlanan: -
-Bulunan yeni ilan: 24 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: 8 yeni / 10 kayıt · Erasmusgram: 5 yeni / 8 kayıt · Opportunities Circle: 4 yeni / 10 kayıt · AB İlan: 3 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 1 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 37 kayıt
+Kuyruk: 85 · Onay bekleyen: 25 · Hazırlanan: dd0635e731be
+Logosu bulunamadığı için bekleyen ilanlar (assets/org_logos/ altına logo eklenebilir): HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI — Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı · WRI Türkiye — 13. Yaşanabilir Şehirler Sempozyumu
+Bulunan yeni ilan: 15 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 6 yeni / 10 kayıt · Erasmusgram: 3 yeni / 8 kayıt · Opportunities Circle: 3 yeni / 10 kayıt · AB İlan: 2 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 1 yeni / 37 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| kuyrukta | Opportunities Corners | Yenching Global Symposium 2027 - Çin | kanıt: The Program is open to all the Nationalities. · son tarih: 2027-01-11 · link: https://www.yenchingglobalsymposium.com/apply27 |
-| elendi | Opportunities For Youth | Yenching Global Symposium 2027: Fully Funded International Conference in China – | resmî başvuru linki bulunamadı (seçilen link reddedildi: HTTP 404; sayfada 5 aday link: yenchingglobalsymposium.com, reddit.com) |
-| elendi | Erasmusgram | Erasmus Dil Sınavı Örnekleri 2027 – 30 Üniversitenin Çıkmış Soruları, PDF ve Cev | fırsat değil (haber/liste/reklam) |
-| elendi | Opportunities Circle | TechLeaders Exchange Program 2027 in USA / Fully Funded | Türkiye'ye kapalı: Applicants must be citizens and residents of one of the 16 eligible countries: Australia, Argentina, Costa Rica, Finland |
-| elendi | AB İlan | Kentler Arası Ağ Geliştirme Hibe Programı Altıncı Açık Çağrısı Başvuruları Açılı | fırsat değil (haber/liste/reklam) |
-| kuyrukta | Youthall | Mavi Dış Ticaret Stajyeri | kanıt: Kaynak Türkiye merkezli (Youthall) · son tarih: - · link: https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf · görsel: kurum logosu aranacak (Mavi; stok foto yok) |
-| kuyrukta | Kariyer Kapısı | Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164 · görsel: kurum logosu aranacak (NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI; stok foto yok) |
-| elendi | Opportunities For Youth | UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in | Türkiye'ye kapalı: Eligible candidates must be African women scientists under the age of 45, hold a PhD in life sciences, and conduct resea |
-| elendi | Erasmusgram | Portekiz , Oliveira de Azeméis : Kısa Dönem Erasmus+ Projesi | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
-| kuyrukta | Opportunities Circle | Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027 | kanıt: The Erasmus IMSOGLO Scholarship is open to international students from all over the world. · son tarih: 2027-02-28 · link: https://imsoglo.eu/admission-application/ · foto: European university campus / Europe university students / students studying outdoors |
+| elendi | Opportunities For Youth | Global Fund for Children (GFC) Opens USD $40,000 Research Consultancy: Addressin | Türkiye'ye kapalı: The consultancy is remote-based, with the research partner expected to work from within the eligible locations: Washingt |
+| elendi | Erasmusgram | Çekya : 4 Gün Erasmus+ Projesi | tekrar |
+| kuyrukta | Opportunities Circle | University of Manchester Çevrimiçi Kursları | kanıt: Applicants from all countries can explore these online courses. · son tarih: - · link: https://www.futurelearn.com/partners/university-of-manchester · görsel: kurum logosu aranacak (University of Manchester; stok foto yok) |
+| elendi | AB İlan | İzmir Kalkınma Ajansı Kültür Varlıklarının Korunması ve Yaşatılması Mali Destek  | fırsat değil (haber/liste/reklam) |
+| kuyrukta | Kariyer Kapısı | Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d · görsel: kurum logosu aranacak (TARIM VE ORMAN BAKANLIĞI; stok foto yok) |
+| onayda | Opportunities For Youth | COASTHazar Erasmus Mundus Yüksek Lisans Programı | Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et. · son tarih: - · link: https://www.coasthazar.com/ |
+| kuyrukta | Erasmusgram | Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi | kanıt: Katılımcı Ülkeler: Almanya, İtalya, Polonya, Macaristan, İspanya, Türkiye, İzlanda · son tarih: - · link: https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform · foto: Munich Pullach landscape / Germany youth exchange / international students workshop |
+| kuyrukta | Opportunities Circle | World Press Photo Contest 2027 | kanıt: The contest is open to professional photographers working in photojournalism and/or documentary photography from around the world. · son tarih: 2027-01-13 · link: https://www.worldpressphoto.org/contest/2027 · görsel: kurum logosu aranacak (World Press Photo; stok foto yok) |
+| elendi | AB İlan | Fransa’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı | tekrar |
+| elendi | Opportunities For Youth | The Dana Foundation Funding Opportunity: Supporting Locally Led Development Init | fırsat değil (haber/liste/reklam) |

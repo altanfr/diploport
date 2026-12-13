@@ -519,7 +519,12 @@
     "yenchingglobalsymposium.com/apply27",
     "mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
     "kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
-    "imsoglo.eu/admission-application"
+    "imsoglo.eu/admission-application",
+    "futurelearn.com/partners/university-of-manchester",
+    "kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+    "coasthazar.com",
+    "docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
+    "worldpressphoto.org/contest/2027"
   ],
   "outbox": [
     {
@@ -721,6 +726,16 @@
       "source": "Erasmusgram",
       "title": "Mısır, İskenderiye: 30 Günlük Avrupa Dayanışma Programı (ESC)",
       "ts": "2026-12-11T10:12:32.997149+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+      "attempts": 0,
+      "caption": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı\n\nBandırma Onyedi Eylül Üniversitesi Rektörlüğü tarafından 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6\nTüm fırsatlar: https://diploport.dev/#dd0635e731be\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "dd0635e731be",
+      "photo_query": "logo: Bandırma Onyedi Eylül Üniversitesi (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-13T09:06:59.513701+00:00"
     }
   ],
   "pending": {
@@ -751,6 +766,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "3406a0fa65a3": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.coasthazar.com/",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Erasmus Mundus burs imkanı mevcut",
+      "highlights_tr": [
+        "İspanya, Hollanda ve Portekiz'de eğitim",
+        "2 yıllık yüksek lisans programı",
+        "Erasmus Mundus burs imkanı"
+      ],
+      "id": "3406a0fa65a3",
+      "is_opportunity": true,
+      "message_id": 239,
+      "organization": "COASTHazar",
+      "organization_domain": "coasthazar.com",
+      "queued_at": "2026-12-13T09:05:57.898459+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/12/coasthazar-erasmus-mundus-masters-scholarship-2027-2029-study-coastal-hazards-climate-change-and-risk-adaptation-in-spain-the-netherlands-and-portugal/",
+      "summary_tr": "İspanya, Hollanda ve Portekiz'deki üniversitelerin ortaklaşa yürüttüğü, kıyı tehlikeleri ve iklim değişikliği üzerine odaklanan 2 yıllık uluslararası yüksek lisans programı.",
+      "title_tr": "COASTHazar Erasmus Mundus Yüksek Lisans Programı",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "visual_kind": "scene"
     },
     "3e9411a0966a": {
       "apply_link_id": 1,
@@ -1701,59 +1744,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://www.newsroom.hlf-foundation.org/news/article/the-application-process-for-the-14th-heidelberg-laureate-forum-has-begun/",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "2027-02-11",
-      "eligibility_evidence": "Applicants from all countries are eligible.",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "Matematik ve Bilgisayar Bilimleri öğrencileri/mezunları",
-        "Tüm masraflar karşılanmaktadır",
-        "Lisans, yüksek lisans, doktora ve doktora sonrası"
-      ],
-      "id": "4e9a4be369e7",
-      "is_opportunity": true,
-      "organization": "Heidelberg Laureate Forum Foundation",
-      "organization_domain": "heidelberg-laureate-forum.org",
-      "queued_at": "2026-11-28T20:54:09.296701+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
-      "summary_tr": "Matematik ve Bilgisayar Bilimleri alanındaki genç araştırmacıları, alanında uzman bilim insanlarıyla bir araya getiren tam kapsamlı bir forumdur.",
-      "title_tr": "Heidelberg Laureate Forum 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://volunteer.2027istanbul.org/",
-      "category": "gonulluluk",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "Türkiye’nin ev sahipliğinde gerçekleştirilecek etkinlik kapsamında katılımcılar, farklı operasyon alanlarında sorumluluk üstlenerek organizasyonun başarılı bir şekilde yürütülmesine katkı sağlayacak.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Uluslararası spor organizasyonu deneyimi",
-        "12 gün sürecek etkinlik dönemi",
-        "Etkinlik yönetimi becerilerini geliştirme"
-      ],
-      "id": "343197cba53a",
-      "is_opportunity": true,
-      "organization": "İstanbul 2027 Avrupa Oyunları",
-      "organization_domain": "2027istanbul.org",
-      "queued_at": "2026-11-28T20:55:05.241854+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/istanbul-2027-avrupa-oyunlari-katilimci-basvurulari/",
-      "summary_tr": "İstanbul 2027 Avrupa Oyunları'nda müsabaka operasyonları, seyirci deneyimi, akreditasyon ve lojistik gibi alanlarda görev alacak gönüllüler aranıyor.",
-      "title_tr": "İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
       "category": "is",
       "country_tr": "Türkiye",
@@ -1778,6 +1768,7 @@
       "summary_tr": "Hakimler ve Savcılar Kurulu Başkanlığı bünyesinde B Grubu memur statüsünde 8 personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
       "title_tr": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
       "turkey_eligible": "yes",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -2004,33 +1995,7 @@
       "summary_tr": "WRI Türkiye tarafından düzenlenen 13. Yaşanabilir Şehirler Sempozyumu, sürdürülebilir kent planlaması ve kentsel dönüşüm konularını ele almak üzere 8 Aralık 2026'da İstanbul'da gerçekleşecek.",
       "title_tr": "13. Yaşanabilir Şehirler Sempozyumu",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "dd0635e731be",
-      "is_opportunity": true,
-      "organization": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "bandirma.edu.tr",
-      "queued_at": "2026-11-30T11:30:17.456584+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-      "summary_tr": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü tarafından 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -4058,6 +4023,119 @@
       "title_tr": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.futurelearn.com/partners/university-of-manchester",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz erişim (abonelik gerekebilir)",
+      "highlights_tr": [
+        "Dünya genelinden herkese açık",
+        "3-6 hafta süren esnek programlar",
+        "Çeşitli akademik ve profesyonel alanlar"
+      ],
+      "id": "6ba46ae603f1",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "University of Manchester",
+      "organization_domain": "manchester.ac.uk",
+      "queued_at": "2026-12-13T09:05:26.527767+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/university-of-manchester-online-courses/",
+      "summary_tr": "University of Manchester tarafından sunulan, yapay zeka, kodlama ve liderlik gibi çeşitli alanlarda 3-6 hafta süren çevrimiçi eğitim programları.",
+      "title_tr": "University of Manchester Çevrimiçi Kursları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "3990b6d8fe19",
+      "is_opportunity": true,
+      "organization": "TARIM VE ORMAN BAKANLIĞI",
+      "organization_domain": "tarimorman.gov.tr",
+      "queued_at": "2026-12-13T09:05:51.918360+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+      "summary_tr": "Tarım ve Orman Bakanlığı bünyesinde 128 sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
+      "category": "egitim",
+      "country_tr": "Almanya",
+      "deadline": "",
+      "eligibility_evidence": "Katılımcı Ülkeler: Almanya, İtalya, Polonya, Macaristan, İspanya, Türkiye, İzlanda",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanmaktadır",
+      "highlights_tr": [
+        "18 yaşını doldurmuş olmak",
+        "En az B2 seviyesinde İngilizce",
+        "Konaklama ve yemek masrafları dahil"
+      ],
+      "id": "0c7d090e874c",
+      "image_queries": [
+        "Munich Pullach landscape",
+        "Germany youth exchange",
+        "international students workshop"
+      ],
+      "is_opportunity": true,
+      "organization": "planIMPACT e.V.",
+      "organization_domain": "",
+      "queued_at": "2026-12-13T09:06:04.822897+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/almanya-munih-6-gun-erasmus-projesi-masraflar-karsilaniyor/",
+      "summary_tr": "Almanya'nın Münih şehrinde düzenlenecek olan Tales of Transformation 2.0 Erasmus+ projesi, medya okuryazarlığı, insan hakları ve barışçıl iletişim konularında gençlere eğitim imkanı sunuyor.",
+      "title_tr": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.worldpressphoto.org/contest/2027",
+      "category": "yarisma",
+      "country_tr": "Online",
+      "deadline": "2027-01-13",
+      "eligibility_evidence": "The contest is open to professional photographers working in photojournalism and/or documentary photography from around the world.",
+      "fee_required": false,
+      "funding_tr": "1.000€ - 11.000€ arası ödül",
+      "highlights_tr": [
+        "Profesyonel fotoğrafçılara açık",
+        "11.000 Euro'ya varan ödüller",
+        "Amsterdam'da kazananlar programı"
+      ],
+      "id": "492e8b6240a5",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "World Press Photo",
+      "organization_domain": "worldpressphoto.org",
+      "queued_at": "2026-12-13T09:06:10.962278+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/world-press-photo-contest/",
+      "summary_tr": "Dünyanın dört bir yanındaki profesyonel fotoğrafçılara açık olan World Press Photo Contest 2027, en iyi foto muhabirliği ve belgesel fotoğrafçılık çalışmalarını ödüllendiren uluslararası bir yarışmadır.",
+      "title_tr": "World Press Photo Contest 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4336,6 +4414,12 @@
       "status": "rejected",
       "title": "Milli Saraylar İdaresi Başkanlığı Müze Görevlisi Alımı Duyurusu",
       "ts": "2026-10-30T20:55:43.417408+00:00"
+    },
+    "0c7d090e874c": {
+      "reason": "",
+      "status": "queued",
+      "title": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi",
+      "ts": "2026-12-13T09:06:04.822916+00:00"
     },
     "0cd6c367f6d7": {
       "reason": "",
@@ -5069,11 +5153,17 @@
       "title": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
       "ts": "2026-12-04T19:02:29.277952+00:00"
     },
+    "3406a0fa65a3": {
+      "reason": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "COASTHazar Erasmus Mundus Master’s Scholarship 2027–2029: Study Coastal Hazards, Climate Change and Risk Adaptation in S",
+      "ts": "2026-12-13T09:05:57.898479+00:00"
+    },
     "343197cba53a": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İstanbul 2027 Avrupa Oyunları Gönüllü Başvuruları",
-      "ts": "2026-11-28T20:55:05.241873+00:00"
+      "ts": "2026-12-13T09:04:43.565393+00:00"
     },
     "34442f2e1663": {
       "reason": "bekleme süresi doldu",
@@ -5182,6 +5272,12 @@
       "status": "rejected",
       "title": "Sosyal Duygusal Öğrenme Uzmanlık Programı Farkındalık Eğitimi",
       "ts": "2026-10-29T23:04:17.957151+00:00"
+    },
+    "3990b6d8fe19": {
+      "reason": "",
+      "status": "queued",
+      "title": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
+      "ts": "2026-12-13T09:05:51.918379+00:00"
     },
     "3a2b4b9befb7": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -5549,6 +5645,12 @@
       "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
       "ts": "2026-12-04T09:56:36.836155+00:00"
     },
+    "492e8b6240a5": {
+      "reason": "",
+      "status": "queued",
+      "title": "World Press Photo Contest 2027",
+      "ts": "2026-12-13T09:06:10.962296+00:00"
+    },
     "4964de0862b8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5670,10 +5772,10 @@
       "ts": "2026-12-08T01:53:59.383555+00:00"
     },
     "4e9a4be369e7": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Heidelberg Laureate Forum 2027",
-      "ts": "2026-11-28T20:54:09.296719+00:00"
+      "ts": "2026-12-13T09:04:43.565372+00:00"
     },
     "4ef46d949125": {
       "reason": "Türkiye'ye kapalı: The Asia Foundation Development Fellows Program 2027 presents a valuable leadership development opportunity for outstand",
@@ -6017,6 +6119,12 @@
       "title": "Tarım ve Orman Bakanlığı 406 Sözleşmeli Personel Alımı Duyurusu",
       "ts": "2026-12-05T01:47:07.214883+00:00"
     },
+    "600a3d1b7a33": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "İzmir Kalkınma Ajansı Kültür Varlıklarının Korunması ve Yaşatılması Mali Destek Programı İlan Edildi",
+      "ts": "2026-12-13T09:05:32.899606+00:00"
+    },
     "6064542e4dcf": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6058,6 +6166,12 @@
       "status": "expired",
       "title": "CRG Uluslararası Doktora Programı 2027",
       "ts": "2026-11-19T03:19:44.523318+00:00"
+    },
+    "61a0c88abe9a": {
+      "reason": "Türkiye'ye kapalı: The consultancy is remote-based, with the research partner expected to work from within the eligible locations: Washingt",
+      "status": "rejected",
+      "title": "Global Fund for Children (GFC) Opens USD $40,000 Research Consultancy: Addressing Root Causes (ARC) Outcomes Analysis St",
+      "ts": "2026-12-13T09:05:11.252010+00:00"
     },
     "61c45a1ae54b": {
       "reason": "son başvuru geçti",
@@ -6197,6 +6311,12 @@
       "title": "CultureCIVIC Sanatsal Üretim Fonu 5. Çağrı",
       "ts": "2026-12-10T04:04:45.998304+00:00"
     },
+    "674b9d62e9e7": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Çekya : 4 Gün Erasmus+ Projesi",
+      "ts": "2026-12-13T09:05:18.602384+00:00"
+    },
     "67e3ab3f0174": {
       "reason": "",
       "status": "published",
@@ -6292,6 +6412,12 @@
       "status": "expired",
       "title": "BM Küresel İnsan Hakları Gençlik Ağı ve İnsan Hakları Şehirleri Anketi",
       "ts": "2026-12-04T09:55:21.196268+00:00"
+    },
+    "6ba46ae603f1": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of Manchester Çevrimiçi Kursları",
+      "ts": "2026-12-13T09:05:26.527786+00:00"
     },
     "6c461f707486": {
       "reason": "bekleme süresi doldu",
@@ -7204,6 +7330,12 @@
       "status": "rejected",
       "title": "The Brokerage Next Gen Talent Network 2026: Free UK Career Platform Offering Paid Work Experience, Internships, Apprenti",
       "ts": "2026-11-13T00:17:10.555433+00:00"
+    },
+    "9a94214bbc3e": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "The Dana Foundation Funding Opportunity: Supporting Locally Led Development Initiatives to Address Poverty and Strengthe",
+      "ts": "2026-12-13T09:06:46.041439+00:00"
     },
     "9ad9be53aced": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8609,6 +8741,12 @@
       "title": "AB Hibe Programlarına Yönelik Proje Hazırlama Eğitimi (Online)",
       "ts": "2026-11-17T03:46:54.669129+00:00"
     },
+    "e4e184b006b9": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Fransa’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
+      "ts": "2026-12-13T09:06:34.383957+00:00"
+    },
     "e573943e8b6a": {
       "reason": "Türkiye'ye kapalı: Local residency in the location associated with the program.",
       "status": "rejected",
@@ -9140,11 +9278,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "everyday english ücretsiz online kursu 2027",
-    "hurford youth fellowship 2027 abd",
-    "eth zurich excellence bursu ve fırsat programı esop 2027",
-    "i spanya'da sürdürülebilir liderlik erasmus eğitim kursu",
-    "helo land video ve yapay zeka i çerik üreticisi stajyeri",
     "kyoto university amgen yaz araştırma stajı 2027",
     "tev fiat tofaş i talya yüksek lisans bursu",
     "akçansa sahaya i lk adım yetiştirme programı",
@@ -9539,6 +9672,11 @@
     "yenching global symposium 2027 çin",
     "mavi dış ticaret stajyeri",
     "nükleer düzenleme kurumu personel alımı giriş sınavı",
-    "erasmus mundus imsoglo yüksek lisans bursu 2027"
+    "erasmus mundus imsoglo yüksek lisans bursu 2027",
+    "university of manchester çevrimiçi kursları",
+    "tarım ve orman bakanlığı 128 sözleşmeli personel alımı",
+    "coasthazar erasmus mundus yüksek lisans programı",
+    "almanya münih 6 günlük erasmus gençlik eğitimi",
+    "world press photo contest 2027"
   ]
 }
