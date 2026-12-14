@@ -524,7 +524,13 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
     "coasthazar.com",
     "docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
-    "worldpressphoto.org/contest/2027"
+    "worldpressphoto.org/contest/2027",
+    "thecgad.org/european-diplomacy-summit-2027/ref/464",
+    "gnclider.org/duyurular/your-next-step-erasmus-genclik-degisimi-projesi-katilimcilarini-ariyor",
+    "digitalminds.cam/fellowship",
+    "kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+    "kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+    "olymp.rudn.ru/eng/main"
   ],
   "outbox": [
     {
@@ -767,6 +773,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "2f5650d7b1a4": {
+      "apply_link_id": 1,
+      "apply_url": "https://thecgad.org/european-diplomacy-summit-2027/ref/464/",
+      "category": "egitim",
+      "country_tr": "Belçika",
+      "deadline": "2027-02-26",
+      "eligibility_evidence": "Applications are welcome from all countries.",
+      "fee_required": true,
+      "funding_tr": "Tam ve kısmi burs imkanları",
+      "highlights_tr": [
+        "15-55 yaş arası herkese açık",
+        "Tam ve kısmi burs seçenekleri",
+        "4 günlük uluslararası zirve"
+      ],
+      "id": "2f5650d7b1a4",
+      "is_opportunity": true,
+      "message_id": 244,
+      "organization": "Council for Global Affairs & Development (CGAD)",
+      "organization_domain": "thecgad.org",
+      "queued_at": "2026-12-14T00:50:02.958982+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
+      "summary_tr": "Brüksel'de düzenlenecek olan European Diplomacy Summit 2027, genç liderleri ve öğrencileri diplomasi, Avrupa yönetişimi ve küresel iş birliği konularında bir araya getiren 4 günlük uluslararası bir zirvedir.",
+      "title_tr": "European Diplomacy Summit 2027 - Brüksel",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
+    },
     "3406a0fa65a3": {
       "apply_link_id": 3,
       "apply_url": "https://www.coasthazar.com/",
@@ -795,33 +829,38 @@
       "unclear_reason_tr": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
       "visual_kind": "scene"
     },
-    "3e9411a0966a": {
+    "3e61b3702667": {
       "apply_link_id": 1,
-      "apply_url": "https://platform.eig.ist/activities/a11",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "2026-12-13",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": true,
-      "funding_tr": "Konaklama, kahvaltı ve öğle yemeği karşılanır",
+      "apply_url": "https://olymp.rudn.ru/eng/main",
+      "category": "burs",
+      "country_tr": "Rusya",
+      "deadline": "2027-01-14",
+      "eligibility_evidence": "The international competition welcomes international participants interested in pursuing higher education at RUDN University.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs, eğitim ücreti indirimi veya devlet kotası",
       "highlights_tr": [
-        "Erasmus+ KA1 eğitim projesi",
-        "Konaklama ve yemek desteği",
-        "Dijital inovasyon ve girişimcilik"
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "Rusça, İngilizce, Fransızca veya İspanyolca katılım",
+        "Rusya devlet kotası veya eğitim ücreti indirimi"
       ],
-      "id": "3e9411a0966a",
+      "id": "3e61b3702667",
+      "image_queries": [
+        "RUDN University Moscow",
+        "Russia university campus",
+        "international students studying"
+      ],
       "is_opportunity": true,
-      "message_id": 213,
-      "organization": "YouthProAktiv",
-      "organization_domain": "",
-      "queued_at": "2026-12-09T00:42:13.578609+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-madrid-5-gun/",
-      "summary_tr": "Madrid'de düzenlenecek 5 günlük Erasmus+ KA1 projesi; dijital pazarlama, sosyal medya yönetimi ve girişimcilik konularında uygulamalı eğitim imkanı sunuyor.",
-      "title_tr": "Madrid, İspanya: 5 Günlük Erasmus+ Dijital İnovasyon Eğitimi",
+      "message_id": 246,
+      "organization": "RUDN University",
+      "organization_domain": "rudn.ru",
+      "queued_at": "2026-12-14T00:51:12.027291+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/rudn-open-olympiad-scholarship-in-russia/",
+      "summary_tr": "RUDN Üniversitesi tarafından düzenlenen bu uluslararası olimpiyat, lisans, yüksek lisans ve doktora öğrencilerine Rusya'da eğitim alma ve burs imkanları sunmaktadır.",
+      "title_tr": "RUDN Open Olympiad 2027 Bursu",
       "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "4bc3aad2d65f": {
       "apply_link_id": 1,
@@ -1153,6 +1192,39 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "aa5fec31c2f3": {
+      "apply_link_id": 2,
+      "apply_url": "https://digitalminds.cam/fellowship/",
+      "category": "diger",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "The international fellowship offers several research tracks, including philosophy, technical research, governance and law, social science and strategy, field-building, and inter-AI morality.",
+      "fee_required": false,
+      "funding_tr": "Haftalık 1.000-1.400 GBP maaş ve taşınma desteği",
+      "highlights_tr": [
+        "Haftalık 1.000-1.400 GBP maaş desteği",
+        "12 haftalık araştırma programı",
+        "Akademik veya profesyonel geçmiş şartı"
+      ],
+      "id": "aa5fec31c2f3",
+      "image_queries": [
+        "Cambridge University campus",
+        "UK university students",
+        "researchers working together"
+      ],
+      "is_opportunity": true,
+      "message_id": 245,
+      "organization": "Cambridge Digital Minds",
+      "organization_domain": "digitalminds.cam",
+      "queued_at": "2026-12-14T00:50:17.242034+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/cambridge-digital-minds-fellowship/",
+      "summary_tr": "Cambridge'de 12 hafta süren, yapay zeka ve dijital zihinler üzerine araştırmalar yapmayı hedefleyen, araştırmacılara ve profesyonellere yönelik ücretli bir araştırma programıdır.",
+      "title_tr": "Cambridge Digital Minds Fellowship 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "b0c8fcbea5da": {
       "apply_link_id": 1,
       "apply_url": "https://www.uio.no/english/studies/summerschool/courses/index.html",
@@ -1186,35 +1258,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "bf8e5b3ecda3": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.bsg.ox.ac.uk/study/dphil",
-      "category": "burs",
-      "country_tr": "İngiltere",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "The precise stipend, tuition fee coverage, duration of funding, nationality eligibility, and full formal entry requirements are not specified in the supplied announcement.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (detaylar belirtilmemiş)",
-      "highlights_tr": [
-        "Kamu politikası alanında doktora araştırması",
-        "Nicel araştırma ve nedensel çıkarım yetkinliği",
-        "Care Quality Commission ile iş birliği"
-      ],
-      "id": "bf8e5b3ecda3",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 194,
-      "organization": "University of Oxford",
-      "organization_domain": "ox.ac.uk",
-      "queued_at": "2026-12-06T19:16:51.423663+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
-      "summary_tr": "Oxford Üniversitesi, İngiltere'deki yerel yönetim sosyal bakım hizmetlerinde denetim ve kurumsal öğrenme üzerine odaklanan, ESRC destekli tam kapsamlı bir doktora (DPhil) araştırma bursu sunmaktadır.",
-      "title_tr": "University of Oxford Kamu Politikası Doktora Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde bursun hangi ülke vatandaşlarına açık olduğu belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
     "cbbf24635567": {
       "apply_link_id": 1,
       "apply_url": "https://www.icdf.org.tw/wSite/ct?xItem=12507&ctNode=31564&mp=2",
@@ -1247,34 +1290,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Türkiye'nin 52 ülkeden oluşan uygunluk listesinde yer alıp almadığı metinde belirtilmemiştir.",
       "visual_kind": "scene"
-    },
-    "cda38dfe0764": {
-      "apply_link_id": 3,
-      "apply_url": "https://bezosscholars.org/apply/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-12",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Bir yıllık liderlik ve gelişim programı",
-        "Okuldan bir eğitimci ile ortak başvuru",
-        "Toplumsal değişim projesi geliştirme"
-      ],
-      "id": "cda38dfe0764",
-      "is_opportunity": true,
-      "message_id": 192,
-      "organization": "Bezos Family Foundation",
-      "organization_domain": "bezosscholars.org",
-      "queued_at": "2026-12-06T19:15:38.604762+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
-      "summary_tr": "Bezos Scholars Program, genç liderlerin toplumsal değişim projeleri geliştirmelerine ve eğitimci mentorluğu ile liderlik becerilerini güçlendirmelerine olanak tanıyan bir yıllık bir gelişim programıdır.",
-      "title_tr": "Bezos Scholars Program 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde programın hangi ülkelerden başvuru kabul ettiğine dair net bir coğrafi kısıtlama veya liste bulunmamaktadır.",
-      "visual_kind": "institution"
     },
     "d3ad8450748e": {
       "apply_link_id": 1,
@@ -1333,39 +1348,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "e046b2982c30": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.globalugrad.org/apply/",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-01-11",
-      "eligibility_evidence": "Students must have citizenship in at least one of the UGRAD participating countries and currently reside there.",
-      "fee_required": false,
-      "funding_tr": "Tam burs",
-      "highlights_tr": [
-        "Tam burslu değişim programı",
-        "Bir dönemlik lisans eğitimi",
-        "18 yaş ve üzeri öğrenciler için"
-      ],
-      "id": "e046b2982c30",
-      "image_queries": [
-        "university campus USA",
-        "USA student exchange",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "message_id": 193,
-      "organization": "U.S. Department of State",
-      "organization_domain": "state.gov",
-      "queued_at": "2026-12-06T19:16:37.457867+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/global-undergraduate-exchange-program-2027-in-usa-global-ugrad/",
-      "summary_tr": "Global UGRAD, ABD'deki üniversitelerde bir dönemlik lisans eğitimi sağlayan, ABD Dışişleri Bakanlığı tarafından finanse edilen tam burslu bir değişim programıdır.",
-      "title_tr": "Global Undergraduate Exchange Program 2027 ABD",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde Türkiye'nin katılımcı ülkeler listesinde olup olmadığı belirtilmemiştir.",
-      "visual_kind": "scene"
     },
     "e5fd3a70b530": {
       "apply_link_id": 1,
@@ -1743,97 +1725,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "B Grubu memur alımı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşları için"
-      ],
-      "icon": "landmark",
-      "id": "49e16030cfe3",
-      "is_opportunity": true,
-      "organization": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
-      "organization_domain": "hsk.gov.tr",
-      "queued_at": "2026-11-29T10:16:31.372203+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
-      "summary_tr": "Hakimler ve Savcılar Kurulu Başkanlığı bünyesinde B Grubu memur statüsünde 8 personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
-      "title_tr": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_alerted": true,
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/community-in-action-conflict-transformation-and-emotional-literacy-for-community-building-in-the-context-of-youth-work.15562/",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanır",
-      "highlights_tr": [
-        "13-20 Aralık 2026 tarihleri arasında",
-        "Konaklama ve seyahat masrafları karşılanıyor",
-        "Yaygın eğitim yöntemleriyle uygulamalı çalışma"
-      ],
-      "id": "1ded30d70356",
-      "image_queries": [
-        "Guriezo Cantabria Spain",
-        "Spain Erasmus plus project",
-        "international youth training"
-      ],
-      "is_opportunity": true,
-      "organization": "Erasmus+",
-      "organization_domain": "salto-youth.net",
-      "queued_at": "2026-11-29T19:15:28.223817+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-guriezo-7-gun-erasmus-projesi/",
-      "summary_tr": "İspanya'nın Guriezo kentinde düzenlenecek 7 günlük Erasmus+ eğitim kursu; çatışma dönüşümü, insan hakları ve toplumsal dayanışma konularında uluslararası deneyim sunuyor.",
-      "title_tr": "İspanya'da Erasmus+ Eğitim Kursu: Guriezo",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://law-ai.org/srf-eu/",
-      "category": "burs",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-01-27",
-      "eligibility_evidence": "The Fellowship is open to all nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (Ulaşım, konaklama, yemek ve haftalık ödenek)",
-      "highlights_tr": [
-        "10 haftalık araştırma programı",
-        "Haftalık 1000 GBP ödenek",
-        "Tüm seyahat ve konaklama masrafları karşılanır"
-      ],
-      "id": "b08acdb9b5ba",
-      "image_queries": [
-        "Cambridge University campus",
-        "UK university students",
-        "students studying library"
-      ],
-      "is_opportunity": true,
-      "organization": "Institute for Law & AI",
-      "organization_domain": "law-ai.org",
-      "queued_at": "2026-11-29T19:15:47.839809+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
-      "summary_tr": "Institute for Law & AI tarafından düzenlenen 10 haftalık yaz araştırma programı, yapay zeka hukuku ve politikaları üzerine çalışmak isteyen mezun ve profesyonellere tam burslu katılım imkanı sunuyor.",
-      "title_tr": "Law AI Yaz Araştırma Bursu 2027 - Cambridge, Birleşik Krallık",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/k-ll-the-boss-shared-governance-and-transformation-of-power-dynamics-in-youth-organisations.15464/",
@@ -2595,32 +2486,6 @@
       "title_tr": "OHCHR 2027 Azınlıklar Burs Programı",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://wto.wd103.myworkdayjobs.com/en-US/External/details/Internships-in-the-Intellectual-Property--Government-Procurement-and-Competition-Division_JR104483",
-      "category": "staj",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-13",
-      "eligibility_evidence": "The internship programme is open to eligible postgraduate students from WTO member states and countries or customs territories engaged in accession negotiations.",
-      "fee_required": false,
-      "funding_tr": "Günlük 60 CHF ödenek",
-      "highlights_tr": [
-        "Lisansüstü öğrencilere açık",
-        "6 ay süreli tam zamanlı staj",
-        "İleri düzey İngilizce şartı"
-      ],
-      "id": "76d234630269",
-      "is_opportunity": true,
-      "organization": "World Trade Organization",
-      "organization_domain": "wto.org",
-      "queued_at": "2026-12-05T01:47:29.100276+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
-      "summary_tr": "Dünya Ticaret Örgütü (WTO), Cenevre'deki merkezinde lisansüstü öğrencileri için 6 ay süreli, Fikri Mülkiyet, Kamu Alımları ve Rekabet Politikası alanlarında staj imkanı sunuyor.",
-      "title_tr": "WTO 2027 Staj Programı: Fikri Mülkiyet ve Kamu Alımları",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
@@ -4136,6 +4001,92 @@
       "title_tr": "World Press Photo Contest 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.gnclider.org/duyurular/your-next-step-erasmus-genclik-degisimi-projesi-katilimcilarini-ariyor",
+      "category": "egitim",
+      "country_tr": "Estonya",
+      "deadline": "2026-12-25",
+      "eligibility_evidence": "Türkiye’den katılımcılara uluslararası deneyim kazanma fırsatı sunuyor.",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve seyahat desteği sağlanır",
+      "highlights_tr": [
+        "16-25 yaş aralığı",
+        "Konaklama ve yemek karşılanıyor",
+        "7 günlük uluslararası deneyim"
+      ],
+      "id": "9517819e15bb",
+      "image_queries": [
+        "Saku Estonia landscape",
+        "Estonia youth exchange",
+        "international youth workshop"
+      ],
+      "is_opportunity": true,
+      "organization": "Girişimci Genç Liderler Derneği",
+      "organization_domain": "gnclider.org",
+      "queued_at": "2026-12-14T00:50:10.453068+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/estonya-saku-7-gunluk-erasmus-genclik-degisimi/",
+      "summary_tr": "Estonya'nın Saku şehrinde 7-13 Şubat 2027 tarihleri arasında düzenlenecek olan Erasmus+ Gençlik Değişimi projesi, 16-25 yaş arası katılımcıları bekliyor.",
+      "title_tr": "Estonya'da Erasmus+ Gençlik Değişimi: Your Next Step",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Engelli ve eski hükümlü/TMY statüsü",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "1ef0c2f0d7a9",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "tcdd.gov.tr",
+      "queued_at": "2026-12-14T00:50:33.103680+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+      "summary_tr": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü bünyesinde engelli ve eski hükümlü/TMY statüsünde işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet ile gerçekleştirilmektedir.",
+      "title_tr": "TCDD Engelli ve Eski Hükümlü İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "4797cb615578",
+      "is_opportunity": true,
+      "organization": "SİBER GÜVENLİK BAŞKANLIĞI",
+      "organization_domain": "",
+      "queued_at": "2026-12-14T00:50:57.978669+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+      "summary_tr": "Siber Güvenlik Başkanlığı tarafından 2026 yılı için sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4734,10 +4685,10 @@
       "ts": "2026-11-26T19:35:10.953141+00:00"
     },
     "1ded30d70356": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İspanya'da Erasmus+ Eğitim Kursu: Guriezo",
-      "ts": "2026-11-29T19:15:28.223835+00:00"
+      "ts": "2026-12-14T00:49:41.944880+00:00"
     },
     "1e09e8cc3c46": {
       "reason": "",
@@ -4787,6 +4738,12 @@
       "title": "Max Planck MPIIB Yaz Stajı 2027",
       "ts": "2026-11-16T20:59:14.686171+00:00"
     },
+    "1ef0c2f0d7a9": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Engelli ve Eski Hükümlü İşçi Alımı",
+      "ts": "2026-12-14T00:50:33.103698+00:00"
+    },
     "1f41993dc1b8": {
       "reason": "",
       "status": "queued",
@@ -4834,6 +4791,12 @@
       "status": "rejected",
       "title": "Katılımcı Çağrısı: Almanya’da Uzun Dönem ESC Gönüllülük Projesi",
       "ts": "2026-11-19T12:59:09.783418+00:00"
+    },
+    "2118d95e80c2": {
+      "reason": "Türkiye'ye kapalı: The internship in USA is open to applicants who are US citizens.",
+      "status": "rejected",
+      "title": "The White House Internship 2027 in USA",
+      "ts": "2026-12-14T00:51:04.088059+00:00"
     },
     "214e82be24ea": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5075,6 +5038,12 @@
       "title": "UNICEF UK Spor Danışma Kurulu Üyeliği",
       "ts": "2026-12-01T01:52:14.635345+00:00"
     },
+    "2f5650d7b1a4": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
+      "ts": "2026-12-14T00:50:02.959000+00:00"
+    },
     "2fb397d66096": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -5134,6 +5103,12 @@
       "status": "queued",
       "title": "World Press Institute 2027 Gazetecilik Bursu",
       "ts": "2026-12-07T11:27:41.822566+00:00"
+    },
+    "32da584f607a": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "University of Galway PhD Scholarships",
+      "ts": "2026-12-14T00:50:52.195186+00:00"
     },
     "3319c88778df": {
       "reason": "bekleme süresi doldu",
@@ -5375,11 +5350,17 @@
       "title": "NUS Amgen Scholars Program 2027 in Singapore and Japan",
       "ts": "2026-11-04T15:26:26.864994+00:00"
     },
-    "3e9411a0966a": {
-      "reason": "Katılım ücreti var.",
+    "3e61b3702667": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "status": "pending",
-      "title": "İspanya, Madrid: 5 Gün Erasmus+ Projesi",
-      "ts": "2026-12-09T00:42:13.578632+00:00"
+      "title": "RUDN Open Olympiad Scholarship 2027 in Russia",
+      "ts": "2026-12-14T00:51:12.027308+00:00"
+    },
+    "3e9411a0966a": {
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "Madrid, İspanya: 5 Günlük Erasmus+ Dijital İnovasyon Eğitimi",
+      "ts": "2026-12-14T00:49:41.945076+00:00"
     },
     "3ecd04da5332": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -5591,6 +5572,12 @@
       "title": "SGK Başkanlığı 50 Müfettiş Yardımcısı Alımı Duyurusu",
       "ts": "2026-11-19T21:28:17.323671+00:00"
     },
+    "4797cb615578": {
+      "reason": "",
+      "status": "queued",
+      "title": "Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
+      "ts": "2026-12-14T00:50:57.978689+00:00"
+    },
     "47a7f83b5bcd": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -5670,10 +5657,10 @@
       "ts": "2026-11-26T19:35:10.952872+00:00"
     },
     "49e16030cfe3": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
-      "ts": "2026-11-29T10:16:31.372220+00:00"
+      "ts": "2026-12-14T00:49:41.944859+00:00"
     },
     "4a003a589fd4": {
       "reason": "bekleme süresi doldu",
@@ -6582,10 +6569,10 @@
       "ts": "2026-12-02T16:05:07.428434+00:00"
     },
     "76d234630269": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "WTO 2027 Staj Programı: Fikri Mülkiyet ve Kamu Alımları",
-      "ts": "2026-12-05T01:47:29.100288+00:00"
+      "ts": "2026-12-14T00:49:41.944975+00:00"
     },
     "774081d58ee3": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6892,6 +6879,12 @@
       "status": "expired",
       "title": "Kültür ve Turizm Bakanlığı 162 Sözleşmeli Kütüphaneci Alımı",
       "ts": "2026-11-16T20:59:14.686209+00:00"
+    },
+    "85b64f3b805b": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
+      "ts": "2026-12-14T00:50:39.833446+00:00"
     },
     "8629164b4fa8": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7235,6 +7228,12 @@
       "title": "HAZİNE VE MALİYE BAKANLIĞI - STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI",
       "ts": "2026-12-12T04:10:11.834194+00:00"
     },
+    "9517819e15bb": {
+      "reason": "",
+      "status": "queued",
+      "title": "Estonya'da Erasmus+ Gençlik Değişimi: Your Next Step",
+      "ts": "2026-12-14T00:50:10.453087+00:00"
+    },
     "95ed379ceaa3": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7481,6 +7480,12 @@
       "title": "Erasmus Mundus EMMIR 2027 Yüksek Lisans Bursu",
       "ts": "2026-11-12T18:52:43.528162+00:00"
     },
+    "a3619140872a": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Anadolu Vakfı Burs Sonuçları Açıklandı",
+      "ts": "2026-12-14T00:50:46.211217+00:00"
+    },
     "a362652fece5": {
       "reason": "",
       "status": "queued",
@@ -7607,6 +7612,12 @@
       "title": "Letonya , Liepaja : Kısa Dönem Erasmus+ Projesi",
       "ts": "2026-11-28T20:54:56.628090+00:00"
     },
+    "aa5fec31c2f3": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Cambridge Digital Minds Fellowship 2027 in UK",
+      "ts": "2026-12-14T00:50:17.242051+00:00"
+    },
     "ab17b962f612": {
       "reason": "",
       "status": "published",
@@ -7722,10 +7733,10 @@
       "ts": "2026-11-30T01:56:21.861916+00:00"
     },
     "b08acdb9b5ba": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Law AI Yaz Araştırma Bursu 2027 - Cambridge, Birleşik Krallık",
-      "ts": "2026-11-29T19:15:47.839829+00:00"
+      "ts": "2026-12-14T00:49:41.944893+00:00"
     },
     "b08e17ef11f8": {
       "reason": "Türkiye'ye kapalı: The 2027 cohort will comprise 20 young women political leaders and politicians from across Africa and the Diaspora.",
@@ -8022,10 +8033,10 @@
       "ts": "2026-11-12T02:55:59.308856+00:00"
     },
     "bf8e5b3ecda3": {
-      "reason": "Metinde bursun hangi ülke vatandaşlarına açık olduğu belirtilmemiştir.",
-      "status": "pending",
-      "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult So",
-      "ts": "2026-12-06T19:16:51.423686+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of Oxford Kamu Politikası Doktora Bursu",
+      "ts": "2026-12-14T00:49:41.945102+00:00"
     },
     "bf9c4786c8f7": {
       "reason": "bekleme süresi doldu",
@@ -8310,10 +8321,10 @@
       "ts": "2026-11-20T20:06:15.351477+00:00"
     },
     "cda38dfe0764": {
-      "reason": "Metinde programın hangi ülkelerden başvuru kabul ettiğine dair net bir coğrafi kısıtlama veya liste bulunmamaktadır.",
-      "status": "pending",
-      "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
-      "ts": "2026-12-06T19:15:38.604807+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Bezos Scholars Program 2027",
+      "ts": "2026-12-14T00:49:41.945109+00:00"
     },
     "ce2239287f5d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8646,10 +8657,10 @@
       "ts": "2026-11-24T10:55:20.648232+00:00"
     },
     "e046b2982c30": {
-      "reason": "Metinde Türkiye'nin katılımcı ülkeler listesinde olup olmadığı belirtilmemiştir.",
-      "status": "pending",
-      "title": "Global Undergraduate Exchange Program 2027 in USA | Global UGRAD",
-      "ts": "2026-12-06T19:16:37.457888+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Global Undergraduate Exchange Program 2027 ABD",
+      "ts": "2026-12-14T00:49:41.945118+00:00"
     },
     "e056024b994d": {
       "reason": "bekleme süresi doldu",
@@ -9278,12 +9289,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "kyoto university amgen yaz araştırma stajı 2027",
-    "tev fiat tofaş i talya yüksek lisans bursu",
-    "akçansa sahaya i lk adım yetiştirme programı",
-    "avrupa birliği genişleme bölgesi diplomasi programı 2027",
-    "toyota boshoku türkiye career dojo uzun dönem staj programı",
-    "tev daad almanya yüksek lisans bursu",
     "undp i klim ve enerji staj programı 2026",
     "i talya'da erasmus gençlik eğitimi projesi",
     "hzdr yaz öğrenci programı 2027 almanya",
@@ -9677,6 +9682,12 @@
     "tarım ve orman bakanlığı 128 sözleşmeli personel alımı",
     "coasthazar erasmus mundus yüksek lisans programı",
     "almanya münih 6 günlük erasmus gençlik eğitimi",
-    "world press photo contest 2027"
+    "world press photo contest 2027",
+    "european diplomacy summit 2027 brüksel",
+    "estonya'da erasmus gençlik değişimi your next step",
+    "cambridge digital minds fellowship 2027",
+    "tcdd engelli ve eski hükümlü i şçi alımı",
+    "siber güvenlik başkanlığı sözleşmeli personel alımı",
+    "rudn open olympiad 2027 bursu"
   ]
 }
