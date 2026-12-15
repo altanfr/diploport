@@ -1,18 +1,18 @@
-# Son çalışma (2026-12-14 18:34 TR)
+# Son çalışma (2026-12-15 15:37 TR)
 
-Kuyruk: 82 · Onay bekleyen: 23 · Hazırlanan: 1118811d9be9
-Bulunan yeni ilan: 18 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 2 yeni / 6 kayıt · Opportunities For Youth: okunamadı: HTTP 403 · Erasmusgram: 3 yeni / 8 kayıt · Opportunities Circle: 1 yeni / 10 kayıt · AB İlan: 6 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 2 yeni / 18 kayıt · Kariyer Kapısı: 4 yeni / 42 kayıt
+Kuyruk: 81 · Onay bekleyen: 23 · Hazırlanan: 22218bb3adad
+Bulunan yeni ilan: 34 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: 10 yeni / 10 kayıt · Erasmusgram: 5 yeni / 8 kayıt · Opportunities Circle: 3 yeni / 10 kayıt · AB İlan: 8 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 7 yeni / 39 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| onayda | Opportunities Corners | Global Change Summit 2027 - Berlin, Almanya | Katılım ücreti var. · son tarih: 2027-04-10 · link: https://theogpd.org/gcs-2027/ |
-| kuyrukta | Erasmusgram | İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man | kanıt: Türkiye’den 5 Katılımcı Aranıyor · son tarih: - · link: https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform · foto: Fabbrica Curone Italy / Italy youth exchange / international youth workshop |
-| kuyrukta | Opportunities Circle | Class Central Ücretsiz Sertifikalı Online Kurslar 2027 | kanıt: Learners from all countries can access these online courses. · son tarih: - · link: https://www.classcentral.com/collection/free-certificates?free=true · görsel: kurum logosu aranacak (Class Central; stok foto yok) |
-| elendi | AB İlan | Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı Duyurusu | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
-| kuyrukta | Youthall | Youthall Pazarlama Stajyeri | kanıt: İstanbul’da ikamet etmen ve haftanın en az 3 günü Kadıköy’deki ofisimize gelebilmen, · son tarih: - · link: https://www.youthall.com/tr/Youthall/pazarlama-stajyeri_159/ · görsel: kurum logosu aranacak (Youthall; stok foto yok) |
-| kuyrukta | Kariyer Kapısı | Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5 · görsel: kurum logosu aranacak (KÜLTÜR VE TURİZM BAKANLIĞI; stok foto yok) |
-| onayda | Opportunities Corners | Stipendium Hungaricum 2027/28 Macaristan Hükümet Bursu | Türkiye'nin 'Sending Partner' (gönderen ortak) ülkeler listesinde olup olmadığı metinde belirtilmemiştir. · son tarih: 2027-01-15 · link: https://apply.stipendiumhungaricum.hu/ · foto: Budapest university campus / Hungary university students / students walking campus |
-| elendi | Erasmusgram | Avusturya’da Tam Finansmanlı Yaz Araştırma Programı: Aylık 820 Euro Destek | tekrar |
-| elendi | AB İlan | Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı Yapacak | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
-| kuyrukta | Youthall | Hayırlı Sabancı Desteğiyle İngilizce Fırsatım Programı | kanıt: T.C. vatandaşı olmak · son tarih: 2027-01-03 · link: https://www.ingilizcefirsatim.org/ · görsel: kurum logosu aranacak (Esas Sosyal; stok foto yok) |
+| kuyrukta | Opportunities Corners | M3 Fellowship 2027 - Yapay Zeka Güvenliği Programı | kanıt: Open to all nationalities. · son tarih: 2026-12-20 · link: https://m3fellowship.com/ · görsel: kurum logosu aranacak (AISB; stok foto yok) |
+| elendi | Opportunities For Youth | Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofi | Türkiye'ye kapalı: You must be authorized to work in the United States without employer sponsorship. |
+| kuyrukta | Erasmusgram | Almanya'da Altyapı İnşaat İşçisi Alımı | kanıt: Almanya’da Aylık 3.500 Euro Maaşla İşçi Alımı: Türkiye’den Başvuru Yapılabiliyor · son tarih: 2027-01-08 · link: https://www.kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642 · görsel: kurum logosu aranacak (Mavi Yaka İnsan Kaynakları; stok foto yok) |
+| elendi | Opportunities Circle | Yenching Global Symposium 2027 in China / Fully Funded / YGS | tekrar |
+| elendi | AB İlan | Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörü Alımı Yapacak | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| kuyrukta | Kariyer Kapısı | Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e · görsel: kurum logosu aranacak (MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ; stok foto yok) |
+| onayda | Opportunities For Youth | International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: - · link: https://learning.intracen.org/course/info.php?id=146 · görsel: kurum logosu aranacak (International Trade Centre; stok foto yok) |
+| kuyrukta | Erasmusgram | UNESCO Uluslararası Staj Programı | kanıt: İlan kapsamında herhangi bir vatandaşlık sınırlaması belirtilmediği için Türkiye’den adaylar da gerekli koşulları sağlamaları hâlinde başvurabiliyor. · son tarih: 2026-12-31 · link: https://careers.unesco.org/go/Internships-and-volunteers/783902/ · görsel: kurum logosu aranacak (UNESCO; stok foto yok) |
+| onayda | Opportunities Circle | CIRES Doktora Sonrası Araştırmacı Bursu 2027 | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2026-12-21 · link: https://cires.colorado.edu/award-programs/visiting-fellows-program · görsel: kurum logosu aranacak (Cooperative Institute for Research in Environmental Sciences; stok foto yok) |
+| elendi | AB İlan | Adalet Bakanlığı Sözleşmeli Mühendis Alımı Duyurusu | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |

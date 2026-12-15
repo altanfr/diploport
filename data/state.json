@@ -537,7 +537,13 @@
     "youthall.com/tr/Youthall/pazarlama-stajyeri_159",
     "kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
     "apply.stipendiumhungaricum.hu",
-    "ingilizcefirsatim.org"
+    "ingilizcefirsatim.org",
+    "m3fellowship.com",
+    "kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642",
+    "kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+    "learning.intracen.org/course/info.php?id=146",
+    "careers.unesco.org/go/Internships-and-volunteers/783902",
+    "cires.colorado.edu/award-programs/visiting-fellows-program"
   ],
   "outbox": [
     {
@@ -759,6 +765,16 @@
       "source": "Youthall",
       "title": "Risk ve İç Denetim Stajyeri",
       "ts": "2026-12-14T15:38:02.072830+00:00"
+    },
+    {
+      "apply_url": "https://insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici",
+      "attempts": 0,
+      "caption": "Pusula: Gençlerle İnsan Hakları Festivali\n\nUluslararası Af Örgütü Türkiye Şubesi tarafından düzenlenen, 18-30 yaş arası gençlere yönelik insan hakları temalı çevrimiçi atölye festivali.\n\n- 18-30 yaş arası gençlere açık\n- Tamamen çevrimiçi atölyeler\n- İnsan hakları odaklı eğitim\n\nBaşvuru: https://insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici\nTüm fırsatlar: https://diploport.dev/#22218bb3adad\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "22218bb3adad",
+      "photo_query": "logo: Uluslararası Af Örgütü (Vikipedi (tr))",
+      "source": "AB İlan",
+      "title": "Pusula: Gençlerle İnsan Hakları Festivali",
+      "ts": "2026-12-15T12:39:33.094716+00:00"
     }
   ],
   "pending": {
@@ -851,6 +867,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "47286e9c7005": {
+      "apply_link_id": 1,
+      "apply_url": "https://learning.intracen.org/course/info.php?id=146",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "The courses are offered in different languages, including English, French, and Persian. This provides learning opportunities for participants with different language preferences and professional backgrounds.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Tamamen online ve ücretsiz eğitim",
+        "Yaklaşık 2 haftalık kısa süreli programlar",
+        "Başarı durumunda elektronik sertifika imkanı"
+      ],
+      "id": "47286e9c7005",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 253,
+      "organization": "International Trade Centre",
+      "organization_domain": "intracen.org",
+      "queued_at": "2026-12-15T12:39:06.879267+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/15/free-online-business-and-trade-courses-by-the-international-trade-centre-itc-supply-chain-management-business-planning-innovation-and-more/",
+      "summary_tr": "International Trade Centre (ITC) tarafından sunulan; tedarik zinciri yönetimi, iş planlama ve inovasyon gibi konularda ücretsiz, sertifikalı online eğitim programları.",
+      "title_tr": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "4bc3aad2d65f": {
       "apply_link_id": 1,
       "apply_url": "https://arboretum.harvard.edu/research/programs-and-opportunities/ashton-award-for-student-research/",
@@ -883,34 +928,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
-    },
-    "4e5eed7dbb99": {
-      "apply_link_id": 1,
-      "apply_url": "https://kindlingglobalsummit.com/apply?ref=OC8WBU",
-      "category": "egitim",
-      "country_tr": "Malezya",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "The KINDLING Global Summit 2027 is open to applicants from all countries and nationalities.",
-      "fee_required": true,
-      "funding_tr": "Tam ve kısmi burs imkanları mevcuttur",
-      "highlights_tr": [
-        "18 yaş ve üzeri herkes başvurabilir",
-        "Tam ve kısmi burs seçenekleri mevcut",
-        "Kuala Lumpur'da 4 günlük liderlik zirvesi"
-      ],
-      "id": "4e5eed7dbb99",
-      "is_opportunity": true,
-      "message_id": 204,
-      "organization": "OPPNERGY",
-      "organization_domain": "kindlingglobalsummit.com",
-      "queued_at": "2026-12-08T01:53:59.383541+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
-      "summary_tr": "Kuala Lumpur'da düzenlenecek olan KINDLING Global Summit 2027, genç liderleri, öğrencileri ve girişimcileri bir araya getirerek BM Sürdürülebilir Kalkınma Amaçları üzerine projeler geliştirmelerini hedefleyen 4 günlük bir programdır.",
-      "title_tr": "KINDLING Global Summit 2027 - Malezya",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
     },
     "727da19f72f9": {
       "apply_link_id": 1,
@@ -1219,6 +1236,39 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
+    "b885d627d0d9": {
+      "apply_link_id": 1,
+      "apply_url": "https://cires.colorado.edu/award-programs/visiting-fellows-program",
+      "category": "is",
+      "country_tr": "ABD",
+      "deadline": "2026-12-21",
+      "eligibility_evidence": "CIRES has welcomed over 350 scientists from around the globe throughout its existence.",
+      "fee_required": false,
+      "funding_tr": "Yıllık 70.000 USD maaş, araştırma bütçesi ve yer değiştirme desteği",
+      "highlights_tr": [
+        "Yıllık 70.000 USD maaş ve araştırma bütçesi",
+        "Doktora mezuniyetinden sonra en fazla 4 yıl geçmiş olma şartı",
+        "Çevre bilimleri ve iklim araştırmaları odaklı"
+      ],
+      "id": "b885d627d0d9",
+      "image_queries": [
+        "University of Colorado Boulder campus",
+        "USA university research laboratory",
+        "scientists working in laboratory"
+      ],
+      "is_opportunity": true,
+      "message_id": 254,
+      "organization": "Cooperative Institute for Research in Environmental Sciences",
+      "organization_domain": "cires.colorado.edu",
+      "queued_at": "2026-12-15T12:39:24.400727+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/cires-postdoctoral-visiting-fellowships/",
+      "summary_tr": "ABD'deki University of Colorado Boulder bünyesinde bulunan CIRES, çevre bilimleri, iklim çalışmaları ve yer sistemleri alanlarında doktora derecesine sahip araştırmacılar için iki yıllık ücretli doktora sonrası araştırma bursu sunmaktadır.",
+      "title_tr": "CIRES Doktora Sonrası Araştırmacı Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "cbbf24635567": {
       "apply_link_id": 1,
       "apply_url": "https://www.icdf.org.tw/wSite/ct?xItem=12507&ctNode=31564&mp=2",
@@ -1279,35 +1329,6 @@
       "title_tr": "İBB Üniversite Öğrencileri Kira ve Fatura Desteği",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
-    "d868bd3caef2": {
-      "apply_link_id": 1,
-      "apply_url": "https://lnkd.in/grBWEtu4.",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2026-12-16",
-      "eligibility_evidence": "Girls Who Code is offering its Pathways programme as a free online learning opportunity for eligible high school girls and non-binary students.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Lise öğrencileri için ücretsiz online eğitim",
-        "Kodlama deneyimi gerekmiyor",
-        "5 farklı teknoloji alanında uzmanlaşma imkanı"
-      ],
-      "id": "d868bd3caef2",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 205,
-      "organization": "Girls Who Code",
-      "organization_domain": "girlswhocode.com",
-      "queued_at": "2026-12-08T01:55:14.548498+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
-      "summary_tr": "Girls Who Code tarafından düzenlenen, lise çağındaki kız ve non-binary öğrencilere yönelik 7 haftalık ücretsiz online kodlama ve teknoloji eğitim programıdır.",
-      "title_tr": "Girls Who Code Pathways İlkbahar 2027 Online Kodlama Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "e5fd3a70b530": {
@@ -1715,115 +1736,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://trinitychurchnyc.org/community/how-we-partner/leadership-development/trinity-leadership-fellows",
-      "category": "diger",
-      "country_tr": "ABD",
-      "deadline": "2027-01-20",
-      "eligibility_evidence": "The Fellowship is open to all nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (uçak bileti, konaklama, yemek ve harçlık)",
-      "highlights_tr": [
-        "Tüm milletlerden başvurulara açık",
-        "Tam burslu (uçak, konaklama, yemek dahil)",
-        "İleri düzey İngilizce şartı"
-      ],
-      "id": "bba8f2f59d83",
-      "is_opportunity": true,
-      "organization": "Trinity Church",
-      "organization_domain": "trinitychurchnyc.org",
-      "queued_at": "2026-12-01T01:52:33.569616+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/trinity-leadership-fellowship-2027-in-usa/",
-      "summary_tr": "Trinity Church tarafından New York'ta düzenlenen, tüm milletlerden katılımcılara açık, tam burslu liderlik programı.",
-      "title_tr": "Trinity Leadership Fellowship 2027 (ABD)",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://loebfellowship.gsd.harvard.edu/apply-nominate/",
-      "category": "diger",
-      "country_tr": "ABD",
-      "deadline": "2027-01-05",
-      "eligibility_evidence": "Applicants from all nationalities are eligible to apply.",
-      "fee_required": false,
-      "funding_tr": "57.500$ yıllık burs, konaklama ve seyahat desteği",
-      "highlights_tr": [
-        "8 yıl mesleki deneyim şartı",
-        "57.500$ yıllık burs desteği",
-        "Harvard ve MIT derslerine katılım"
-      ],
-      "id": "e165c7a0da4a",
-      "image_queries": [
-        "Harvard University campus",
-        "USA university campus",
-        "academic research library"
-      ],
-      "is_opportunity": true,
-      "organization": "Harvard Graduate School of Design",
-      "organization_domain": "gsd.harvard.edu",
-      "queued_at": "2026-12-01T01:52:52.392820+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/harvard-loeb-fellowship/",
-      "summary_tr": "Harvard Graduate School of Design bünyesinde sunulan bu program, çevre ve şehir planlama alanlarında çalışan orta düzey profesyonellere bir yıllık akademik araştırma ve gelişim imkanı sağlar.",
-      "title_tr": "Harvard Loeb Fellowship 2027-28",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/LCWaikiki/lcw-dream-mimari-konsept-tasarim-yarismasi_75/",
-      "category": "yarisma",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Para ödülü ve hediye çeki",
-      "highlights_tr": [
-        "Mimarlık ve iç mimarlık öğrencilerine özel",
-        "Birincilik ödülü 120.000 TL",
-        "Finalistlere 2.000 TL hediye çeki"
-      ],
-      "id": "c57de3f105bd",
-      "is_opportunity": true,
-      "organization": "LC Waikiki",
-      "organization_domain": "lcwaikiki.com",
-      "queued_at": "2026-12-01T01:53:05.587462+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/LCWaikiki/lcw-dream-mimari-konsept-tasarim-yarismasi_75/",
-      "summary_tr": "Mimarlık ve iç mimarlık 3. ve 4. sınıf öğrencilerine yönelik, LCW Dream mağaza konsepti tasarlanması beklenen bir mimari tasarım yarışmasıdır.",
-      "title_tr": "LCW Dream Mimari Konsept Tasarım Yarışması",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Kariyer meslek pozisyonu",
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "d7d9bcf08106",
-      "is_opportunity": true,
-      "organization": "SAĞLIK BAKANLIĞI",
-      "organization_domain": "saglik.gov.tr",
-      "queued_at": "2026-12-01T01:54:48.993558+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-      "summary_tr": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı bünyesinde görevlendirilmek üzere müfettiş yardımcısı alımı için giriş sınavı düzenlenecektir. Başvurular Kariyer Kapısı üzerinden e-Devlet ile yapılmaktadır.",
-      "title_tr": "Sağlık Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
       "category": "is",
       "country_tr": "Türkiye",
@@ -2192,34 +2104,6 @@
       "summary_tr": "Kamu hizmeti profesyonellerine yönelik, 16 hafta süren, liderlik becerilerini geliştirmeyi ve politika iş birliğini hedefleyen çevrim içi bir programdır.",
       "title_tr": "RFG Global Governance Leadership Lab 2027",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Uluslararası Af Örgütü Türkiye Şubesi tarafından düzenlenen “Pusula: Gençlerle İnsan Hakları Festivali” katılımlarınızı bekliyor.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "18-30 yaş arası gençlere açık",
-        "Tamamen çevrimiçi atölyeler",
-        "İnsan hakları odaklı eğitim"
-      ],
-      "id": "22218bb3adad",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Uluslararası Af Örgütü Türkiye Şubesi",
-      "organization_domain": "amnesty.org.tr",
-      "queued_at": "2026-12-05T01:46:30.116610+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/pusula-genclerle-insan-haklari-festivali-katilimlarinizi-bekliyor/",
-      "summary_tr": "Uluslararası Af Örgütü Türkiye Şubesi tarafından düzenlenen, 18-30 yaş arası gençlere yönelik insan hakları temalı çevrimiçi atölye festivali.",
-      "title_tr": "Pusula: Gençlerle İnsan Hakları Festivali",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -4017,6 +3901,112 @@
       "title_tr": "Hayırlı Sabancı Desteğiyle İngilizce Fırsatım Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://m3fellowship.com/",
+      "category": "is",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2026-12-20",
+      "eligibility_evidence": "Open to all nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu, uçuşlar, konaklama ve aylık maaş dahil",
+      "highlights_tr": [
+        "Siber güvenlik profesyonellerine yönelik",
+        "Londra'da 7 günlük yüz yüze eğitim",
+        "Aylık 3.000-4.000 dolar stipend desteği"
+      ],
+      "id": "c1806af60327",
+      "is_opportunity": true,
+      "organization": "AISB",
+      "organization_domain": "m3fellowship.com",
+      "queued_at": "2026-12-15T12:38:14.478538+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/m3-fellowship-2027/",
+      "summary_tr": "Siber güvenlik profesyonelleri için yapay zeka güvenliği alanında uzmanlaşmayı hedefleyen, Londra'da yüz yüze eğitim ve uzaktan proje aşamalarından oluşan tam destekli bir fellowship programıdır.",
+      "title_tr": "M3 Fellowship 2027 - Yapay Zeka Güvenliği Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642",
+      "category": "is",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "Almanya’da Aylık 3.500 Euro Maaşla İşçi Alımı: Türkiye’den Başvuru Yapılabiliyor",
+      "fee_required": false,
+      "funding_tr": "Aylık 3.500 Euro maaş",
+      "highlights_tr": [
+        "Aylık 3.500 Euro başlangıç maaşı",
+        "Almanca kurs ücreti firma tarafından karşılanıyor",
+        "En az iki yıl mesleki deneyim şartı"
+      ],
+      "id": "4d80510d434f",
+      "is_opportunity": true,
+      "organization": "Mavi Yaka İnsan Kaynakları",
+      "organization_domain": "kariyer.net",
+      "queued_at": "2026-12-15T12:38:28.298585+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/almanyada-aylik-3-500-euro-maasla-isci-alimi-turkiyeden-basvuru-yapilabiliyor/",
+      "summary_tr": "Almanya'nın Gescher-Hochmoor bölgesinde yol ve altyapı projelerinde çalışacak, en az iki yıl deneyimli inşaat işçileri aranıyor.",
+      "title_tr": "Almanya'da Altyapı İnşaat İşçisi Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "7f8124798114",
+      "is_opportunity": true,
+      "organization": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "artuklu.edu.tr",
+      "queued_at": "2026-12-15T12:38:58.356525+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+      "summary_tr": "Mardin Artuklu Üniversitesi bünyesinde 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi kapsamında sözleşmeli personel alımı yapılacaktır.",
+      "title_tr": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://careers.unesco.org/go/Internships-and-volunteers/783902/",
+      "category": "staj",
+      "country_tr": "Fransa ve diğer ülkeler",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "İlan kapsamında herhangi bir vatandaşlık sınırlaması belirtilmediği için Türkiye’den adaylar da gerekli koşulları sağlamaları hâlinde başvurabiliyor.",
+      "fee_required": false,
+      "funding_tr": "Maaş ve yaşam giderleri karşılanmıyor",
+      "highlights_tr": [
+        "En az 20 yaşında olma şartı",
+        "İngilizce veya Fransızca dil yetkinliği",
+        "Maaş veya düzenli maddi destek yok"
+      ],
+      "id": "197190771d78",
+      "is_opportunity": true,
+      "organization": "UNESCO",
+      "organization_domain": "unesco.org",
+      "queued_at": "2026-12-15T12:39:17.519079+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/unesco-uluslararasi-staj-programi-2027-basvurulari-acildi/",
+      "summary_tr": "UNESCO, üniversite öğrencileri ve yeni mezunlar için uluslararası staj programı başvurularını açtı. Program, katılımcılara BM bünyesinde profesyonel deneyim kazanma fırsatı sunuyor.",
+      "title_tr": "UNESCO Uluslararası Staj Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4530,6 +4520,12 @@
       "title": "University of Bergen Ücretsiz Online Kursları",
       "ts": "2026-11-22T15:15:41.873401+00:00"
     },
+    "197190771d78": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNESCO Uluslararası Staj Programı",
+      "ts": "2026-12-15T12:39:17.519094+00:00"
+    },
     "19cd5096b081": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4961,6 +4957,12 @@
       "status": "rejected",
       "title": "MIT Summer Research Program 2027 in USA | Fully Funded",
       "ts": "2026-11-03T17:48:41.970855+00:00"
+    },
+    "2eeb575293bb": {
+      "reason": "Türkiye'ye kapalı: You must be authorized to work in the United States without employer sponsorship.",
+      "status": "rejected",
+      "title": "Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofits in the United States | Anthropic and ",
+      "ts": "2026-12-15T12:38:21.090363+00:00"
     },
     "2efbda7c0630": {
       "reason": "son başvuru geçti",
@@ -5496,6 +5498,12 @@
       "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027 in Washington, DC, USA | Stipend and Relocation Support",
       "ts": "2026-12-08T13:11:45.093447+00:00"
     },
+    "47286e9c7005": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Free Online Business and Trade Courses by the International Trade Centre (ITC): Supply Chain Management, Business Planni",
+      "ts": "2026-12-15T12:39:06.879283+00:00"
+    },
     "473e94252169": {
       "reason": "",
       "status": "queued",
@@ -5670,6 +5678,12 @@
       "title": "Institut français İzmir 2026 Yeni Yıl Pazarı Düzenleniyor",
       "ts": "2026-12-01T19:14:24.827233+00:00"
     },
+    "4d80510d434f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Almanya'da Altyapı İnşaat İşçisi Alımı",
+      "ts": "2026-12-15T12:38:28.298600+00:00"
+    },
     "4db405661b62": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -5689,10 +5703,10 @@
       "ts": "2026-11-26T19:35:10.952904+00:00"
     },
     "4e5eed7dbb99": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
-      "ts": "2026-12-08T01:53:59.383555+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "KINDLING Global Summit 2027 - Malezya",
+      "ts": "2026-12-15T12:37:53.898878+00:00"
     },
     "4e9a4be369e7": {
       "reason": "bekleme süresi doldu",
@@ -5825,6 +5839,12 @@
       "status": "queued",
       "title": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
       "ts": "2026-12-09T00:41:05.126479+00:00"
+    },
+    "55c5a7290900": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörü Alımı Yapacak",
+      "ts": "2026-12-15T12:38:42.602099+00:00"
     },
     "55e94a2a13bb": {
       "reason": "",
@@ -6546,6 +6566,12 @@
       "title": "Avustralya Çanakkale Konsolosluğu Anzak Günü Çalışma Fırsatı",
       "ts": "2026-12-08T01:53:24.956853+00:00"
     },
+    "785eaba51c1e": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Adalet Bakanlığı Sözleşmeli Mühendis Alımı Duyurusu",
+      "ts": "2026-12-15T12:39:30.850312+00:00"
+    },
     "794fc7d24d45": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6689,6 +6715,12 @@
       "status": "expired",
       "title": "Burgan Finansal Kiralama Muhasebe Stajyeri",
       "ts": "2026-12-10T19:36:41.265447+00:00"
+    },
+    "7f8124798114": {
+      "reason": "",
+      "status": "queued",
+      "title": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-15T12:38:58.356540+00:00"
     },
     "7ffbe6fb4e3b": {
       "reason": "bekleme süresi doldu",
@@ -6911,6 +6943,12 @@
       "status": "rejected",
       "title": "Çekya Büyükelçiliği 2027 Hibe Çağrısı Başvuruları Devam Ediyor",
       "ts": "2026-11-16T20:59:53.573471+00:00"
+    },
+    "89bea0657eef": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Yenching Global Symposium 2027 in China | Fully Funded | YGS",
+      "ts": "2026-12-15T12:38:34.706340+00:00"
     },
     "89f309f10a5f": {
       "reason": "bekleme süresi doldu",
@@ -7842,6 +7880,12 @@
       "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-09T00:41:38.851698+00:00"
     },
+    "b885d627d0d9": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "CIRES Postdoctoral Visiting Fellowships 2027",
+      "ts": "2026-12-15T12:39:24.400743+00:00"
+    },
     "b8bdbe35dc5a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7909,10 +7953,10 @@
       "ts": "2026-11-02T10:55:27.737427+00:00"
     },
     "bba8f2f59d83": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Trinity Leadership Fellowship 2027 (ABD)",
-      "ts": "2026-12-01T01:52:33.569632+00:00"
+      "ts": "2026-12-15T12:37:53.898644+00:00"
     },
     "bc01867cf1d1": {
       "reason": "bekleme süresi doldu",
@@ -8028,6 +8072,12 @@
       "title": "Doğu Karadeniz Kalkınma Ajansı (DOKA) Uzman Alımı",
       "ts": "2026-11-18T21:53:41.150141+00:00"
     },
+    "c1806af60327": {
+      "reason": "",
+      "status": "queued",
+      "title": "M3 Fellowship 2027 - Yapay Zeka Güvenliği Programı",
+      "ts": "2026-12-15T12:38:14.478550+00:00"
+    },
     "c1a7ab334c9f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8119,10 +8169,10 @@
       "ts": "2026-12-01T01:52:14.635136+00:00"
     },
     "c57de3f105bd": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "LCW Dream Mimari Konsept Tasarım Yarışması",
-      "ts": "2026-12-01T01:53:05.587480+00:00"
+      "ts": "2026-12-15T12:37:53.898674+00:00"
     },
     "c5cc73120636": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8461,10 +8511,10 @@
       "ts": "2026-11-05T10:47:30.413733+00:00"
     },
     "d7d9bcf08106": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Sağlık Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı",
-      "ts": "2026-12-01T01:54:48.993575+00:00"
+      "ts": "2026-12-15T12:37:53.898688+00:00"
     },
     "d83a2f18c59c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8479,10 +8529,10 @@
       "ts": "2026-11-27T12:08:49.085134+00:00"
     },
     "d868bd3caef2": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Girls Who Code Pathways Spring 2027: Apply for a FREE 7-Week Online Coding Programme in Data Science, Artificial Intelli",
-      "ts": "2026-12-08T01:55:14.548517+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Girls Who Code Pathways İlkbahar 2027 Online Kodlama Programı",
+      "ts": "2026-12-15T12:37:53.898904+00:00"
     },
     "d965cb027e63": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -8635,10 +8685,10 @@
       "ts": "2026-11-26T00:16:32.419540+00:00"
     },
     "e165c7a0da4a": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Harvard Loeb Fellowship 2027-28",
-      "ts": "2026-12-01T01:52:52.392836+00:00"
+      "ts": "2026-12-15T12:37:53.898662+00:00"
     },
     "e17422aaa482": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -9279,12 +9329,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "anthropic residency 2026 yapay zeka güvenliği araştırma programı",
-    "milli saraylar i daresi başkanlığı sözleşmeli personel alımı",
-    "i zmir demokrasi üniversitesi sözleşmeli avukat alımı",
-    "nusuk app challenge 2026 ücretsiz umre seyahati",
-    "morgan stanley sürdürülebilir finans fellowship programı 2027",
-    "anthropic ai fluency for students çevrimiçi kursu",
     "genç başarı eğitim vakfı mentorluk programı",
     "tu wien helmut veith yüksek lisans bursu",
     "unil yaz araştırma programı 2027 i sviçre",
@@ -9678,6 +9722,12 @@
     "youthall pazarlama stajyeri",
     "kültür ve turizm bakanlığı sözleşmeli restoratör alımı",
     "stipendium hungaricum 2027 28 macaristan hükümet bursu",
-    "hayırlı sabancı desteğiyle i ngilizce fırsatım programı"
+    "hayırlı sabancı desteğiyle i ngilizce fırsatım programı",
+    "m3 fellowship 2027 yapay zeka güvenliği programı",
+    "almanya'da altyapı i nşaat i şçisi alımı",
+    "mardin artuklu üniversitesi 4b sözleşmeli personel alımı",
+    "international trade centre itc ücretsiz online i ş ve ticaret kursları",
+    "unesco uluslararası staj programı",
+    "cires doktora sonrası araştırmacı bursu 2027"
   ]
 }
