@@ -549,7 +549,13 @@
     "lnkd.in/dcYazE4e",
     "docs.google.com/forms/d/e/1FAIpQLSfaClK_8YigeJD-a2jBi73QF7ZnSj_Mwj0DFlfswzLZjsbzPA/viewform?usp=send_form",
     "docs.google.com/forms/d/e/1FAIpQLSe7A6nXAyjL22xZQ3wdO5IlhT0lnIc2E3xxVeS9SGsWzzu2wg/viewform",
-    "kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2"
+    "kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+    "changemakerxchange.org/ai",
+    "jeffersonscholars.org/fellowships/national/apply",
+    "youthall.com/tr/boehringeringelheim/communcation-intern_64",
+    "kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
+    "aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "jobs.osce.org/employment-types/junior-professional-officer-programme"
   ],
   "outbox": [
     {
@@ -791,9 +797,47 @@
       "source": "Erasmusgram",
       "title": "Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi",
       "ts": "2026-12-16T06:32:50.139466+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+      "attempts": 0,
+      "caption": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı\n\nKarayolları Genel Müdürlüğü, 14 adet sözleşmeli personel alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle yapılacaktır.\n\n- Türkiye Cumhuriyeti vatandaşı olmak\n- Başvuru Kariyer Kapısı üzerinden\n- Son başvuru tarihi belirtilmemiş\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2\nTüm fırsatlar: https://diploport.dev/#b78af6d38188\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "b78af6d38188",
+      "photo_query": "logo: Karayolları Genel Müdürlüğü (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
+      "ts": "2026-12-16T17:57:58.016987+00:00"
     }
   ],
   "pending": {
+    "0bef869f6eb7": {
+      "apply_link_id": 1,
+      "apply_url": "https://changemakerxchange.org/ai/",
+      "category": "hibe",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "The four recruitment regions are Asia Pacific, Europe, MENA/SWANA, and the United States and Canada.",
+      "fee_required": false,
+      "funding_tr": "Bireysel burs ve kapasite geliştirme desteği",
+      "highlights_tr": [
+        "Bireysel burs ve uzman mentorluk desteği",
+        "Bölgesel yüz yüze zirve katılımı zorunludur",
+        "Sorumlu teknoloji ve yapay zeka odaklı projeler"
+      ],
+      "id": "0bef869f6eb7",
+      "is_opportunity": true,
+      "message_id": 261,
+      "organization": "ChangemakerXchange",
+      "organization_domain": "changemakerxchange.org",
+      "queued_at": "2026-12-16T17:56:11.218082+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/",
+      "summary_tr": "ChangemakerXchange tarafından yürütülen bu program, sorumlu yapay zeka ve teknoloji alanında çalışan, sosyal veya çevresel etki yaratan yenilikçi gençleri desteklemeyi amaçlamaktadır.",
+      "title_tr": "Changemakers for Responsible Tech & AI Programı 2026-2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "2f5650d7b1a4": {
       "apply_link_id": 1,
       "apply_url": "https://thecgad.org/european-diplomacy-summit-2027/ref/464/",
@@ -1134,6 +1178,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
+    },
+    "a608dbb346a4": {
+      "apply_link_id": 3,
+      "apply_url": "https://jobs.osce.org/employment-types/junior-professional-officer-programme",
+      "category": "is",
+      "country_tr": "Avusturya ve diğer OSCE ülkeleri",
+      "deadline": "2027-01-20",
+      "eligibility_evidence": "The programme is designed for qualified young professionals from OSCE participating States and Partners for Co-operation.",
+      "fee_required": false,
+      "funding_tr": "Tam maaşlı ve devlet destekli",
+      "highlights_tr": [
+        "32 yaş altı olma şartı",
+        "İleri düzey İngilizce yeterliliği",
+        "En az 1-2 yıl mesleki deneyim"
+      ],
+      "id": "a608dbb346a4",
+      "is_opportunity": true,
+      "message_id": 262,
+      "organization": "Organization for Security and Co-operation in Europe",
+      "organization_domain": "osce.org",
+      "queued_at": "2026-12-16T17:57:43.508227+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/16/osce-junior-professional-officer-programme-2027-2029-29-paid-government-funded-international-career-opportunities-for-young-professionals-in-peace-security-and-diplomacy/",
+      "summary_tr": "OSCE, 29 genç profesyonel için 2 yıllık uluslararası kariyer fırsatı sunuyor. İlk yıl Viyana'da, ikinci yıl farklı bir OSCE biriminde görev yapılacaktır. Adayların ulusal makamlarca aday gösterilmesi ve fonlanması gerekmektedir.",
+      "title_tr": "OSCE Junior Professional Officer (JPO) Programı 2027-2029",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "a94efcb204aa": {
       "apply_link_id": 3,
@@ -1725,33 +1797,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://staffing-les.international.gc.ca/en/careers/consular-officer-istbl-e28ddfaa-en/",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Türkiye'de yasal olarak ikamet etme ve çalışma hakkına sahip, ilanda belirtilen nitelikleri karşılayan adaylar başvurabilir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Türkiye'de yasal çalışma ve ikamet hakkı",
-        "İleri düzey İngilizce ve Türkçe",
-        "20 Aralık 2026'ya kadar başvuru"
-      ],
-      "id": "b4774d3c6d16",
-      "is_opportunity": true,
-      "organization": "Kanada İstanbul Başkonsolosluğu",
-      "organization_domain": "",
-      "queued_at": "2026-12-02T16:06:19.098749+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/kanada-baskonsoloslugu-personel-alimi/",
-      "summary_tr": "Kanada İstanbul Başkonsolosluğu, konsolosluk hizmetleri için Konsolosluk Görevlisi arıyor. Türkiye'de yasal çalışma ve ikamet hakkı olanlar başvurabilir. Görev yeri İstanbul.",
-      "title_tr": "Kanada İstanbul Başkonsolosluğu Personel Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
       "category": "staj",
       "country_tr": "Türkiye",
@@ -1773,40 +1818,6 @@
       "source_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
       "summary_tr": "Bankacılık sektöründe dava ve takip süreçlerinde deneyim kazanmak isteyen hukuk fakültesi mezunları için uzun dönem staj programı. En az 6 ay boyunca hafta içi 5 gün görev alınacaktır.",
       "title_tr": "Hukuk Stajyeri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 0,
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşı olmak",
-        "Başvuru Kariyer Kapısı üzerinden",
-        "Son başvuru tarihi belirtilmemiş"
-      ],
-      "icon": "landmark",
-      "id": "b78af6d38188",
-      "image_queries": [
-        "Karayolları Genel Müdürlüğü building",
-        "Turkey public sector jobs",
-        "government building"
-      ],
-      "is_opportunity": true,
-      "organization": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-      "organization_domain": "",
-      "queued_at": "2026-12-03T18:11:25.794383+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-      "summary_tr": "Karayolları Genel Müdürlüğü, 14 adet sözleşmeli personel alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle yapılacaktır.",
-      "title_tr": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
@@ -3956,6 +3967,115 @@
       "title_tr": "Adalet Bakanlığı 22 Sözleşmeli Bilişim Personeli Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.jeffersonscholars.org/fellowships/national/apply",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "Applicants from outside the U.S. can also apply for Jefferson Scholars Foundation National Fellowship.",
+      "fee_required": false,
+      "funding_tr": "30.000$ burs ve 5.000$ araştırma desteği",
+      "highlights_tr": [
+        "Doktora adaylarına yöneliktir",
+        "30.000$ yıllık burs desteği",
+        "Akademik mentorluk ve ağ kurma imkanı"
+      ],
+      "id": "afa83233fb06",
+      "image_queries": [
+        "University of Virginia campus",
+        "USA university library",
+        "researcher working in library"
+      ],
+      "is_opportunity": true,
+      "organization": "Jefferson Scholars Foundation",
+      "organization_domain": "jeffersonscholars.org",
+      "queued_at": "2026-12-16T17:56:32.194952+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/jefferson-scholars-foundation-national-fellowship/",
+      "summary_tr": "Jefferson Scholars Foundation, ABD'de doktora tezlerini tamamlayan araştırmacılara yönelik 30.000$ değerinde burs ve akademik gelişim desteği sunan bir programdır.",
+      "title_tr": "Jefferson Scholars Foundation Ulusal Araştırma Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Türkçe ve İyi seviyede İngilizce bilen, yazılı ve sözlü iletişim becerileri güçlü,",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "İletişim ve ilgili bölümler için uygun",
+        "İyi seviyede İngilizce şartı",
+        "Global bir sağlık şirketinde deneyim"
+      ],
+      "id": "b5363131d08b",
+      "is_opportunity": true,
+      "organization": "Boehringer Ingelheim",
+      "organization_domain": "boehringer-ingelheim.com",
+      "queued_at": "2026-12-16T17:56:45.082626+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
+      "summary_tr": "Boehringer Ingelheim, kurumsal ilişkiler ve iletişim ekibinde görev alacak, iletişim trendlerini takip eden ve yaratıcı projelerde yer alacak bir stajyer arıyor.",
+      "title_tr": "Boehringer Ingelheim İletişim Stajyeri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel alımı"
+      ],
+      "icon": "landmark",
+      "id": "81fe122d0502",
+      "is_opportunity": true,
+      "organization": "KUZEY ANADOLU KALKINMA AJANSI",
+      "organization_domain": "kuzka.gov.tr",
+      "queued_at": "2026-12-16T17:57:00.257607+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
+      "summary_tr": "Kuzey Anadolu Kalkınma Ajansı bünyesinde görevlendirilmek üzere 4 uzman personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+      "category": "burs",
+      "country_tr": "Finlandiya",
+      "deadline": "2027-01-05",
+      "eligibility_evidence": "Applicants from all countries can apply for master’s admission.",
+      "fee_required": false,
+      "funding_tr": "Tam öğrenim ücreti muafiyeti",
+      "highlights_tr": [
+        "Tam öğrenim ücreti muafiyeti",
+        "2 yıllık yüksek lisans programları",
+        "Tüm ülkelerden başvurulara açık"
+      ],
+      "id": "dee757d468c9",
+      "is_opportunity": true,
+      "organization": "Aalto University",
+      "organization_domain": "aalto.fi",
+      "queued_at": "2026-12-16T17:57:30.618097+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
+      "summary_tr": "Finlandiya'daki Aalto Üniversitesi, sanat, işletme ve teknoloji alanlarında yüksek lisans programları için uluslararası öğrencilere tam öğrenim ücreti muafiyeti sağlayan burs imkanı sunmaktadır.",
+      "title_tr": "Aalto University Excellence Yüksek Lisans Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -4216,6 +4336,12 @@
       "status": "expired",
       "title": "Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Giriş Sınavı",
       "ts": "2026-12-03T18:09:45.068548+00:00"
+    },
+    "0bef869f6eb7": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Changemakers for Responsible Tech & AI 2026–2027: Apply for a Global Programme Supporting Innovators Building Ethical, I",
+      "ts": "2026-12-16T17:56:11.218103+00:00"
     },
     "0c1216ba08b3": {
       "reason": "bekleme süresi doldu",
@@ -5093,6 +5219,12 @@
       "title": "FAO 2027 Tarım ve Gıda Sistemlerinde İnovasyon Ödülü",
       "ts": "2026-12-05T10:38:08.215994+00:00"
     },
+    "36ccb39203ed": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Öğrencilere 12.000 TL’ye Kadar Ulaşım Desteği: Başvuru Şartları ve Detaylar",
+      "ts": "2026-12-16T17:56:17.441287+00:00"
+    },
     "36e6b091b696": {
       "reason": "Türkiye'ye kapalı: The announcement specifically emphasizes that applicants must be local to one of the listed countries.",
       "status": "rejected",
@@ -5740,6 +5872,12 @@
       "status": "expired",
       "title": "Birleşik Krallık Mevsimlik İşçi Vizesi",
       "ts": "2026-12-01T01:52:14.635356+00:00"
+    },
+    "51dbc5978897": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
+      "ts": "2026-12-16T17:55:47.171229+00:00"
     },
     "52077fa88042": {
       "reason": "Türkiye'ye kapalı: Applications and nominations are open to eligible young people across the African continent.",
@@ -6761,6 +6899,12 @@
       "title": "Commonwealth Shared Scholarships 2027-2028 in the UK | Fully Funded",
       "ts": "2026-11-11T21:55:25.230143+00:00"
     },
+    "81fe122d0502": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı",
+      "ts": "2026-12-16T17:57:00.257626+00:00"
+    },
     "8256cacd469b": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6820,6 +6964,12 @@
       "status": "rejected",
       "title": "Santander Research Grants 2026-2027: Apply for One of 50 £1,000 Awards for UK Postgraduate Students and University Staff",
       "ts": "2026-11-26T00:18:40.075428+00:00"
+    },
+    "849f7965137b": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Çin : 4 Gün Uluslararası Seminer – Masraflar Karşılanıyor",
+      "ts": "2026-12-16T17:57:55.568804+00:00"
     },
     "84d20f2012ec": {
       "reason": "",
@@ -7505,6 +7655,12 @@
       "title": "Zafer Kalkınma Ajansı Personel Alımı Yapacak",
       "ts": "2026-11-04T15:25:48.143803+00:00"
     },
+    "a608dbb346a4": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "OSCE Junior Professional Officer Programme 2027–2029: 29 Paid, Government-Funded International Career Opportunities for ",
+      "ts": "2026-12-16T17:57:43.508246+00:00"
+    },
     "a640651a2bb3": {
       "reason": "",
       "status": "published",
@@ -7613,6 +7769,12 @@
       "title": "Friedrich Ebert Foundation Young Leaders Training Program 2027",
       "ts": "2026-11-10T09:43:20.820690+00:00"
     },
+    "ac59f6d8e042": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Güney Afrika Büyükelçiliği Personel Alımı (Konsolosluk Görevlisi ve Pazarlama Uzmanı)",
+      "ts": "2026-12-16T17:56:38.492817+00:00"
+    },
     "ac66c283400b": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7672,6 +7834,12 @@
       "status": "queued",
       "title": "EF Education First İstanbul Satış ve Pazarlama Stajı",
       "ts": "2026-11-20T11:36:32.105256+00:00"
+    },
+    "afa83233fb06": {
+      "reason": "",
+      "status": "queued",
+      "title": "Jefferson Scholars Foundation Ulusal Araştırma Bursu 2027",
+      "ts": "2026-12-16T17:56:32.194973+00:00"
     },
     "afb57596ed2c": {
       "reason": "son başvuru geçti",
@@ -7794,10 +7962,10 @@
       "ts": "2026-11-23T12:22:01.700887+00:00"
     },
     "b4774d3c6d16": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Kanada İstanbul Başkonsolosluğu Personel Alımı",
-      "ts": "2026-12-02T16:06:19.098775+00:00"
+      "ts": "2026-12-16T17:55:26.083870+00:00"
     },
     "b478d0878c9c": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7816,6 +7984,12 @@
       "status": "rejected",
       "title": "2027 Chase Leadership Development Program in the USA: Full-Time Analyst Opportunity in Communications at JPMorgan Chase",
       "ts": "2026-11-28T20:54:18.748533+00:00"
+    },
+    "b5363131d08b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Boehringer Ingelheim İletişim Stajyeri",
+      "ts": "2026-12-16T17:56:45.082649+00:00"
     },
     "b5c375b38d32": {
       "reason": "Türkiye'ye kapalı: This initiative seeks to increase access to quality technical and vocational education for deserving and vulnerable youn",
@@ -8657,6 +8831,12 @@
       "title": "2026 JSPS–UNU Postdoctoral Fellowship in Japan: Fully Funded 24-Month Research Opportunity for International Scholars",
       "ts": "2026-11-21T09:43:23.397385+00:00"
     },
+    "dee757d468c9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Aalto University Excellence Yüksek Lisans Bursu 2027",
+      "ts": "2026-12-16T17:57:30.618117+00:00"
+    },
     "df49766dec45": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9338,12 +9518,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "interreg next proje personeli i çin goforcooperation weeks eğitimleri",
-    "opet kampüs uzun dönem staj programı",
-    "icann89 policy forum 2027 kanada bursu",
-    "reach oxford lisans bursu 2027",
-    "tübi tak 2244 sanayi doktora programı 2026 çağrısı",
-    "yeo purchasing specialist",
     "tev şölen almanya i talya yüksek lisans bursu",
     "çimsa global build on plus staj programı",
     "sayıştay başkanlığı sözleşmeli personel alımı",
@@ -9737,6 +9911,12 @@
     "almanya'da makers home yüksek lisans girişimcilik bursu",
     "i talya'da erasmus gençlik değişimi byte the paper",
     "i stanbul çözümler atölyesi",
-    "adalet bakanlığı 22 sözleşmeli bilişim personeli alımı"
+    "adalet bakanlığı 22 sözleşmeli bilişim personeli alımı",
+    "changemakers for responsible tech ai programı 2026 2027",
+    "jefferson scholars foundation ulusal araştırma bursu 2027",
+    "boehringer ingelheim i letişim stajyeri",
+    "kuzey anadolu kalkınma ajansı 4 uzman personel alımı",
+    "aalto university excellence yüksek lisans bursu 2027",
+    "osce junior professional officer jpo programı 2027 2029"
   ]
 }
