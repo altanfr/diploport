@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.iienstitu.com/tr/online-egitimler/ingilizce-egitimi-a1-a2",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Erişim 90 gün ücretsiz",
+    "highlights_tr": [
+      "A1-A2 seviye İngilizce eğitimi",
+      "90 gün ücretsiz erişim",
+      "Sertifika sınavı mevcut"
+    ],
+    "id": "c6362edfd6b3",
+    "image": "images/c6362edfd6b3.jpg",
+    "organization": "IIENSTITU",
+    "published_at": "2026-12-16T06:32:50.101560+00:00",
+    "summary_tr": "Başlangıç seviyesindeki (A1-A2) katılımcılar için online İngilizce kursu. Mekân ve zaman sınırlaması olmadan, 90 gün boyunca ücretsiz erişim sağlanır. Kurs sonunda sertifika sınavı vardır.",
+    "thumb": "images/t/c6362edfd6b3.jpg",
+    "title_tr": "Ücretsiz ve Sertifikalı Online İngilizce A1-A2 Eğitimi"
+  },
+  {
     "apply_url": "https://insanhaklari.tv/icerik/pusula-genclerle-insan-haklari-festivali-cevrimici",
     "category": "egitim",
     "country_tr": "Online",
