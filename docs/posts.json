@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
+    "category": "staj",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Belirtilmemiş",
+    "highlights_tr": [
+      "Hukuk Fakültesi mezunu olmak",
+      "Avukatlık stajına hak kazanmış olmak",
+      "Bankacılık hukuku alanında deneyim"
+    ],
+    "id": "6a515b959674",
+    "image": "images/6a515b959674.jpg",
+    "organization": "Burgan Bank",
+    "published_at": "2026-12-17T12:55:15.835037+00:00",
+    "summary_tr": "Bankacılık sektöründe dava ve takip süreçlerinde deneyim kazanmak isteyen hukuk fakültesi mezunları için uzun dönem staj programı. En az 6 ay boyunca hafta içi 5 gün görev alınacaktır.",
+    "thumb": "images/t/6a515b959674.jpg",
+    "title_tr": "Hukuk Stajyeri"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
     "category": "is",
     "country_tr": "Türkiye",

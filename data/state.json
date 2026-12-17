@@ -572,7 +572,13 @@
     "giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
     "coe.int/en/web/portal/-/council-of-europe-bank-award-for-social-cohesion-2027-nominations-open",
     "kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-    "vitalvoicesapply.smapply.us/prog/visionaries"
+    "vitalvoicesapply.smapply.us/prog/visionaries",
+    "careerfairy.io/portal",
+    "skills.google/paths/3273",
+    "salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631",
+    "youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21",
+    "kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
+    "is.buaa.edu.cn/en/info/1416/3091.htm"
   ],
   "outbox": [
     {
@@ -824,6 +830,16 @@
       "source": "Kariyer Kapısı",
       "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
       "ts": "2026-12-16T17:57:58.016987+00:00"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
+      "attempts": 0,
+      "caption": "Hukuk Stajyeri\n\nBankacılık sektöründe dava ve takip süreçlerinde deneyim kazanmak isteyen hukuk fakültesi mezunları için uzun dönem staj programı. En az 6 ay boyunca hafta içi 5 gün görev alınacaktır.\n\n- Hukuk Fakültesi mezunu olmak\n- Avukatlık stajına hak kazanmış olmak\n- Bankacılık hukuku alanında deneyim\n\nBaşvuru: https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/\nTüm fırsatlar: https://diploport.dev/#6a515b959674\n\n#diploport #fırsat #türkgençler #staj #yurtdışıstaj #stajilanları",
+      "id": "6a515b959674",
+      "photo_query": "logo: Burgan Bank (Vikipedi (tr))",
+      "source": "Youthall",
+      "title": "Hukuk Stajyeri",
+      "ts": "2026-12-17T12:55:15.872934+00:00"
     }
   ],
   "pending": {
@@ -881,6 +897,34 @@
       "title_tr": "Vital Voices VV Visionaries 2027 Liderlik Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "2b5180d38077": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.careerfairy.io/portal",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Dünya Bankası staj programı hakkında bilgi",
+        "Kariyer gelişimi ve başvuru hazırlığı",
+        "Uluslararası kalkınma alanında rehberlik"
+      ],
+      "id": "2b5180d38077",
+      "is_opportunity": true,
+      "message_id": 274,
+      "organization": "World Bank Group",
+      "organization_domain": "worldbank.org",
+      "queued_at": "2026-12-17T12:54:10.729774+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/world-bank-group-pioneers-spring-summer-cycle-2027-internship-information-session-for-students-and-aspiring-international-development-professionals/",
+      "summary_tr": "World Bank Group'un Pioneers staj programı hakkında bilgi edinmek, kariyer beklentilerini anlamak ve başvuru süreçlerine hazırlanmak için düzenlenen çevrimiçi bilgilendirme oturumu.",
+      "title_tr": "World Bank Group Pioneers Staj Bilgilendirme Oturumu",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "2f5650d7b1a4": {
@@ -1402,6 +1446,39 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "d36d3870759c": {
+      "apply_link_id": 1,
+      "apply_url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+      "category": "burs",
+      "country_tr": "Çin",
+      "deadline": "2027-01-22",
+      "eligibility_evidence": "Applicants must be non-Chinese citizens.",
+      "fee_required": true,
+      "funding_tr": "Tam burs (öğrenim ücreti, konaklama, aylık harçlık ve sağlık sigortası)",
+      "highlights_tr": [
+        "Yüksek lisans ve doktora seviyesinde tam burs",
+        "İngilizce veya Çince eğitim seçenekleri",
+        "400 RMB başvuru ücreti bulunmaktadır"
+      ],
+      "id": "d36d3870759c",
+      "image_queries": [
+        "Beihang University campus",
+        "China university students",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "message_id": 275,
+      "organization": "Beihang University",
+      "organization_domain": "buaa.edu.cn",
+      "queued_at": "2026-12-17T12:55:06.478455+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/beihang-university-csc-scholarship/",
+      "summary_tr": "Beihang Üniversitesi, uluslararası öğrenciler için Çin Hükümeti (CSC) tarafından finanse edilen yüksek lisans ve doktora burs programı sunmaktadır.",
+      "title_tr": "Beihang University CSC Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "institution"
+    },
     "d3ad8450748e": {
       "apply_link_id": 1,
       "apply_url": "https://ogrencidestek.ibb.istanbul/",
@@ -1860,32 +1937,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Hukuk Fakültesi mezunu olmak",
-        "Avukatlık stajına hak kazanmış olmak",
-        "Bankacılık hukuku alanında deneyim"
-      ],
-      "id": "6a515b959674",
-      "is_opportunity": true,
-      "organization": "Youthall",
-      "organization_domain": "",
-      "queued_at": "2026-12-03T18:11:10.562914+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
-      "summary_tr": "Bankacılık sektöründe dava ve takip süreçlerinde deneyim kazanmak isteyen hukuk fakültesi mezunları için uzun dönem staj programı. En az 6 ay boyunca hafta içi 5 gün görev alınacaktır.",
-      "title_tr": "Hukuk Stajyeri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.angsbacka.com/volunteering/european-solidarity-corps/",
@@ -4460,6 +4511,111 @@
       "title_tr": "Orman Genel Müdürlüğü Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.skills.google/paths/3273",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all countries can access online learning opportunities.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim",
+      "highlights_tr": [
+        "Yaklaşık 8 saatlik eğitim süresi",
+        "Başlangıç seviyesine uygun içerik",
+        "Tamamlandığında dijital yetkinlik rozeti"
+      ],
+      "id": "cba8d24e01c9",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Google Cloud",
+      "organization_domain": "cloud.google.com",
+      "queued_at": "2026-12-17T12:54:23.933143+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/agentic-ai-on-google-cloud-free-course/",
+      "summary_tr": "Google Cloud tarafından sunulan bu çevrimiçi kurs, yapay zeka ajanları, çoklu ajan sistemleri ve Google Cloud teknolojileri ile uygulama geliştirme konularında temel beceriler kazandırmayı amaçlamaktadır.",
+      "title_tr": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631/",
+      "category": "egitim",
+      "country_tr": "İtalya",
+      "deadline": "2026-12-24",
+      "eligibility_evidence": "Eğitim kursu, farklı Avrupa ülkelerinden gençlik çalışanlarını bir araya getirecek.",
+      "fee_required": false,
+      "funding_tr": "Erasmus+ kapsamında karşılanmaktadır",
+      "highlights_tr": [
+        "18-24 Ocak 2027 tarihleri arasında",
+        "Göç alanında çalışanlara yönelik",
+        "Sanat, aktivizm ve sosyal girişimcilik odaklı"
+      ],
+      "id": "509b7c675086",
+      "is_opportunity": true,
+      "organization": "SALTO-YOUTH",
+      "organization_domain": "salto-youth.net",
+      "queued_at": "2026-12-17T12:54:31.988299+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/katilimci-cagrisi-italyada-erasmus-egitim-kursu/",
+      "summary_tr": "Palermo, İtalya'da gerçekleşecek olan bu Erasmus+ eğitim kursu, göç alanında çalışan gençlik çalışanlarını bir araya getirerek aidiyet, katılım ve sosyal iş birliği konularında kapasite geliştirmeyi amaçlamaktadır.",
+      "title_tr": "İtalya'da Erasmus+ Eğitim Kursu: Connecting Communities",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-17",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "2027 bahar dönemi mezunları için",
+        "Ankara, Bursa, İstanbul, İzmir, Mersin",
+        "B sınıfı ehliyet şartı"
+      ],
+      "id": "0b1fff170fdb",
+      "is_opportunity": true,
+      "organization": "Coca-Cola İçecek",
+      "organization_domain": "cci.com.tr",
+      "queued_at": "2026-12-17T12:54:38.390646+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
+      "summary_tr": "Coca-Cola İçecek'in 2027 baharında mezun olacak üniversite son sınıf öğrencilerine yönelik 3 aylık saha satış keşif ve gelişim programıdır.",
+      "title_tr": "Coca-Cola İçecek Drive4Sales Saha Satış Gelişim Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Kariyer meslek statüsü",
+        "e-Devlet üzerinden başvuru",
+        "Türkiye Cumhuriyeti vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "9f394e264b83",
+      "is_opportunity": true,
+      "organization": "HAZİNE VE MALİYE BAKANLIĞI",
+      "organization_domain": "hmb.gov.tr",
+      "queued_at": "2026-12-17T12:54:53.360861+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
+      "summary_tr": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı bünyesinde Vergi Müfettiş Yardımcısı alımı için giriş sınavı düzenlenecektir.",
+      "title_tr": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınavı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4733,6 +4889,12 @@
       "title": "ENHANCER PRO Hibe Programları",
       "ts": "2026-10-29T23:04:17.957136+00:00"
     },
+    "0b1fff170fdb": {
+      "reason": "",
+      "status": "queued",
+      "title": "Coca-Cola İçecek Drive4Sales Saha Satış Gelişim Programı",
+      "ts": "2026-12-17T12:54:38.390668+00:00"
+    },
     "0b38db86e2c6": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4930,6 +5092,12 @@
       "status": "queued",
       "title": "TCDD Müfettiş Yardımcısı Alımı Sınav Duyurusu",
       "ts": "2026-12-11T10:12:23.779696+00:00"
+    },
+    "15c761e237c7": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Yunanistan’da ESC Gönüllülük Projesi Fırsatı",
+      "ts": "2026-12-17T12:55:13.329641+00:00"
     },
     "16624a3cd069": {
       "reason": "bekleme süresi doldu",
@@ -5380,6 +5548,12 @@
       "status": "expired",
       "title": "New York Times Gazetecilik Bursu ve Fellowship Programı 2026",
       "ts": "2026-11-16T20:59:14.686189+00:00"
+    },
+    "2b5180d38077": {
+      "reason": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
+      "status": "pending",
+      "title": "World Bank Group Pioneers Spring/Summer Cycle 2027: Internship Information Session for Students and Aspiring Internation",
+      "ts": "2026-12-17T12:54:10.729794+00:00"
     },
     "2b6a9790d8a8": {
       "reason": "bekleme süresi doldu",
@@ -6280,6 +6454,12 @@
       "status": "rejected",
       "title": "Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-12-02T16:07:03.598328+00:00"
+    },
+    "509b7c675086": {
+      "reason": "",
+      "status": "queued",
+      "title": "İtalya'da Erasmus+ Eğitim Kursu: Connecting Communities",
+      "ts": "2026-12-17T12:54:31.988316+00:00"
     },
     "50d48e122963": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7337,6 +7517,12 @@
       "title": "Nükleer Düzenleme Kurumu: Sözleşmeli Bilişim Personeli Giriş Sınavı",
       "ts": "2026-11-18T21:53:41.150146+00:00"
     },
+    "81af966bab27": {
+      "reason": "Türkiye'ye kapalı: Applicants from the following 16 countries are eligible to apply: Australia, Argentina, Costa Rica, Finland, India, Japa",
+      "status": "rejected",
+      "title": "TechLeaders Exchange Program 2027 in the USA (Fully Funded)",
+      "ts": "2026-12-17T12:54:04.565819+00:00"
+    },
     "81b44511dbd4": {
       "reason": "Türkiye'ye kapalı: Applicants must be citizens of an eligible Commonwealth country or have refugee status granted by an eligible Commonweal",
       "status": "rejected",
@@ -8020,6 +8206,12 @@
       "status": "published",
       "title": "TÜBİTAK Bütünleşik Algılama ve Haberleşme Kış Okulu",
       "ts": "2026-11-12T18:55:00.036793+00:00"
+    },
+    "9f394e264b83": {
+      "reason": "",
+      "status": "queued",
+      "title": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınavı",
+      "ts": "2026-12-17T12:54:53.360879+00:00"
     },
     "a02ca0ba7937": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8867,6 +9059,12 @@
       "title": "KYOTO University Amgen Scholars Internship 2027 | Fully Funded",
       "ts": "2026-11-09T17:27:31.070351+00:00"
     },
+    "ca0ab3f2b7c0": {
+      "reason": "Türkiye'ye kapalı: Young political leaders between the ages of 20 and 30 who are based in Germany or the United States, actively involved i",
+      "status": "rejected",
+      "title": "Aspen Institute Germany RESET 2027 Exchange Program: Fully Funded Transatlantic Democracy Program in Germany and the USA",
+      "ts": "2026-12-17T12:54:58.920070+00:00"
+    },
     "ca2e6991ac62": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8908,6 +9106,12 @@
       "status": "rejected",
       "title": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alımı Duyurusu",
       "ts": "2026-11-30T11:31:46.886021+00:00"
+    },
+    "cba8d24e01c9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
+      "ts": "2026-12-17T12:54:23.933159+00:00"
     },
     "cbbf24635567": {
       "reason": "bekleme süresi doldu",
@@ -9077,6 +9281,12 @@
       "title": "Global Citizen Prize 2027 Cisco Genç Liderlik Ödülü",
       "ts": "2026-12-08T13:07:47.114597+00:00"
     },
+    "d36d3870759c": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "Beihang University CSC Scholarship 2027 in China | Fully Funded",
+      "ts": "2026-12-17T12:55:06.478476+00:00"
+    },
     "d3ad8450748e": {
       "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
       "status": "pending",
@@ -9160,6 +9370,12 @@
       "status": "expired",
       "title": "Sağlık Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı",
       "ts": "2026-12-15T12:37:53.898688+00:00"
+    },
+    "d7f0ae832ecb": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Pegasus Kampanya: Tek Yön 1 TL + Gidiş Dönüş 2 TL",
+      "ts": "2026-12-17T12:54:17.233047+00:00"
     },
     "d83a2f18c59c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10022,12 +10238,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i talya'da dijital ve yenilikçi gençlik çalışmaları eğitimi",
-    "pusula çocuklar için sporla katılım destek programı",
-    "dubai hükümeti ücretsiz yapay zeka kursu one million prompters",
-    "almanya'da erasmus gençlik projeleri düsseldorf",
-    "cern openlab yaz stajı programı 2027",
-    "46 i stanbul film festivali film başvuruları",
     "code2work veri bilimci ve yazılımcı yetiştirme programı",
     "savunma sanayii başkanlığı sözleşmeli personel alımı",
     "young political economy forum hong kong 2026",
@@ -10421,6 +10631,12 @@
     "giga endowment fellowship 2027 araştırma bursu",
     "avrupa konseyi sosyal uyum ödülü 2027",
     "orman genel müdürlüğü sözleşmeli koruma ve güvenlik görevlisi alımı",
-    "vital voices vv visionaries 2027 liderlik programı"
+    "vital voices vv visionaries 2027 liderlik programı",
+    "world bank group pioneers staj bilgilendirme oturumu",
+    "google cloud agentic ai ücretsiz çevrimiçi kursu",
+    "i talya'da erasmus eğitim kursu connecting communities",
+    "coca cola i çecek drive4sales saha satış gelişim programı",
+    "hazine ve maliye bakanlığı vergi müfettiş yardımcılığı sınavı",
+    "beihang university csc bursu 2027"
   ]
 }
