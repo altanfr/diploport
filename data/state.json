@@ -563,7 +563,16 @@
     "youthall.com/tr/boehringeringelheim/medical-affairs-intern_63",
     "kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
     "alqasimi.fluxx.io/user_sessions/new",
-    "youthall.com/tr/boehringeringelheim/marketing-intern_62"
+    "youthall.com/tr/boehringeringelheim/marketing-intern_62",
+    "docs.google.com/forms/d/e/1FAIpQLScO-ypj4h4cLH-FUVbLzU4AXWw7Hh_6VmGc90mVnrvtu5GINg/viewform",
+    "tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi",
+    "kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+    "springboardprize.org",
+    "kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+    "giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
+    "coe.int/en/web/portal/-/council-of-europe-bank-award-for-social-cohesion-2027-nominations-open",
+    "kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+    "vitalvoicesapply.smapply.us/prog/visionaries"
   ],
   "outbox": [
     {
@@ -846,6 +855,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "25d3bec36652": {
+      "apply_link_id": 1,
+      "apply_url": "https://vitalvoicesapply.smapply.us/prog/visionaries/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "The Vital Voices VV Visionaries Program 2027 is inviting applications from emerging women leaders around the world",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim",
+      "highlights_tr": [
+        "7 haftalık çevrimiçi liderlik eğitimi",
+        "Sosyal girişimci kadınlara yönelik",
+        "Uluslararası ağa katılım imkanı"
+      ],
+      "id": "25d3bec36652",
+      "is_opportunity": true,
+      "message_id": 271,
+      "organization": "Vital Voices Global Partnership",
+      "organization_domain": "vitalvoices.org",
+      "queued_at": "2026-12-17T05:45:23.126317+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/vital-voices-vv-visionaries-program-2027-applications-open-for-women-social-impact-leaders-worldwide/",
+      "summary_tr": "Vital Voices VV Visionaries Programı, sosyal etki yaratan kadın liderler için tasarlanmış 7 haftalık çevrimiçi bir liderlik geliştirme eğitimidir.",
+      "title_tr": "Vital Voices VV Visionaries 2027 Liderlik Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "2f5650d7b1a4": {
       "apply_link_id": 1,
       "apply_url": "https://thecgad.org/european-diplomacy-summit-2027/ref/464/",
@@ -873,6 +910,35 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "3145c9334ba0": {
+      "apply_link_id": 2,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScO-ypj4h4cLH-FUVbLzU4AXWw7Hh_6VmGc90mVnrvtu5GINg/viewform",
+      "category": "is",
+      "country_tr": "Online",
+      "deadline": "2026-12-21",
+      "eligibility_evidence": "The Global Resilience Partnership (GRP) is inviting applications for the position of Programme Officer, an exciting international career opportunity",
+      "fee_required": false,
+      "funding_tr": "Ücretli (Bağımsız yüklenici sözleşmesi)",
+      "highlights_tr": [
+        "Tam zamanlı ve tamamen uzaktan çalışma imkanı",
+        "9 aylık sözleşmeli pozisyon (yenilenebilir)",
+        "İklim direnci ve inovasyon odaklı çalışma"
+      ],
+      "id": "3145c9334ba0",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 268,
+      "organization": "Global Resilience Partnership",
+      "organization_domain": "globalresiliencepartnership.org",
+      "queued_at": "2026-12-17T05:43:42.742885+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/",
+      "summary_tr": "Global Resilience Partnership (GRP), iklim direnci, inovasyon ve hibe yönetimi alanlarında çalışacak, tam zamanlı ve uzaktan çalışmaya uygun bir Program Sorumlusu arıyor.",
+      "title_tr": "Global Resilience Partnership (GRP) Program Sorumlusu İlanı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "330951de6bf3": {
       "apply_link_id": 7,
@@ -1058,35 +1124,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
-    "727da19f72f9": {
-      "apply_link_id": 1,
-      "apply_url": "https://apply.mykaleidoscope.com/program/OWUSS27",
-      "category": "staj",
-      "country_tr": "Kuzey Amerika",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Su altı araştırmaları ve deniz koruma odaklı",
-        "Staj ve Kuzey Amerika burs seçenekleri",
-        "Deneyim odaklı pratik öğrenme imkanı"
-      ],
-      "id": "727da19f72f9",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 220,
-      "organization": "Our World-Underwater Scholarship Society",
-      "organization_domain": "owuscholarship.org",
-      "queued_at": "2026-12-10T04:07:07.497404+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/10/our-world-underwater-scholarship-society-owuss-2027-apply-for-a-9-month-international-underwater-scholarship-and-summer-internship-opportunities/",
-      "summary_tr": "OWUSS, su altı keşfi, deniz koruma ve bilimsel dalış alanlarında 2027 yılı için staj ve Kuzey Amerika burs programları sunmaktadır. Başvurular 1 Aralık 2026'da başlamıştır.",
-      "title_tr": "Our World-Underwater Scholarship Society (OWUSS) 2027 Programları",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair açık bir ifade bulunmamaktadır; sadece Kuzey Amerika bursu ve Avrupa/Avustralya burslarının verilmeyeceği belirtilmiştir.",
-      "visual_kind": "institution"
-    },
     "798d060b4366": {
       "apply_link_id": 1,
       "apply_url": "https://mastergeotech.info/how-to-apply/on-line-application/",
@@ -1215,6 +1252,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
+    "9378e793e51d": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
+      "category": "burs",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The fellowship is specifically intended for researchers based outside Europe.",
+      "fee_required": false,
+      "funding_tr": "5.000 Euro destek",
+      "highlights_tr": [
+        "Doktora derecesi şartı",
+        "Avrupa dışında ikamet etme şartı",
+        "Latin Amerika siyaseti üzerine araştırma"
+      ],
+      "id": "9378e793e51d",
+      "is_opportunity": true,
+      "message_id": 270,
+      "organization": "German Institute for Global and Area Studies (GIGA)",
+      "organization_domain": "giga-hamburg.de",
+      "queued_at": "2026-12-17T05:44:50.416714+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/giga-endowment-fellowship-2027-in-germany-e5000-funding-for-international-researchers-in-latin-american-politics/",
+      "summary_tr": "GIGA, Latin Amerika siyaseti üzerine çalışan, Avrupa dışında ikamet eden ve doktora derecesine sahip araştırmacılar için Hamburg'da 1 hafta ile 1 ay arası sürecek kısa dönemli bir araştırma bursu sunmaktadır.",
+      "title_tr": "GIGA Endowment Fellowship 2027 Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "a608dbb346a4": {
       "apply_link_id": 3,
       "apply_url": "https://jobs.osce.org/employment-types/junior-professional-officer-programme",
@@ -1304,39 +1369,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "b0c8fcbea5da": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.uio.no/english/studies/summerschool/courses/index.html",
-      "category": "egitim",
-      "country_tr": "Norveç",
-      "deadline": "2027-01-25",
-      "eligibility_evidence": "Students from around the world are eligible to apply.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, konaklama ve uçak bileti)",
-      "highlights_tr": [
-        "4 haftalık akademik program",
-        "Tam burs imkanı",
-        "Lisans ve yüksek lisans öğrencileri için"
-      ],
-      "id": "b0c8fcbea5da",
-      "image_queries": [
-        "University of Oslo campus",
-        "Norway university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "message_id": 218,
-      "organization": "University of Oslo",
-      "organization_domain": "uio.no",
-      "queued_at": "2026-12-10T04:05:08.967069+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
-      "summary_tr": "Oslo Üniversitesi'nde düzenlenen 4 haftalık akademik yaz okulu programı. Lisans ve yüksek lisans öğrencilerine açıktır; burs imkanları mevcuttur.",
-      "title_tr": "University of Oslo International Summer School 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
     "b885d627d0d9": {
       "apply_link_id": 1,
       "apply_url": "https://cires.colorado.edu/award-programs/visiting-fellows-program",
@@ -1369,39 +1401,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "cbbf24635567": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.icdf.org.tw/wSite/ct?xItem=12507&ctNode=31564&mp=2",
-      "category": "burs",
-      "country_tr": "Tayvan",
-      "deadline": "2027-03-15",
-      "eligibility_evidence": "To be eligible for the ICDF Scholarship in Taiwan, applicants must hold citizenship in one of the 52 countries listed in the official eligible-country guide and meet specific criteria established by their country or government.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (uçak bileti, konaklama, eğitim ücreti ve aylık harçlık)",
-      "highlights_tr": [
-        "Tam burslu eğitim imkanı",
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Aylık yaşam masrafı desteği"
-      ],
-      "id": "cbbf24635567",
-      "image_queries": [
-        "Taiwan university campus",
-        "Taiwan international students",
-        "students studying library"
-      ],
-      "is_opportunity": true,
-      "message_id": 219,
-      "organization": "TaiwanICDF",
-      "organization_domain": "icdf.org.tw",
-      "queued_at": "2026-12-10T04:06:55.642795+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/taiwan-icdf-scholarship-program/",
-      "summary_tr": "Taiwan ICDF tarafından sunulan bu burs programı, Tayvan'daki partner üniversitelerde lisans, yüksek lisans ve doktora eğitimi almak isteyen uluslararası öğrencileri kapsamaktadır.",
-      "title_tr": "Taiwan ICDF 2027 Tam Burslu Lisans, Yüksek Lisans ve Doktora Programı",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Türkiye'nin 52 ülkeden oluşan uygunluk listesinde yer alıp almadığı metinde belirtilmemiştir.",
-      "visual_kind": "scene"
     },
     "d3ad8450748e": {
       "apply_link_id": 1,
@@ -1582,6 +1581,35 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "fd3ef70fb694": {
+      "apply_link_id": 1,
+      "apply_url": "https://springboardprize.org/",
+      "category": "hibe",
+      "country_tr": "Belirtilmemiş",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Proje geliştirme desteği",
+      "highlights_tr": [
+        "Erken aşama sosyal girişim projeleri",
+        "Çocuk refahı alanında yenilikçi çözümler",
+        "Bireysel ve kurumsal başvurulara açık"
+      ],
+      "id": "fd3ef70fb694",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 269,
+      "organization": "Aviv Foundation",
+      "organization_domain": "",
+      "queued_at": "2026-12-17T05:44:22.884244+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/2027-springboard-prize-for-child-welfare-applications-open-january-11-funding-innovative-solutions-to-transform-the-lives-of-children-and-families/",
+      "summary_tr": "Aviv Foundation tarafından desteklenen Springboard Ödülü, çocuk refahı sistemini iyileştirmeyi amaçlayan yenilikçi ve erken aşamadaki projeleri desteklemektedir.",
+      "title_tr": "2027 Springboard Çocuk Refahı Ödülü",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya coğrafi kısıtlamalar hakkında net bir bilgi verilmemiştir.",
+      "visual_kind": "institution"
     }
   },
   "published": [
@@ -4299,6 +4327,139 @@
       "title_tr": "Boehringer Ingelheim Pazarlama Stajyeri",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi",
+      "category": "burs",
+      "country_tr": "Türkiye",
+      "deadline": "2027-02-22",
+      "eligibility_evidence": "yurt dışında çalışma deneyimine sahip nitelikli araştırmacıların Türkiye’ye gelerek araştırmalarına ülkemizde devam etmelerini sağlamak amacıyla",
+      "fee_required": false,
+      "funding_tr": "Araştırma desteği ve burs imkanı",
+      "highlights_tr": [
+        "Yurt dışı deneyimi şartı",
+        "Lider ve genç araştırmacılar için",
+        "TÜBİTAK üzerinden çevrim içi başvuru"
+      ],
+      "id": "09140d62ca40",
+      "is_opportunity": true,
+      "organization": "TÜBİTAK",
+      "organization_domain": "tubitak.gov.tr",
+      "queued_at": "2026-12-17T05:43:57.585625+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/tubitak-uluslararasi-lider-arastirmacilar-programi-ve-uluslararasi-genc-arastirmacilar-programi-2026-yili-basvurulari-basladi/",
+      "summary_tr": "TÜBİTAK, yurt dışında deneyimli araştırmacıları Türkiye'ye çekmek amacıyla 2232-A Lider ve 2232-B Genç Araştırmacılar programları için 2026 yılı başvurularını başlattı.",
+      "title_tr": "TÜBİTAK 2232 Uluslararası Araştırmacı Programları 2026 Çağrıları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "e36c9354f621",
+      "is_opportunity": true,
+      "organization": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "atauni.edu.tr",
+      "queued_at": "2026-12-17T05:44:16.144855+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+      "summary_tr": "Atatürk Üniversitesi Rektörlüğü tarafından sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Atatürk Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "c977a33b6051",
+      "is_opportunity": true,
+      "organization": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "gazi.edu.tr",
+      "queued_at": "2026-12-17T05:44:40.553162+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+      "summary_tr": "Gazi Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 20 sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.coe.int/en/web/portal/-/council-of-europe-bank-award-for-social-cohesion-2027-nominations-open",
+      "category": "yarisma",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-14",
+      "eligibility_evidence": "Avrupa Konseyi Kalkınma Bankası üyesi ülkelerde yerleşik olan aşağıdaki kişi ve kuruluşlar başvuruda bulunabilir",
+      "fee_required": false,
+      "funding_tr": "45.000 Euro'ya varan ödül",
+      "highlights_tr": [
+        "18 yaş ve üzeri bireyler başvurabilir",
+        "Sosyal etki odaklı projeler destekleniyor",
+        "Birincilik ödülü 45.000 Euro"
+      ],
+      "id": "e50d0263044a",
+      "is_opportunity": true,
+      "organization": "Council of Europe Development Bank",
+      "organization_domain": "coe.int",
+      "queued_at": "2026-12-17T05:45:04.907125+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/avrupa-konseyi-sosyal-uyum-odulu-2027-basvurulari-acildi/",
+      "summary_tr": "Avrupa Konseyi Kalkınma Bankası, sosyal dışlanmayla mücadele eden yenilikçi projeleri desteklemek amacıyla 2027 Sosyal Uyum Ödülü için başvuruları kabul ediyor.",
+      "title_tr": "Avrupa Konseyi Sosyal Uyum Ödülü 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşı olma şartı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Silahlı koruma ve güvenlik pozisyonu"
+      ],
+      "icon": "landmark",
+      "id": "edbbdfcb8b14",
+      "is_opportunity": true,
+      "organization": "ORMAN GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "ogm.gov.tr",
+      "queued_at": "2026-12-17T05:45:12.945298+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+      "summary_tr": "Orman Genel Müdürlüğü bünyesinde görevlendirilmek üzere 76 adet sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Orman Genel Müdürlüğü Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4397,6 +4558,12 @@
       "status": "expired",
       "title": "WIPO IP and Women Fellowship 2027 - Cenevre, İsviçre",
       "ts": "2026-11-24T00:47:29.533254+00:00"
+    },
+    "03d7c237a635": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Gençlik ve Spor Bakanlığı Uluslararası Değişim Programları 5. Dönem Başvuruları Açıldı",
+      "ts": "2026-12-17T05:44:31.065895+00:00"
     },
     "03fde0751135": {
       "reason": "bekleme süresi doldu",
@@ -4499,6 +4666,12 @@
       "status": "expired",
       "title": "New Economy Leaders Academy 2027 Liderlik ve Mentorluk Programı",
       "ts": "2026-11-27T02:48:50.751688+00:00"
+    },
+    "09140d62ca40": {
+      "reason": "",
+      "status": "queued",
+      "title": "TÜBİTAK 2232 Uluslararası Araştırmacı Programları 2026 Çağrıları",
+      "ts": "2026-12-17T05:43:57.585640+00:00"
     },
     "09374f565f8d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5118,6 +5291,12 @@
       "title": "TÜBİTAK 4004-Doğa Eğitimi ve Bilim Okulları Destekleme Programı 20. Dönem Çağrısı Başvuruları Başladı",
       "ts": "2026-11-16T21:00:44.385732+00:00"
     },
+    "25d3bec36652": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Vital Voices VV Visionaries Program 2027: Applications Open for Women Social Impact Leaders Worldwide",
+      "ts": "2026-12-17T05:45:23.126340+00:00"
+    },
     "26243880caa4": {
       "reason": "",
       "status": "queued",
@@ -5327,6 +5506,12 @@
       "status": "expired",
       "title": "Allbritton Journalism Institute 2027-2029 Gazetecilik Bursu",
       "ts": "2026-11-25T04:53:01.087985+00:00"
+    },
+    "3145c9334ba0": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate ",
+      "ts": "2026-12-17T05:43:42.742901+00:00"
     },
     "3162d9589a39": {
       "reason": "bekleme süresi doldu",
@@ -6853,10 +7038,10 @@
       "ts": "2026-11-29T19:11:53.052608+00:00"
     },
     "727da19f72f9": {
-      "reason": "Metinde Türkiye'den başvuru yapılıp yapılamayacağına dair açık bir ifade bulunmamaktadır; sadece Kuzey Amerika bursu ve Avrupa/Avustralya burslarının verilmeyeceği belirtilmiştir.",
-      "status": "pending",
-      "title": "Our World-Underwater Scholarship Society (OWUSS) 2027: Apply for a 9-Month International Underwater Scholarship and Summ",
-      "ts": "2026-12-10T04:07:07.497423+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Our World-Underwater Scholarship Society (OWUSS) 2027 Programları",
+      "ts": "2026-12-17T05:43:17.826808+00:00"
     },
     "7336429e997f": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7590,6 +7775,12 @@
       "title": "Institut français Türkiye'de Staj Fırsatı",
       "ts": "2026-12-11T10:09:31.289520+00:00"
     },
+    "9378e793e51d": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "GIGA Endowment Fellowship 2027 in Germany: €5,000 Funding for International Researchers in Latin American Politics",
+      "ts": "2026-12-17T05:44:50.416733+00:00"
+    },
     "9380f780c548": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8155,10 +8346,10 @@
       "ts": "2026-12-08T13:07:47.114612+00:00"
     },
     "b0c8fcbea5da": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Norway International Summer School 2027 (Fully Funded)",
-      "ts": "2026-12-10T04:05:08.967089+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of Oslo International Summer School 2027",
+      "ts": "2026-12-17T05:43:17.826830+00:00"
     },
     "b128c337302d": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -8664,6 +8855,12 @@
       "title": "2027–2028 CEGA Fellowship Program at UC Berkeley: Research Fellowship for East and West African Social Scientists",
       "ts": "2026-11-15T22:46:04.282742+00:00"
     },
+    "c977a33b6051": {
+      "reason": "",
+      "status": "queued",
+      "title": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı",
+      "ts": "2026-12-17T05:44:40.553178+00:00"
+    },
     "c9b71da0c7f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8713,10 +8910,10 @@
       "ts": "2026-11-30T11:31:46.886021+00:00"
     },
     "cbbf24635567": {
-      "reason": "Türkiye'nin 52 ülkeden oluşan uygunluk listesinde yer alıp almadığı metinde belirtilmemiştir.",
-      "status": "pending",
-      "title": "Taiwan ICDF Scholarship Program 2027 | Fully Funded",
-      "ts": "2026-12-10T04:06:55.642814+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Taiwan ICDF 2027 Tam Burslu Lisans, Yüksek Lisans ve Doktora Programı",
+      "ts": "2026-12-17T05:43:17.826836+00:00"
     },
     "cc0e6b3f38f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9180,6 +9377,12 @@
       "title": "RESCO Erasmus Mundus Bursu 2027, Avrupa'da Eğitim",
       "ts": "2026-12-10T19:36:41.265737+00:00"
     },
+    "e36c9354f621": {
+      "reason": "",
+      "status": "queued",
+      "title": "Atatürk Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-17T05:44:16.144873+00:00"
+    },
     "e385ac26dfa0": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9233,6 +9436,12 @@
       "status": "rejected",
       "title": "Fransa’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-12-13T09:06:34.383957+00:00"
+    },
+    "e50d0263044a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Avrupa Konseyi Sosyal Uyum Ödülü 2027",
+      "ts": "2026-12-17T05:45:04.907141+00:00"
     },
     "e573943e8b6a": {
       "reason": "Türkiye'ye kapalı: Local residency in the location associated with the program.",
@@ -9419,6 +9628,12 @@
       "status": "expired",
       "title": "Radboud Üniversitesi Yüksek Lisans Burs Programı 2027",
       "ts": "2026-12-08T01:53:24.956800+00:00"
+    },
+    "edbbdfcb8b14": {
+      "reason": "",
+      "status": "queued",
+      "title": "Orman Genel Müdürlüğü Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
+      "ts": "2026-12-17T05:45:12.945315+00:00"
     },
     "edcb3e8997a7": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9756,6 +9971,12 @@
       "title": "Sosyal Güvenlik Kurumu Sosyal Güvenlik Denetmen Yardımcılığı Alımı",
       "ts": "2026-11-19T13:00:28.179689+00:00"
     },
+    "fd3ef70fb694": {
+      "reason": "Metinde başvuru yapabilecek ülkeler veya coğrafi kısıtlamalar hakkında net bir bilgi verilmemiştir.",
+      "status": "pending",
+      "title": "2027 Springboard Prize for Child Welfare: Applications Open January 11 – Funding Innovative Solutions to Transform the L",
+      "ts": "2026-12-17T05:44:22.884261+00:00"
+    },
     "fd4a76690f14": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9801,15 +10022,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "çin hükumeti bursu 2027 2028",
-    "logo yazılım log in winter staj programı",
-    "tev tev uk imperial college london yüksek lisans bursu",
-    "european youth summit 2027 madrid i spanya",
-    "almanya'da erasmus gençlik değişimi from scroll to soul",
-    "community solutions program 2027 abd liderlik programı",
-    "belçika'da erasmus eğitim kursu pedagogy of the pitch",
-    "cern 2027 yaz öğrenci programı",
-    "nl scholarship 2027 2028 hollanda bursu",
     "i talya'da dijital ve yenilikçi gençlik çalışmaları eğitimi",
     "pusula çocuklar için sporla katılım destek programı",
     "dubai hükümeti ücretsiz yapay zeka kursu one million prompters",
@@ -10200,6 +10412,15 @@
     "boehringer ingelheim medical affairs stajyeri",
     "adalet bakanlığı 18 sözleşmeli mühendis alımı",
     "al qasimi foundation 2027 doktora araştırma bursu",
-    "boehringer ingelheim pazarlama stajyeri"
+    "boehringer ingelheim pazarlama stajyeri",
+    "global resilience partnership grp program sorumlusu i lanı",
+    "tübi tak 2232 uluslararası araştırmacı programları 2026 çağrıları",
+    "atatürk üniversitesi sözleşmeli personel alımı",
+    "2027 springboard çocuk refahı ödülü",
+    "gazi üniversitesi 20 sözleşmeli personel alımı",
+    "giga endowment fellowship 2027 araştırma bursu",
+    "avrupa konseyi sosyal uyum ödülü 2027",
+    "orman genel müdürlüğü sözleşmeli koruma ve güvenlik görevlisi alımı",
+    "vital voices vv visionaries 2027 liderlik programı"
   ]
 }
