@@ -1,5 +1,8 @@
 {
-  "fails": {},
+  "fails": {
+    "0d10114d09fd": 1,
+    "4b01768e1261": 1
+  },
   "official_seen": [
     "yinfo.org.tr/projeler/gaziantepte-genclik-degisimi",
     "learnecohub.com",
@@ -587,7 +590,12 @@
     "aiscafrica.org",
     "isa.ustc.edu.cn",
     "bugenclikteisvar.com/donusumu-baslat",
-    "youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6"
+    "youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6",
+    "apply.codepath.org/organizations/codepathorg/application/oneapp-funnel/versions/general/requirements?_gl=1%2A1wu837z%2A_gcl_au%2AMTU1MjMwMjk3NS4xNzk3NTA0OTQ0",
+    "forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
+    "tbae.tubitak.gov.tr/astronomy-data-analysis-school",
+    "kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
+    "kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60"
   ],
   "outbox": [
     {
@@ -862,6 +870,34 @@
     }
   ],
   "pending": {
+    "0a75b253e3ae": {
+      "apply_link_id": 1,
+      "apply_url": "https://apply.codepath.org/organizations/codepathorg/application/oneapp-funnel/versions/general/requirements/?_gl=1%2A1wu837z%2A_gcl_au%2AMTU1MjMwMjk3NS4xNzk3NTA0OTQ0",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "The programme information does not establish guaranteed employment, salary outcomes, or universal eligibility for applicants from every country.",
+      "fee_required": false,
+      "funding_tr": "Tamamen ücretsiz",
+      "highlights_tr": [
+        "10 hafta süren çevrimiçi eğitim",
+        "Yapay zeka ve yazılım odaklı müfredat",
+        "Sektör uzmanlarından eğitmen desteği"
+      ],
+      "id": "0a75b253e3ae",
+      "is_opportunity": true,
+      "message_id": 282,
+      "organization": "CodePath",
+      "organization_domain": "codepath.org",
+      "queued_at": "2026-12-17T22:46:37.253096+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/codepath-spring-2027-free-online-coding-and-ai-engineering-courses-to-launch-your-tech-career/",
+      "summary_tr": "CodePath, yazılım mühendisliği, yapay zeka, siber güvenlik ve web geliştirme alanlarında 10 hafta süren, eğitmen eşliğinde çevrimiçi teknik eğitim programları sunmaktadır.",
+      "title_tr": "CodePath İlkbahar 2027 Ücretsiz Yazılım ve Yapay Zeka Kursları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın Türkiye'den katılımcılara açık olup olmadığına dair net bir bilgi metinde yer almamaktadır.",
+      "visual_kind": "institution"
+    },
     "0bef869f6eb7": {
       "apply_link_id": 1,
       "apply_url": "https://changemakerxchange.org/ai/",
@@ -1243,39 +1279,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
-    "798d060b4366": {
-      "apply_link_id": 1,
-      "apply_url": "https://mastergeotech.info/how-to-apply/on-line-application/",
-      "category": "burs",
-      "country_tr": "Almanya, Portekiz, İspanya",
-      "deadline": "2027-01-07",
-      "eligibility_evidence": "The Erasmus Mundus scholarship is designed for international students interested in geographic information systems, geoinformatics, geography, environmental planning, and related fields.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (aylık 1.400€ ödenek, okul ücreti ve sigorta dahil)",
-      "highlights_tr": [
-        "18 ay süreli tam burslu yüksek lisans programı",
-        "Aylık 1.400€ yaşam ödeneği ve okul ücreti muafiyeti",
-        "Almanya, Portekiz ve İspanya'da eğitim imkanı"
-      ],
-      "id": "798d060b4366",
-      "image_queries": [
-        "European university campus",
-        "Germany university students",
-        "students studying together"
-      ],
-      "is_opportunity": true,
-      "message_id": 227,
-      "organization": "Erasmus Mundus",
-      "organization_domain": "mastergeotech.info",
-      "queued_at": "2026-12-10T19:38:17.795997+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-geotech-scholarship/",
-      "summary_tr": "Erasmus Mundus GEOTECH programı, Almanya, Portekiz ve İspanya'daki üniversitelerde Coğrafi Bilgi Teknolojileri alanında 18 aylık tam burslu yüksek lisans imkanı sunmaktadır.",
-      "title_tr": "Erasmus Mundus GEOTECH Yüksek Lisans Bursu 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
     "7dedb052dd3c": {
       "apply_link_id": 2,
       "apply_url": "https://apply.stipendiumhungaricum.hu/",
@@ -1307,68 +1310,6 @@
       "title_tr": "Stipendium Hungaricum 2027/28 Macaristan Hükümet Bursu",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Türkiye'nin 'Sending Partner' (gönderen ortak) ülkeler listesinde olup olmadığı metinde belirtilmemiştir.",
-      "visual_kind": "scene"
-    },
-    "7e317cf99d38": {
-      "apply_link_id": 3,
-      "apply_url": "https://www.economicsandpeace.org/training/iep-ambassador-program/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "The programme welcomes individuals from around the world.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "6 haftalık online eğitim programı",
-        "Her seviyeden katılımcıya açık",
-        "Uluslararası barış elçileri ağına katılım"
-      ],
-      "id": "7e317cf99d38",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 224,
-      "organization": "Institute for Economics & Peace",
-      "organization_domain": "economicsandpeace.org",
-      "queued_at": "2026-12-10T19:37:08.968317+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/10/iep-ambassador-program-join-a-global-movement-for-peacebuilding-and-community-impact-through-a-six-week-international-programme/",
-      "summary_tr": "Institute for Economics & Peace tarafından düzenlenen, katılımcılara barış araştırmaları, metodolojileri ve iletişim becerileri kazandırmayı amaçlayan 6 haftalık uluslararası bir eğitim programıdır.",
-      "title_tr": "IEP Ambassador Program: Barış İnşası ve Toplumsal Etki Eğitimi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "88eba801001c": {
-      "apply_link_id": 1,
-      "apply_url": "https://education-programmes.web.cern.ch/teacher-programme-faq/",
-      "category": "egitim",
-      "country_tr": "İsviçre",
-      "deadline": "2027-01-11",
-      "eligibility_evidence": "CERN welcomes teachers from around the world who are interested in learning more about particle physics and engineering and who can participate fully in the programme.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "STEM branşlarında aktif öğretmenlik şartı",
-        "İyi derecede İngilizce bilgisi gereklidir",
-        "İki haftalık yoğun profesyonel gelişim"
-      ],
-      "id": "88eba801001c",
-      "image_queries": [
-        "CERN laboratory facility",
-        "Switzerland science research",
-        "teachers in laboratory"
-      ],
-      "is_opportunity": true,
-      "message_id": 226,
-      "organization": "CERN",
-      "organization_domain": "cern.ch",
-      "queued_at": "2026-12-10T19:38:03.720727+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/10/cern-international-high-school-teacher-programme-2027-apply-for-a-two-week-professional-development-experience-in-particle-physics-and-engineering-in-switzerland/",
-      "summary_tr": "CERN, STEM branşlarında görev yapan lise öğretmenlerine yönelik iki haftalık profesyonel gelişim programı düzenliyor. Program, parçacık fiziği ve mühendislik konularında atölye ve laboratuvar çalışmaları içeriyor.",
-      "title_tr": "CERN Uluslararası Lise Öğretmenleri Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
     "9378e793e51d": {
@@ -1611,39 +1552,6 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
     },
-    "e70ecf10ffad": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.nexuspolicyinstitute.org/nexus-youth-exchange-2027",
-      "category": "egitim",
-      "country_tr": "İtalya",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all nationalities can explore the program.",
-      "fee_required": true,
-      "funding_tr": "Tam ve kısmi burs imkanları",
-      "highlights_tr": [
-        "16 yaş ve üzeri herkes başvurabilir",
-        "Ulaşım, konaklama ve yemek desteği",
-        "Liderlik ve kültürel değişim odaklı"
-      ],
-      "id": "e70ecf10ffad",
-      "image_queries": [
-        "Milan Italy city",
-        "Italy youth exchange",
-        "international students meeting"
-      ],
-      "is_opportunity": true,
-      "message_id": 223,
-      "organization": "Nexus Public Policy Institute",
-      "organization_domain": "nexuspolicyinstitute.org",
-      "queued_at": "2026-12-10T19:37:02.209927+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/nexus-youth-exchange-2027/",
-      "summary_tr": "Nexus Public Policy Institute tarafından Milano'da düzenlenen 4 günlük uluslararası gençlik değişimi ve liderlik programı.",
-      "title_tr": "Nexus Youth Exchange 2027 - İtalya",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
-    },
     "f12e3f29466b": {
       "apply_link_id": 2,
       "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981",
@@ -1672,39 +1580,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "f8029a4a3c36": {
-      "apply_link_id": 3,
-      "apply_url": "https://app.casc.cam.ac.uk/fas_live/default.aspx?ReturnUrl=%2Ffas_live%2F%3Fcmp%3D14557%26ckck%3D508361881%26furl%3Dcrasshecf%2F&cmp=14557&ckck=508361881&furl=crasshecf%2F",
-      "category": "burs",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "If you are an international student aspiring to build a leading career, then the Cambridge Early Career Fellowships 2027 is an exciting opportunity.",
-      "fee_required": false,
-      "funding_tr": "2500 Sterlin tutarında kısmi burs",
-      "highlights_tr": [
-        "2500 Sterlin tutarında destek",
-        "Akademik araştırma odaklı",
-        "Uluslararası başvuruya açık"
-      ],
-      "id": "f8029a4a3c36",
-      "image_queries": [
-        "University of Cambridge campus",
-        "UK university library",
-        "academic research library"
-      ],
-      "is_opportunity": true,
-      "message_id": 225,
-      "organization": "University of Cambridge",
-      "organization_domain": "cam.ac.uk",
-      "queued_at": "2026-12-10T19:37:31.863790+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/cambridge-early-career-fellowships/",
-      "summary_tr": "Cambridge Üniversitesi bünyesinde, sanat, beşeri ve sosyal bilimler alanlarında çalışan araştırmacılara yönelik 2500 Sterlin destek sağlayan bir araştırma bursu programıdır.",
-      "title_tr": "Cambridge Early Career Fellowships 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
     },
     "fccbbf6b9cf5": {
       "apply_link_id": 1,
@@ -4047,32 +3922,6 @@
       "visual_kind": "scene"
     },
     {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7A6nXAyjL22xZQ3wdO5IlhT0lnIc2E3xxVeS9SGsWzzu2wg/viewform",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-17",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "18-30 yaş arası mühendislik/mimarlık öğrencileri",
-        "İTÜ Ayazağa Kampüsü'nde gerçekleşecek",
-        "Dijital sertifika verilecek"
-      ],
-      "id": "c325fba73c80",
-      "is_opportunity": true,
-      "organization": "Sürdürülebilirlik Adımları Derneği",
-      "organization_domain": "surdurulebilirlikadimlari.org",
-      "queued_at": "2026-12-16T06:32:41.006989+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/istanbul-cozumler-atolyesi-katilimcilarini-bekliyor/",
-      "summary_tr": "Sürdürülebilirlik Adımları Derneği tarafından düzenlenen, mühendislik ve mimarlık öğrencilerine yönelik sürdürülebilirlik odaklı atölye çalışması.",
-      "title_tr": "İstanbul Çözümler Atölyesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
       "category": "is",
       "country_tr": "Türkiye",
@@ -4822,6 +4671,118 @@
       "title_tr": "Koç Topluluğu Genç Kadınlara Mentorluk Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
+      "category": "gonulluluk",
+      "country_tr": "Portekiz ve Kuzey Makedonya",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Ulaşım, konaklama, yemek, sigorta ve cep harçlığı karşılanır",
+      "highlights_tr": [
+        "18-30 yaş arası gençler başvurabilir",
+        "Temel düzeyde İngilizce yeterliliği",
+        "58 gün süreli gönüllülük deneyimi"
+      ],
+      "id": "e078d32077fb",
+      "image_queries": [
+        "Beja Portugal city",
+        "Portugal youth volunteering",
+        "volunteers working abroad"
+      ],
+      "is_opportunity": true,
+      "organization": "Avrupa Dayanışma Programı",
+      "organization_domain": "youth.europa.eu",
+      "queued_at": "2026-12-17T22:46:43.634554+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/portekiz-ve-kuzey-makedonyada-kisa-donem-erasmus-esc-projesi-20-katilimci-araniyor/",
+      "summary_tr": "Avrupa Dayanışma Programı (ESC) kapsamında Portekiz ve Kuzey Makedonya'da 58 gün sürecek gönüllülük projesi için 20 katılımcı aranıyor.",
+      "title_tr": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://tbae.tubitak.gov.tr/astronomy-data-analysis-school/",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu’nun (TÜBİTAK) Astronomi Veri Analizi Kış Okulu 2027 Yılı başvuruları başladı.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Yüksek lisans ve doktora öğrencilerine öncelik",
+        "Gebze'de yüz yüze veya Zoom üzerinden çevrim içi",
+        "18-22 Ocak 2027 tarihleri arasında 5 gün"
+      ],
+      "id": "2bca4f91d176",
+      "is_opportunity": true,
+      "organization": "TÜBİTAK Temel Bilimler Araştırma Enstitüsü",
+      "organization_domain": "tbae.tubitak.gov.tr",
+      "queued_at": "2026-12-17T22:46:51.313706+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/tubitak-astronomi-veri-analizi-kis-okulu-2027-yili-basvurulari-acildi/",
+      "summary_tr": "TÜBİTAK TBAE tarafından düzenlenen Astronomi Veri Analizi Kış Okulu, astronomi verilerinin analizi ve yorumlanması üzerine 5 günlük teorik ve uygulamalı eğitim sunuyor. Yüz yüze ve çevrim içi katılım seçenekleri mevcuttur.",
+      "title_tr": "TÜBİTAK Astronomi Veri Analizi Kış Okulu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "KPSS puanı ile merkezi yerleştirme"
+      ],
+      "icon": "landmark",
+      "id": "55cbf38bb8ba",
+      "is_opportunity": true,
+      "organization": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "dhmi.gov.tr",
+      "queued_at": "2026-12-17T22:47:07.036480+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
+      "summary_tr": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü tarafından KPSS-2026/2 kapsamında sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Devlet Hava Meydanları İşletmesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "a51b5c270ad7",
+      "is_opportunity": true,
+      "organization": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "agri.edu.tr",
+      "queued_at": "2026-12-17T22:47:36.769988+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
+      "summary_tr": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü tarafından Kariyer Kapısı üzerinden sözleşmeli personel alımı yapılacaktır.",
+      "title_tr": "Ağrı İbrahim Çeçen Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4944,6 +4905,12 @@
       "status": "published",
       "title": "TOG X Starbucks Ortak Alan Kasım Ayı Atölyeleri",
       "ts": "2026-11-14T17:59:10.875682+00:00"
+    },
+    "04a59af8d27c": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Sabancı’dan 500 Üniversiteli için Ücretsiz ve Sertifikalı İngilizce Fırsatım Programı",
+      "ts": "2026-12-17T22:47:29.967479+00:00"
     },
     "04ba2f3a3abe": {
       "reason": "",
@@ -5070,6 +5037,12 @@
       "status": "rejected",
       "title": "North Star Fund Grants 2026: Funding for Grassroots Organizations in New York City and Hudson Valley",
       "ts": "2026-11-19T21:28:25.158243+00:00"
+    },
+    "0a75b253e3ae": {
+      "reason": "Programın Türkiye'den katılımcılara açık olup olmadığına dair net bir bilgi metinde yer almamaktadır.",
+      "status": "pending",
+      "title": "CodePath Spring 2027: Free Online Coding and AI Engineering Courses to Launch Your Tech Career",
+      "ts": "2026-12-17T22:46:37.253114+00:00"
     },
     "0a8ba774fa41": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5796,6 +5769,12 @@
       "status": "expired",
       "title": "Güneşin Çocuklarını Üşütmeyelim Derneği Bursu",
       "ts": "2026-11-13T22:34:34.616043+00:00"
+    },
+    "2bca4f91d176": {
+      "reason": "",
+      "status": "queued",
+      "title": "TÜBİTAK Astronomi Veri Analizi Kış Okulu 2027",
+      "ts": "2026-12-17T22:46:51.313724+00:00"
     },
     "2c28fbf07cad": {
       "reason": "son başvuru geçti",
@@ -6787,6 +6766,12 @@
       "title": "Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörü Alımı Yapacak",
       "ts": "2026-12-15T12:38:42.602099+00:00"
     },
+    "55cbf38bb8ba": {
+      "reason": "",
+      "status": "queued",
+      "title": "Devlet Hava Meydanları İşletmesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-17T22:47:07.036497+00:00"
+    },
     "55e94a2a13bb": {
       "reason": "",
       "status": "queued",
@@ -6978,6 +6963,12 @@
       "status": "rejected",
       "title": "UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa: Receive a $25,000 Research Gran",
       "ts": "2026-12-12T20:42:15.844126+00:00"
+    },
+    "5e775cc6673b": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Avusturya’da Erasmus+ Gençlik Değişimi: Viyana için Türk Katılımcılar Aranıyor",
+      "ts": "2026-12-17T22:47:43.085829+00:00"
     },
     "5e8467e9ed12": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7580,10 +7571,10 @@
       "ts": "2026-11-01T13:14:50.352836+00:00"
     },
     "798d060b4366": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Erasmus Mundus GEOTECH Scholarship 2027 in Europe",
-      "ts": "2026-12-10T19:38:17.796016+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Erasmus Mundus GEOTECH Yüksek Lisans Bursu 2027",
+      "ts": "2026-12-17T22:46:14.248972+00:00"
     },
     "79f8ad5822c1": {
       "reason": "",
@@ -7670,10 +7661,10 @@
       "ts": "2026-12-08T13:12:04.224844+00:00"
     },
     "7e317cf99d38": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "IEP Ambassador Program: Join a Global Movement for Peacebuilding and Community Impact Through a Six-Week International P",
-      "ts": "2026-12-10T19:37:08.968337+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "IEP Ambassador Program: Barış İnşası ve Toplumsal Etki Eğitimi",
+      "ts": "2026-12-17T22:46:14.248982+00:00"
     },
     "7e64af0459a8": {
       "reason": "bekleme süresi doldu",
@@ -7946,10 +7937,10 @@
       "ts": "2026-12-07T01:51:30.574475+00:00"
     },
     "88eba801001c": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "CERN International High-School Teacher Programme 2027: Apply for a Two-Week Professional Development Experience in Parti",
-      "ts": "2026-12-10T19:38:03.720747+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "CERN Uluslararası Lise Öğretmenleri Programı 2027",
+      "ts": "2026-12-17T22:46:14.248989+00:00"
     },
     "89ab8af4accc": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -8526,6 +8517,12 @@
       "status": "expired",
       "title": "Güçlü STK Güçlü Yapı Semineri",
       "ts": "2026-11-21T01:28:27.540848+00:00"
+    },
+    "a51b5c270ad7": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ağrı İbrahim Çeçen Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-17T22:47:36.770005+00:00"
     },
     "a52c02979e31": {
       "reason": "bekleme süresi doldu",
@@ -9176,10 +9173,10 @@
       "ts": "2026-12-01T19:14:06.993967+00:00"
     },
     "c325fba73c80": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "İstanbul Çözümler Atölyesi",
-      "ts": "2026-12-16T06:32:41.007009+00:00"
+      "ts": "2026-12-17T22:46:14.248869+00:00"
     },
     "c334287c813c": {
       "reason": "Türkiye'ye kapalı: Applicants must be citizens and residents of one of the 16 eligible countries: Australia, Argentina, Costa Rica, Finland",
@@ -9709,6 +9706,12 @@
       "title": "Oyak Renault 4 Seasons Proje Stajyerliği",
       "ts": "2026-11-13T07:52:37.571165+00:00"
     },
+    "dcd146ff7de9": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "SAĞLIK BAKANLIĞI - SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI 2026/2027",
+      "ts": "2026-12-17T22:47:48.974867+00:00"
+    },
     "dd0635e731be": {
       "reason": "",
       "status": "queued",
@@ -9816,6 +9819,12 @@
       "status": "expired",
       "title": "CERN OPENLAB Yaz Stajı Programı 2027",
       "ts": "2026-11-26T00:16:32.419540+00:00"
+    },
+    "e078d32077fb": {
+      "reason": "",
+      "status": "queued",
+      "title": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
+      "ts": "2026-12-17T22:46:43.634580+00:00"
     },
     "e165c7a0da4a": {
       "reason": "bekleme süresi doldu",
@@ -9950,10 +9959,10 @@
       "ts": "2026-11-17T03:48:11.043779+00:00"
     },
     "e70ecf10ffad": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
-      "ts": "2026-12-10T19:37:02.209949+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Nexus Youth Exchange 2027 - İtalya",
+      "ts": "2026-12-17T22:46:14.249011+00:00"
     },
     "e722d24486fd": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 1 aday link: reddit.com)",
@@ -10298,10 +10307,10 @@
       "ts": "2026-12-09T00:42:31.876873+00:00"
     },
     "f8029a4a3c36": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Cambridge Early Career Fellowships 2027",
-      "ts": "2026-12-10T19:37:31.863809+00:00"
+      "ts": "2026-12-17T22:46:14.249019+00:00"
     },
     "f8c8323b9695": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10504,11 +10513,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "utrip yaz stajı 2027 japonya",
-    "btk akademi yapay zekâ ile i çerik üretimi eğitimi",
-    "sompo sigorta stajyer avukat alımı",
-    "world leaders convention 2027 viyana avusturya",
-    "deakin vice chancellor's international scholarship 2027",
     "tohumlab future builders öğrenci ve mentör programı",
     "bursa teknik üniversitesi sözleşmeli psikolog alımı",
     "michigan justice fund program manager pozisyonu",
@@ -10903,6 +10907,11 @@
     "africa aipreneur prize 2027",
     "ustc 2027 çin burs programı",
     "tüsi ad dönüşümü başlat i ş fikri yarışması",
-    "koç topluluğu genç kadınlara mentorluk programı"
+    "koç topluluğu genç kadınlara mentorluk programı",
+    "codepath i lkbahar 2027 ücretsiz yazılım ve yapay zeka kursları",
+    "portekiz ve kuzey makedonya'da kısa dönem esc gönüllülük projesi",
+    "tübi tak astronomi veri analizi kış okulu 2027",
+    "devlet hava meydanları i şletmesi sözleşmeli personel alımı",
+    "ağrı i brahim çeçen üniversitesi sözleşmeli personel alımı"
   ]
 }
