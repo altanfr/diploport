@@ -555,7 +555,15 @@
     "youthall.com/tr/boehringeringelheim/communcation-intern_64",
     "kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
     "aalto.fi/en/admission-services/apply-to-masters-programmes",
-    "jobs.osce.org/employment-types/junior-professional-officer-programme"
+    "jobs.osce.org/employment-types/junior-professional-officer-programme",
+    "eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
+    "takeoff.turkishairlines.com/tr/jobpostings/5f9f22d3-1b6a-4531-878f-a5a325d5ae20",
+    "uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship",
+    "tr.diplomatie.gouv.fr/fr/offre-demploi-agent-au-service-des-visas-ankara",
+    "youthall.com/tr/boehringeringelheim/medical-affairs-intern_63",
+    "kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+    "alqasimi.fluxx.io/user_sessions/new",
+    "youthall.com/tr/boehringeringelheim/marketing-intern_62"
   ],
   "outbox": [
     {
@@ -865,6 +873,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "330951de6bf3": {
+      "apply_link_id": 7,
+      "apply_url": "https://www.eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
+      "category": "staj",
+      "country_tr": "Cabo Verde",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Aylık hibe desteği sağlanır",
+      "highlights_tr": [
+        "6 aya kadar süreli staj",
+        "İleri düzeyde Portekizce ve İngilizce şartı",
+        "Mezuniyet sonrası 1 yıldan az iş deneyimi"
+      ],
+      "id": "330951de6bf3",
+      "is_opportunity": true,
+      "message_id": 265,
+      "organization": "European Union Delegation to Cabo Verde",
+      "organization_domain": "eeas.europa.eu",
+      "queued_at": "2026-12-16T23:59:28.907327+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/",
+      "summary_tr": "AB Cabo Verde Delegasyonu, Siyaset, Basın ve Bilgi Bölümü'nde 6 aylık ücretli staj imkanı sunuyor. Program, yeni mezunlara diplomatik görevlerde pratik deneyim kazandırmayı amaçlamaktadır.",
+      "title_tr": "AB Cabo Verde Delegasyonu 2027 Dönemi Staj Programı",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
+      "visual_kind": "institution"
     },
     "3406a0fa65a3": {
       "apply_link_id": 3,
@@ -4076,9 +4112,202 @@
       "title_tr": "Aalto University Excellence Yüksek Lisans Bursu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://takeoff.turkishairlines.com/tr/jobpostings/5f9f22d3-1b6a-4531-878f-a5a325d5ae20",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-23",
+      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı veya mavi kart sahibi olmak,",
+      "fee_required": false,
+      "funding_tr": "Ücretli yarı zamanlı çalışma",
+      "highlights_tr": [
+        "Haftada en az 2 gün çalışma imkanı",
+        "18 aya kadar yarı zamanlı çalışma süresi",
+        "İstanbul'da görev alma fırsatı"
+      ],
+      "id": "ddffb6555384",
+      "is_opportunity": true,
+      "organization": "Türk Hava Yolları",
+      "organization_domain": "turkishairlines.com",
+      "queued_at": "2026-12-16T23:59:37.454392+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/thy-universite-ogrencileri-icin-part-time-calisma-firsati-basvurulari-basladi/",
+      "summary_tr": "Türk Hava Yolları, üniversite 3. sınıf öğrencileri için 18 aya kadar yarı zamanlı çalışma imkânı sunan Take-Off 101 programı kapsamında yetenekli gençleri arıyor.",
+      "title_tr": "Türk Hava Yolları Take-Off 101 Yarı Zamanlı Çalışma Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/",
+      "category": "burs",
+      "country_tr": "Lüksemburg",
+      "deadline": "2027-03-24",
+      "eligibility_evidence": "The European scholarship is open to students from EU/EEA countries, Luxembourg, and non-EU countries applying to a Master’s degree program, regardless of their field of study.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs (yıllık 11.814 € destek ve konaklama önceliği)",
+      "highlights_tr": [
+        "Yıllık 11.814 € tutarında yaşam desteği",
+        "Üniversite yurtlarında konaklama önceliği",
+        "Tüm ülkelerden öğrencilere açık"
+      ],
+      "id": "b13f34f21b9d",
+      "image_queries": [
+        "University of Luxembourg campus",
+        "Luxembourg university students",
+        "students studying in library"
+      ],
+      "is_opportunity": true,
+      "organization": "University of Luxembourg",
+      "organization_domain": "uni.lu",
+      "queued_at": "2026-12-16T23:59:44.272896+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/university-of-luxembourg-scholarships/",
+      "summary_tr": "Lüksemburg Üniversitesi, yüksek lisans öğrencilerine yönelik Guillaume Dupaix Uluslararası Mükemmeliyet Bursu programı ile akademik başarı gösteren öğrencilere yaşam masrafları ve konaklama desteği sağlamaktadır.",
+      "title_tr": "University of Luxembourg Guillaume Dupaix Yüksek Lisans Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://tr.diplomatie.gouv.fr/fr/offre-demploi-agent-au-service-des-visas-ankara",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Ankara'da çalışma imkanı",
+        "5 ay süreli sözleşmeli pozisyon",
+        "Fransa Büyükelçiliği bünyesinde görev"
+      ],
+      "id": "58f10db6f548",
+      "is_opportunity": true,
+      "organization": "Fransa’nın Ankara Büyükelçiliği",
+      "organization_domain": "tr.diplomatie.gouv.fr",
+      "queued_at": "2026-12-16T23:59:51.800911+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/fransa-buyukelciligi-vize-gorevlisi-is-ilani/",
+      "summary_tr": "Fransa'nın Ankara Büyükelçiliği, vize servisinde 5 ay süreyle görev yapacak sözleşmeli vize görevlisi alımı yapacağını duyurdu.",
+      "title_tr": "Fransa Ankara Büyükelçiliği Vize Görevlisi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Tıp, Eczacılık veya ilgili bölümler",
+        "Haftada en az 3 gün çalışma",
+        "En az 6 ay süreli staj"
+      ],
+      "id": "0051b2ecc179",
+      "is_opportunity": true,
+      "organization": "Boehringer Ingelheim",
+      "organization_domain": "boehringer-ingelheim.com",
+      "queued_at": "2026-12-17T00:00:01.227054+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
+      "summary_tr": "Boehringer Ingelheim, Tıp, Eczacılık veya ilgili bölümlerde okuyan, haftada en az 3 gün çalışabilecek stajyer arıyor.",
+      "title_tr": "Boehringer Ingelheim Medical Affairs Stajyeri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "8af6d15e78d7",
+      "is_opportunity": true,
+      "organization": "ADALET BAKANLIĞI",
+      "organization_domain": "adalet.gov.tr",
+      "queued_at": "2026-12-17T00:00:18.589070+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+      "summary_tr": "Adalet Bakanlığı bünyesinde görevlendirilmek üzere 18 sözleşmeli mühendis alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Adalet Bakanlığı 18 Sözleşmeli Mühendis Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://alqasimi.fluxx.io/user_sessions/new",
+      "category": "burs",
+      "country_tr": "Birleşik Arap Emirlikleri",
+      "deadline": "2027-03-15",
+      "eligibility_evidence": "These grants welcome PhD students of any nationality who are enrolled in an accredited university, either in the United Arab Emirates or overseas.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (Uçak bileti, konaklama, yaşam masrafları)",
+      "highlights_tr": [
+        "Doktora öğrencileri için tam kapsamlı araştırma bursu",
+        "BAE veya Ras Al Khaimah odaklı araştırma şartı",
+        "Uçak bileti, konaklama ve yaşam masrafları karşılanır"
+      ],
+      "id": "61dee0021ff4",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Al Qasimi Foundation",
+      "organization_domain": "alqasimifoundation.com",
+      "queued_at": "2026-12-17T00:00:32.299943+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/al-qasimi-foundation-doctoral-research-grants/",
+      "summary_tr": "Al Qasimi Foundation, BAE veya Ras Al Khaimah odaklı politika araştırmaları yürüten doktora öğrencilerine yönelik tam kapsamlı bir araştırma bursu sunmaktadır.",
+      "title_tr": "Al Qasimi Foundation 2027 Doktora Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/marketing-intern_62/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "İstanbul'da ikamet eden veya edebilecek bir takım arkadaşı.",
+      "fee_required": false,
+      "funding_tr": "Ücretli staj",
+      "highlights_tr": [
+        "Haftada en az 3 gün çalışma",
+        "İlaç sektöründe pazarlama deneyimi",
+        "İyi seviyede İngilizce şartı"
+      ],
+      "id": "80ae8116e272",
+      "is_opportunity": true,
+      "organization": "Boehringer Ingelheim",
+      "organization_domain": "boehringer-ingelheim.com",
+      "queued_at": "2026-12-17T00:00:45.786061+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/boehringeringelheim/marketing-intern_62/",
+      "summary_tr": "Boehringer Ingelheim, İstanbul ofisinde görevlendirilmek üzere, pazarlama stratejileri ve proje yönetimi süreçlerinde aktif rol alacak, haftada en az 3 gün çalışabilecek pazarlama stajyeri arıyor.",
+      "title_tr": "Boehringer Ingelheim Pazarlama Stajyeri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
+    "0051b2ecc179": {
+      "reason": "",
+      "status": "queued",
+      "title": "Boehringer Ingelheim Medical Affairs Stajyeri",
+      "ts": "2026-12-17T00:00:01.227077+00:00"
+    },
     "006eff01e7d9": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -4228,6 +4457,12 @@
       "status": "expired",
       "title": "HEC Lisans Dönem Değişim Programı 2027",
       "ts": "2026-12-12T20:40:23.876071+00:00"
+    },
+    "07359af82321": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Kuzey Anadolu Kalkınma Ajansı (KUZKA) 4 Uzman Personel Alımı Duyurusu",
+      "ts": "2026-12-17T00:00:38.463090+00:00"
     },
     "073a959984db": {
       "reason": "son başvuru geçti",
@@ -5135,6 +5370,12 @@
       "title": "University of Galway PhD Scholarships",
       "ts": "2026-12-14T00:50:52.195186+00:00"
     },
+    "330951de6bf3": {
+      "reason": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
+      "status": "pending",
+      "title": "EU Delegation to Cabo Verde Funded Traineeship 2027: Apply for a Six-Month Political, Press and Information Internship",
+      "ts": "2026-12-16T23:59:28.907347+00:00"
+    },
     "3319c88778df": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6035,6 +6276,12 @@
       "title": "Alanya Alaaddin Keykubat Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-09T00:42:04.099940+00:00"
     },
+    "58f10db6f548": {
+      "reason": "",
+      "status": "queued",
+      "title": "Fransa Ankara Büyükelçiliği Vize Görevlisi Alımı",
+      "ts": "2026-12-16T23:59:51.800929+00:00"
+    },
     "591dc6cbbb02": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6238,6 +6485,12 @@
       "status": "expired",
       "title": "TÜBİTAK 2247-C STAR Lisans ve Öğretmen Burs Programı",
       "ts": "2026-11-17T03:46:54.668995+00:00"
+    },
+    "61dee0021ff4": {
+      "reason": "",
+      "status": "queued",
+      "title": "Al Qasimi Foundation 2027 Doktora Araştırma Bursu",
+      "ts": "2026-12-17T00:00:32.299963+00:00"
     },
     "61f030b0b9d4": {
       "reason": "",
@@ -6869,6 +7122,12 @@
       "title": "University of Gothenburg Ekonomi Doktora Pozisyonları",
       "ts": "2026-11-27T21:15:29.873869+00:00"
     },
+    "80ae8116e272": {
+      "reason": "",
+      "status": "queued",
+      "title": "Boehringer Ingelheim Pazarlama Stajyeri",
+      "ts": "2026-12-17T00:00:45.786081+00:00"
+    },
     "80f876dbe687": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -7120,6 +7379,12 @@
       "status": "rejected",
       "title": "Gilman-McCain Scholarship 2027: Receive a $5,000 Award to Study or Intern Abroad – Applications Now Open for U.S. Milita",
       "ts": "2026-11-25T04:53:45.304999+00:00"
+    },
+    "8af6d15e78d7": {
+      "reason": "",
+      "status": "queued",
+      "title": "Adalet Bakanlığı 18 Sözleşmeli Mühendis Alımı",
+      "ts": "2026-12-17T00:00:18.589090+00:00"
     },
     "8b43360bb216": {
       "reason": "bekleme süresi doldu",
@@ -7901,6 +8166,12 @@
       "title": "KOSGEB’den Sel ve Taşkın Felaketlerinden Etkilenen KOBİ’lere Acil Durumlar Desteği",
       "ts": "2026-11-11T21:55:31.816082+00:00"
     },
+    "b13f34f21b9d": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of Luxembourg Guillaume Dupaix Yüksek Lisans Bursu",
+      "ts": "2026-12-16T23:59:44.272913+00:00"
+    },
     "b1829cbf6dbd": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8026,6 +8297,12 @@
       "status": "expired",
       "title": "New Generation Leaders Summit 2027 - Tayland",
       "ts": "2026-11-11T21:53:54.523227+00:00"
+    },
+    "b72c6ebae718": {
+      "reason": "Türkiye'ye kapalı: This opportunity is exclusively open to individuals with Dutch nationality",
+      "status": "rejected",
+      "title": "UNESCO Junior Professional Officer (JPO) Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligence, You",
+      "ts": "2026-12-17T00:00:26.026528+00:00"
     },
     "b7889ba2234e": {
       "reason": "bekleme süresi doldu",
@@ -8807,6 +9084,12 @@
       "title": "GovAI Yaz Araştırma Bursu 2027 - Londra",
       "ts": "2026-11-15T17:41:33.567995+00:00"
     },
+    "ddffb6555384": {
+      "reason": "",
+      "status": "queued",
+      "title": "Türk Hava Yolları Take-Off 101 Yarı Zamanlı Çalışma Programı",
+      "ts": "2026-12-16T23:59:37.454410+00:00"
+    },
     "de06ebee2d99": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9518,14 +9801,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "tev şölen almanya i talya yüksek lisans bursu",
-    "çimsa global build on plus staj programı",
-    "sayıştay başkanlığı sözleşmeli personel alımı",
-    "tev garring vakfı danimarka yüksek lisans bursu",
-    "mesleki yeterlilik kurumu uzman yardımcısı alımı",
-    "gençbizztech 2027 bilim ve teknoloji girişimcilik programı",
-    "ab hibe programlarına yönelik proje hazırlama eğitimi online",
-    "rockefeller university yaz araştırma bursu surf 2027",
     "çin hükumeti bursu 2027 2028",
     "logo yazılım log in winter staj programı",
     "tev tev uk imperial college london yüksek lisans bursu",
@@ -9917,6 +10192,14 @@
     "boehringer ingelheim i letişim stajyeri",
     "kuzey anadolu kalkınma ajansı 4 uzman personel alımı",
     "aalto university excellence yüksek lisans bursu 2027",
-    "osce junior professional officer jpo programı 2027 2029"
+    "osce junior professional officer jpo programı 2027 2029",
+    "ab cabo verde delegasyonu 2027 dönemi staj programı",
+    "türk hava yolları take off 101 yarı zamanlı çalışma programı",
+    "university of luxembourg guillaume dupaix yüksek lisans bursu",
+    "fransa ankara büyükelçiliği vize görevlisi alımı",
+    "boehringer ingelheim medical affairs stajyeri",
+    "adalet bakanlığı 18 sözleşmeli mühendis alımı",
+    "al qasimi foundation 2027 doktora araştırma bursu",
+    "boehringer ingelheim pazarlama stajyeri"
   ]
 }
