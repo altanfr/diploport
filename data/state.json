@@ -578,7 +578,16 @@
     "salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631",
     "youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21",
     "kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
-    "is.buaa.edu.cn/en/info/1416/3091.htm"
+    "is.buaa.edu.cn/en/info/1416/3091.htm",
+    "sas.rochester.edu/chm/undergraduate/i-scholar.html",
+    "ughe.org/master-of-science-in-global-health-delivery-mghd",
+    "summerstudents.desy.de/application",
+    "youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17",
+    "kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+    "aiscafrica.org",
+    "isa.ustc.edu.cn",
+    "bugenclikteisvar.com/donusumu-baslat",
+    "youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6"
   ],
   "outbox": [
     {
@@ -840,6 +849,16 @@
       "source": "Youthall",
       "title": "Hukuk Stajyeri",
       "ts": "2026-12-17T12:55:15.872934+00:00"
+    },
+    {
+      "apply_url": "https://www.futurelearn.com/partners/durham-university",
+      "attempts": 0,
+      "caption": "Durham University Ücretsiz Online Kurslar\n\nDurham Üniversitesi tarafından sunulan, davranış bilimleri, veri bilimi ve arkeoloji gibi alanları kapsayan 15 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.\n\n- Dünyanın her yerinden katılıma açık\n- 3-6 hafta süren esnek programlar\n- Haftalık 2-4 saat çalışma süresi\n\nBaşvuru: https://www.futurelearn.com/partners/durham-university\nTüm fırsatlar: https://diploport.dev/#e3c58f9ca51d\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "e3c58f9ca51d",
+      "photo_query": "logo: Durham University (Vikipedi (en))",
+      "source": "Opportunities Circle",
+      "title": "Durham University Ücretsiz Online Kurslar",
+      "ts": "2026-12-17T18:24:46.984386+00:00"
     }
   ],
   "pending": {
@@ -867,6 +886,34 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/",
       "summary_tr": "ChangemakerXchange tarafından yürütülen bu program, sorumlu yapay zeka ve teknoloji alanında çalışan, sosyal veya çevresel etki yaratan yenilikçi gençleri desteklemeyi amaçlamaktadır.",
       "title_tr": "Changemakers for Responsible Tech & AI Programı 2026-2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "25a3ac14a390": {
+      "apply_link_id": 12,
+      "apply_url": "https://www.aiscafrica.org/",
+      "category": "yarisma",
+      "country_tr": "Ruanda",
+      "deadline": "2027-01-22",
+      "eligibility_evidence": "It also provides opportunities for African diaspora entrepreneurs, international researchers, and non-African founders developing AI solutions for African markets, provided their companies meet the stated requirements.",
+      "fee_required": false,
+      "funding_tr": "200.000$ nakit ve 100.000$ bilişim kaynağına kadar ödül",
+      "highlights_tr": [
+        "Afrika pazarına yönelik AI çözümleri",
+        "Toplam 900.000$ ödül havuzu",
+        "Finalistler için ulaşım ve konaklama karşılanır"
+      ],
+      "id": "25a3ac14a390",
+      "is_opportunity": true,
+      "message_id": 279,
+      "organization": "Cassava Technologies and AISCA",
+      "organization_domain": "aiscafrica.org",
+      "queued_at": "2026-12-17T18:24:14.931474+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/africa-aipreneur-prize-2027-win-up-to-200000-in-cash-100000-in-ai-computing-resources-and-additional-business-support-for-african-ai-startups/",
+      "summary_tr": "Afrika pazarına yönelik yapay zeka çözümleri geliştiren, halihazırda çalışan bir ürünü ve kullanıcı kitlesi olan şirketlere yönelik düzenlenen bir girişimcilik yarışmasıdır.",
+      "title_tr": "Africa AiPreneur Prize 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -980,6 +1027,34 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/",
       "summary_tr": "Global Resilience Partnership (GRP), iklim direnci, inovasyon ve hibe yönetimi alanlarında çalışacak, tam zamanlı ve uzaktan çalışmaya uygun bir Program Sorumlusu arıyor.",
       "title_tr": "Global Resilience Partnership (GRP) Program Sorumlusu İlanı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "32c288aa71d3": {
+      "apply_link_id": 3,
+      "apply_url": "https://ughe.org/master-of-science-in-global-health-delivery-mghd/",
+      "category": "egitim",
+      "country_tr": "Ruanda",
+      "deadline": "",
+      "eligibility_evidence": "The programme therefore equips students with the ability to examine these challenges and develop solutions that consider the needs of individuals, communities, healthcare institutions and entire populations.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "18 aylık yüksek lisans programı",
+        "Ruanda'da eğitim imkanı",
+        "Küresel sağlık ve liderlik odaklı"
+      ],
+      "id": "32c288aa71d3",
+      "is_opportunity": true,
+      "message_id": 278,
+      "organization": "University of Global Health Equity",
+      "organization_domain": "ughe.org",
+      "queued_at": "2026-12-17T18:23:34.007496+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/master-of-science-in-global-health-delivery-mghd-at-ughe-an-18-month-advanced-programme-preparing-global-health-leaders-to-transform-healthcare-worldwide/",
+      "summary_tr": "Ruanda'daki University of Global Health Equity (UGHE), küresel sağlık sistemlerini dönüştürmeyi amaçlayan 18 aylık disiplinlerarası Küresel Sağlık Hizmetleri Yüksek Lisans (MGHD) programına başvuruları kabul ediyor.",
+      "title_tr": "University of Global Health Equity (UGHE) Yüksek Lisans Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1939,38 +2014,6 @@
   "queue": [
     {
       "apply_link_id": 1,
-      "apply_url": "https://www.angsbacka.com/volunteering/european-solidarity-corps/",
-      "category": "gonulluluk",
-      "country_tr": "İsveç",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve kişisel ihtiyaçlar karşılanıyor",
-      "highlights_tr": [
-        "Proje süresi: 2 Ay",
-        "Konaklama ve 3 öğün vejetaryen/vegan yemek",
-        "Avrupa Dayanışma Programı (ESC) projesi"
-      ],
-      "id": "0e4fa848ac43",
-      "image_queries": [
-        "Molkom Sweden nature",
-        "Sweden volunteering community",
-        "eco village volunteering"
-      ],
-      "is_opportunity": true,
-      "organization": "Ängsbacka",
-      "organization_domain": "",
-      "queued_at": "2026-12-03T18:11:42.555353+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/isvec-molkom-yaz-donemi-kisa-donem-erasmus-projesi-masraflar-karsilaniyor/",
-      "summary_tr": "İsveç'te Ängsbacka topluluğu tarafından düzenlenen ESC projesi, sürdürülebilir yaşam ve permakültür konularında uluslararası deneyim sunuyor. Katılımcılara konaklama, yemek ve kişisel ihtiyaçlar sağlanıyor.",
-      "title_tr": "İsveç'te ESC Gönüllülük Projesi - Masraflar Karşılanıyor",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://youth.europa.eu/solidarity/opportunity/55447_en",
       "category": "gonulluluk",
       "country_tr": "Polonya",
@@ -2219,33 +2262,6 @@
       "summary_tr": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB) bünyesinde sözleşmeli alan uzmanı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
       "title_tr": "YTB Alan Uzmanı Alım İlanı 2026",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.futurelearn.com/partners/durham-university",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Dünyanın her yerinden katılıma açık",
-        "3-6 hafta süren esnek programlar",
-        "Haftalık 2-4 saat çalışma süresi"
-      ],
-      "id": "e3c58f9ca51d",
-      "is_opportunity": true,
-      "organization": "Durham University",
-      "organization_domain": "durham.ac.uk",
-      "queued_at": "2026-12-05T10:37:28.461761+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/durham-university-online-courses/",
-      "summary_tr": "Durham Üniversitesi tarafından sunulan, davranış bilimleri, veri bilimi ve arkeoloji gibi alanları kapsayan 15 farklı ücretsiz online kursa dünyanın her yerinden katılım sağlanabilir.",
-      "title_tr": "Durham University Ücretsiz Online Kurslar",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -4616,6 +4632,196 @@
       "title_tr": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınavı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.sas.rochester.edu/chm/undergraduate/i-scholar.html",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "The program is open to international students worldwide.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (konaklama, sigorta, seyahat desteği ve harçlık)",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans öğrencileri için",
+        "Kimya ve ilgili alanlar için uygun",
+        "2 ay süreli tam burslu araştırma"
+      ],
+      "id": "f3421285b563",
+      "image_queries": [
+        "University of Rochester campus",
+        "USA university research lab",
+        "students working in laboratory"
+      ],
+      "is_opportunity": true,
+      "organization": "University of Rochester",
+      "organization_domain": "rochester.edu",
+      "queued_at": "2026-12-17T18:23:26.648368+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
+      "summary_tr": "University of Rochester tarafından düzenlenen, lisans ve yüksek lisans öğrencilerine yönelik 2 aylık tam burslu yaz araştırma programı.",
+      "title_tr": "University of Rochester Yaz Araştırma Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://summerstudents.desy.de/application",
+      "category": "staj",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "A copy of a valid international passport (for applicants from non-EU/EEA countries).",
+      "fee_required": false,
+      "funding_tr": "Günlük 28.50 Euro maaş, konaklama ve kısmi yol desteği",
+      "highlights_tr": [
+        "Fizik ve ilgili alanlarda lisans öğrencileri için",
+        "Günlük 28.50 Euro maaş ve ücretsiz konaklama",
+        "7.5 haftalık araştırma deneyimi"
+      ],
+      "id": "cb903cc8a2e8",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "DESY",
+      "organization_domain": "desy.de",
+      "queued_at": "2026-12-17T18:23:40.129470+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/desy-summer-student-program/",
+      "summary_tr": "Fizik ve ilgili alanlarda lisans öğrencileri için Almanya'da 7.5 haftalık ücretli araştırma stajı programı.",
+      "title_tr": "DESY 2027 Yaz Stajı Programı - Almanya",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücretli staj",
+      "highlights_tr": [
+        "Üniversite 3. ve 4. sınıf öğrencileri ile yeni mezunlar",
+        "Uzun dönem staj ve Management Trainee seçenekleri",
+        "Farklı departmanlarda gerçek iş deneyimi ve eğitimler"
+      ],
+      "id": "40a2a88c7214",
+      "is_opportunity": true,
+      "organization": "Anadolu Efes",
+      "organization_domain": "anadoluefes.com.tr",
+      "queued_at": "2026-12-17T18:23:53.514249+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/",
+      "summary_tr": "Anadolu Efes'in üniversite öğrencileri ve yeni mezunlar için sunduğu, farklı departmanlarda uzun dönem staj ve Management Trainee (MT) imkanı sağlayan profesyonel gelişim programıdır.",
+      "title_tr": "Anadolu Efes Project Future Uzun Dönem Staj ve MT Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "B Grubu memur kadroları",
+        "ÖSYM merkezi yerleştirme",
+        "Türkiye Cumhuriyeti vatandaşlarına açık"
+      ],
+      "icon": "landmark",
+      "id": "c758df0a5632",
+      "is_opportunity": true,
+      "organization": "SAĞLIK BAKANLIĞI",
+      "organization_domain": "saglik.gov.tr",
+      "queued_at": "2026-12-17T18:24:08.630840+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+      "summary_tr": "Sağlık Bakanlığı ve Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü bünyesinde B Grubu memur alımı için ÖSYM merkezi yerleştirme duyurusu.",
+      "title_tr": "Sağlık Bakanlığı 2026/2 ÖSYM Merkezi Yerleştirme",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://isa.ustc.edu.cn/",
+      "category": "burs",
+      "country_tr": "Çin",
+      "deadline": "2027-03-31",
+      "eligibility_evidence": "To qualify for the USTC Fellowship, applicants must be foreign nationals/non-Chinese citizens, holding a valid ordinary passport where required by the scholarship category.",
+      "fee_required": false,
+      "funding_tr": "Tam veya kısmi burs",
+      "highlights_tr": [
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "Tam veya kısmi burs seçenekleri",
+        "Yaş sınırı (lisans için 25, lisansüstü için 35-40)"
+      ],
+      "id": "62d5a8f33be7",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "University of Science and Technology of China",
+      "organization_domain": "ustc.edu.cn",
+      "queued_at": "2026-12-17T18:24:21.673438+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/ustc-fellowship-in-china/",
+      "summary_tr": "Çin Bilim ve Teknoloji Üniversitesi (USTC), lisans, yüksek lisans ve doktora öğrencileri için tam veya kısmi burslu eğitim imkanı sunmaktadır.",
+      "title_tr": "USTC 2027 Çin Burs Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://bugenclikteisvar.com/donusumu-baslat",
+      "category": "yarisma",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ödüller ve mentorluk desteği",
+      "highlights_tr": [
+        "18-30 yaş arası gençler başvurabilir",
+        "2 ila 5 kişilik ekip zorunluluğu",
+        "Eğitim ve mentorluk desteği sağlanıyor"
+      ],
+      "id": "7961e38abff2",
+      "is_opportunity": true,
+      "organization": "TÜSİAD",
+      "organization_domain": "tusiad.org",
+      "queued_at": "2026-12-17T18:24:30.035540+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/tusiad-donusumu-baslat-is-fikri-yarismasi-basvurularinizi-bekliyor-2/",
+      "summary_tr": "TÜSİAD tarafından düzenlenen, 18-30 yaş arası gençlerin yenilikçi iş fikirlerini destekleyen, eğitim ve mentorluk imkanları sunan bir girişimcilik yarışmasıdır.",
+      "title_tr": "TÜSİAD Dönüşümü Başlat! İş Fikri Yarışması",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Üniversite öğrencisi kadınlara özel",
+        "4 ay süren online mentorluk desteği",
+        "Koç Topluluğu profesyonelleriyle bire bir görüşme"
+      ],
+      "id": "e3c8c0a366e8",
+      "is_opportunity": true,
+      "organization": "Koç Holding",
+      "organization_domain": "koc.com.tr",
+      "queued_at": "2026-12-17T18:24:36.444094+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6/",
+      "summary_tr": "Koç Topluluğu ve Learneco iş birliğiyle düzenlenen, üniversite öğrencisi genç kadınlara yönelik 4 ay sürecek online mentorluk programı.",
+      "title_tr": "Koç Topluluğu Genç Kadınlara Mentorluk Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4944,10 +5150,10 @@
       "ts": "2026-12-08T13:09:34.232455+00:00"
     },
     "0e4fa848ac43": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İsveç'te ESC Gönüllülük Projesi - Masraflar Karşılanıyor",
-      "ts": "2026-12-03T18:11:42.555372+00:00"
+      "ts": "2026-12-17T18:22:47.811517+00:00"
     },
     "0e7dcc3a1a61": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5459,6 +5665,12 @@
       "title": "TÜBİTAK 4004-Doğa Eğitimi ve Bilim Okulları Destekleme Programı 20. Dönem Çağrısı Başvuruları Başladı",
       "ts": "2026-11-16T21:00:44.385732+00:00"
     },
+    "25a3ac14a390": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Africa AiPreneur Prize 2027: Win Up to $200,000 in Cash, $100,000 in AI Computing Resources and Additional Business Supp",
+      "ts": "2026-12-17T18:24:14.931492+00:00"
+    },
     "25d3bec36652": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "status": "pending",
@@ -5722,6 +5934,12 @@
       "status": "queued",
       "title": "World Press Institute 2027 Gazetecilik Bursu",
       "ts": "2026-12-07T11:27:41.822566+00:00"
+    },
+    "32c288aa71d3": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Master of Science in Global Health Delivery (MGHD) at UGHE: An 18-Month Advanced Programme Preparing Global Health Leade",
+      "ts": "2026-12-17T18:23:34.007515+00:00"
     },
     "32da584f607a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6028,6 +6246,12 @@
       "status": "rejected",
       "title": "Öğretmenler için Oyun ve Öğrenme Maratonu: Gameathon",
       "ts": "2026-11-23T12:23:39.017130+00:00"
+    },
+    "40a2a88c7214": {
+      "reason": "",
+      "status": "queued",
+      "title": "Anadolu Efes Project Future Uzun Dönem Staj ve MT Programı",
+      "ts": "2026-12-17T18:23:53.514265+00:00"
     },
     "40a33256dbb2": {
       "reason": "son başvuru geçti",
@@ -6887,6 +7111,12 @@
       "title": "New Graduates 2027: Commercial Sales Manager",
       "ts": "2026-11-05T02:25:25.935748+00:00"
     },
+    "62d5a8f33be7": {
+      "reason": "",
+      "status": "queued",
+      "title": "USTC 2027 Çin Burs Programı",
+      "ts": "2026-12-17T18:24:21.673454+00:00"
+    },
     "6369f2a4c542": {
       "reason": "Türkiye'ye kapalı: The programme is open to Kenyan candidates.",
       "status": "rejected",
@@ -6964,6 +7194,12 @@
       "status": "expired",
       "title": "WHO/Europe Sosyal Medya, Yapay Zeka ve Gençlik Ruh Sağlığı Topluluğu",
       "ts": "2026-12-01T01:52:14.635371+00:00"
+    },
+    "65ea8bb06869": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Genç Başarı Eğitim Vakfı Gönüllü Mentorlarını Arıyor",
+      "ts": "2026-12-17T18:23:46.745568+00:00"
     },
     "667c867b6a24": {
       "reason": "",
@@ -7324,6 +7560,12 @@
       "status": "expired",
       "title": "One Young World Zirvesi 2027 Tokyo Katılım Fırsatları",
       "ts": "2026-11-21T17:26:05.925270+00:00"
+    },
+    "7961e38abff2": {
+      "reason": "",
+      "status": "queued",
+      "title": "TÜSİAD Dönüşümü Başlat! İş Fikri Yarışması",
+      "ts": "2026-12-17T18:24:30.035556+00:00"
     },
     "79750c1eedbf": {
       "reason": "bekleme süresi doldu",
@@ -9041,6 +9283,12 @@
       "title": "DAAD-MUBAS Scholarship 2027 | Fully Funded",
       "ts": "2026-10-31T19:14:24.979056+00:00"
     },
+    "c758df0a5632": {
+      "reason": "",
+      "status": "queued",
+      "title": "Sağlık Bakanlığı 2026/2 ÖSYM Merkezi Yerleştirme",
+      "ts": "2026-12-17T18:24:08.630855+00:00"
+    },
     "c78d483e8a93": {
       "reason": "Türkiye'ye kapalı: Target applicants: Qualified researchers and practitioners from East and West Africa",
       "status": "rejected",
@@ -9106,6 +9354,12 @@
       "status": "rejected",
       "title": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alımı Duyurusu",
       "ts": "2026-11-30T11:31:46.886021+00:00"
+    },
+    "cb903cc8a2e8": {
+      "reason": "",
+      "status": "queued",
+      "title": "DESY 2027 Yaz Stajı Programı - Almanya",
+      "ts": "2026-12-17T18:23:40.129490+00:00"
     },
     "cba8d24e01c9": {
       "reason": "",
@@ -9623,6 +9877,12 @@
       "title": "Durham University Ücretsiz Online Kurslar",
       "ts": "2026-12-05T10:37:28.461779+00:00"
     },
+    "e3c8c0a366e8": {
+      "reason": "",
+      "status": "queued",
+      "title": "Koç Topluluğu Genç Kadınlara Mentorluk Programı",
+      "ts": "2026-12-17T18:24:36.444109+00:00"
+    },
     "e44f195b2ba6": {
       "reason": "",
       "status": "queued",
@@ -9953,6 +10213,12 @@
       "title": "Stockholm School of Economics 2027 Doktora Pozisyonları",
       "ts": "2026-12-03T18:09:45.068832+00:00"
     },
+    "f3421285b563": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of Rochester Yaz Araştırma Programı 2027",
+      "ts": "2026-12-17T18:23:26.648388+00:00"
+    },
     "f3d92c9db02f": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -10238,15 +10504,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "code2work veri bilimci ve yazılımcı yetiştirme programı",
-    "savunma sanayii başkanlığı sözleşmeli personel alımı",
-    "young political economy forum hong kong 2026",
-    "tsinghua amgen yaz stajı programı 2027 çin",
-    "bebka techup 2026 teknoloji odaklı hızlandırıcı programı",
-    "tev abd yüksek lisans bursu",
-    "nasa open science essentials 2026 çevrimiçi eğitim programı",
-    "tev dr orhan birman tıp araştırma bursu",
-    "tev avrupa ülkeleri yüksek lisans bursu",
     "utrip yaz stajı 2027 japonya",
     "btk akademi yapay zekâ ile i çerik üretimi eğitimi",
     "sompo sigorta stajyer avukat alımı",
@@ -10637,6 +10894,15 @@
     "i talya'da erasmus eğitim kursu connecting communities",
     "coca cola i çecek drive4sales saha satış gelişim programı",
     "hazine ve maliye bakanlığı vergi müfettiş yardımcılığı sınavı",
-    "beihang university csc bursu 2027"
+    "beihang university csc bursu 2027",
+    "university of rochester yaz araştırma programı 2027",
+    "university of global health equity ughe yüksek lisans programı",
+    "desy 2027 yaz stajı programı almanya",
+    "anadolu efes project future uzun dönem staj ve mt programı",
+    "sağlık bakanlığı 2026 2 ösym merkezi yerleştirme",
+    "africa aipreneur prize 2027",
+    "ustc 2027 çin burs programı",
+    "tüsi ad dönüşümü başlat i ş fikri yarışması",
+    "koç topluluğu genç kadınlara mentorluk programı"
   ]
 }
