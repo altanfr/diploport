@@ -595,7 +595,14 @@
     "forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
     "tbae.tubitak.gov.tr/astronomy-data-analysis-school",
     "kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
-    "kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60"
+    "kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
+    "unesco.org/en/prizes/global-citizenship-education",
+    "job-boards.greenhouse.io/claudecorps?error=true",
+    "webportalapp.com/sp/login/2027_stgallensymposium_globalideascompetition",
+    "bayes.citystgeorges.ac.uk/study/phd/how-to-apply",
+    "davisputter.org/apply",
+    "climate.columbia.edu/global-impact-lab",
+    "careers.who.int/careersection/intern/jobdetail.ftl?job=2605133"
   ],
   "outbox": [
     {
@@ -867,9 +874,47 @@
       "source": "Opportunities Circle",
       "title": "Durham University Ücretsiz Online Kurslar",
       "ts": "2026-12-17T18:24:46.984386+00:00"
+    },
+    {
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55447_en",
+      "attempts": 0,
+      "caption": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)\n\nPolonya'nın Poznań şehrinde 3 hafta sürecek, kültürlerarası iletişim ve yaratıcı atölye çalışmaları odaklı kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük projesi.\n\n- 3 hafta süreli gönüllülük projesi\n- Konaklama, yemek ve ulaşım desteği\n- Kültürlerarası atölye ve etkinlikler\n\nBaşvuru: https://youth.europa.eu/solidarity/opportunity/55447_en\nTüm fırsatlar: https://diploport.dev/#279747010caf\n\nGörsel: Bradley Leftley / Unsplash\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "279747010caf",
+      "photo_query": "Poznan Poland city",
+      "source": "Erasmusgram",
+      "title": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
+      "ts": "2026-12-18T09:29:41.704527+00:00"
     }
   ],
   "pending": {
+    "00e20084be74": {
+      "apply_link_id": 6,
+      "apply_url": "https://www.unesco.org/en/prizes/global-citizenship-education",
+      "category": "yarisma",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-03-23",
+      "eligibility_evidence": "The UNESCO Prize for Global Citizenship Education (GCED) 2027 is now open for applications and nominations, offering an important international opportunity for youth-led organisations, individuals, educational institutions, non-governmental organisations (NGOs) and other entities working to promote global citizenship education.",
+      "fee_required": false,
+      "funding_tr": "50.000 ABD Doları ödül",
+      "highlights_tr": [
+        "Gençlik örgütleri ve bireyler için 50.000$ ödül",
+        "En az bir yıldır uygulanan projeler için",
+        "UNESCO veya partner STK adaylığı gereklidir"
+      ],
+      "id": "00e20084be74",
+      "is_opportunity": true,
+      "message_id": 287,
+      "organization": "UNESCO",
+      "organization_domain": "unesco.org",
+      "queued_at": "2026-12-18T09:28:30.043497+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/18/unesco-prize-for-global-citizenship-education-2027-apply-for-a-us50000-global-award-recognising-outstanding-initiatives-promoting-peace-equality-and-inclusive-education/",
+      "summary_tr": "UNESCO, küresel vatandaşlık eğitimi alanında barış, eşitlik ve kapsayıcılığı teşvik eden başarılı girişimleri 50.000 dolarlık ödülle destekliyor. Başvurular gençlik örgütleri, bireyler ve STK'lara açıktır.",
+      "title_tr": "UNESCO Küresel Vatandaşlık Eğitimi Ödülü 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
     "0a75b253e3ae": {
       "apply_link_id": 1,
       "apply_url": "https://apply.codepath.org/organizations/codepathorg/application/oneapp-funnel/versions/general/requirements/?_gl=1%2A1wu837z%2A_gcl_au%2AMTU1MjMwMjk3NS4xNzk3NTA0OTQ0",
@@ -922,6 +967,35 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/",
       "summary_tr": "ChangemakerXchange tarafından yürütülen bu program, sorumlu yapay zeka ve teknoloji alanında çalışan, sosyal veya çevresel etki yaratan yenilikçi gençleri desteklemeyi amaçlamaktadır.",
       "title_tr": "Changemakers for Responsible Tech & AI Programı 2026-2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "0d10114d09fd": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.climate.columbia.edu/global-impact-lab",
+      "category": "hibe",
+      "country_tr": "ABD",
+      "deadline": "2027-02-26",
+      "eligibility_evidence": "The Global Impact Lab Accelerator is designed to support interdisciplinary teams developing innovative approaches to some of the world’s most urgent climate, environmental, Earth, and societal challenges.",
+      "fee_required": false,
+      "funding_tr": "50.000 dolara kadar hibe desteği",
+      "highlights_tr": [
+        "50.000 dolara kadar hibe desteği",
+        "Columbia Üniversitesi bağlantılı ekip üyesi zorunluluğu",
+        "İklim ve sürdürülebilirlik odaklı projeler"
+      ],
+      "id": "0d10114d09fd",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 290,
+      "organization": "Columbia Climate School",
+      "organization_domain": "climate.columbia.edu",
+      "queued_at": "2026-12-18T09:29:26.219209+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/columbia-climate-school-global-impact-lab-accelerator-2027-apply-for-up-to-50000-in-grant-funding-to-develop-innovative-climate-and-sustainability-solutions/",
+      "summary_tr": "Columbia Climate School, iklim ve sürdürülebilirlik alanında yenilikçi çözümler geliştiren disiplinlerarası ekiplere 50.000 dolara kadar hibe ve mentorluk desteği sunuyor.",
+      "title_tr": "Columbia Climate School Global Impact Lab Hızlandırma Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1151,6 +1225,35 @@
       "unclear_reason_tr": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
       "visual_kind": "scene"
     },
+    "35ad73077f27": {
+      "apply_link_id": 3,
+      "apply_url": "https://careers.who.int/careersection/intern/jobdetail.ftl?job=2605133",
+      "category": "staj",
+      "country_tr": "İsviçre",
+      "deadline": "2026-12-22",
+      "eligibility_evidence": "This full-time internship is designed for students and eligible recent graduates from relevant academic backgrounds",
+      "fee_required": false,
+      "funding_tr": "Yaşam ödeneği ve yemek fişi verilir",
+      "highlights_tr": [
+        "24 hafta süreli tam zamanlı staj",
+        "Sağlık ekonomisi ve politikası odaklı",
+        "Cenevre'de WHO merkezinde çalışma imkanı"
+      ],
+      "id": "35ad73077f27",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 291,
+      "organization": "World Health Organization",
+      "organization_domain": "who.int",
+      "queued_at": "2026-12-18T09:29:38.801122+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
+      "summary_tr": "Dünya Sağlık Örgütü (WHO), Cenevre'deki merkezinde 24 haftalık, sağlık ekonomisi ve politikaları üzerine odaklanan tam zamanlı bir staj programı sunuyor.",
+      "title_tr": "WHO Performans, Finansman ve Sunum Departmanı Stajı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "3e61b3702667": {
       "apply_link_id": 1,
       "apply_url": "https://olymp.rudn.ru/eng/main",
@@ -1279,6 +1382,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
+    "70bd5a1eaa82": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.davisputter.org/apply",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-04-01",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "15.000$'a kadar ihtiyaç temelli burs",
+      "highlights_tr": [
+        "15.000$'a kadar finansal destek",
+        "Sosyal adalet odaklı aktivizm şartı",
+        "Yükseköğrenim öğrencilerine açık"
+      ],
+      "id": "70bd5a1eaa82",
+      "is_opportunity": true,
+      "message_id": 289,
+      "organization": "Davis-Putter Scholarship Fund",
+      "organization_domain": "davisputter.org",
+      "queued_at": "2026-12-18T09:29:19.403834+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/17/davis-putter-scholarship-2027-grants-of-up-to-15000-for-student-activists-and-social-justice-organisers/",
+      "summary_tr": "Davis-Putter Bursu, ilerici sosyal hareketlerde aktif rol alan ve finansal desteğe ihtiyaç duyan, yükseköğrenim gören veya öğrenim görmeyi planlayan öğrencilere yönelik bir burs programıdır.",
+      "title_tr": "Davis-Putter Bursu: Öğrenci Aktivistler İçin 15.000$'a Kadar Destek",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
     "7dedb052dd3c": {
       "apply_link_id": 2,
       "apply_url": "https://apply.stipendiumhungaricum.hu/",
@@ -1338,6 +1469,35 @@
       "title_tr": "GIGA Endowment Fellowship 2027 Araştırma Bursu",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "96c25442da70": {
+      "apply_link_id": 1,
+      "apply_url": "https://job-boards.greenhouse.io/claudecorps?error=true",
+      "category": "is",
+      "country_tr": "ABD",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "Applicants must be authorized to work in the United States.",
+      "fee_required": false,
+      "funding_tr": "Yıllık 85.000$ maaş ve yan haklar",
+      "highlights_tr": [
+        "Yıllık 85.000$ maaş ve yan haklar",
+        "12 aylık tam zamanlı çalışma",
+        "ABD çalışma izni şartı bulunmaktadır"
+      ],
+      "id": "96c25442da70",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 288,
+      "organization": "Anthropic",
+      "organization_domain": "anthropic.com",
+      "queued_at": "2026-12-18T09:28:36.654835+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/anthropic-claude-corps-fellowships/",
+      "summary_tr": "Anthropic tarafından düzenlenen Claude Corps, genç profesyonellerin yapay zeka araçlarını kullanarak ABD'deki sivil toplum kuruluşlarında sosyal etki yaratmalarını sağlayan 12 aylık ücretli bir fellowship programıdır.",
+      "title_tr": "Anthropic Claude Corps 2027 Fellowship Programı",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "a608dbb346a4": {
@@ -1887,37 +2047,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55447_en",
-      "category": "gonulluluk",
-      "country_tr": "Polonya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek, ulaşım ve cep harçlığı karşılanır",
-      "highlights_tr": [
-        "3 hafta süreli gönüllülük projesi",
-        "Konaklama, yemek ve ulaşım desteği",
-        "Kültürlerarası atölye ve etkinlikler"
-      ],
-      "id": "279747010caf",
-      "image_queries": [
-        "Poznan Poland city",
-        "Poland youth volunteers",
-        "international volunteers working"
-      ],
-      "is_opportunity": true,
-      "organization": "",
-      "organization_domain": "",
-      "queued_at": "2026-12-04T09:55:59.500438+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/polonya-poznan-kisa-donem-erasmus-projesi/",
-      "summary_tr": "Polonya'nın Poznań şehrinde 3 hafta sürecek, kültürlerarası iletişim ve yaratıcı atölye çalışmaları odaklı kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
-      "title_tr": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo",
@@ -4783,6 +4912,58 @@
       "title_tr": "Ağrı İbrahim Çeçen Üniversitesi Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://webportalapp.com/sp/login/2027_stgallensymposium_globalideascompetition",
+      "category": "yarisma",
+      "country_tr": "İsviçre",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "The competition information does not specify a restricted list of eligible nationalities or countries. It describes the competition as open to eligible graduate and postgraduate students from around the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu katılım ve 20.000 CHF ödül havuzu",
+      "highlights_tr": [
+        "Lisansüstü öğrencilere açık",
+        "1997 ve sonrası doğumlu olma şartı",
+        "İsviçre'de tam destekli katılım imkanı"
+      ],
+      "id": "4c4d3b98e866",
+      "is_opportunity": true,
+      "organization": "St. Gallen Symposium",
+      "organization_domain": "symposium.org",
+      "queued_at": "2026-12-18T09:28:58.900605+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/18/st-gallen-global-ideas-competition-2027-win-a-share-of-chf-20000-and-attend-the-fully-funded-56th-st-gallen-symposium-in-switzerland/",
+      "summary_tr": "Lisansüstü öğrencilerine yönelik, küresel sorunlara yenilikçi çözümler sunan ve kazananların İsviçre'deki St. Gallen Sempozyumu'na tam destekli katılım hakkı kazandığı uluslararası bir fikir yarışmasıdır.",
+      "title_tr": "St. Gallen Global Ideas Competition 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://www.bayes.citystgeorges.ac.uk/study/phd/how-to-apply",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-01-29",
+      "eligibility_evidence": "The programme welcomes applicants from a variety of academic backgrounds, including Accounting, Actuarial Science, Economics, Engineering, Finance, Management, and Mathematics",
+      "fee_required": false,
+      "funding_tr": "Tam burs imkanı mevcuttur",
+      "highlights_tr": [
+        "4 yıllık tam zamanlı doktora programı",
+        "Muhasebe, Finans, Yönetim ve Aktüerya alanları",
+        "Burslu başvurular için son tarih 29 Ocak 2027"
+      ],
+      "id": "b670ebcb088a",
+      "is_opportunity": true,
+      "organization": "Bayes Business School",
+      "organization_domain": "bayes.citystgeorges.ac.uk",
+      "queued_at": "2026-12-18T09:29:05.007088+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/18/bayes-business-school-phd-scholarships-and-studentships-2027-fully-funded-research-opportunities-in-accounting-finance-actuarial-science-and-management/",
+      "summary_tr": "Bayes Business School, muhasebe, finans, aktüerya ve yönetim alanlarında 4 yıllık doktora programı için başvuruları kabul ediyor. Burslu ve kendi kendini finanse eden adaylar için farklı son başvuru tarihleri bulunmaktadır.",
+      "title_tr": "Bayes Business School Doktora Bursları ve Programları 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -4797,6 +4978,12 @@
       "status": "expired",
       "title": "Nestlé MILE 2027 Liderlik ve Öğrenme Deneyimi",
       "ts": "2026-12-02T16:05:07.428650+00:00"
+    },
+    "00e20084be74": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "UNESCO Prize for Global Citizenship Education 2027: Apply for a US$50,000 Global Award Recognising Outstanding Initiativ",
+      "ts": "2026-12-18T09:28:30.043517+00:00"
     },
     "010eb148041f": {
       "reason": "Türkiye'ye kapalı: Applicants must be US citizens and possess a valid US passport.",
@@ -5121,6 +5308,12 @@
       "status": "queued",
       "title": "Genç Yetenek Programı: Mağaza Satış Danışmanı",
       "ts": "2026-12-08T13:09:34.232455+00:00"
+    },
+    "0d10114d09fd": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Columbia Climate School Global Impact Lab Accelerator 2027: Apply for Up to $50,000 in Grant Funding to Develop Innovati",
+      "ts": "2026-12-18T09:29:26.219228+00:00"
     },
     "0e4fa848ac43": {
       "reason": "bekleme süresi doldu",
@@ -6004,6 +6197,12 @@
       "title": "Digital Democracy Edinburgh 2027 Seyahat Desteği",
       "ts": "2026-12-02T16:05:07.428415+00:00"
     },
+    "35ad73077f27": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy ",
+      "ts": "2026-12-18T09:29:38.801140+00:00"
+    },
     "35edced7d461": {
       "reason": "Türkiye'ye kapalı: The programme is intended to help participants understand the different functions of a modern banking institution while ",
       "status": "rejected",
@@ -6532,6 +6731,12 @@
       "title": "Organizasyonel Güçlenme Fonu’nun Üçüncü Dönemi Başvuruları Açıldı",
       "ts": "2026-12-09T12:46:26.066759+00:00"
     },
+    "4b01768e1261": {
+      "reason": "Türkiye'ye kapalı: Visa Sponsorship: Not available; applicants must already be legally authorized to work in the United States for at least",
+      "status": "rejected",
+      "title": "J-PAL Global Senior Policy Associate 2027: Join MIT’s Global Poverty Research Team in the United States – International ",
+      "ts": "2026-12-18T09:29:31.868494+00:00"
+    },
     "4b35840e79dc": {
       "reason": "",
       "status": "queued",
@@ -6567,6 +6772,12 @@
       "status": "expired",
       "title": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi",
       "ts": "2026-12-12T04:08:54.560326+00:00"
+    },
+    "4c4d3b98e866": {
+      "reason": "",
+      "status": "queued",
+      "title": "St. Gallen Global Ideas Competition 2027",
+      "ts": "2026-12-18T09:28:58.900627+00:00"
     },
     "4cddf0e2a362": {
       "reason": "bekleme süresi doldu",
@@ -7366,6 +7577,12 @@
       "title": "UNICEF Canada Youth Advocacy Program 2027",
       "ts": "2026-12-11T10:11:57.928729+00:00"
     },
+    "6e6d2400f457": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027)",
+      "ts": "2026-12-18T09:28:52.595973+00:00"
+    },
     "6e7a6c7f9e00": {
       "reason": "Türkiye'ye kapalı: The CitizensNYC Community Leaders Grants 2027 programme is now accepting applications from New York City residents and g",
       "status": "rejected",
@@ -7413,6 +7630,12 @@
       "status": "rejected",
       "title": "TÜBİTAK 4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Açıldı",
       "ts": "2026-12-05T01:47:35.410103+00:00"
+    },
+    "70bd5a1eaa82": {
+      "reason": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
+      "status": "pending",
+      "title": "Davis-Putter Scholarship 2027: Grants of Up to $15,000 for Student Activists and Social Justice Organisers",
+      "ts": "2026-12-18T09:29:19.403854+00:00"
     },
     "70c2eb3f09a3": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -8260,6 +8483,12 @@
       "title": "HIV Science 2027 Konferans Katılım Bursu",
       "ts": "2026-12-07T11:26:58.349319+00:00"
     },
+    "96c25442da70": {
+      "reason": "Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir.",
+      "status": "pending",
+      "title": "Anthropic Claude Corps Fellowships 2027 in USA | Paid Fellowships",
+      "ts": "2026-12-18T09:28:36.654854+00:00"
+    },
     "96ea0a38469d": {
       "reason": "Türkiye'ye kapalı: Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships",
       "status": "rejected",
@@ -8895,6 +9124,12 @@
       "status": "rejected",
       "title": "Wings to Fly – Promotion of Young People Through TVET Scholarships Program 2026 in Kenya",
       "ts": "2026-11-18T04:14:51.430890+00:00"
+    },
+    "b670ebcb088a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Bayes Business School Doktora Bursları ve Programları 2027",
+      "ts": "2026-12-18T09:29:05.007111+00:00"
     },
     "b67a02db7bff": {
       "reason": "son başvuru geçti",
@@ -10480,6 +10715,12 @@
       "title": "NUS Amgen Scholars Program 2027 - Singapur",
       "ts": "2026-11-17T22:16:02.556753+00:00"
     },
+    "fdb7a4916aa7": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "UNESCO Global Awards for Innovation in TVET 2027: Applications Open for Innovative Training Providers and Research Insti",
+      "ts": "2026-12-18T09:29:12.720194+00:00"
+    },
     "fdd30d11e1fc": {
       "reason": "",
       "status": "queued",
@@ -10519,13 +10760,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "tohumlab future builders öğrenci ve mentör programı",
-    "bursa teknik üniversitesi sözleşmeli psikolog alımı",
-    "michigan justice fund program manager pozisyonu",
-    "wipo ip and women fellowship 2027 cenevre i sviçre",
-    "purdue university yaz lisans araştırma bursu surf 2027",
-    "xprize accelerate learning eğitim i novasyonu yarışması",
-    "netflix 2027 yaz staj programı",
     "university of tokyo yaz stajı utsip kashiwa 2027",
     "obama foundation leaders program 2027 2028",
     "yunanistan'da greensteps gönüllülük projesi",
@@ -10918,6 +11152,13 @@
     "portekiz ve kuzey makedonya'da kısa dönem esc gönüllülük projesi",
     "tübi tak astronomi veri analizi kış okulu 2027",
     "devlet hava meydanları i şletmesi sözleşmeli personel alımı",
-    "ağrı i brahim çeçen üniversitesi sözleşmeli personel alımı"
+    "ağrı i brahim çeçen üniversitesi sözleşmeli personel alımı",
+    "unesco küresel vatandaşlık eğitimi ödülü 2027",
+    "anthropic claude corps 2027 fellowship programı",
+    "st gallen global ideas competition 2027",
+    "bayes business school doktora bursları ve programları 2027",
+    "davis putter bursu öğrenci aktivistler i çin 15 000 'a kadar destek",
+    "columbia climate school global impact lab hızlandırma programı",
+    "who performans finansman ve sunum departmanı stajı"
   ]
 }

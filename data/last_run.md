@@ -1,9 +1,18 @@
-# Son çalışma (2026-12-18 05:12 TR)
+# Son çalışma (2026-12-18 12:27 TR)
 
-Kuyruk: 105 · Onay bekleyen: 26 · Hazırlanan: -
-Bulunan yeni ilan: 1 · Bu çalışmada işlenmesi planlanan: 1 · Raporlanan: 1
-Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: okunamadı: HTTP 403 · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 0 yeni / 10 kayıt · AB İlan: 0 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 1 yeni / 45 kayıt
+Kuyruk: 106 · Onay bekleyen: 31 · Hazırlanan: 279747010caf
+Bulunan yeni ilan: 11 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 9 yeni / 10 kayıt · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 1 yeni / 10 kayıt · AB İlan: 0 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 1 yeni / 46 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| elendi | Kariyer Kapısı | TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞME | tekrar |
+| onayda | Opportunities For Youth | UNESCO Küresel Vatandaşlık Eğitimi Ödülü 2027 | Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et. · son tarih: 2027-03-23 · link: https://www.unesco.org/en/prizes/global-citizenship-education · görsel: kurum logosu aranacak (UNESCO; stok foto yok) |
+| onayda | Opportunities Circle | Anthropic Claude Corps 2027 Fellowship Programı | Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir. · son tarih: 2027-02-28 · link: https://job-boards.greenhouse.io/claudecorps?error=true · görsel: kurum logosu aranacak (Anthropic; stok foto yok) |
+| elendi | Kariyer Kapısı | HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI | tekrar |
+| kuyrukta | Opportunities For Youth | St. Gallen Global Ideas Competition 2027 | kanıt: The competition information does not specify a restricted list of eligible nationalities or countries. It describes the competition as open to eligible graduate and postg · son tarih: 2027-02-01 · link: https://webportalapp.com/sp/login/2027_stgallensymposium_globalideascompetition |
+| kuyrukta | Opportunities For Youth | Bayes Business School Doktora Bursları ve Programları 2027 | kanıt: The programme welcomes applicants from a variety of academic backgrounds, including Accounting, Actuarial Science, Economics, Engineering, Finance, Management, and Mathem · son tarih: 2027-01-29 · link: https://www.bayes.citystgeorges.ac.uk/study/phd/how-to-apply · görsel: kurum logosu aranacak (Bayes Business School; stok foto yok) |
+| elendi | Opportunities For Youth | UNESCO Global Awards for Innovation in TVET 2027: Applications Open for Innovati | fırsat değil (haber/liste/reklam) |
+| onayda | Opportunities For Youth | Davis-Putter Bursu: Öğrenci Aktivistler İçin 15.000$'a Kadar Destek | Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır. · son tarih: 2027-04-01 · link: https://www.davisputter.org/apply · görsel: kurum logosu aranacak (Davis-Putter Scholarship Fund; stok foto yok) |
+| onayda | Opportunities For Youth | Columbia Climate School Global Impact Lab Hızlandırma Programı | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-02-26 · link: https://www.climate.columbia.edu/global-impact-lab · görsel: kurum logosu aranacak (Columbia Climate School; stok foto yok) |
+| elendi | Opportunities For Youth | J-PAL Global Senior Policy Associate 2027: Join MIT’s Global Poverty Research Te | Türkiye'ye kapalı: Visa Sponsorship: Not available; applicants must already be legally authorized to work in the United States for at least |
+| onayda | Opportunities For Youth | WHO Performans, Finansman ve Sunum Departmanı Stajı | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2026-12-22 · link: https://careers.who.int/careersection/intern/jobdetail.ftl?job=2605133 · görsel: kurum logosu aranacak (World Health Organization; stok foto yok) |
