@@ -602,7 +602,14 @@
     "bayes.citystgeorges.ac.uk/study/phd/how-to-apply",
     "davisputter.org/apply",
     "climate.columbia.edu/global-impact-lab",
-    "careers.who.int/careersection/intern/jobdetail.ftl?job=2605133"
+    "careers.who.int/careersection/intern/jobdetail.ftl?job=2605133",
+    "nusgs.nus.edu.sg/page/irisnus",
+    "nig.ac.jp/en/students/nig-intern",
+    "kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+    "emu.edu/spi",
+    "swedenabroad.se/en/embassies/turkey-istanbul/current/news/vacancy-at-the-consulate-general",
+    "kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+    "cbc.ab.gov.tr/yeni-gonullumuzu-ariyoruz"
   ],
   "outbox": [
     {
@@ -884,6 +891,16 @@
       "source": "Erasmusgram",
       "title": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
       "ts": "2026-12-18T09:29:41.704527+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+      "attempts": 0,
+      "caption": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı\n\nEmniyet Genel Müdürlüğü bünyesinde görevlendirilmek üzere sözleşmeli uçak pilotu alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.\n\n- Türkiye Cumhuriyeti vatandaşı olma şartı\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a\nTüm fırsatlar: https://diploport.dev/#55e94a2a13bb\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "55e94a2a13bb",
+      "photo_query": "logo: Emniyet Genel Müdürlüğü (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
+      "ts": "2026-12-18T16:13:53.544792+00:00"
     }
   ],
   "pending": {
@@ -1347,39 +1364,6 @@
       "title_tr": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "4bc3aad2d65f": {
-      "apply_link_id": 1,
-      "apply_url": "https://arboretum.harvard.edu/research/programs-and-opportunities/ashton-award-for-student-research/",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-01-25",
-      "eligibility_evidence": "This international award is open to all nationalities and is not limited to just US citizens or the Universities in the USA.",
-      "fee_required": false,
-      "funding_tr": "4000$",
-      "highlights_tr": [
-        "Tüm uluslara açık",
-        "Lisans ve lisansüstü öğrencileri",
-        "4000$ burs imkanı"
-      ],
-      "id": "4bc3aad2d65f",
-      "image_queries": [
-        "Arnold Arboretum Harvard University",
-        "USA university research",
-        "forest biology research"
-      ],
-      "is_opportunity": true,
-      "message_id": 230,
-      "organization": "Arnold Arboretum of Harvard University",
-      "organization_domain": "harvard.edu",
-      "queued_at": "2026-12-11T10:11:26.821079+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/ashton-award-for-student-research/",
-      "summary_tr": "Ashton Araştırma Bursu, Asya tropikal orman biyolojisi üzerine çalışan lisans ve lisansüstü öğrencilerine yöneliktir. Burs, araştırma masrafları için 4000$ sağlar.",
-      "title_tr": "Ashton Araştırma Bursu 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
     "70bd5a1eaa82": {
@@ -2049,62 +2033,6 @@
   "queue": [
     {
       "apply_link_id": 1,
-      "apply_url": "https://jobs.lever.co/woven-by-toyota?commitment=Intern&location=Tokyo",
-      "category": "staj",
-      "country_tr": "Japonya",
-      "deadline": "2027-02-01",
-      "eligibility_evidence": "The paid internship in Japan is open to both Japanese and international students living outside Japan, allowing a diverse group of participants to apply.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (uçak bileti, konaklama ve maaş dahil)",
-      "highlights_tr": [
-        "Lisans, Yüksek Lisans veya Doktora öğrencileri için",
-        "3 ay süreli tam zamanlı staj",
-        "Uçak bileti, konaklama ve maaş karşılanıyor"
-      ],
-      "id": "fa2f009a8665",
-      "image_queries": [
-        "Tokyo Japan technology office",
-        "Japan university students engineering",
-        "students working in office"
-      ],
-      "is_opportunity": true,
-      "organization": "Woven by Toyota",
-      "organization_domain": "woven.toyota",
-      "queued_at": "2026-12-04T09:56:07.006133+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/woven-toyota-japan-internship/",
-      "summary_tr": "Woven by Toyota, mühendislik ve bilgisayar bilimleri öğrencileri için Tokyo'da 3 aylık tam kapsamlı staj programı sunuyor. Program ulaşım, konaklama ve maaş desteği içermektedir.",
-      "title_tr": "Woven Toyota Japonya Staj Programı 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "SANKO Holding iştiraki olan Çimko, Türkiye’nin farklı bölgelerindeki çimento fabrikaları ve hazır beton tesislerinde yaklaşık 1.600 çalışanıyla faaliyet gösteriyor",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Üniversite son sınıf öğrencileri için",
-        "Haftada 5 gün çalışma süresi",
-        "Narlı, Adıyaman ve Bartın lokasyonları"
-      ],
-      "id": "26243880caa4",
-      "is_opportunity": true,
-      "organization": "Çimko",
-      "organization_domain": "cimko.com.tr",
-      "queued_at": "2026-12-04T09:56:22.129075+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
-      "summary_tr": "Çimko, üniversite son sınıf öğrencileri için Şubat-Mayıs 2027 dönemini kapsayan, Narlı, Adıyaman ve Bartın lokasyonlarında gerçekleştirilecek bir bahar dönemi staj programı düzenliyor.",
-      "title_tr": "GENÇimko Bahar Dönemi Staj Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556/",
       "category": "egitim",
       "country_tr": "İspanya",
@@ -2128,33 +2056,6 @@
       "title_tr": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşı olma şartı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "55e94a2a13bb",
-      "is_opportunity": true,
-      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
-      "organization_domain": "egm.gov.tr",
-      "queued_at": "2026-12-04T19:03:01.925050+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
-      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde görevlendirilmek üzere sözleşmeli uçak pilotu alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
-      "title_tr": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_link_id": 1,
@@ -4964,6 +4865,208 @@
       "title_tr": "Bayes Business School Doktora Bursları ve Programları 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://nusgs.nus.edu.sg/page/irisnus/",
+      "category": "staj",
+      "country_tr": "Singapur",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "The Internship is open to all Nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (aylık 1200 SGD, yol desteği ve konaklama)",
+      "highlights_tr": [
+        "2 ay süreli tam burslu araştırma stajı",
+        "Lisans ve yüksek lisans öğrencilerine açık",
+        "IELTS şartı aranmıyor"
+      ],
+      "id": "dd94931e1ff8",
+      "image_queries": [
+        "National University of Singapore campus",
+        "Singapore university students",
+        "research laboratory students"
+      ],
+      "is_opportunity": true,
+      "organization": "National University of Singapore",
+      "organization_domain": "nus.edu.sg",
+      "queued_at": "2026-12-18T16:12:42.431701+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/iris-internship-2027-in-singapore/",
+      "summary_tr": "National University of Singapore tarafından düzenlenen IRIS staj programı, lisans ve yüksek lisans öğrencilerine 2 aylık tam burslu araştırma deneyimi sunmaktadır.",
+      "title_tr": "NUS IRIS Yaz Stajı 2027 - Singapur",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.nig.ac.jp/en/students/nig-intern/",
+      "category": "staj",
+      "country_tr": "Japonya",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "Applicants from all over the world are eligible to apply for the NIG Internship.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burslu (uçak bileti desteği)",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans öğrencilerine açık",
+        "6 hafta süreli araştırma stajı",
+        "Uçak bileti desteği ve sigorta sağlanır"
+      ],
+      "id": "9e6524b9c041",
+      "image_queries": [
+        "Japan research laboratory",
+        "Japan university campus",
+        "science students laboratory"
+      ],
+      "is_opportunity": true,
+      "organization": "National Institute of Genetics",
+      "organization_domain": "nig.ac.jp",
+      "queued_at": "2026-12-18T16:12:49.715174+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/nig-summer-internship-program-in-japan/",
+      "summary_tr": "Japonya'daki National Institute of Genetics (NIG) bünyesinde, yaşam bilimleri alanında lisans ve yüksek lisans öğrencilerine yönelik 6 haftalık araştırma stajı programıdır.",
+      "title_tr": "NIG Yaz Stajı 2027 - Japonya",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel pozisyonu"
+      ],
+      "icon": "landmark",
+      "id": "5f9c18e73a19",
+      "is_opportunity": true,
+      "organization": "İPEKYOLU KALKINMA AJANSI (İKA)",
+      "organization_domain": "ika.org.tr",
+      "queued_at": "2026-12-18T16:13:12.560139+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+      "summary_tr": "İpekyolu Kalkınma Ajansı tarafından sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "İpekyolu Kalkınma Ajansı Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://emu.edu/spi/",
+      "category": "egitim",
+      "country_tr": "ABD",
+      "deadline": "2027-01-30",
+      "eligibility_evidence": "This international programme welcomes participants from different countries and professional backgrounds",
+      "fee_required": false,
+      "funding_tr": "Tam burs (yol, konaklama, yemek, vize ve kurs ücretleri dahil)",
+      "highlights_tr": [
+        "Tam burslu (yol, konaklama ve yemek dahil)",
+        "Barış inşası ve çatışma çözümü odaklı",
+        "Uluslararası katılımcılara açık"
+      ],
+      "id": "62d46ff98fa1",
+      "image_queries": [
+        "Harrisonburg Virginia campus",
+        "USA university students",
+        "international students meeting"
+      ],
+      "is_opportunity": true,
+      "organization": "Eastern Mennonite University",
+      "organization_domain": "emu.edu",
+      "queued_at": "2026-12-18T16:13:18.690759+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/summer-peacebuilding-institute-2027/",
+      "summary_tr": "ABD'deki Eastern Mennonite University'de düzenlenen, barış inşası ve çatışma çözümü konularına odaklanan tam burslu uluslararası eğitim programı.",
+      "title_tr": "Summer Peacebuilding Institute 2027 ABD",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.swedenabroad.se/en/embassies/turkey-istanbul/current/news/vacancy-at-the-consulate-general/",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "Türk vatandaşı olmak; Türkiye’deki sivil toplum ve ülke hakkında iyi düzeyde bilgi sahibi olmak.",
+      "fee_required": false,
+      "funding_tr": "Maaş, SGK, ek sağlık sigortası ve yıllık izin",
+      "highlights_tr": [
+        "Türk vatandaşı olma şartı",
+        "İleri düzeyde İngilizce ve Türkçe bilgisi",
+        "İlgili alanda akademik derece gerekliliği"
+      ],
+      "id": "9d0c39f825fc",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "İstanbul İsveç Başkonsolosluğu",
+      "organization_domain": "swedenabroad.se",
+      "queued_at": "2026-12-18T16:13:32.373073+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/istanbul-isvec-baskonsoloslugu-program-sorumlusu-alimi-yapacak/",
+      "summary_tr": "İstanbul İsveç Başkonsolosluğu, İsveç-Türkiye Reform İş Birliği kapsamında görev alacak, proje yönetimi ve raporlama süreçlerinden sorumlu bir Program Sorumlusu arıyor.",
+      "title_tr": "İstanbul İsveç Başkonsolosluğu Program Sorumlusu Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "4/B sözleşmeli personel statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "36c615471811",
+      "is_opportunity": true,
+      "organization": "TARIM VE ORMAN BAKANLIĞI",
+      "organization_domain": "tarimorman.gov.tr",
+      "queued_at": "2026-12-18T16:13:38.733842+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+      "summary_tr": "Tarım ve Orman Bakanlığı bünyesinde 4/B statüsünde sözleşmeli gemi adamı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Tarım ve Orman Bakanlığı 4/B Sözleşmeli Gemi Adamı Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://cbc.ab.gov.tr/yeni-gonullumuzu-ariyoruz/",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "Interreg IPA Bulgaristan-Türkiye ve Interreg NEXT Akdeniz Havzası Programlarının iletişim ve tanıtım faaliyetlerine destek verecek yeni bir Interreg gönüllüsü arıyoruz!",
+      "fee_required": false,
+      "funding_tr": "Finansal destek sağlanmaktadır",
+      "highlights_tr": [
+        "18-30 yaş aralığı",
+        "İletişim ve tanıtım odaklı",
+        "Finansal destek mevcut"
+      ],
+      "id": "088315378dd5",
+      "is_opportunity": true,
+      "organization": "Avrupa Birliği Başkanlığı",
+      "organization_domain": "ab.gov.tr",
+      "queued_at": "2026-12-18T16:13:45.556892+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/interreg-programlarinda-iletisim-ve-tanitim-alaninda-gonulluluk-firsati/",
+      "summary_tr": "Avrupa Birliği Başkanlığı, Interreg programlarının iletişim ve tanıtım faaliyetlerine destek olacak 18-30 yaş arası bir gönüllü arıyor.",
+      "title_tr": "Interreg Programlarında İletişim ve Tanıtım Gönüllülüğü",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5171,6 +5274,12 @@
       "title": "Clements-Archer National Security Policy Postdoctoral Fellowship 2027–2029: Earn an $80,000 Stipend Through a Fully Fund",
       "ts": "2026-11-20T20:05:56.588351+00:00"
     },
+    "088315378dd5": {
+      "reason": "",
+      "status": "queued",
+      "title": "Interreg Programlarında İletişim ve Tanıtım Gönüllülüğü",
+      "ts": "2026-12-18T16:13:45.556913+00:00"
+    },
     "08ccea13929e": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -5332,6 +5441,12 @@
       "status": "queued",
       "title": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
       "ts": "2026-12-05T10:38:15.250041+00:00"
+    },
+    "0f8b1499e77c": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027 | Fully Funded",
+      "ts": "2026-12-18T16:13:25.605479+00:00"
     },
     "0fb54108476d": {
       "reason": "son başvuru geçti",
@@ -5844,10 +5959,10 @@
       "ts": "2026-12-17T05:45:23.126340+00:00"
     },
     "26243880caa4": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "GENÇimko Bahar Dönemi Staj Programı",
-      "ts": "2026-12-04T09:56:22.129093+00:00"
+      "ts": "2026-12-18T16:12:21.821459+00:00"
     },
     "2641a653ed64": {
       "reason": "Türkiye'ye kapalı: Applications are open to eligible young Tanzanians aged between 15 and 24 years",
@@ -6214,6 +6329,12 @@
       "status": "rejected",
       "title": "FAO 2027 Tarım ve Gıda Sistemlerinde İnovasyon Ödülü",
       "ts": "2026-12-05T10:38:08.215994+00:00"
+    },
+    "36c615471811": {
+      "reason": "",
+      "status": "queued",
+      "title": "Tarım ve Orman Bakanlığı 4/B Sözleşmeli Gemi Adamı Alımı",
+      "ts": "2026-12-18T16:13:38.733862+00:00"
     },
     "36ccb39203ed": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -6756,10 +6877,10 @@
       "ts": "2026-12-12T20:41:44.829698+00:00"
     },
     "4bc3aad2d65f": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
-      "status": "pending",
-      "title": "Ashton Award for Student Research 2027",
-      "ts": "2026-12-11T10:11:26.821097+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Ashton Araştırma Bursu 2027",
+      "ts": "2026-12-18T16:12:21.821636+00:00"
     },
     "4bd1aa8ef5ce": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7217,6 +7338,12 @@
       "title": "Tarım ve Orman Bakanlığı 406 Sözleşmeli Personel Alımı Duyurusu",
       "ts": "2026-12-05T01:47:07.214883+00:00"
     },
+    "5f9c18e73a19": {
+      "reason": "",
+      "status": "queued",
+      "title": "İpekyolu Kalkınma Ajansı Personel Alımı",
+      "ts": "2026-12-18T16:13:12.560160+00:00"
+    },
     "600a3d1b7a33": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -7312,6 +7439,12 @@
       "status": "rejected",
       "title": "New Graduates 2027: Commercial Sales Manager",
       "ts": "2026-11-05T02:25:25.935748+00:00"
+    },
+    "62d46ff98fa1": {
+      "reason": "",
+      "status": "queued",
+      "title": "Summer Peacebuilding Institute 2027 ABD",
+      "ts": "2026-12-18T16:13:18.690777+00:00"
     },
     "62d5a8f33be7": {
       "reason": "",
@@ -7960,6 +8093,12 @@
       "status": "rejected",
       "title": "Türkiye 2025 Sivil Toplum Raporu Tanıtım Toplantısı",
       "ts": "2026-12-08T01:54:34.999200+00:00"
+    },
+    "814635d1aea5": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Genç Yeşilay Portekiz ve Kuzey Makedonya’da ESC Gönüllülük Projesi için Katılımcılarını Arıyor",
+      "ts": "2026-12-18T16:13:51.704938+00:00"
     },
     "814a78dad81f": {
       "reason": "bekleme süresi doldu",
@@ -8621,6 +8760,12 @@
       "title": "Almanya'da ESC Gönüllülük Projesi",
       "ts": "2026-11-10T23:14:22.263749+00:00"
     },
+    "9d0c39f825fc": {
+      "reason": "",
+      "status": "queued",
+      "title": "İstanbul İsveç Başkonsolosluğu Program Sorumlusu Alımı",
+      "ts": "2026-12-18T16:13:32.373090+00:00"
+    },
     "9d254985f586": {
       "reason": "Türkiye'ye kapalı: Teams must be based in the United States or its territories.",
       "status": "rejected",
@@ -8656,6 +8801,12 @@
       "status": "rejected",
       "title": "UKRI Policy Fellowships 2027: Apply for £220,000 Funding to Work with UK Government and Policy Organisations Through an ",
       "ts": "2026-11-24T10:55:40.007542+00:00"
+    },
+    "9e6524b9c041": {
+      "reason": "",
+      "status": "queued",
+      "title": "NIG Yaz Stajı 2027 - Japonya",
+      "ts": "2026-12-18T16:12:49.715202+00:00"
     },
     "9e68922a7f99": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9977,6 +10128,12 @@
       "title": "Amnesty International USA International Rule of Law and Human Rights Fellowship 2026: Apply for the $75,000 Policy Advoc",
       "ts": "2026-11-22T21:44:51.646626+00:00"
     },
+    "dd94931e1ff8": {
+      "reason": "",
+      "status": "queued",
+      "title": "NUS IRIS Yaz Stajı 2027 - Singapur",
+      "ts": "2026-12-18T16:12:42.431718+00:00"
+    },
     "ddb447c307ab": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -10397,6 +10554,12 @@
       "title": "Yale Bernstein İnsan Hakları Araştırma Bursu 2027",
       "ts": "2026-12-03T18:09:45.068828+00:00"
     },
+    "eed635ca3759": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Geleceğini Kuran Genç Kadınlar Kariyer Danışmanlığı Programı Ocak Grubu Başvuruları Devam Ediyor",
+      "ts": "2026-12-18T16:12:57.064797+00:00"
+    },
     "ef196d4e4ca5": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -10614,10 +10777,10 @@
       "ts": "2026-11-27T12:07:31.866320+00:00"
     },
     "fa2f009a8665": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Woven Toyota Japonya Staj Programı 2027",
-      "ts": "2026-12-04T09:56:07.006153+00:00"
+      "ts": "2026-12-18T16:12:21.821446+00:00"
     },
     "fa6ef29ed62d": {
       "reason": "bekleme süresi doldu",
@@ -10760,13 +10923,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "university of tokyo yaz stajı utsip kashiwa 2027",
-    "obama foundation leaders program 2027 2028",
-    "yunanistan'da greensteps gönüllülük projesi",
-    "hazine ve maliye bakanlığı stajyer hazine kontrolörlüğü sınavı",
-    "rc trust 2027 almanya araştırma stajı",
-    "university of notre dame sürdürülebilir kalkınma doktora bursu",
-    "mısır hükûmeti bursları",
     "bayer foundation 2026 araştırma ve staj bursu",
     "mısır'da oyun temelli gençlik katılımı ve sosyal girişimcilik eğitimi",
     "ucd iseult honohan doktora bursu 2027",
@@ -11159,6 +11315,13 @@
     "bayes business school doktora bursları ve programları 2027",
     "davis putter bursu öğrenci aktivistler i çin 15 000 'a kadar destek",
     "columbia climate school global impact lab hızlandırma programı",
-    "who performans finansman ve sunum departmanı stajı"
+    "who performans finansman ve sunum departmanı stajı",
+    "nus iris yaz stajı 2027 singapur",
+    "nig yaz stajı 2027 japonya",
+    "i pekyolu kalkınma ajansı personel alımı",
+    "summer peacebuilding institute 2027 abd",
+    "i stanbul i sveç başkonsolosluğu program sorumlusu alımı",
+    "tarım ve orman bakanlığı 4 b sözleşmeli gemi adamı alımı",
+    "interreg programlarında i letişim ve tanıtım gönüllülüğü"
   ]
 }
