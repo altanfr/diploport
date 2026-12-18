@@ -609,7 +609,12 @@
     "emu.edu/spi",
     "swedenabroad.se/en/embassies/turkey-istanbul/current/news/vacancy-at-the-consulate-general",
     "kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
-    "cbc.ab.gov.tr/yeni-gonullumuzu-ariyoruz"
+    "cbc.ab.gov.tr/yeni-gonullumuzu-ariyoruz",
+    "jobs2.ajet.com/tr/jobpostings/86ead34a-644a-43ed-bfd5-881af0d07646",
+    "genclikhizmetleri.gov.tr/unides-8-donem-basvurulari-basladi",
+    "docs.google.com/forms/d/e/1FAIpQLSej_T_c9IFwq9AcmQYd4OFmjKQz4pNqtwazF_Ba7tRtDzYMgQ/viewform",
+    "unidir.org/call-for-applications-unidir-women-in-ai",
+    "fenix-mais.iscte-iul.pt/accountCreation"
   ],
   "outbox": [
     {
@@ -1606,6 +1611,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "c5f55644f3ad": {
+      "apply_link_id": 3,
+      "apply_url": "https://unidir.org/call-for-applications-unidir-women-in-ai/",
+      "category": "egitim",
+      "country_tr": "Kenya",
+      "deadline": "2027-01-20",
+      "eligibility_evidence": "The bootcamp is intended for women diplomats and government representatives who represent UN Member States",
+      "fee_required": false,
+      "funding_tr": "Eğitim ücretsizdir, sınırlı seyahat desteği olabilir",
+      "highlights_tr": [
+        "Kadın diplomat ve devlet temsilcilerine özel",
+        "Nairobi, Kenya'da 3 günlük yoğun eğitim",
+        "İleri düzeyde İngilizce yeterliliği gereklidir"
+      ],
+      "id": "c5f55644f3ad",
+      "is_opportunity": true,
+      "message_id": 296,
+      "organization": "United Nations Institute for Disarmament Research",
+      "organization_domain": "unidir.org",
+      "queued_at": "2026-12-18T21:08:12.113011+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
+      "summary_tr": "UNIDIR tarafından Nairobi'de düzenlenen bu üç günlük eğitim, yapay zeka, askeri uygulamalar ve uluslararası güvenlik konularında kadın diplomat ve devlet temsilcilerine yönelik yoğun bir program sunmaktadır.",
+      "title_tr": "UNIDIR Kadınlar için Yapay Zeka Eğitim Kampı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "institution"
+    },
     "d36d3870759c": {
       "apply_link_id": 1,
       "apply_url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
@@ -1667,6 +1700,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
       "visual_kind": "institution"
+    },
+    "e0c0e60e7ff2": {
+      "apply_link_id": 4,
+      "apply_url": "https://fenix-mais.iscte-iul.pt/accountCreation",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "This international master’s programme, funded by the European Union, offers an excellent opportunity for graduates and professionals interested in humanitarian action, global health, forced displacement, emergency response, and international development.",
+      "fee_required": false,
+      "funding_tr": "Aylık 1400 Euro burs, eğitim ücreti muafiyeti ve sigorta",
+      "highlights_tr": [
+        "Aylık 1400 Euro burs desteği",
+        "24 ay süreli tam kapsamlı eğitim",
+        "Avrupa ve Afrika'da uluslararası eğitim"
+      ],
+      "id": "e0c0e60e7ff2",
+      "image_queries": [
+        "international students campus",
+        "Europe university students",
+        "students studying together"
+      ],
+      "is_opportunity": true,
+      "message_id": 297,
+      "organization": "European Union",
+      "organization_domain": "humanresponse.eu",
+      "queued_at": "2026-12-18T21:08:26.382821+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
+      "summary_tr": "Erasmus Mundus kapsamında sunulan bu yüksek lisans programı, insani yardım, halk sağlığı ve göç alanlarında uzmanlaşmak isteyen öğrencilere 24 ay boyunca tam burslu eğitim ve uluslararası hareketlilik imkanı sağlamaktadır.",
+      "title_tr": "Erasmus Mundus Human Response Yüksek Lisans Bursu 2027-2029",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "e5fd3a70b530": {
       "apply_link_id": 1,
@@ -2031,32 +2097,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/volu-m-empower-mentoring-through-twists-and-turns.15556/",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat masrafları Erasmus+ kapsamında karşılanır",
-      "highlights_tr": [
-        "ESC mentorlarına yönelik eğitim",
-        "24-28 Şubat 2027 tarihleri arasında",
-        "İspanya'da 5 günlük uluslararası kurs"
-      ],
-      "id": "33542b9b096d",
-      "is_opportunity": true,
-      "organization": "SALTO-YOUTH",
-      "organization_domain": "salto-youth.net",
-      "queued_at": "2026-12-04T19:02:29.277931+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/ispanyada-erasmus-egitim-kursu-firsati-3/",
-      "summary_tr": "İspanya'nın Terrassa şehrinde düzenlenecek olan bu eğitim, Avrupa Dayanışma Programı (ESC) mentorlarının yetkinliklerini geliştirmeyi ve mentorluk süreçlerinde pratik araçlar edinmelerini sağlamayı amaçlamaktadır.",
-      "title_tr": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://culturalvistas.org/our-programs/internships-fellowships/robertson-foundation-global-governance-leadership-lab",
@@ -2913,37 +2953,6 @@
       "title_tr": "Munzur Üniversitesi Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 3,
-      "apply_url": "https://www.unsw.edu.au/law-justice/study/postgraduate-research/doctor-philosophy-phd/green-fellow-phd-scholarship-in-sustainable-finance-law-and-regulation",
-      "category": "burs",
-      "country_tr": "Avustralya",
-      "deadline": "2026-12-18",
-      "eligibility_evidence": "Applications are open to eligible Australian and international candidates, making this an opportunity for qualified researchers from different parts of the world to pursue doctoral studies in Australia.",
-      "fee_required": false,
-      "funding_tr": "Yıllık 39.206 AUD burs ve öğrenim ücreti muafiyeti imkanı",
-      "highlights_tr": [
-        "Yıllık 39.206 AUD burs desteği",
-        "3,5 yıl süreli doktora programı",
-        "Uluslararası adaylara açık"
-      ],
-      "id": "8bc8bed8fbb9",
-      "image_queries": [
-        "UNSW Sydney campus",
-        "Australia university students",
-        "students studying library"
-      ],
-      "is_opportunity": true,
-      "organization": "University of New South Wales",
-      "organization_domain": "unsw.edu.au",
-      "queued_at": "2026-12-10T04:05:15.315275+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/10/fully-funded-green-fellow-phd-scholarships-2027-at-unsw-sydney-australia-earn-39206-annually-to-research-sustainable-finance-law-and-regulation/",
-      "summary_tr": "UNSW Sydney, sürdürülebilir finans hukuku ve düzenlemeleri alanında doktora yapacak iki araştırmacı için tam burslu Green Fellow doktora programı başvurularını kabul ediyor.",
-      "title_tr": "UNSW Sydney Green Fellow Doktora Bursu",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -5067,6 +5076,86 @@
       "title_tr": "Interreg Programlarında İletişim ve Tanıtım Gönüllülüğü",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://jobs2.ajet.com/tr/jobpostings/86ead34a-644a-43ed-bfd5-881af0d07646",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmak.",
+      "fee_required": false,
+      "funding_tr": "Ücretli yarı zamanlı çalışma",
+      "highlights_tr": [
+        "İstanbul'da üniversite 3. sınıf öğrencisi olmak",
+        "En az 2,50 genel not ortalaması",
+        "İyi derecede İngilizce becerisi"
+      ],
+      "id": "14a2e96d84d6",
+      "is_opportunity": true,
+      "organization": "AJet",
+      "organization_domain": "ajet.com",
+      "queued_at": "2026-12-18T21:07:38.897861+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ajet-wing-up-genc-yetenek-programina-basvur/",
+      "summary_tr": "AJet, İstanbul'da üniversite üçüncü sınıfta okuyan öğrencilere yönelik yarı zamanlı çalışma ve profesyonel gelişim programı olan Wing Up için başvuruları kabul ediyor.",
+      "title_tr": "AJet Wing Up Genç Yetenek Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://genclikhizmetleri.gov.tr/unides-8-donem-basvurulari-basladi/",
+      "category": "hibe",
+      "country_tr": "Türkiye",
+      "deadline": "2027-02-11",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Yerel projelere 85.000 TL, ulusal projelere 135.000 TL'ye kadar ayni destek",
+      "highlights_tr": [
+        "Üniversite öğrenci kulüplerine özel",
+        "Yerel ve ulusal proje desteği",
+        "11 farklı politika alanında başvuru"
+      ],
+      "id": "75f3c6fbd539",
+      "is_opportunity": true,
+      "organization": "Gençlik ve Spor Bakanlığı",
+      "organization_domain": "genclikhizmetleri.gov.tr",
+      "queued_at": "2026-12-18T21:07:47.868484+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/unides-8-donem-basvurulari-acildi/",
+      "summary_tr": "Gençlik ve Spor Bakanlığı tarafından yürütülen ÜNİDES, üniversite öğrenci kulüplerinin projelerine ayni destek sağlayan bir iş birliği ve destek programıdır.",
+      "title_tr": "ÜNİDES 8. Dönem Proje Destek Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSej_T_c9IFwq9AcmQYd4OFmjKQz4pNqtwazF_Ba7tRtDzYMgQ/viewform",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "2026-12-29",
+      "eligibility_evidence": "İspanya’nın Toledo bölgesindeki Ugena kasabasında gerçekleştirilecek “Go Facilitate” isimli Erasmus+ eğitim kursu için Türkiye’den 4 katılımcı aranıyor.",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanır",
+      "highlights_tr": [
+        "18 yaş ve üzeri herkes başvurabilir",
+        "İngilizce iletişim becerisi gereklidir",
+        "12-19 Şubat 2027 tarihleri arasında"
+      ],
+      "id": "877567a3635a",
+      "is_opportunity": true,
+      "organization": "Erasmusgram",
+      "organization_domain": "",
+      "queued_at": "2026-12-18T21:08:02.748980+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ispanya-toledoda-8-gunluk-erasmus-egitim-projesi-4-katilimci-araniyor/",
+      "summary_tr": "İspanya'nın Toledo bölgesinde düzenlenecek olan Go Facilitate isimli Erasmus+ eğitim kursu, grup yönetimi ve kolaylaştırıcılık becerilerini geliştirmek isteyen 4 katılımcıyı bekliyor.",
+      "title_tr": "İspanya’da Erasmus+ Eğitim Kursu: Go Facilitate",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -5543,6 +5632,12 @@
       "status": "rejected",
       "title": "Sara Davies Young Entrepreneurs Academy 2027: Win a £1,000 Business Development Bursary, Expert Coaching and Six Months ",
       "ts": "2026-11-27T12:07:24.936182+00:00"
+    },
+    "14a2e96d84d6": {
+      "reason": "",
+      "status": "queued",
+      "title": "AJet Wing Up Genç Yetenek Programı",
+      "ts": "2026-12-18T21:07:38.897877+00:00"
     },
     "15413e41dc96": {
       "reason": "Türkiye'ye kapalı: ActionSA has announced recruitment for three positions as it seeks patriotic and talented South Africans to become part ",
@@ -6132,6 +6227,12 @@
       "title": "Polonya'da 7 Günlük Erasmus+ Gençlik Değişimi",
       "ts": "2026-12-16T06:31:32.878728+00:00"
     },
+    "2e5d34445be4": {
+      "reason": "Türkiye'ye kapalı: The programme supports visual artists in Oregon.",
+      "status": "rejected",
+      "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up ",
+      "ts": "2026-12-18T21:07:54.844570+00:00"
+    },
     "2eeb575293bb": {
       "reason": "Türkiye'ye kapalı: You must be authorized to work in the United States without employer sponsorship.",
       "status": "rejected",
@@ -6253,10 +6354,10 @@
       "ts": "2026-11-16T11:06:22.006226+00:00"
     },
     "33542b9b096d": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İspanya'da Volu.M.Empower Mentorluk Eğitim Kursu",
-      "ts": "2026-12-04T19:02:29.277952+00:00"
+      "ts": "2026-12-18T21:07:09.328869+00:00"
     },
     "3406a0fa65a3": {
       "reason": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
@@ -7854,6 +7955,12 @@
       "title": "Ocean Culture 2027 Hikaye Anlatıcılığı Hibeleri",
       "ts": "2026-12-02T16:05:07.428434+00:00"
     },
+    "75f3c6fbd539": {
+      "reason": "",
+      "status": "queued",
+      "title": "ÜNİDES 8. Dönem Proje Destek Programı",
+      "ts": "2026-12-18T21:07:47.868502+00:00"
+    },
     "76d234630269": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -8202,6 +8309,12 @@
       "title": "Çin : 4 Gün Uluslararası Seminer – Masraflar Karşılanıyor",
       "ts": "2026-12-16T17:57:55.568804+00:00"
     },
+    "84c0b5d3ce3b": {
+      "reason": "Türkiye'ye kapalı: However, eligibility is restricted to students currently enrolled in a Columbia University degree programme during the c",
+      "status": "rejected",
+      "title": "Columbia University Human Rights Essay Contest 2027: Win Up to $700 for Outstanding Undergraduate and Graduate Research ",
+      "ts": "2026-12-18T21:07:30.833604+00:00"
+    },
     "84d20f2012ec": {
       "reason": "",
       "status": "queued",
@@ -8273,6 +8386,12 @@
       "status": "rejected",
       "title": "New Graduates 2027: Finance Manager",
       "ts": "2026-11-04T21:54:47.641432+00:00"
+    },
+    "877567a3635a": {
+      "reason": "",
+      "status": "queued",
+      "title": "İspanya’da Erasmus+ Eğitim Kursu: Go Facilitate",
+      "ts": "2026-12-18T21:08:02.748998+00:00"
     },
     "877d407878b9": {
       "reason": "son başvuru geçti",
@@ -8389,10 +8508,10 @@
       "ts": "2026-12-11T10:09:31.289503+00:00"
     },
     "8bc8bed8fbb9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "UNSW Sydney Green Fellow Doktora Bursu",
-      "ts": "2026-12-10T04:05:15.315295+00:00"
+      "ts": "2026-12-18T21:07:09.328979+00:00"
     },
     "8bd808bd7c66": {
       "reason": "bekleme süresi doldu",
@@ -9642,6 +9761,12 @@
       "title": "Romanya’da ESC Gönüllülük Projesi Katılımcı Çağrısı",
       "ts": "2026-12-10T19:37:44.210096+00:00"
     },
+    "c5f55644f3ad": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Artificial Inte",
+      "ts": "2026-12-18T21:08:12.113028+00:00"
+    },
     "c6362edfd6b3": {
       "reason": "",
       "status": "queued",
@@ -10223,6 +10348,12 @@
       "status": "queued",
       "title": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
       "ts": "2026-12-17T22:46:43.634580+00:00"
+    },
+    "e0c0e60e7ff2": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Sti",
+      "ts": "2026-12-18T21:08:26.382838+00:00"
     },
     "e165c7a0da4a": {
       "reason": "bekleme süresi doldu",
@@ -10890,6 +11021,12 @@
       "title": "YTB Alan Uzmanı Alım İlanı 2026",
       "ts": "2026-12-05T01:47:41.925456+00:00"
     },
+    "fdd94cc70445": {
+      "reason": "Türkiye'ye kapalı: However, applicants should carefully note that this is a UK-based position, and candidates must already have permission ",
+      "status": "rejected",
+      "title": "Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Development Job Paying ",
+      "ts": "2026-12-18T21:08:18.880735+00:00"
+    },
     "fe1b026bb62f": {
       "reason": "",
       "status": "queued",
@@ -10923,11 +11060,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "bayer foundation 2026 araştırma ve staj bursu",
-    "mısır'da oyun temelli gençlik katılımı ve sosyal girişimcilik eğitimi",
-    "ucd iseult honohan doktora bursu 2027",
-    "council of europe 2027 genç delege programı",
-    "cern 2027 yaz staj programı",
     "one young world zirvesi 2027 tokyo katılım fırsatları",
     "humboldt residency program 2027 almanya",
     "kaist lisans bursu 2027 güney kore",
@@ -11322,6 +11454,11 @@
     "summer peacebuilding institute 2027 abd",
     "i stanbul i sveç başkonsolosluğu program sorumlusu alımı",
     "tarım ve orman bakanlığı 4 b sözleşmeli gemi adamı alımı",
-    "interreg programlarında i letişim ve tanıtım gönüllülüğü"
+    "interreg programlarında i letişim ve tanıtım gönüllülüğü",
+    "ajet wing up genç yetenek programı",
+    "üni des 8 dönem proje destek programı",
+    "i spanya'da erasmus eğitim kursu go facilitate",
+    "unidir kadınlar için yapay zeka eğitim kampı 2027",
+    "erasmus mundus human response yüksek lisans bursu 2027 2029"
   ]
 }
