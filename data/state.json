@@ -620,7 +620,9 @@
     "studyinflanders.be/scholarships/master-mind-scholarships",
     "jhf.org/internships",
     "cep.mit.edu",
-    "ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en"
+    "ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
+    "youth.europa.eu/solidarity/opportunity/55632_en",
+    "bdsy.org/program"
   ],
   "outbox": [
     {
@@ -1755,6 +1757,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
+    },
+    "d8bc1c1c2f37": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.bdsy.org/program",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-03-12",
+      "eligibility_evidence": "In addition, international students are welcome to apply; limited scholarships are available through non-NIH funding specifically for international applicants.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (konaklama, 2000$ burs ve seyahat desteği)",
+      "highlights_tr": [
+        "Lisans öğrencilerine özel",
+        "6 haftalık yoğun araştırma",
+        "Konaklama ve 2000$ burs desteği"
+      ],
+      "id": "d8bc1c1c2f37",
+      "image_queries": [
+        "Yale University campus",
+        "USA university students",
+        "students working in laboratory"
+      ],
+      "is_opportunity": true,
+      "message_id": 310,
+      "organization": "Yale University",
+      "organization_domain": "yale.edu",
+      "queued_at": "2026-12-19T18:21:28.668962+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/bdsy-summer-program/",
+      "summary_tr": "Yale Üniversitesi'nde düzenlenen 6 haftalık yoğun yaz araştırma programı; biyoistatistik, veri bilimi ve halk sağlığı alanlarında uygulamalı araştırma deneyimi sunar.",
+      "title_tr": "Yale University BDSY Yaz Araştırma Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "ddfeef094142": {
       "apply_link_id": 1,
@@ -5046,6 +5081,37 @@
       "title_tr": "Master Mind Yüksek Lisans Bursları 2027-2028",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55632_en",
+      "category": "gonulluluk",
+      "country_tr": "Tunus",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek, cep harçlığı ve seyahat desteği",
+      "highlights_tr": [
+        "Konaklama ve yemek masrafları karşılanıyor",
+        "Günlük 12 Euro yemek ve cep harçlığı desteği",
+        "Çevre ve sosyal sorumluluk odaklı gönüllülük"
+      ],
+      "id": "8420a604ea49",
+      "image_queries": [
+        "Tunisia Maamoura landscape",
+        "Tunisia volunteer project",
+        "volunteers working outdoors"
+      ],
+      "is_opportunity": true,
+      "organization": "Avrupa Dayanışma Programı",
+      "organization_domain": "youth.europa.eu",
+      "queued_at": "2026-12-19T18:21:22.534760+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/tunus-beni-khiar-3-hafta-erasmus-projesi/",
+      "summary_tr": "Tunus'un Maâmoura bölgesinde çevre, sanat ve toplumsal dayanışma temalı 3 haftalık Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
+      "title_tr": "Tunus'ta 3 Haftalık ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -8205,6 +8271,12 @@
       "title": "Yunanistan İzmir Başkonsolosluğu Özel Sekreter Alımı",
       "ts": "2026-12-02T16:05:07.428566+00:00"
     },
+    "8420a604ea49": {
+      "reason": "",
+      "status": "queued",
+      "title": "Tunus'ta 3 Haftalık ESC Gönüllülük Projesi",
+      "ts": "2026-12-19T18:21:22.534777+00:00"
+    },
     "842209e57e54": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -10095,6 +10167,12 @@
       "title": "Girls Who Code Pathways İlkbahar 2027 Online Kodlama Programı",
       "ts": "2026-12-15T12:37:53.898904+00:00"
     },
+    "d8bc1c1c2f37": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "BDSY Summer Program 2027 in USA | Fully Funded",
+      "ts": "2026-12-19T18:21:28.668975+00:00"
+    },
     "d965cb027e63": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -10992,8 +11070,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i spanya ve kuzey makedonya'da esc gönüllülük projeleri",
-    "afs global stem academies 2027 bursu",
     "2027 burak özgüner öğrenci teşvik bursu",
     "npu president bursu 2027 çin",
     "i spanya'da erasmus gençlik değişimi re frame",
@@ -11391,6 +11467,8 @@
     "master mind yüksek lisans bursları 2027 2028",
     "jewish healthcare foundation yaz stajı programı 2027",
     "mit climate and energy prize 2027",
-    "uk government economic service derece çıraklık programı 2027"
+    "uk government economic service derece çıraklık programı 2027",
+    "tunus'ta 3 haftalık esc gönüllülük projesi",
+    "yale university bdsy yaz araştırma programı 2027"
   ]
 }
