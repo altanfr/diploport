@@ -615,7 +615,12 @@
     "docs.google.com/forms/d/e/1FAIpQLSej_T_c9IFwq9AcmQYd4OFmjKQz4pNqtwazF_Ba7tRtDzYMgQ/viewform",
     "unidir.org/call-for-applications-unidir-women-in-ai",
     "fenix-mais.iscte-iul.pt/accountCreation",
-    "nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn="
+    "nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn=",
+    "emersoncollective.com/our-work/internships/emerson-collective-summer-internships",
+    "studyinflanders.be/scholarships/master-mind-scholarships",
+    "jhf.org/internships",
+    "cep.mit.edu",
+    "ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en"
   ],
   "outbox": [
     {
@@ -917,6 +922,16 @@
       "source": "Opportunities For Youth",
       "title": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri",
       "ts": "2026-12-19T06:08:31.816053+00:00"
+    },
+    {
+      "apply_url": "https://fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
+      "attempts": 0,
+      "caption": "Brooklyn College New York'ta Eğitim Webinarı\n\nBrooklyn College tarafından düzenlenen bu çevrim içi etkinlikte, New York'ta üniversite eğitimi, başvuru süreçleri, maliyetler ve uluslararası öğrenciler için çalışma imkanları hakkında bilgilendirme yapılacaktır.\n\n- 7 Aralık 2026 tarihinde gerçekleşecek\n- İngilizce dilinde çevrim içi etkinlik\n- ABD'de eğitim ve vize süreçleri hakkında bilgi\n\nBaşvuru: https://fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29\nTüm fırsatlar: https://diploport.dev/#52cc8481d8ce\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "52cc8481d8ce",
+      "photo_query": "logo: Brooklyn College (Vikipedi (en))",
+      "source": "AB İlan",
+      "title": "Brooklyn College New York'ta Eğitim Webinarı",
+      "ts": "2026-12-19T13:11:35.181034+00:00"
     }
   ],
   "pending": {
@@ -946,6 +961,35 @@
       "title_tr": "UNESCO Küresel Vatandaşlık Eğitimi Ödülü 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
+    "04499edc393d": {
+      "apply_link_id": 2,
+      "apply_url": "https://cep.mit.edu/",
+      "category": "yarisma",
+      "country_tr": "Online",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "The MIT Climate and Energy Prize 2027 is now accepting applications from university students and young entrepreneurs around the world.",
+      "fee_required": false,
+      "funding_tr": "100.000$ toplam ödül",
+      "highlights_tr": [
+        "Üniversite öğrencileri ve genç girişimciler için",
+        "100.000$ toplam ödül havuzu",
+        "Mentorluk ve iş geliştirme desteği"
+      ],
+      "id": "04499edc393d",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 306,
+      "organization": "Massachusetts Institute of Technology",
+      "organization_domain": "mit.edu",
+      "queued_at": "2026-12-19T13:11:23.765701+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/mit-climate-and-energy-prize/",
+      "summary_tr": "MIT tarafından düzenlenen, üniversite öğrencisi liderliğindeki iklim ve enerji odaklı girişimler için düzenlenen uluslararası bir iş fikri yarışmasıdır.",
+      "title_tr": "MIT Climate and Energy Prize 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "0a75b253e3ae": {
@@ -1287,6 +1331,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "35cc092b4e7c": {
+      "apply_link_id": 1,
+      "apply_url": "https://ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
+      "category": "staj",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim ve maaşlı çalışma",
+      "highlights_tr": [
+        "Ekonomi alanında ücretsiz lisans derecesi",
+        "Hükümet bünyesinde uygulamalı iş deneyimi",
+        "Analitik beceriler ve politika geliştirme"
+      ],
+      "id": "35cc092b4e7c",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 307,
+      "organization": "Government Economic Service",
+      "organization_domain": "gov.uk",
+      "queued_at": "2026-12-19T13:11:32.346335+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/",
+      "summary_tr": "Birleşik Krallık Hükümeti Ekonomi Servisi tarafından sunulan bu program, katılımcıların ekonomi alanında lisans derecesi alırken aynı zamanda hükümet bünyesinde pratik iş deneyimi kazanmalarını sağlayan bir çıraklık programıdır.",
+      "title_tr": "UK Government Economic Service Derece Çıraklık Programı 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
     "3e61b3702667": {
       "apply_link_id": 1,
       "apply_url": "https://olymp.rudn.ru/eng/main",
@@ -1561,6 +1634,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "ad65d040b45d": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.emersoncollective.com/our-work/internships/emerson-collective-summer-internships",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-01-05",
+      "eligibility_evidence": "The application form includes an option for applicants whose schools are outside the United States.",
+      "fee_required": false,
+      "funding_tr": "Saatlik 25 dolar ücret, yemek ve ulaşım desteği",
+      "highlights_tr": [
+        "Saatlik 25 dolar ücret",
+        "8 hafta süreli tam zamanlı çalışma",
+        "Yemek ve ulaşım desteği sağlanır"
+      ],
+      "id": "ad65d040b45d",
+      "is_opportunity": true,
+      "message_id": 304,
+      "organization": "Emerson Collective",
+      "organization_domain": "emersoncollective.com",
+      "queued_at": "2026-12-19T13:10:57.181561+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
+      "summary_tr": "Emerson Collective ve ortak kuruluşlarında, sosyal etki odaklı projelerde çalışmak üzere üniversite öğrencilerine yönelik 8 haftalık ücretli yaz staj programı.",
+      "title_tr": "Emerson Collective 2027 Yaz Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "b885d627d0d9": {
       "apply_link_id": 1,
       "apply_url": "https://cires.colorado.edu/award-programs/visiting-fellows-program",
@@ -1653,6 +1754,35 @@
       "title_tr": "Beihang University CSC Bursu 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "institution"
+    },
+    "ddfeef094142": {
+      "apply_link_id": 1,
+      "apply_url": "https://jhf.org/internships",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-02-12",
+      "eligibility_evidence": "Applicants outside the United States should contact the Foundation to clarify eligibility, work authorisation, and any immigration requirements associated with the in-person internship.",
+      "fee_required": false,
+      "funding_tr": "Ücretli staj",
+      "highlights_tr": [
+        "12 haftalık ücretli staj programı",
+        "Lisansüstü öğrencilere öncelik verilir",
+        "Sağlık politikası ve inovasyon odaklı"
+      ],
+      "id": "ddfeef094142",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 305,
+      "organization": "Jewish Healthcare Foundation",
+      "organization_domain": "jhf.org",
+      "queued_at": "2026-12-19T13:11:13.339909+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
+      "summary_tr": "Pittsburgh, ABD'de gerçekleşecek 12 haftalık bu staj programı, lisansüstü öğrencilere sağlık inovasyonu, kamu sağlığı ve politika alanlarında profesyonel deneyim kazandırmayı amaçlamaktadır.",
+      "title_tr": "Jewish Healthcare Foundation Yaz Stajı Programı 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın uluslararası öğrencilere açık olup olmadığı ve çalışma izni süreçleri belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "e0c0e60e7ff2": {
@@ -2024,60 +2154,6 @@
   ],
   "queue": [
     {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "97b9b97dacf6",
-      "is_opportunity": true,
-      "organization": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
-      "organization_domain": "iuc.edu.tr",
-      "queued_at": "2026-12-05T10:37:53.008886+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
-      "summary_tr": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü bünyesinde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-      "category": "egitim",
-      "country_tr": "Yurt dışı",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "SPK personeline yönelik eğitim",
-        "2027 yılı yurt dışı programı",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "0f0bfa158a06",
-      "is_opportunity": true,
-      "organization": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
-      "organization_domain": "spk.gov.tr",
-      "queued_at": "2026-12-05T10:38:15.250022+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-      "summary_tr": "Sermaye Piyasası Kurulu tarafından 2027 yılında yurt dışına yetiştirilmek amacıyla gönderilecek personel için açılan eğitim programı duyurusudur.",
-      "title_tr": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4",
       "category": "is",
@@ -2156,32 +2232,6 @@
       "title_tr": "Çin Hükümeti 2027-2028 İİT Burs Programı",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz katılım",
-      "highlights_tr": [
-        "7 Aralık 2026 tarihinde gerçekleşecek",
-        "İngilizce dilinde çevrim içi etkinlik",
-        "ABD'de eğitim ve vize süreçleri hakkında bilgi"
-      ],
-      "id": "52cc8481d8ce",
-      "is_opportunity": true,
-      "organization": "Brooklyn College",
-      "organization_domain": "brooklyn.edu",
-      "queued_at": "2026-12-06T10:17:20.574049+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/brooklyn-college-new-yorkta-egitim-ucretsiz-webinari/",
-      "summary_tr": "Brooklyn College tarafından düzenlenen bu çevrim içi etkinlikte, New York'ta üniversite eğitimi, başvuru süreçleri, maliyetler ve uluslararası öğrenciler için çalışma imkanları hakkında bilgilendirme yapılacaktır.",
-      "title_tr": "Brooklyn College New York'ta Eğitim Webinarı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_link_id": 3,
@@ -4965,6 +5015,37 @@
       "title_tr": "NATO İdari ve Program Destek Asistanı Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+      "category": "burs",
+      "country_tr": "Belçika",
+      "deadline": "",
+      "eligibility_evidence": "The Master Mind Scholarships in Belgium are open to international students from all around the world.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs (yıllık 5.375€ veya 10.750€ ve harç indirimi)",
+      "highlights_tr": [
+        "Yıllık 5.375€ veya 10.750€ hibe desteği",
+        "EEA öğrenim ücreti statüsü avantajı",
+        "Akademik başarı (GPA 3.5/4) ve İngilizce yeterlilik şartı"
+      ],
+      "id": "ab8df723741c",
+      "image_queries": [
+        "Flanders Belgium university",
+        "Belgium university students",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "organization": "Flemish Ministry of Education and Training",
+      "organization_domain": "studyinflanders.be",
+      "queued_at": "2026-12-19T13:11:06.027481+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/master-mind-scholarships-in-belgium/",
+      "summary_tr": "Flanders ve Brüksel'deki yükseköğretim kurumlarında yüksek lisans eğitimi almak isteyen uluslararası öğrenciler için sunulan kısmi burs programıdır.",
+      "title_tr": "Master Mind Yüksek Lisans Bursları 2027-2028",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -5093,6 +5174,12 @@
       "status": "published",
       "title": "TOG X Starbucks Ortak Alan Kasım Ayı Atölyeleri",
       "ts": "2026-11-14T17:59:10.875682+00:00"
+    },
+    "04499edc393d": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "MIT Climate and Energy Prize 2027 | Win $100,000 Cash Prize",
+      "ts": "2026-12-19T13:11:23.765724+00:00"
     },
     "04a59af8d27c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5335,10 +5422,10 @@
       "ts": "2026-12-10T19:38:10.179621+00:00"
     },
     "0f0bfa158a06": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
-      "ts": "2026-12-05T10:38:15.250041+00:00"
+      "ts": "2026-12-19T13:10:26.298644+00:00"
     },
     "0f8b1499e77c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6096,6 +6183,12 @@
       "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate ",
       "ts": "2026-12-17T05:43:42.742901+00:00"
     },
+    "3159bbe55024": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "NIG Summer Internship 2027 in Japan (Funded)",
+      "ts": "2026-12-19T13:10:48.934820+00:00"
+    },
     "3162d9589a39": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6227,6 +6320,12 @@
       "status": "pending",
       "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy ",
       "ts": "2026-12-18T09:29:38.801140+00:00"
+    },
+    "35cc092b4e7c": {
+      "reason": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
+      "status": "pending",
+      "title": "Launch Your Career in Economics: UK Government Economic Service Degree Apprenticeship Programme 2027 – Earn a Fee-Free E",
+      "ts": "2026-12-19T13:11:32.346355+00:00"
     },
     "35edced7d461": {
       "reason": "Türkiye'ye kapalı: The programme is intended to help participants understand the different functions of a modern banking institution while ",
@@ -8575,10 +8674,10 @@
       "ts": "2026-12-07T01:52:02.018576+00:00"
     },
     "97b9b97dacf6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel Alımı",
-      "ts": "2026-12-05T10:37:53.008905+00:00"
+      "ts": "2026-12-19T13:10:26.298618+00:00"
     },
     "984b86faeb90": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -8970,6 +9069,12 @@
       "title": "Türk-Alman Üniversitesi Bilişim Personeli Alımı",
       "ts": "2026-12-08T13:07:47.114605+00:00"
     },
+    "ab8df723741c": {
+      "reason": "",
+      "status": "queued",
+      "title": "Master Mind Yüksek Lisans Bursları 2027-2028",
+      "ts": "2026-12-19T13:11:06.027505+00:00"
+    },
     "abb13cfcdf1f": {
       "reason": "Türkiye'ye kapalı: The applicants must reside in Cameroon.",
       "status": "rejected",
@@ -9017,6 +9122,12 @@
       "status": "expired",
       "title": "NASA Open Science Essentials 2026 Çevrimiçi Eğitim Programı",
       "ts": "2026-11-19T12:55:54.872380+00:00"
+    },
+    "ad65d040b45d": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Imp",
+      "ts": "2026-12-19T13:10:57.181583+00:00"
     },
     "ae7295ef4fba": {
       "reason": "bekleme süresi doldu",
@@ -10092,6 +10203,12 @@
       "title": "GovAI Yaz Araştırma Bursu 2027 - Londra",
       "ts": "2026-11-15T17:41:33.567995+00:00"
     },
+    "ddfeef094142": {
+      "reason": "Programın uluslararası öğrencilere açık olup olmadığı ve çalışma izni süreçleri belirtilmemiştir.",
+      "status": "pending",
+      "title": "Jewish Healthcare Foundation (JHF) Summer Internship Program 2027: Paid Graduate Internship in Pittsburgh, USA",
+      "ts": "2026-12-19T13:11:13.339933+00:00"
+    },
     "ddffb6555384": {
       "reason": "",
       "status": "queued",
@@ -10875,11 +10992,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "humboldt residency program 2027 almanya",
-    "kaist lisans bursu 2027 güney kore",
-    "mülteciler için 2026 2027 yükseköğrenim burs fırsatları",
-    "oist japonya araştırma stajı",
-    "ifa 2026 kültür ve dış politika araştırma programı",
     "i spanya ve kuzey makedonya'da esc gönüllülük projeleri",
     "afs global stem academies 2027 bursu",
     "2027 burak özgüner öğrenci teşvik bursu",
@@ -11274,6 +11386,11 @@
     "i spanya'da erasmus eğitim kursu go facilitate",
     "unidir kadınlar için yapay zeka eğitim kampı 2027",
     "erasmus mundus human response yüksek lisans bursu 2027 2029",
-    "nato i dari ve program destek asistanı alımı"
+    "nato i dari ve program destek asistanı alımı",
+    "emerson collective 2027 yaz staj programı",
+    "master mind yüksek lisans bursları 2027 2028",
+    "jewish healthcare foundation yaz stajı programı 2027",
+    "mit climate and energy prize 2027",
+    "uk government economic service derece çıraklık programı 2027"
   ]
 }

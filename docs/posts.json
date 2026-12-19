@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://fulbright.org.tr/events/1471/Webinar%3A-Studying-in-New-York-City%3A-Quality-Education-at-an-Affordable-Price-%7C-Brooklyn-College%2C-City-University-of-New-York-%28CUNY%29",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz katılım",
+    "highlights_tr": [
+      "7 Aralık 2026 tarihinde gerçekleşecek",
+      "İngilizce dilinde çevrim içi etkinlik",
+      "ABD'de eğitim ve vize süreçleri hakkında bilgi"
+    ],
+    "id": "52cc8481d8ce",
+    "image": "images/52cc8481d8ce.jpg",
+    "organization": "Brooklyn College",
+    "published_at": "2026-12-19T13:11:35.149544+00:00",
+    "summary_tr": "Brooklyn College tarafından düzenlenen bu çevrim içi etkinlikte, New York'ta üniversite eğitimi, başvuru süreçleri, maliyetler ve uluslararası öğrenciler için çalışma imkanları hakkında bilgilendirme yapılacaktır.",
+    "thumb": "images/t/52cc8481d8ce.jpg",
+    "title_tr": "Brooklyn College New York'ta Eğitim Webinarı"
+  },
+  {
     "apply_url": "https://youth.europa.eu/solidarity/register_en",
     "category": "gonulluluk",
     "country_tr": "Çok ülkeli",
