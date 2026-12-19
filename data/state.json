@@ -614,7 +614,8 @@
     "genclikhizmetleri.gov.tr/unides-8-donem-basvurulari-basladi",
     "docs.google.com/forms/d/e/1FAIpQLSej_T_c9IFwq9AcmQYd4OFmjKQz4pNqtwazF_Ba7tRtDzYMgQ/viewform",
     "unidir.org/call-for-applications-unidir-women-in-ai",
-    "fenix-mais.iscte-iul.pt/accountCreation"
+    "fenix-mais.iscte-iul.pt/accountCreation",
+    "nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn="
   ],
   "outbox": [
     {
@@ -906,6 +907,16 @@
       "source": "Kariyer Kapısı",
       "title": "Emniyet Genel Müdürlüğü Sözleşmeli Pilot Alımı",
       "ts": "2026-12-18T16:13:53.544792+00:00"
+    },
+    {
+      "apply_url": "https://youth.europa.eu/solidarity/register_en",
+      "attempts": 0,
+      "caption": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri\n\nAvrupa Dayanışma Programı (ESC), gençlerin yerel veya uluslararası projelerde gönüllü olarak yer almasına, insani yardım faaliyetlerine katılmasına ve kendi dayanışma projelerini hayata geçirmesine olanak tanıyan tam destekli bir programdır.\n\n- 18-30 yaş arası gençler için uygundur\n- Yol, konaklama ve yemek masrafları karşılanır\n- Yerel ve uluslararası gönüllülük imkanları\n\nBaşvuru: https://youth.europa.eu/solidarity/register_en\nTüm fırsatlar: https://diploport.dev/#d290a4020b66\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "d290a4020b66",
+      "photo_query": "logo: Avrupa Komisyonu (Vikipedi (tr))",
+      "source": "Opportunities For Youth",
+      "title": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri",
+      "ts": "2026-12-19T06:08:31.816053+00:00"
     }
   ],
   "pending": {
@@ -1517,34 +1528,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "a94efcb204aa": {
-      "apply_link_id": 3,
-      "apply_url": "https://whoacademy.org/learning/course-v1:WHOA+0137_PHC_EN+2026",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2029-04-14",
-      "eligibility_evidence": "The course is delivered entirely online and follows a self-paced learning format.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Tamamen çevrimiçi ve kendi hızınızda ilerleme",
-        "Yaklaşık 1,5 saatlik kısa eğitim süresi",
-        "Tamamlayanlara WHO Academy Katılım Belgesi verilir"
-      ],
-      "id": "a94efcb204aa",
-      "is_opportunity": true,
-      "message_id": 234,
-      "organization": "World Health Organization",
-      "organization_domain": "who.int",
-      "queued_at": "2026-12-12T04:10:25.412466+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
-      "summary_tr": "Dünya Sağlık Örgütü (WHO) tarafından sunulan bu çevrimiçi kurs, temel sağlık hizmetleri yaklaşımı, sağlık sistemlerinin güçlendirilmesi ve temel bileşenler hakkında 1,5 saatlik kısa bir eğitim programıdır.",
-      "title_tr": "WHO Academy Temel Sağlık Hizmetleri Yaklaşımı Çevrimiçi Kursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "aa5fec31c2f3": {
       "apply_link_id": 2,
       "apply_url": "https://digitalminds.cam/fellowship/",
@@ -1672,35 +1655,6 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
-    "d3ad8450748e": {
-      "apply_link_id": 1,
-      "apply_url": "https://ogrencidestek.ibb.istanbul/",
-      "category": "burs",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmak.",
-      "fee_required": false,
-      "funding_tr": "20.000 TL maddi destek",
-      "highlights_tr": [
-        "İstanbul'da eğitim görme şartı",
-        "Toplam 20.000 TL destek",
-        "Son başvuru 31 Aralık 2026"
-      ],
-      "id": "d3ad8450748e",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 235,
-      "organization": "İstanbul Büyükşehir Belediyesi",
-      "organization_domain": "ibb.istanbul",
-      "queued_at": "2026-12-12T04:11:03.128777+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ibbden-universite-ogrencilerine-20-000-tl-kira-ve-fatura-destegi-2026-2027/",
-      "summary_tr": "İstanbul'da eğitim gören üniversite öğrencilerine yönelik, kira ve fatura giderlerini karşılamaya destek olmak amacıyla sağlanan maddi yardım programıdır.",
-      "title_tr": "İBB Üniversite Öğrencileri Kira ve Fatura Desteği",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
     "e0c0e60e7ff2": {
       "apply_link_id": 4,
       "apply_url": "https://fenix-mais.iscte-iul.pt/accountCreation",
@@ -1732,34 +1686,6 @@
       "title_tr": "Erasmus Mundus Human Response Yüksek Lisans Bursu 2027-2029",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
-    "e5fd3a70b530": {
-      "apply_link_id": 1,
-      "apply_url": "https://thecipes.org/yef-dubai-2027",
-      "category": "egitim",
-      "country_tr": "Birleşik Arap Emirlikleri",
-      "deadline": "2026-12-22",
-      "eligibility_evidence": "Applicants from all countries are welcome.",
-      "fee_required": true,
-      "funding_tr": "Tam burs (uçak bileti, konaklama, yemek)",
-      "highlights_tr": [
-        "Tam burslu katılım imkanı",
-        "4 günlük yoğun akademik program",
-        "Uluslararası ağ kurma fırsatı"
-      ],
-      "id": "e5fd3a70b530",
-      "is_opportunity": true,
-      "message_id": 233,
-      "organization": "Centre for International Political Economy Studies (CIPES)",
-      "organization_domain": "thecipes.org",
-      "queued_at": "2026-12-12T04:09:21.799584+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/young-economic-forum-2027-in-dubai/",
-      "summary_tr": "Dubai'de düzenlenecek olan Young Economic Forum 2027, dünya genelinden genç liderleri, öğrencileri ve profesyonelleri küresel ekonomi ve politika konularında bir araya getiren tam burslu bir programdır.",
-      "title_tr": "Young Economic Forum 2027 Dubai",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
     },
     "f12e3f29466b": {
@@ -2098,118 +2024,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://culturalvistas.org/our-programs/internships-fellowships/robertson-foundation-global-governance-leadership-lab",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "Preference will be given to public service leaders operating outside the United States and/or non-U.S. citizens.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu",
-      "highlights_tr": [
-        "Tamamen çevrim içi program",
-        "Kamu hizmeti profesyonellerine özel",
-        "Uluslararası iş birliği ve mentorluk"
-      ],
-      "id": "48af58570999",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Robertson Foundation for Government",
-      "organization_domain": "rfgov.org",
-      "queued_at": "2026-12-05T01:46:21.034732+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/rfg-global-governance-leadership-lab/",
-      "summary_tr": "Kamu hizmeti profesyonellerine yönelik, 16 hafta süren, liderlik becerilerini geliştirmeyi ve politika iş birliğini hedefleyen çevrim içi bir programdır.",
-      "title_tr": "RFG Global Governance Leadership Lab 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "46b86475c643",
-      "is_opportunity": true,
-      "organization": "TÜRKİYE BİLİMLER AKADEMİSİ BAŞKANLIĞI (TÜBA)",
-      "organization_domain": "tuba.gov.tr",
-      "queued_at": "2026-12-05T01:46:49.066082+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
-      "summary_tr": "Türkiye Bilimler Akademisi Başkanlığı (TÜBA) bünyesinde sözleşmeli uzman personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "TÜBA Sözleşmeli Uzman Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://survey.ohchr.org/967788?lang=en",
-      "category": "egitim",
-      "country_tr": "İsviçre",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "The programme is intended for eligible minority human rights defenders from different countries and regions around the world.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (uçak bileti, konaklama, yaşam masrafları ve sigorta)",
-      "highlights_tr": [
-        "İngilizce dil yetkinliği gereklidir",
-        "Azınlık grubuna mensup olma şartı vardır",
-        "Kurumsal aday gösterme mektubu zorunludur"
-      ],
-      "id": "40f91a64cc70",
-      "image_queries": [
-        "Geneva Switzerland United Nations",
-        "Switzerland human rights conference",
-        "international students meeting"
-      ],
-      "is_opportunity": true,
-      "organization": "Office of the United Nations High Commissioner for Human Rights",
-      "organization_domain": "ohchr.org",
-      "queued_at": "2026-12-05T01:46:58.136372+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
-      "summary_tr": "Birleşmiş Milletler İnsan Hakları Yüksek Komiserliği (OHCHR) tarafından düzenlenen bu program, azınlık hakları savunucularına uluslararası insan hakları mekanizmaları konusunda uzmanlık eğitimi sunmaktadır.",
-      "title_tr": "OHCHR 2027 Azınlıklar Burs Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Sözleşmeli personel statüsü",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "fdd30d11e1fc",
-      "is_opportunity": true,
-      "organization": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-      "organization_domain": "ytb.gov.tr",
-      "queued_at": "2026-12-05T01:47:41.925443+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-      "summary_tr": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB) bünyesinde sözleşmeli alan uzmanı alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "YTB Alan Uzmanı Alım İlanı 2026",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
       "category": "is",
       "country_tr": "Türkiye",
@@ -2261,38 +2075,6 @@
       "summary_tr": "Sermaye Piyasası Kurulu tarafından 2027 yılında yurt dışına yetiştirilmek amacıyla gönderilecek personel için açılan eğitim programı duyurusudur.",
       "title_tr": "Sermaye Piyasası Kurulu Yurt Dışı Eğitim Programı",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/register_en",
-      "category": "gonulluluk",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "Participants must be 18 to 30 years old and reside in an EU country, Iceland, Liechtenstein, North Macedonia or Türkiye.",
-      "fee_required": false,
-      "funding_tr": "Tam kapsamlı (yol, konaklama, yemek ve harçlık)",
-      "highlights_tr": [
-        "18-30 yaş arası gençler için uygundur",
-        "Yol, konaklama ve yemek masrafları karşılanır",
-        "Yerel ve uluslararası gönüllülük imkanları"
-      ],
-      "id": "d290a4020b66",
-      "image_queries": [
-        "volunteers working community",
-        "Europe youth volunteering",
-        "young people teamwork"
-      ],
-      "is_opportunity": true,
-      "organization": "European Commission",
-      "organization_domain": "youth.europa.eu",
-      "queued_at": "2026-12-05T19:14:37.951537+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
-      "summary_tr": "Avrupa Dayanışma Programı (ESC), gençlerin yerel veya uluslararası projelerde gönüllü olarak yer almasına, insani yardım faaliyetlerine katılmasına ve kendi dayanışma projelerini hayata geçirmesine olanak tanıyan tam destekli bir programdır.",
-      "title_tr": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -5156,6 +4938,33 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn=",
+      "category": "is",
+      "country_tr": "Belçika",
+      "deadline": "2027-01-20",
+      "eligibility_evidence": "The recruitment exercise is open to candidates from NATO member countries and covers different types of employment contracts, including established positions and project-based appointments.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "NATO üyesi ülke vatandaşlığı şartı",
+        "Brüksel'de tam zamanlı çalışma",
+        "İdari ve operasyonel destek rolleri"
+      ],
+      "id": "3da5263a2090",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "North Atlantic Treaty Organization",
+      "organization_domain": "nato.int",
+      "queued_at": "2026-12-19T06:08:29.640881+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/",
+      "summary_tr": "NATO, Brüksel'deki merkezinde görevlendirilmek üzere idari, finansal ve proje destek alanlarında asistanlar arıyor. Başvurular, NATO üyesi ülke vatandaşlarına açıktır.",
+      "title_tr": "NATO İdari ve Program Destek Asistanı Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6587,6 +6396,12 @@
       "title": "Morgan Stanley Sürdürülebilir Finans Fellowship Programı 2027",
       "ts": "2026-11-13T22:34:34.616242+00:00"
     },
+    "3da5263a2090": {
+      "reason": "",
+      "status": "queued",
+      "title": "NATO İdari ve Program Destek Asistanı Alımı",
+      "ts": "2026-12-19T06:08:29.640904+00:00"
+    },
     "3e25bf52264e": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6660,10 +6475,10 @@
       "ts": "2026-11-27T02:48:50.751616+00:00"
     },
     "40f91a64cc70": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "OHCHR 2027 Azınlıklar Burs Programı",
-      "ts": "2026-12-05T01:46:58.136384+00:00"
+      "ts": "2026-12-19T06:08:09.784525+00:00"
     },
     "415a59cdb88b": {
       "reason": "bekleme süresi doldu",
@@ -6810,10 +6625,10 @@
       "ts": "2026-11-24T10:52:10.747949+00:00"
     },
     "46b86475c643": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TÜBA Sözleşmeli Uzman Personel Alımı",
-      "ts": "2026-12-05T01:46:49.066093+00:00"
+      "ts": "2026-12-19T06:08:09.784516+00:00"
     },
     "46ca12bdd646": {
       "reason": "Türkiye'ye kapalı: Eligible U.S. residents with relevant experience and a commitment to improving the lives of people with IDD are encourag",
@@ -6888,10 +6703,10 @@
       "ts": "2026-11-27T02:49:59.202893+00:00"
     },
     "48af58570999": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "RFG Global Governance Leadership Lab 2027",
-      "ts": "2026-12-05T01:46:21.034743+00:00"
+      "ts": "2026-12-19T06:08:09.784499+00:00"
     },
     "48b18a9c8795": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9120,10 +8935,10 @@
       "ts": "2026-11-26T09:28:22.634823+00:00"
     },
     "a94efcb204aa": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
-      "ts": "2026-12-12T04:10:25.412491+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "WHO Academy Temel Sağlık Hizmetleri Yaklaşımı Çevrimiçi Kursu",
+      "ts": "2026-12-19T06:08:09.784718+00:00"
     },
     "a9b1ab0d209d": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10056,10 +9871,10 @@
       "ts": "2026-12-17T12:55:06.478476+00:00"
     },
     "d3ad8450748e": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "İBB’den Üniversite Öğrencilerine 20.000 TL Kira ve Fatura Desteği 2026-2027",
-      "ts": "2026-12-12T04:11:03.128798+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "İBB Üniversite Öğrencileri Kira ve Fatura Desteği",
+      "ts": "2026-12-19T06:08:09.784730+00:00"
     },
     "d3ce9b530538": {
       "reason": "",
@@ -10476,10 +10291,10 @@
       "ts": "2026-11-28T20:54:50.422658+00:00"
     },
     "e5fd3a70b530": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "Young Economic Forum 2027 in Dubai (Fully Funded)",
-      "ts": "2026-12-12T04:09:21.799604+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Young Economic Forum 2027 Dubai",
+      "ts": "2026-12-19T06:08:09.784736+00:00"
     },
     "e63b709752e4": {
       "reason": "Türkiye'ye kapalı: Applicants must be resident in the UK, Channel Islands, Isle of Man or Republic of Ireland.",
@@ -11016,10 +10831,10 @@
       "ts": "2026-12-18T09:29:12.720194+00:00"
     },
     "fdd30d11e1fc": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "YTB Alan Uzmanı Alım İlanı 2026",
-      "ts": "2026-12-05T01:47:41.925456+00:00"
+      "ts": "2026-12-19T06:08:09.784531+00:00"
     },
     "fdd94cc70445": {
       "reason": "Türkiye'ye kapalı: However, applicants should carefully note that this is a UK-based position, and candidates must already have permission ",
@@ -11060,7 +10875,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "one young world zirvesi 2027 tokyo katılım fırsatları",
     "humboldt residency program 2027 almanya",
     "kaist lisans bursu 2027 güney kore",
     "mülteciler için 2026 2027 yükseköğrenim burs fırsatları",
@@ -11459,6 +11273,7 @@
     "üni des 8 dönem proje destek programı",
     "i spanya'da erasmus eğitim kursu go facilitate",
     "unidir kadınlar için yapay zeka eğitim kampı 2027",
-    "erasmus mundus human response yüksek lisans bursu 2027 2029"
+    "erasmus mundus human response yüksek lisans bursu 2027 2029",
+    "nato i dari ve program destek asistanı alımı"
   ]
 }

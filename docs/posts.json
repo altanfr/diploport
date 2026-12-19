@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://youth.europa.eu/solidarity/register_en",
+    "category": "gonulluluk",
+    "country_tr": "Çok ülkeli",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Tam kapsamlı (yol, konaklama, yemek ve harçlık)",
+    "highlights_tr": [
+      "18-30 yaş arası gençler için uygundur",
+      "Yol, konaklama ve yemek masrafları karşılanır",
+      "Yerel ve uluslararası gönüllülük imkanları"
+    ],
+    "id": "d290a4020b66",
+    "image": "images/d290a4020b66.jpg",
+    "organization": "European Commission",
+    "published_at": "2026-12-19T06:08:31.784750+00:00",
+    "summary_tr": "Avrupa Dayanışma Programı (ESC), gençlerin yerel veya uluslararası projelerde gönüllü olarak yer almasına, insani yardım faaliyetlerine katılmasına ve kendi dayanışma projelerini hayata geçirmesine olanak tanıyan tam destekli bir programdır.",
+    "thumb": "images/t/d290a4020b66.jpg",
+    "title_tr": "European Solidarity Corps: Gönüllülük ve Dayanışma Projeleri"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
     "category": "is",
     "country_tr": "Türkiye",
