@@ -622,7 +622,8 @@
     "cep.mit.edu",
     "ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
     "youth.europa.eu/solidarity/opportunity/55632_en",
-    "bdsy.org/program"
+    "bdsy.org/program",
+    "youth.europa.eu/solidarity/opportunity/49794_en"
   ],
   "outbox": [
     {
@@ -2188,34 +2189,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://ankaraka.org.tr/ankara-kalkinma-ajansi-personel-alim-ilani-4",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-11",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "Ankara'da çalışma imkanı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözlü sınav (mülakat) ile alım"
-      ],
-      "id": "cb6e118c1d7f",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Ankara Kalkınma Ajansı",
-      "organization_domain": "ankaraka.org.tr",
-      "queued_at": "2026-12-05T19:15:15.969914+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/ankara-kalkinma-ajansi-uzman-ve-destek-personeli-alimi-yapacak-2/",
-      "summary_tr": "Ankara Kalkınma Ajansı, Ankara'da görevlendirilmek üzere 1 uzman ve 1 destek personeli alımı yapacaktır. Başvurular 25 Aralık 2026 - 11 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden alınacaktır.",
-      "title_tr": "Ankara Kalkınma Ajansı Uzman ve Destek Personeli Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 2,
       "apply_url": "https://jobs.smartrecruiters.com/OECD/744000101644285-internship-programme?trid=3a10f6c1-93d5-487a-b74c-e0ddec17241a",
@@ -5110,6 +5083,37 @@
       "source_url": "https://www.erasmusgram.com/tunus-beni-khiar-3-hafta-erasmus-projesi/",
       "summary_tr": "Tunus'un Maâmoura bölgesinde çevre, sanat ve toplumsal dayanışma temalı 3 haftalık Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
       "title_tr": "Tunus'ta 3 Haftalık ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/49794_en",
+      "category": "gonulluluk",
+      "country_tr": "Letonya",
+      "deadline": "",
+      "eligibility_evidence": "Türkiye, Almanya, Belçika, Bulgaristan, Çekya, Danimarka, Estonya, İrlanda, Yunanistan, İspanya, Fransa, Hırvatistan, İtalya, Kıbrıs, Litvanya, Lüksemburg, Macaristan, Malta, Hollanda, Avusturya, Polonya, Portekiz, Romanya, Slovenya, Slovakya, Finlandiya, İsveç, Birleşik Krallık, İzlanda, Lihtenştayn, Norveç, Kuzey Makedonya ve Sırbistan’da ikamet eden adaylar programa başvurabilecek.",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek ve ulaşım desteği sağlanır",
+      "highlights_tr": [
+        "18-30 yaş arası",
+        "5-25 Nisan 2027 tarihleri arasında",
+        "Youthpass sertifikası verilecek"
+      ],
+      "id": "9b60271d2ca2",
+      "image_queries": [
+        "Latvia countryside landscape",
+        "Latvia volunteer project",
+        "volunteers working outdoors"
+      ],
+      "is_opportunity": true,
+      "organization": "Ligzda Gençlik Derneği",
+      "organization_domain": "",
+      "queued_at": "2026-12-19T22:03:41.216108+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/letonya-20-gun-erasmus-projesi/",
+      "summary_tr": "Letonya'nın Ēvele bölgesinde gerçekleşecek 20 günlük ESC projesi, çevre düzenleme ve yenileme çalışmalarına katılacak 18-30 yaş arası gönüllüler arıyor.",
+      "title_tr": "Letonya'da 20 Günlük ESC Gönüllülük Projesi",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
     }
@@ -8829,6 +8833,12 @@
       "title": "ICMA Scholarship Programme 2027: Apply for Fully Funded International Capital Markets Diplomas for Young Professionals f",
       "ts": "2026-11-30T11:30:55.408011+00:00"
     },
+    "9b60271d2ca2": {
+      "reason": "",
+      "status": "queued",
+      "title": "Letonya'da 20 Günlük ESC Gönüllülük Projesi",
+      "ts": "2026-12-19T22:03:41.216126+00:00"
+    },
     "9b8b5a5dd29f": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -9856,10 +9866,10 @@
       "ts": "2026-12-05T19:14:31.617827+00:00"
     },
     "cb6e118c1d7f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Ankara Kalkınma Ajansı Uzman ve Destek Personeli Alımı",
-      "ts": "2026-12-05T19:15:15.969928+00:00"
+      "ts": "2026-12-19T22:03:20.734280+00:00"
     },
     "cb8b794ff903": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -10617,6 +10627,12 @@
       "title": "Bursa Teknik Üniversitesi Sözleşmeli Destek Personeli Alımı",
       "ts": "2026-12-10T04:06:10.568256+00:00"
     },
+    "ebdcb2e1bff9": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Hollanda 2027 İnsan Hakları ve MATRA Hibe Başvuruları Açıldı",
+      "ts": "2026-12-19T22:03:47.253097+00:00"
+    },
     "ec30fed390dc": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -11070,7 +11086,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "2027 burak özgüner öğrenci teşvik bursu",
     "npu president bursu 2027 çin",
     "i spanya'da erasmus gençlik değişimi re frame",
     "humboldt universität zu berlin araştırma stajı 2027",
@@ -11469,6 +11484,7 @@
     "mit climate and energy prize 2027",
     "uk government economic service derece çıraklık programı 2027",
     "tunus'ta 3 haftalık esc gönüllülük projesi",
-    "yale university bdsy yaz araştırma programı 2027"
+    "yale university bdsy yaz araştırma programı 2027",
+    "letonya'da 20 günlük esc gönüllülük projesi"
   ]
 }
