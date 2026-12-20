@@ -624,7 +624,13 @@
     "youth.europa.eu/solidarity/opportunity/55632_en",
     "bdsy.org/program",
     "youth.europa.eu/solidarity/opportunity/49794_en",
-    "candidatures-erasmusmundus.agroparistech.fr/inscription"
+    "candidatures-erasmusmundus.agroparistech.fr/inscription",
+    "aebr.teamtailor.com/jobs/6131936-ivy-reporter-for-the-interreg-programmes-next-black-sea-basin-ipa-bulgaria-turkiye-and-next-med",
+    "amgenscholars.bio.cam.ac.uk/cambridge-programme",
+    "kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+    "kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+    "trustforsustainableliving.submittable.com/submit",
+    "kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327"
   ],
   "outbox": [
     {
@@ -3553,32 +3559,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://m3fellowship.com/",
-      "category": "is",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2026-12-20",
-      "eligibility_evidence": "Open to all nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu, uçuşlar, konaklama ve aylık maaş dahil",
-      "highlights_tr": [
-        "Siber güvenlik profesyonellerine yönelik",
-        "Londra'da 7 günlük yüz yüze eğitim",
-        "Aylık 3.000-4.000 dolar stipend desteği"
-      ],
-      "id": "c1806af60327",
-      "is_opportunity": true,
-      "organization": "AISB",
-      "organization_domain": "m3fellowship.com",
-      "queued_at": "2026-12-15T12:38:14.478538+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/m3-fellowship-2027/",
-      "summary_tr": "Siber güvenlik profesyonelleri için yapay zeka güvenliği alanında uzmanlaşmayı hedefleyen, Londra'da yüz yüze eğitim ve uzaktan proje aşamalarından oluşan tam destekli bir fellowship programıdır.",
-      "title_tr": "M3 Fellowship 2027 - Yapay Zeka Güvenliği Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://www.kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642",
       "category": "is",
       "country_tr": "Almanya",
@@ -5027,6 +5007,167 @@
       "title_tr": "Letonya'da 20 Günlük ESC Gönüllülük Projesi",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://aebr.teamtailor.com/jobs/6131936-ivy-reporter-for-the-interreg-programmes-next-black-sea-basin-ipa-bulgaria-turkiye-and-next-med",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "Interreg IPA Bulgaristan-Türkiye Programı",
+      "fee_required": false,
+      "funding_tr": "Aylık yaklaşık 840 Euro ödenek",
+      "highlights_tr": [
+        "18-30 yaş arası gençler",
+        "En az B2 seviyesinde İngilizce",
+        "6 ay süreli gönüllülük programı"
+      ],
+      "id": "98bb14f8a300",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı",
+      "organization_domain": "ab.gov.tr",
+      "queued_at": "2026-12-20T22:19:14.075671+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/disisleri-bakanligi-avrupa-birligi-baskanligindan-aylik-yaklasik-840-euro-destekli-program/",
+      "summary_tr": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı bünyesinde Ankara'da 6 ay sürecek, iletişim ve tanıtım çalışmalarına destek verecek IVY gönüllüsü aranıyor.",
+      "title_tr": "Dışişleri Bakanlığı AB Başkanlığı IVY Gönüllülük Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme",
+      "category": "staj",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "Eligible Regions: Albania, Andorra, Armenia, Austria, Azerbaijan, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kazakhstan, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Türkiye, Ukraine, the United Kingdom, and the Holy See.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (konaklama, maaş ve seyahat desteği)",
+      "highlights_tr": [
+        "8 haftalık yoğun laboratuvar deneyimi",
+        "Konaklama, maaş ve seyahat desteği dahil",
+        "Lisans öğrencileri için araştırma fırsatı"
+      ],
+      "id": "66d22da87d38",
+      "is_opportunity": true,
+      "organization": "University of Cambridge",
+      "organization_domain": "cam.ac.uk",
+      "queued_at": "2026-12-20T22:19:20.837710+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/cambridge-amgen-scholars-programme/",
+      "summary_tr": "Cambridge Üniversitesi'nde lisans öğrencileri için 8 haftalık tam kapsamlı yaz araştırma programı.",
+      "title_tr": "Cambridge Amgen Scholars Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kapadokya Alan Başkanlığı bünyesinde",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "d8ced5eaf4ef",
+      "is_opportunity": true,
+      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "organization_domain": "ktb.gov.tr",
+      "queued_at": "2026-12-20T22:19:35.984724+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+      "summary_tr": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı bünyesinde istihdam edilmek üzere 15 sürekli işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
+      "title_tr": "Kültür ve Turizm Bakanlığı 15 Sürekli İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "T.C. vatandaşlarına özel",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sürekli işçi kadrosu"
+      ],
+      "icon": "landmark",
+      "id": "9de310109533",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "tcdd.gov.tr",
+      "queued_at": "2026-12-20T22:19:48.299870+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+      "summary_tr": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü bünyesinde 77 sürekli işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "TCDD 77 Sürekli İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://trustforsustainableliving.submittable.com/submit",
+      "category": "yarisma",
+      "country_tr": "Online",
+      "deadline": "2027-03-01",
+      "eligibility_evidence": "Firstly, the TSL International Student Essay Competition is open to students from all around the world.",
+      "fee_required": false,
+      "funding_tr": "1000 GBP'ye varan ödül",
+      "highlights_tr": [
+        "7-18 yaş arası öğrencilere açık",
+        "Online katılım imkanı",
+        "1000 GBP'ye varan büyük ödül"
+      ],
+      "id": "8e254dbb8098",
+      "is_opportunity": true,
+      "organization": "The Trust for Sustainable Living",
+      "organization_domain": "trustforsustainableliving.org",
+      "queued_at": "2026-12-20T22:19:54.490073+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/tsl-international-student-essay-competition/",
+      "summary_tr": "The Trust for Sustainable Living tarafından düzenlenen, 7-18 yaş arası öğrencilere açık uluslararası kompozisyon yarışması. Katılımcılar sürdürülebilirlik ve iklim değişikliği temalı eserleriyle başvurabilirler.",
+      "title_tr": "TSL Uluslararası Öğrenci Kompozisyon Yarışması 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "4/B sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "b82819d1422c",
+      "is_opportunity": true,
+      "organization": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "devtiyatro.gov.tr",
+      "queued_at": "2026-12-20T22:20:00.922933+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+      "summary_tr": "Devlet Tiyatroları Genel Müdürlüğü bünyesinde 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Devlet Tiyatroları Genel Müdürlüğü 4/B Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6109,6 +6250,12 @@
       "status": "rejected",
       "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up ",
       "ts": "2026-12-18T21:07:54.844570+00:00"
+    },
+    "2ebbaf1a8b56": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Aalto University Excellence Scholarship 2027 in Finland",
+      "ts": "2026-12-20T22:19:41.957576+00:00"
     },
     "2eeb575293bb": {
       "reason": "Türkiye'ye kapalı: You must be authorized to work in the United States without employer sponsorship.",
@@ -7556,6 +7703,12 @@
       "title": "AYFN Japonya Kış Kültür Kampı 2027",
       "ts": "2026-11-08T07:17:40.069052+00:00"
     },
+    "66d22da87d38": {
+      "reason": "",
+      "status": "queued",
+      "title": "Cambridge Amgen Scholars Programı 2027",
+      "ts": "2026-12-20T22:19:20.837735+00:00"
+    },
     "66fc3cd15d4c": {
       "reason": "",
       "status": "queued",
@@ -8474,6 +8627,12 @@
       "title": "Almanya'da Erasmus+ Gençlik Projeleri: Düsseldorf",
       "ts": "2026-11-11T21:54:35.103817+00:00"
     },
+    "8e254dbb8098": {
+      "reason": "",
+      "status": "queued",
+      "title": "TSL Uluslararası Öğrenci Kompozisyon Yarışması 2027",
+      "ts": "2026-12-20T22:19:54.490091+00:00"
+    },
     "8e421e8c9454": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -8690,6 +8849,12 @@
       "title": "HZDR Yaz Öğrenci Programı 2027 - Almanya",
       "ts": "2026-11-21T01:28:27.540735+00:00"
     },
+    "98bb14f8a300": {
+      "reason": "",
+      "status": "queued",
+      "title": "Dışişleri Bakanlığı AB Başkanlığı IVY Gönüllülük Programı",
+      "ts": "2026-12-20T22:19:14.075697+00:00"
+    },
     "98da409ac768": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -8821,6 +8986,12 @@
       "status": "expired",
       "title": "RIPS 2027 Yaz Staj Programı - ABD",
       "ts": "2026-12-12T20:40:23.875891+00:00"
+    },
+    "9de310109533": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD 77 Sürekli İşçi Alımı",
+      "ts": "2026-12-20T22:19:48.299890+00:00"
     },
     "9e01cd88d970": {
       "reason": "bekleme süresi doldu",
@@ -9386,6 +9557,12 @@
       "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-09T00:41:38.851698+00:00"
     },
+    "b82819d1422c": {
+      "reason": "",
+      "status": "queued",
+      "title": "Devlet Tiyatroları Genel Müdürlüğü 4/B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-20T22:20:00.922954+00:00"
+    },
     "b885d627d0d9": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "status": "pending",
@@ -9579,10 +9756,10 @@
       "ts": "2026-11-18T21:53:41.150141+00:00"
     },
     "c1806af60327": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "M3 Fellowship 2027 - Yapay Zeka Güvenliği Programı",
-      "ts": "2026-12-15T12:38:14.478550+00:00"
+      "ts": "2026-12-20T22:18:54.484152+00:00"
     },
     "c1a7ab334c9f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10105,6 +10282,12 @@
       "status": "pending",
       "title": "BDSY Summer Program 2027 in USA | Fully Funded",
       "ts": "2026-12-19T18:21:28.668975+00:00"
+    },
+    "d8ced5eaf4ef": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kültür ve Turizm Bakanlığı 15 Sürekli İşçi Alımı",
+      "ts": "2026-12-20T22:19:35.984744+00:00"
     },
     "d965cb027e63": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11009,12 +11192,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i spanya'da erasmus gençlik değişimi re frame",
-    "humboldt universität zu berlin araştırma stajı 2027",
-    "2027 nature culture fellowship programı",
-    "caribbean export sosyal i novasyon danışmanlığı",
-    "university of tokyo utrip yaz araştırma stajı",
-    "avrupa konseyi 2027 gençlik delegeleri programı",
     "eczacıbaşı gel bi' keşfet webinar serisi",
     "afad afet ve acil durum yönetimi uzman yardımcısı alımı",
     "leadership peace summit morocco 2027",
@@ -11408,6 +11585,12 @@
     "tunus'ta 3 haftalık esc gönüllülük projesi",
     "yale university bdsy yaz araştırma programı 2027",
     "letonya'da 20 günlük esc gönüllülük projesi",
-    "erasmus mundus fipdes ve bioceb yüksek lisans programları"
+    "erasmus mundus fipdes ve bioceb yüksek lisans programları",
+    "dışişleri bakanlığı ab başkanlığı ivy gönüllülük programı",
+    "cambridge amgen scholars programı 2027",
+    "kültür ve turizm bakanlığı 15 sürekli i şçi alımı",
+    "tcdd 77 sürekli i şçi alımı",
+    "tsl uluslararası öğrenci kompozisyon yarışması 2027",
+    "devlet tiyatroları genel müdürlüğü 4 b sözleşmeli personel alımı"
   ]
 }
