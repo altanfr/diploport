@@ -946,6 +946,16 @@
       "source": "Youthall",
       "title": "Genç Yetenek Programı: Mağaza Satış Danışmanı",
       "ts": "2026-12-20T06:13:58.735722+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+      "attempts": 0,
+      "caption": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı\n\nKültür ve Turizm Bakanlığı bünyesinde A Grubu kariyer meslek statüsünde 20 Kültür ve Turizm Uzman Yardımcısı alımı yapılacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla gerçekleştirilmektedir.\n\n- A Grubu kariyer meslek pozisyonu\n- T.C. vatandaşlarına özel\n- Kariyer Kapısı üzerinden başvuru\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571\nTüm fırsatlar: https://diploport.dev/#84d20f2012ec\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "84d20f2012ec",
+      "photo_query": "logo: Kültür ve Turizm Bakanlığı (Türkiye) (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
+      "ts": "2026-12-20T13:14:49.732296+00:00"
     }
   ],
   "pending": {
@@ -1287,34 +1297,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
       "visual_kind": "institution"
-    },
-    "3406a0fa65a3": {
-      "apply_link_id": 3,
-      "apply_url": "https://www.coasthazar.com/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Erasmus Mundus burs imkanı mevcut",
-      "highlights_tr": [
-        "İspanya, Hollanda ve Portekiz'de eğitim",
-        "2 yıllık yüksek lisans programı",
-        "Erasmus Mundus burs imkanı"
-      ],
-      "id": "3406a0fa65a3",
-      "is_opportunity": true,
-      "message_id": 239,
-      "organization": "COASTHazar",
-      "organization_domain": "coasthazar.com",
-      "queued_at": "2026-12-13T09:05:57.898459+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/12/coasthazar-erasmus-mundus-masters-scholarship-2027-2029-study-coastal-hazards-climate-change-and-risk-adaptation-in-spain-the-netherlands-and-portugal/",
-      "summary_tr": "İspanya, Hollanda ve Portekiz'deki üniversitelerin ortaklaşa yürüttüğü, kıyı tehlikeleri ve iklim değişikliği üzerine odaklanan 2 yıllık uluslararası yüksek lisans programı.",
-      "title_tr": "COASTHazar Erasmus Mundus Yüksek Lisans Programı",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "scene"
     },
     "35ad73077f27": {
       "apply_link_id": 3,
@@ -2229,58 +2211,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://jobs.smartrecruiters.com/OECD/744000101644285-internship-programme?trid=3a10f6c1-93d5-487a-b74c-e0ddec17241a",
-      "category": "staj",
-      "country_tr": "Fransa",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Most internships are located in Paris, France, and are offered to nationals of OECD member countries.",
-      "fee_required": false,
-      "funding_tr": "Aylık yaklaşık 1.000 Euro yaşam desteği",
-      "highlights_tr": [
-        "Aylık yaklaşık 1.000 Euro ödeme",
-        "1-6 ay arası staj süresi",
-        "İngilizce veya Fransızca yetkinliği şart"
-      ],
-      "id": "4b35840e79dc",
-      "is_opportunity": true,
-      "organization": "OECD",
-      "organization_domain": "oecd.org",
-      "queued_at": "2026-12-06T10:16:59.814730+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/oecd-internship-in-france/",
-      "summary_tr": "OECD, Paris'teki merkezinde veya uzaktan çalışma imkanıyla öğrencilere yönelik ücretli staj programı sunmaktadır. Program, öğrencilerin uluslararası bir ortamda araştırma ve analiz becerilerini geliştirmelerini hedefler.",
-      "title_tr": "OECD 2027 Staj Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://abdigm.meb.gov.tr/www/cin-hukmeti039nin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911/tr",
-      "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2026-12-23",
-      "eligibility_evidence": "Çin Halk Cumhuriyeti Hükümeti tarafından İslam İşbirliği Teşkilatı (İİT) üyesi ülkelerin vatandaşlarına yönelik 2027-2028 akademik yılı burs programı başvuruları başladı.",
-      "fee_required": false,
-      "funding_tr": "Öğrenim ücreti, konaklama, yaşam ödeneği ve sağlık sigortası",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Yaş sınırı kategorilere göre 25-50 arası",
-        "Sözlü sınav 25 Aralık 2026'da Ankara'da"
-      ],
-      "id": "2bb03a8ef324",
-      "is_opportunity": true,
-      "organization": "Millî Eğitim Bakanlığı",
-      "organization_domain": "meb.gov.tr",
-      "queued_at": "2026-12-06T10:17:07.667113+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/cin-hukumeti-2027-2028-iit-burs-programi-basvurulari-acildi/",
-      "summary_tr": "Çin Hükümeti tarafından İİT üyesi ülke vatandaşlarına yönelik lisans, lisansüstü ve araştırmacı seviyelerinde burs programı. Başvurular MEB üzerinden yapılmaktadır.",
-      "title_tr": "Çin Hükümeti 2027-2028 İİT Burs Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
       "apply_link_id": 3,
       "apply_url": "https://lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg",
       "category": "burs",
@@ -2387,33 +2317,7 @@
       "summary_tr": "Ankara Kalkınma Ajansı tarafından sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
       "title_tr": "Ankara Kalkınma Ajansı Personel Alımı",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı kadrolu pozisyon",
-      "highlights_tr": [
-        "A Grubu kariyer meslek pozisyonu",
-        "T.C. vatandaşlarına özel",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "84d20f2012ec",
-      "is_opportunity": true,
-      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
-      "organization_domain": "ktb.gov.tr",
-      "queued_at": "2026-12-08T01:54:59.743155+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
-      "summary_tr": "Kültür ve Turizm Bakanlığı bünyesinde A Grubu kariyer meslek statüsünde 20 Kültür ve Turizm Uzman Yardımcısı alımı yapılacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla gerçekleştirilmektedir.",
-      "title_tr": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
-      "turkey_eligible": "yes",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -6135,10 +6039,10 @@
       "ts": "2026-11-16T20:59:14.686214+00:00"
     },
     "2bb03a8ef324": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Çin Hükümeti 2027-2028 İİT Burs Programı",
-      "ts": "2026-12-06T10:17:07.667134+00:00"
+      "ts": "2026-12-20T13:14:27.532581+00:00"
     },
     "2bc696a32358": {
       "reason": "son başvuru geçti",
@@ -6339,10 +6243,10 @@
       "ts": "2026-12-18T21:07:09.328869+00:00"
     },
     "3406a0fa65a3": {
-      "reason": "Programın Türkiye'den başvurulara açık olup olmadığına dair metinde net bir bilgi bulunmamaktadır. Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "COASTHazar Erasmus Mundus Master’s Scholarship 2027–2029: Study Coastal Hazards, Climate Change and Risk Adaptation in S",
-      "ts": "2026-12-13T09:05:57.898479+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "COASTHazar Erasmus Mundus Yüksek Lisans Programı",
+      "ts": "2026-12-20T13:14:27.532692+00:00"
     },
     "343197cba53a": {
       "reason": "bekleme süresi doldu",
@@ -6951,10 +6855,10 @@
       "ts": "2026-12-18T09:29:31.868494+00:00"
     },
     "4b35840e79dc": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "OECD 2027 Staj Programı",
-      "ts": "2026-12-06T10:16:59.814749+00:00"
+      "ts": "2026-12-20T13:14:27.532569+00:00"
     },
     "4b3cb6afb6a5": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8287,6 +8191,12 @@
       "status": "expired",
       "title": "Yunanistan İzmir Başkonsolosluğu Özel Sekreter Alımı",
       "ts": "2026-12-02T16:05:07.428566+00:00"
+    },
+    "83abd4962453": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "DİTİB 400 Euro Burs Sonuçları Açıklandı!",
+      "ts": "2026-12-20T13:14:44.273710+00:00"
     },
     "8420a604ea49": {
       "reason": "",
