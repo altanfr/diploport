@@ -1,7 +1,8 @@
 {
   "fails": {
     "0d10114d09fd": 1,
-    "4b01768e1261": 1
+    "4b01768e1261": 1,
+    "f1d2b2254b29": 1
   },
   "official_seen": [
     "yinfo.org.tr/projeler/gaziantepte-genclik-degisimi",
@@ -630,7 +631,9 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
     "kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
     "trustforsustainableliving.submittable.com/submit",
-    "kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327"
+    "kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+    "cartercenter.org/news/carter-center-opens-applications-for-the-2027-2028-rosalynn-carter-fellows-for-mental-health-journalism",
+    "media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY"
   ],
   "outbox": [
     {
@@ -1191,34 +1194,6 @@
       "unclear_reason_tr": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
       "visual_kind": "institution"
     },
-    "2f5650d7b1a4": {
-      "apply_link_id": 1,
-      "apply_url": "https://thecgad.org/european-diplomacy-summit-2027/ref/464/",
-      "category": "egitim",
-      "country_tr": "Belçika",
-      "deadline": "2027-02-26",
-      "eligibility_evidence": "Applications are welcome from all countries.",
-      "fee_required": true,
-      "funding_tr": "Tam ve kısmi burs imkanları",
-      "highlights_tr": [
-        "15-55 yaş arası herkese açık",
-        "Tam ve kısmi burs seçenekleri",
-        "4 günlük uluslararası zirve"
-      ],
-      "id": "2f5650d7b1a4",
-      "is_opportunity": true,
-      "message_id": 244,
-      "organization": "Council for Global Affairs & Development (CGAD)",
-      "organization_domain": "thecgad.org",
-      "queued_at": "2026-12-14T00:50:02.958982+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
-      "summary_tr": "Brüksel'de düzenlenecek olan European Diplomacy Summit 2027, genç liderleri ve öğrencileri diplomasi, Avrupa yönetişimi ve küresel iş birliği konularında bir araya getiren 4 günlük uluslararası bir zirvedir.",
-      "title_tr": "European Diplomacy Summit 2027 - Brüksel",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
-    },
     "3145c9334ba0": {
       "apply_link_id": 2,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScO-ypj4h4cLH-FUVbLzU4AXWw7Hh_6VmGc90mVnrvtu5GINg/viewform",
@@ -1362,39 +1337,6 @@
       "unclear_reason_tr": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "3e61b3702667": {
-      "apply_link_id": 1,
-      "apply_url": "https://olymp.rudn.ru/eng/main",
-      "category": "burs",
-      "country_tr": "Rusya",
-      "deadline": "2027-01-14",
-      "eligibility_evidence": "The international competition welcomes international participants interested in pursuing higher education at RUDN University.",
-      "fee_required": false,
-      "funding_tr": "Kısmi burs, eğitim ücreti indirimi veya devlet kotası",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Rusça, İngilizce, Fransızca veya İspanyolca katılım",
-        "Rusya devlet kotası veya eğitim ücreti indirimi"
-      ],
-      "id": "3e61b3702667",
-      "image_queries": [
-        "RUDN University Moscow",
-        "Russia university campus",
-        "international students studying"
-      ],
-      "is_opportunity": true,
-      "message_id": 246,
-      "organization": "RUDN University",
-      "organization_domain": "rudn.ru",
-      "queued_at": "2026-12-14T00:51:12.027291+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/rudn-open-olympiad-scholarship-in-russia/",
-      "summary_tr": "RUDN Üniversitesi tarafından düzenlenen bu uluslararası olimpiyat, lisans, yüksek lisans ve doktora öğrencilerine Rusya'da eğitim alma ve burs imkanları sunmaktadır.",
-      "title_tr": "RUDN Open Olympiad 2027 Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "434c0418d482": {
       "apply_link_id": 2,
       "apply_url": "https://lnkd.in/dcYazE4e",
@@ -1453,6 +1395,35 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/15/free-online-business-and-trade-courses-by-the-international-trade-centre-itc-supply-chain-management-business-planning-innovation-and-more/",
       "summary_tr": "International Trade Centre (ITC) tarafından sunulan; tedarik zinciri yönetimi, iş planlama ve inovasyon gibi konularda ücretsiz, sertifikalı online eğitim programları.",
       "title_tr": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "5281f1506970": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.cartercenter.org/news/carter-center-opens-applications-for-the-2027-2028-rosalynn-carter-fellows-for-mental-health-journalism/",
+      "category": "diger",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-03-01",
+      "eligibility_evidence": "International journalists are also encouraged to apply.",
+      "fee_required": false,
+      "funding_tr": "10.000$ burs ve Atlanta'da eğitim için seyahat desteği",
+      "highlights_tr": [
+        "En az 3 yıl gazetecilik deneyimi şartı",
+        "Akıl sağlığı ve iklim değişikliği odaklı proje",
+        "10.000$ burs ve Atlanta'da eğitim desteği"
+      ],
+      "id": "5281f1506970",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 327,
+      "organization": "The Carter Center",
+      "organization_domain": "cartercenter.org",
+      "queued_at": "2026-12-21T02:00:29.739253+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/20/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028-apply-for-a-10000-journalism-fellowship/",
+      "summary_tr": "The Carter Center tarafından düzenlenen bu program, akıl sağlığı ve iklim değişikliği ilişkisi üzerine haber yapacak uluslararası gazetecilere 10.000$ destek, eğitim ve mentorluk imkanı sunmaktadır.",
+      "title_tr": "Rosalynn Carter Akıl Sağlığı Gazeteciliği Bursu 2027-2028",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1546,6 +1517,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "86524912d4c3": {
+      "apply_link_id": 2,
+      "apply_url": "https://media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY",
+      "category": "diger",
+      "country_tr": "Online",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Yıllık ödenek (stipend) verilir",
+      "highlights_tr": [
+        "Ayda en az 10 saatlik zaman taahhüdü",
+        "Yıllık ödenek (stipend) imkanı",
+        "Gençlik liderliği ve savunuculuk deneyimi"
+      ],
+      "id": "86524912d4c3",
+      "is_opportunity": true,
+      "message_id": 328,
+      "organization": "Plan International USA",
+      "organization_domain": "planusa.org",
+      "queued_at": "2026-12-21T02:00:35.904672+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/",
+      "summary_tr": "Plan International USA, gençlik liderliği, savunuculuk ve kız çocuklarının hakları konularında çalışacak Gençlik Danışma Kurulu üyeleri arıyor. Seçilen üyelerin ayda en az 10 saat ayırması beklenmektedir.",
+      "title_tr": "Plan International USA Gençlik Danışma Kurulu 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir.",
+      "visual_kind": "institution"
+    },
     "9378e793e51d": {
       "apply_link_id": 1,
       "apply_url": "https://www.giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
@@ -1627,39 +1626,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/16/osce-junior-professional-officer-programme-2027-2029-29-paid-government-funded-international-career-opportunities-for-young-professionals-in-peace-security-and-diplomacy/",
       "summary_tr": "OSCE, 29 genç profesyonel için 2 yıllık uluslararası kariyer fırsatı sunuyor. İlk yıl Viyana'da, ikinci yıl farklı bir OSCE biriminde görev yapılacaktır. Adayların ulusal makamlarca aday gösterilmesi ve fonlanması gerekmektedir.",
       "title_tr": "OSCE Junior Professional Officer (JPO) Programı 2027-2029",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "aa5fec31c2f3": {
-      "apply_link_id": 2,
-      "apply_url": "https://digitalminds.cam/fellowship/",
-      "category": "diger",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "The international fellowship offers several research tracks, including philosophy, technical research, governance and law, social science and strategy, field-building, and inter-AI morality.",
-      "fee_required": false,
-      "funding_tr": "Haftalık 1.000-1.400 GBP maaş ve taşınma desteği",
-      "highlights_tr": [
-        "Haftalık 1.000-1.400 GBP maaş desteği",
-        "12 haftalık araştırma programı",
-        "Akademik veya profesyonel geçmiş şartı"
-      ],
-      "id": "aa5fec31c2f3",
-      "image_queries": [
-        "Cambridge University campus",
-        "UK university students",
-        "researchers working together"
-      ],
-      "is_opportunity": true,
-      "message_id": 245,
-      "organization": "Cambridge Digital Minds",
-      "organization_domain": "digitalminds.cam",
-      "queued_at": "2026-12-14T00:50:17.242034+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/cambridge-digital-minds-fellowship/",
-      "summary_tr": "Cambridge'de 12 hafta süren, yapay zeka ve dijital zihinler üzerine araştırmalar yapmayı hedefleyen, araştırmacılara ve profesyonellere yönelik ücretli bir araştırma programıdır.",
-      "title_tr": "Cambridge Digital Minds Fellowship 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -2216,32 +2182,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 3,
-      "apply_url": "https://lse.eu.qualtrics.com/jfe/form/SV_9EpTxV73TqFMdTg",
-      "category": "burs",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-03-24",
-      "eligibility_evidence": "Applicants from all nationalities and geographical locations can apply, provided they work in the public sector, have at least 10 years of professional experience",
-      "fee_required": false,
-      "funding_tr": "Tam eğitim ücreti bursu",
-      "highlights_tr": [
-        "En az 10 yıl kamu sektörü deneyimi şartı",
-        "Hibrit eğitim formatı",
-        "Tam eğitim ücreti desteği"
-      ],
-      "id": "ba951e5bbca9",
-      "is_opportunity": true,
-      "organization": "London School of Economics and Political Science",
-      "organization_domain": "lse.ac.uk",
-      "queued_at": "2026-12-07T01:51:46.624271+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
-      "summary_tr": "LSE'de Executive MSc in Cities programı için kamu sektörü çalışanlarına yönelik 10 adet tam burslu yüksek lisans fırsatı. En az 10 yıl deneyim şartı aranmaktadır.",
-      "title_tr": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://worldpressinstitute.org/fellowships/",
@@ -6047,6 +5987,12 @@
       "title": "Tüplügaz Satış Yöneticisi (Ege Bölge)",
       "ts": "2026-11-26T00:17:52.717472+00:00"
     },
+    "24614a8dbfc0": {
+      "reason": "Türkiye'ye kapalı: It will be implemented in four African countries: Côte d’Ivoire, Malawi, Zambia, Tanzania",
+      "status": "rejected",
+      "title": "Youth Leadership Program 2027: HeR Liberty, Digital Opportunity Trust and Mastercard Foundation Open Applications for Yo",
+      "ts": "2026-12-21T02:00:23.817914+00:00"
+    },
     "2471cf915958": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -6270,10 +6216,10 @@
       "ts": "2026-12-01T01:52:14.635345+00:00"
     },
     "2f5650d7b1a4": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
-      "ts": "2026-12-14T00:50:02.959000+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "European Diplomacy Summit 2027 - Brüksel",
+      "ts": "2026-12-21T01:59:54.936654+00:00"
     },
     "2fb397d66096": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6642,10 +6588,10 @@
       "ts": "2026-11-04T15:26:26.864994+00:00"
     },
     "3e61b3702667": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "RUDN Open Olympiad Scholarship 2027 in Russia",
-      "ts": "2026-12-14T00:51:12.027308+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "RUDN Open Olympiad 2027 Bursu",
+      "ts": "2026-12-21T01:59:54.936672+00:00"
     },
     "3e9411a0966a": {
       "reason": "son başvuru geçti",
@@ -7168,6 +7114,12 @@
       "status": "rejected",
       "title": "Africa Climate Collaborative Young Leaders’ Committee 2026: Apply to Join a 15-Member Team of African Climate Leaders",
       "ts": "2026-11-18T04:16:21.373381+00:00"
+    },
+    "5281f1506970": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027–2028: Apply for a $10,000 Journalism Fellowship",
+      "ts": "2026-12-21T02:00:29.739272+00:00"
     },
     "52cc8481d8ce": {
       "reason": "",
@@ -8387,6 +8339,12 @@
       "title": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
       "ts": "2026-12-08T01:54:59.743175+00:00"
     },
+    "84d3258f4a50": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "European Commission Sport Supports Grant 2027: Apply for Up to €400,000 to Support Young People Affected by War and Huma",
+      "ts": "2026-12-21T02:00:18.560753+00:00"
+    },
     "84f69475909b": {
       "reason": "",
       "status": "queued",
@@ -8422,6 +8380,12 @@
       "status": "expired",
       "title": "SDG 5 Toplumsal Cinsiyet Eşitliği Burs Programı 2027",
       "ts": "2026-11-24T10:52:10.748248+00:00"
+    },
+    "86524912d4c3": {
+      "reason": "Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir.",
+      "status": "pending",
+      "title": "Plan International USA Youth Advisory Board 2027: Apply for a Paid Youth Leadership and Advocacy Opportunity",
+      "ts": "2026-12-21T02:00:35.904696+00:00"
     },
     "86c47676bfb4": {
       "reason": "bekleme süresi doldu",
@@ -9222,10 +9186,10 @@
       "ts": "2026-11-28T20:54:56.628090+00:00"
     },
     "aa5fec31c2f3": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Cambridge Digital Minds Fellowship 2027 in UK",
-      "ts": "2026-12-14T00:50:17.242051+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Cambridge Digital Minds Fellowship 2027",
+      "ts": "2026-12-21T01:59:54.936691+00:00"
     },
     "ab17b962f612": {
       "reason": "",
@@ -9624,10 +9588,10 @@
       "ts": "2026-12-08T13:08:44.167883+00:00"
     },
     "ba951e5bbca9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
-      "ts": "2026-12-07T01:51:46.624292+00:00"
+      "ts": "2026-12-21T01:59:54.936358+00:00"
     },
     "bb0202a353f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11192,8 +11156,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "eczacıbaşı gel bi' keşfet webinar serisi",
-    "afad afet ve acil durum yönetimi uzman yardımcısı alımı",
     "leadership peace summit morocco 2027",
     "macaristan'da 12 günlük erasmus gençlik değişimi projesi",
     "uzun dönem i nsan kaynakları stajyeri",
@@ -11591,6 +11553,8 @@
     "kültür ve turizm bakanlığı 15 sürekli i şçi alımı",
     "tcdd 77 sürekli i şçi alımı",
     "tsl uluslararası öğrenci kompozisyon yarışması 2027",
-    "devlet tiyatroları genel müdürlüğü 4 b sözleşmeli personel alımı"
+    "devlet tiyatroları genel müdürlüğü 4 b sözleşmeli personel alımı",
+    "rosalynn carter akıl sağlığı gazeteciliği bursu 2027 2028",
+    "plan international usa gençlik danışma kurulu 2027"
   ]
 }
