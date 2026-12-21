@@ -633,7 +633,13 @@
     "trustforsustainableliving.submittable.com/submit",
     "kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
     "cartercenter.org/news/carter-center-opens-applications-for-the-2027-2028-rosalynn-carter-fellows-for-mental-health-journalism",
-    "media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY"
+    "media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY",
+    "futurelearn.com/partners/york",
+    "kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+    "alqasimifoundation.com/grants",
+    "canadaspremiers.ca/youth-internship-program",
+    "women-in-food-safety.mn.co/sign_up?from=https%3A%2F%2Fwomen-in-food-safety.mn.co%2Fusers%2Fonboarding%2Fchoose_plan%3Fplan_id%3D2141945%26prefer_signup%3Dtrue&plan_id=2141945",
+    "boston.gov/departments/new-urban-mechanics/summer-fellowship"
   ],
   "outbox": [
     {
@@ -965,6 +971,16 @@
       "source": "Kariyer Kapısı",
       "title": "Kültür ve Turizm Bakanlığı Uzman Yardımcılığı Sınavı",
       "ts": "2026-12-20T13:14:49.732296+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
+      "attempts": 0,
+      "caption": "Letonya'da InclusionPils Erasmus+ Eğitim Programı\n\nLetonya'nın Daugavpils şehrinde düzenlenecek olan InclusionPils Erasmus+ eğitim programı, sosyal kapsayıcılık üzerine saha deneyimi ve atölye çalışmaları sunuyor.\n\n- İngilizce çalışma dili\n- Youthpass sertifikası verilecek\n- Konaklama ve eğitim ücretsiz\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form\nTüm fırsatlar: https://diploport.dev/#5551085692ac\n\nGörsel: Tatiana Tochilova / Unsplash\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "5551085692ac",
+      "photo_query": "Latvia university students",
+      "source": "Erasmusgram",
+      "title": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
+      "ts": "2026-12-21T08:48:55.778038+00:00"
     }
   ],
   "pending": {
@@ -1428,6 +1444,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "66f39631acfb": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.boston.gov/departments/new-urban-mechanics/summer-fellowship",
+      "category": "staj",
+      "country_tr": "ABD",
+      "deadline": "2027-01-18",
+      "eligibility_evidence": "International applicants should also independently verify whether they meet the programme’s eligibility requirements and whether they can legally participate in any required in-person activities.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz (Staj ücreti bulunmamaktadır)",
+      "highlights_tr": [
+        "10 haftalık staj süresi",
+        "Kamu yönetimi ve inovasyon odaklı",
+        "Ücretli staj değildir"
+      ],
+      "id": "66f39631acfb",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 334,
+      "organization": "City of Boston",
+      "organization_domain": "boston.gov",
+      "queued_at": "2026-12-21T08:48:53.363392+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
+      "summary_tr": "Boston Belediyesi'nin 10 haftalık yaz stajı programı; kamu hizmeti, kentsel inovasyon ve politika araştırmaları alanlarında projeler yürütmek isteyen adaylara açıktır.",
+      "title_tr": "Boston New Urban Mechanics Yaz Stajı Programı 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir.",
+      "visual_kind": "institution"
+    },
     "70bd5a1eaa82": {
       "apply_link_id": 1,
       "apply_url": "https://www.davisputter.org/apply",
@@ -1545,6 +1590,39 @@
       "unclear_reason_tr": "Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir.",
       "visual_kind": "institution"
     },
+    "8db981b4ca3e": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.alqasimifoundation.com/grants",
+      "category": "hibe",
+      "country_tr": "Birleşik Arap Emirlikleri",
+      "deadline": "2027-03-15",
+      "eligibility_evidence": "Researchers from around the world are encouraged to apply, provided their proposed projects meet the programme’s geographical and research-impact requirements.",
+      "fee_required": false,
+      "funding_tr": "16.300$ ile 136.000$ arası hibe desteği",
+      "highlights_tr": [
+        "Doktora ve akademisyenlere yönelik hibe",
+        "BAE'de araştırma sahası zorunluluğu",
+        "Eğitim, sosyal politika ve toplumsal etki temaları"
+      ],
+      "id": "8db981b4ca3e",
+      "image_queries": [
+        "Ras Al Khaimah landscape",
+        "United Arab Emirates university research",
+        "academic research field work"
+      ],
+      "is_opportunity": true,
+      "message_id": 331,
+      "organization": "Sheikh Saud bin Saqr Al Qasimi Foundation for Policy Research",
+      "organization_domain": "alqasimifoundation.com",
+      "queued_at": "2026-12-21T08:48:18.644589+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/sheikh-saud-bin-saqr-al-qasimi-foundation-2027-research-grants-apply-for-funding-of-up-to-usd-136000-for-research-projects-worldwide/",
+      "summary_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı, BAE'de ve özellikle Ras Al Khaimah'ta yürütülecek, eğitim, sosyal politika ve toplumsal kalkınma odaklı akademik araştırma projeleri için dünya genelinden araştırmacılara hibe desteği sunmaktadır.",
+      "title_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "9378e793e51d": {
       "apply_link_id": 1,
       "apply_url": "https://www.giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
@@ -1602,6 +1680,34 @@
       "unclear_reason_tr": "Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir.",
       "visual_kind": "institution"
     },
+    "a38d206e4c11": {
+      "apply_link_id": 2,
+      "apply_url": "https://canadaspremiers.ca/youth-internship-program/",
+      "category": "staj",
+      "country_tr": "Kanada",
+      "deadline": "2027-02-18",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Yıllık 50.000 CAD maaş ve 3.000 CAD'a kadar taşınma desteği",
+      "highlights_tr": [
+        "Yıllık 50.000 CAD maaş imkanı",
+        "Ottawa'da tam zamanlı çalışma",
+        "Kanada genelinde seyahat fırsatları"
+      ],
+      "id": "a38d206e4c11",
+      "is_opportunity": true,
+      "message_id": 332,
+      "organization": "Council of the Federation Secretariat",
+      "organization_domain": "canadaspremiers.ca",
+      "queued_at": "2026-12-21T08:48:38.579551+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/council-of-the-federation-youth-internship-program-2027-2028-in-canada-earn-cad-50000-annually-and-gain-professional-experience-in-canadian-government-relations/",
+      "summary_tr": "Kanada'da hükümetler arası ilişkiler alanında yeni mezunlara yönelik, Ottawa merkezli, tam zamanlı ve ücretli bir staj programıdır.",
+      "title_tr": "Council of the Federation Gençlik Staj Programı 2027-2028",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
+      "visual_kind": "institution"
+    },
     "a608dbb346a4": {
       "apply_link_id": 3,
       "apply_url": "https://jobs.osce.org/employment-types/junior-professional-officer-programme",
@@ -1628,6 +1734,34 @@
       "title_tr": "OSCE Junior Professional Officer (JPO) Programı 2027-2029",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "a9c49110565f": {
+      "apply_link_id": 2,
+      "apply_url": "https://women-in-food-safety.mn.co/sign_up?from=https%3A%2F%2Fwomen-in-food-safety.mn.co%2Fusers%2Fonboarding%2Fchoose_plan%3Fplan_id%3D2141945%26prefer_signup%3Dtrue&plan_id=2141945",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Women in Food Safety is a professional networking and learning community designed to bring together women working in or interested in the food safety industry.",
+      "fee_required": true,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Gıda güvenliği alanında çalışan kadınlara özel",
+        "Sektörel ağ kurma ve mentorluk imkanı",
+        "Online atölyeler ve uzman masterclass serileri"
+      ],
+      "id": "a9c49110565f",
+      "is_opportunity": true,
+      "message_id": 333,
+      "organization": "Women in Food Safety",
+      "organization_domain": "",
+      "queued_at": "2026-12-21T08:48:46.518991+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/women-in-food-safety-join-a-global-community-of-female-professionals-build-industry-connections-and-advance-your-career/",
+      "summary_tr": "Gıda güvenliği sektöründeki kadın profesyoneller için ağ kurma, atölye çalışmaları ve eğitim içerikleri sunan küresel bir topluluktur.",
+      "title_tr": "Women in Food Safety Profesyonel Ağı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "visual_kind": "institution"
     },
     "ad65d040b45d": {
@@ -2398,37 +2532,6 @@
       "title_tr": "İstanbul CinéCollective Kapasite Geliştirme Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
-      "category": "egitim",
-      "country_tr": "Letonya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Erasmus+ kapsamında ücretsiz",
-      "highlights_tr": [
-        "İngilizce çalışma dili",
-        "Youthpass sertifikası verilecek",
-        "Konaklama ve eğitim ücretsiz"
-      ],
-      "id": "5551085692ac",
-      "image_queries": [
-        "Daugavpils Latvia city",
-        "Latvia university students",
-        "international youth exchange"
-      ],
-      "is_opportunity": true,
-      "organization": "Miromida",
-      "organization_domain": "",
-      "queued_at": "2026-12-09T00:41:05.126454+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/letonya-daugavpils-7-gun-erasmus-projesi/",
-      "summary_tr": "Letonya'nın Daugavpils şehrinde düzenlenecek olan InclusionPils Erasmus+ eğitim programı, sosyal kapsayıcılık üzerine saha deneyimi ve atölye çalışmaları sunuyor.",
-      "title_tr": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
@@ -5108,6 +5211,61 @@
       "title_tr": "Devlet Tiyatroları Genel Müdürlüğü 4/B Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.futurelearn.com/partners/york",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz erişim imkanı",
+      "highlights_tr": [
+        "Dünyanın her yerinden katılıma açık",
+        "2-4 hafta süren esnek programlar",
+        "43 farklı akademik ve profesyonel alan"
+      ],
+      "id": "c98472289726",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "University of York",
+      "organization_domain": "york.ac.uk",
+      "queued_at": "2026-12-21T08:47:51.055665+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/university-of-york-online-courses/",
+      "summary_tr": "University of York tarafından sunulan, yapay zeka, psikoloji ve mühendislik gibi çeşitli alanlarda 43 farklı kısa süreli online kursa dünyanın her yerinden katılım sağlanabilir.",
+      "title_tr": "University of York Online Kursları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "T.C. vatandaşlarına özel",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "1451eaa9872a",
+      "is_opportunity": true,
+      "organization": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
+      "organization_domain": "devletarsivleri.gov.tr",
+      "queued_at": "2026-12-21T08:48:12.422340+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+      "summary_tr": "Devlet Arşivleri Başkanlığı bünyesinde 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla gerçekleştirilmektedir.",
+      "title_tr": "Devlet Arşivleri Başkanlığı 4/B Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5230,6 +5388,12 @@
       "status": "rejected",
       "title": "Çukurova Kalkınma Ajansı’ndan 2026 Yılı Yönetim Danışmanlığı Teknik Destek Programı",
       "ts": "2026-11-17T13:16:08.691222+00:00"
+    },
+    "0427298d0f4a": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovatio",
+      "ts": "2026-12-21T08:47:44.759147+00:00"
     },
     "043d92636a09": {
       "reason": "",
@@ -5584,6 +5748,12 @@
       "status": "expired",
       "title": "TEV Avrupa Ülkeleri Yüksek Lisans Bursu",
       "ts": "2026-11-26T19:35:10.952893+00:00"
+    },
+    "1451eaa9872a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Devlet Arşivleri Başkanlığı 4/B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-21T08:48:12.422358+00:00"
     },
     "1477908f72ab": {
       "reason": "Türkiye'ye kapalı: Are you a young entrepreneur in the United Kingdom with a creative business idea or an existing product-based venture th",
@@ -7385,6 +7555,12 @@
       "title": "Humboldt Residency Programme 2027: Almanya'da Araştırma Programı",
       "ts": "2026-11-20T03:06:15.153380+00:00"
     },
+    "5e0cbefdbebc": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026/2)",
+      "ts": "2026-12-21T08:48:31.069916+00:00"
+    },
     "5e32908c65d7": {
       "reason": "Türkiye'ye kapalı: Eligible candidates must be African women scientists under the age of 45, hold a PhD in life sciences, and conduct resea",
       "status": "rejected",
@@ -7660,6 +7836,12 @@
       "status": "queued",
       "title": "Cambridge Amgen Scholars Programı 2027",
       "ts": "2026-12-20T22:19:20.837735+00:00"
+    },
+    "66f39631acfb": {
+      "reason": "Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir.",
+      "status": "pending",
+      "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Servi",
+      "ts": "2026-12-21T08:48:53.363408+00:00"
     },
     "66fc3cd15d4c": {
       "reason": "",
@@ -8579,6 +8761,12 @@
       "title": "İKA 2026 Anadoludakiler: Yerel Değerler Teknik Destek Programı",
       "ts": "2026-11-26T19:36:10.954704+00:00"
     },
+    "8db981b4ca3e": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Sheikh Saud bin Saqr Al Qasimi Foundation 2027 Research Grants: Apply for Funding of Up to USD 136,000 for Research Proj",
+      "ts": "2026-12-21T08:48:18.644607+00:00"
+    },
     "8dc95d30d1ab": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8855,6 +9043,12 @@
       "title": "Rockefeller University Yaz Araştırma Bursu (SURF) 2027",
       "ts": "2026-11-24T10:52:10.747974+00:00"
     },
+    "9a430ac6a8e5": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Kültür ve Turizm Bakanlığı Sürekli İşçi Personel Alımı Duyurusu",
+      "ts": "2026-12-21T08:48:24.809250+00:00"
+    },
     "9a8e734fb50b": {
       "reason": "Türkiye'ye kapalı: However, applicants must meet specific eligibility requirements relating to age, UK residence or education, permission t",
       "status": "rejected",
@@ -9035,6 +9229,12 @@
       "title": "UCLA Public Health Scholars Training Program 2027: $4,000 Stipend, Free Campus Housing and an 8-Week Public Health Inter",
       "ts": "2026-11-06T00:18:35.980172+00:00"
     },
+    "a2d9f963d0df": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Devlet Arşivleri Başkanlığı Sözleşmeli Personel Alımı Yapacak",
+      "ts": "2026-12-21T08:47:57.269893+00:00"
+    },
     "a3221c8aa044": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9052,6 +9252,12 @@
       "status": "queued",
       "title": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
       "ts": "2026-12-12T20:42:38.371063+00:00"
+    },
+    "a38d206e4c11": {
+      "reason": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
+      "status": "pending",
+      "title": "Council of the Federation Youth Internship Program 2027–2028 in Canada: Earn CAD $50,000 Annually and Gain Professional ",
+      "ts": "2026-12-21T08:48:38.579569+00:00"
     },
     "a3b28478b1b5": {
       "reason": "bekleme süresi doldu",
@@ -9184,6 +9390,12 @@
       "status": "rejected",
       "title": "Letonya , Liepaja : Kısa Dönem Erasmus+ Projesi",
       "ts": "2026-11-28T20:54:56.628090+00:00"
+    },
+    "a9c49110565f": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
+      "status": "pending",
+      "title": "Women in Food Safety: Join a Global Community of Female Professionals, Build Industry Connections, and Advance Your Care",
+      "ts": "2026-12-21T08:48:46.519009+00:00"
     },
     "aa5fec31c2f3": {
       "reason": "bekleme süresi doldu",
@@ -9886,6 +10098,12 @@
       "status": "queued",
       "title": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı",
       "ts": "2026-12-17T05:44:40.553178+00:00"
+    },
+    "c98472289726": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of York Online Kursları",
+      "ts": "2026-12-21T08:47:51.055682+00:00"
     },
     "c9b71da0c7f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11156,12 +11374,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "leadership peace summit morocco 2027",
-    "macaristan'da 12 günlük erasmus gençlik değişimi projesi",
-    "uzun dönem i nsan kaynakları stajyeri",
-    "uniqlo global management program 2027 japonya",
-    "ege sağlık vakfı 2026 2027 burs programı",
-    "sisterslab adıyaman yapay zeka ve algoritma eğitimi",
     "slovakya'da yapay zeka ve bt araçları eğitim kursu",
     "güçlü stk güçlü yapı semineri",
     "sdg 5 toplumsal cinsiyet eşitliği burs programı 2027",
@@ -11555,6 +11767,12 @@
     "tsl uluslararası öğrenci kompozisyon yarışması 2027",
     "devlet tiyatroları genel müdürlüğü 4 b sözleşmeli personel alımı",
     "rosalynn carter akıl sağlığı gazeteciliği bursu 2027 2028",
-    "plan international usa gençlik danışma kurulu 2027"
+    "plan international usa gençlik danışma kurulu 2027",
+    "university of york online kursları",
+    "devlet arşivleri başkanlığı 4 b sözleşmeli personel alımı",
+    "sheikh saud bin saqr al qasimi vakfı 2027 araştırma hibeleri",
+    "council of the federation gençlik staj programı 2027 2028",
+    "women in food safety profesyonel ağı",
+    "boston new urban mechanics yaz stajı programı 2027"
   ]
 }

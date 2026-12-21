@@ -1,13 +1,18 @@
-# Son çalışma (2026-12-21 04:59 TR)
+# Son çalışma (2026-12-21 11:47 TR)
 
-Kuyruk: 106 · Onay bekleyen: 33 · Hazırlanan: -
-Bulunan yeni ilan: 5 · Bu çalışmada işlenmesi planlanan: 5 · Raporlanan: 5
-Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 5 yeni / 10 kayıt · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 0 yeni / 10 kayıt · AB İlan: 0 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 0 yeni / 43 kayıt
+Kuyruk: 107 · Onay bekleyen: 37 · Hazırlanan: 5551085692ac
+Bulunan yeni ilan: 11 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 6 yeni / 10 kayıt · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 1 yeni / 10 kayıt · AB İlan: 2 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 44 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| hata | Opportunities For Youth | IIASA Young Scientists Summer Program (YSSP) 2027: Fully Funded Research Grants  | sayfa açılamadı (1/3): HTTPError |
-| elendi | Opportunities For Youth | European Commission Sport Supports Grant 2027: Apply for Up to €400,000 to Suppo | fırsat değil (haber/liste/reklam) |
-| elendi | Opportunities For Youth | Youth Leadership Program 2027: HeR Liberty, Digital Opportunity Trust and Master | Türkiye'ye kapalı: It will be implemented in four African countries: Côte d’Ivoire, Malawi, Zambia, Tanzania |
-| onayda | Opportunities For Youth | Rosalynn Carter Akıl Sağlığı Gazeteciliği Bursu 2027-2028 | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-03-01 · link: https://www.cartercenter.org/news/carter-center-opens-applications-for-the-2027-2028-rosalynn-carter-fellows-for-mental-health-journalism/ · görsel: kurum logosu aranacak (The Carter Center; stok foto yok) |
-| onayda | Opportunities For Youth | Plan International USA Gençlik Danışma Kurulu 2027 | Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir. · son tarih: 2027-01-08 · link: https://media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY · görsel: kurum logosu aranacak (Plan International USA; stok foto yok) |
+| elendi | Opportunities For Youth | DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to  | fırsat değil (haber/liste/reklam) |
+| kuyrukta | Opportunities Circle | University of York Online Kursları | kanıt: Applicants from all countries can explore these online courses. · son tarih: - · link: https://www.futurelearn.com/partners/york · görsel: kurum logosu aranacak (University of York; stok foto yok) |
+| elendi | AB İlan | Devlet Arşivleri Başkanlığı Sözleşmeli Personel Alımı Yapacak | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| kuyrukta | Kariyer Kapısı | Devlet Arşivleri Başkanlığı 4/B Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0 · görsel: kurum logosu aranacak (DEVLET ARŞİVLERİ BAŞKANLIĞI; stok foto yok) |
+| onayda | Opportunities For Youth | Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-03-15 · link: https://www.alqasimifoundation.com/grants · görsel: kurum logosu aranacak (Sheikh Saud bin Saqr Al Qasimi Foundation for Policy Research; stok foto yok) |
+| elendi | AB İlan | Kültür ve Turizm Bakanlığı Sürekli İşçi Personel Alımı Duyurusu | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| elendi | Kariyer Kapısı | TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026/2) | tekrar |
+| onayda | Opportunities For Youth | Council of the Federation Gençlik Staj Programı 2027-2028 | Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir. · son tarih: 2027-02-18 · link: https://canadaspremiers.ca/youth-internship-program/ · görsel: kurum logosu aranacak (Council of the Federation Secretariat; stok foto yok) |
+| onayda | Opportunities For Youth | Women in Food Safety Profesyonel Ağı | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var. · son tarih: - · link: https://women-in-food-safety.mn.co/sign_up?from=https%3A%2F%2Fwomen-in-food-safety.mn.co%2Fusers%2Fonboarding%2Fchoose_plan%3Fplan_id%3D2141945%26prefer_signup%3Dtrue&plan_id=2141945 · görsel: kurum logosu aranacak (Women in Food Safety; stok foto yok) |
+| onayda | Opportunities For Youth | Boston New Urban Mechanics Yaz Stajı Programı 2027 | Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir. · son tarih: 2027-01-18 · link: https://www.boston.gov/departments/new-urban-mechanics/summer-fellowship · görsel: kurum logosu aranacak (City of Boston; stok foto yok) |

@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
+    "category": "egitim",
+    "country_tr": "Letonya",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Erasmus+ kapsamında ücretsiz",
+    "highlights_tr": [
+      "İngilizce çalışma dili",
+      "Youthpass sertifikası verilecek",
+      "Konaklama ve eğitim ücretsiz"
+    ],
+    "id": "5551085692ac",
+    "image": "images/5551085692ac.jpg",
+    "organization": "Miromida",
+    "published_at": "2026-12-21T08:48:55.713536+00:00",
+    "summary_tr": "Letonya'nın Daugavpils şehrinde düzenlenecek olan InclusionPils Erasmus+ eğitim programı, sosyal kapsayıcılık üzerine saha deneyimi ve atölye çalışmaları sunuyor.",
+    "thumb": "images/t/5551085692ac.jpg",
+    "title_tr": "Letonya'da InclusionPils Erasmus+ Eğitim Programı"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
     "category": "is",
     "country_tr": "Türkiye",
