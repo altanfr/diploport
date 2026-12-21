@@ -639,7 +639,12 @@
     "alqasimifoundation.com/grants",
     "canadaspremiers.ca/youth-internship-program",
     "women-in-food-safety.mn.co/sign_up?from=https%3A%2F%2Fwomen-in-food-safety.mn.co%2Fusers%2Fonboarding%2Fchoose_plan%3Fplan_id%3D2141945%26prefer_signup%3Dtrue&plan_id=2141945",
-    "boston.gov/departments/new-urban-mechanics/summer-fellowship"
+    "boston.gov/departments/new-urban-mechanics/summer-fellowship",
+    "matsprogram.org/apply",
+    "docs.google.com/forms/d/e/1FAIpQLSeMAohx4praDFBahW-KqbGFnk3SibUT0L4_cKStNNlVekYb3w/viewform",
+    "youthall.com/en/efturkey/sales-marketing-intern_6",
+    "kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+    "stipendiumhungaricum.hu/apply"
   ],
   "outbox": [
     {
@@ -981,6 +986,16 @@
       "source": "Erasmusgram",
       "title": "Letonya'da InclusionPils Erasmus+ Eğitim Programı",
       "ts": "2026-12-21T08:48:55.778038+00:00"
+    },
+    {
+      "apply_url": "https://www.isdb.org/scholarships/scholarship-programs",
+      "attempts": 0,
+      "caption": "Islamic Development Bank Burs Programı 2027-2028\n\nİslam Kalkınma Bankası (IsDB), üye ülkelerden ve üye olmayan ülkelerdeki Müslüman topluluklardan öğrenciler için lisans, yüksek lisans, doktora ve doktora sonrası seviyelerinde tam burslu eğitim imkanı sunmaktadır.\n\n- Lisans, yüksek lisans ve doktora seviyeleri\n- Tam burslu (eğitim, yaşam ve ulaşım desteği)\n- Tıp, mühendislik ve teknoloji gibi çeşitli alanlar\n\nBaşvuru: https://www.isdb.org/scholarships/scholarship-programs\nTüm fırsatlar: https://diploport.dev/#5076bace92f0\n\n#diploport #fırsat #türkgençler #burs #yurtdışıburs #üniversiteöğrencisi",
+      "id": "5076bace92f0",
+      "photo_query": "logo: Islamic Development Bank (Vikipedi (en) sayfa logosu)",
+      "source": "Opportunities Circle",
+      "title": "Islamic Development Bank Burs Programı 2027-2028",
+      "ts": "2026-12-21T18:54:54.350358+00:00"
     }
   ],
   "pending": {
@@ -1501,39 +1516,6 @@
       "unclear_reason_tr": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "7dedb052dd3c": {
-      "apply_link_id": 2,
-      "apply_url": "https://apply.stipendiumhungaricum.hu/",
-      "category": "burs",
-      "country_tr": "Macaristan",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "Applicants must be citizens of an eligible Sending Partner country.",
-      "fee_required": false,
-      "funding_tr": "Tam burs, aylık harçlık, konaklama desteği ve sağlık sigortası",
-      "highlights_tr": [
-        "Tam eğitim ücreti muafiyeti",
-        "Aylık yaşam masrafı desteği",
-        "31 farklı üniversitede eğitim imkanı"
-      ],
-      "id": "7dedb052dd3c",
-      "image_queries": [
-        "Budapest university campus",
-        "Hungary university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "message_id": 250,
-      "organization": "Tempus Public Foundation",
-      "organization_domain": "stipendiumhungaricum.hu",
-      "queued_at": "2026-12-14T15:36:40.466665+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
-      "summary_tr": "Macaristan hükümeti tarafından sunulan Stipendium Hungaricum bursu, uluslararası öğrencilere Macar üniversitelerinde lisans, yüksek lisans ve doktora düzeyinde tam burslu eğitim imkanı sağlamaktadır.",
-      "title_tr": "Stipendium Hungaricum 2027/28 Macaristan Hükümet Bursu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Türkiye'nin 'Sending Partner' (gönderen ortak) ülkeler listesinde olup olmadığı metinde belirtilmemiştir.",
-      "visual_kind": "scene"
-    },
     "80f2989ea659": {
       "apply_link_id": 1,
       "apply_url": "https://candidatures-erasmusmundus.agroparistech.fr/inscription",
@@ -2010,34 +1992,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "fccbbf6b9cf5": {
-      "apply_link_id": 1,
-      "apply_url": "https://theogpd.org/gcs-2027/",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "2027-04-10",
-      "eligibility_evidence": "Applicants from all countries and nationalities are eligible.",
-      "fee_required": true,
-      "funding_tr": "Tam burslu (uçak bileti, konaklama ve yemekler dahil)",
-      "highlights_tr": [
-        "17-45 yaş arası başvuruya açık",
-        "Tam burslu (uçak, konaklama, yemek)",
-        "4 günlük uluslararası zirve programı"
-      ],
-      "id": "fccbbf6b9cf5",
-      "is_opportunity": true,
-      "message_id": 249,
-      "organization": "Organization for Global Policy & Dialogue",
-      "organization_domain": "theogpd.org",
-      "queued_at": "2026-12-14T15:34:43.241337+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/global-change-summit-2027-in-germany/",
-      "summary_tr": "Berlin'de düzenlenecek olan Global Change Summit 2027, dünya genelinden genç liderleri, öğrencileri ve profesyonelleri küresel sorunları tartışmak üzere bir araya getiren tam burslu bir zirvedir.",
-      "title_tr": "Global Change Summit 2027 - Berlin, Almanya",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
-    },
     "fd3ef70fb694": {
       "apply_link_id": 1,
       "apply_url": "https://springboardprize.org/",
@@ -2316,90 +2270,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://worldpressinstitute.org/fellowships/",
-      "category": "diger",
-      "country_tr": "ABD",
-      "deadline": "2027-02-15",
-      "eligibility_evidence": "Applicants can have any nationality.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (Ulaşım, konaklama ve günlük harcırah dahil)",
-      "highlights_tr": [
-        "En az 5 yıl tam zamanlı gazetecilik deneyimi şartı",
-        "İleri düzeyde İngilizce yeterliliği gereklidir",
-        "Ulaşım, konaklama ve günlük harcırah karşılanır"
-      ],
-      "id": "32b0c48dfab8",
-      "image_queries": [
-        "USA newsroom journalism",
-        "USA media office",
-        "journalists working office"
-      ],
-      "is_opportunity": true,
-      "organization": "World Press Institute",
-      "organization_domain": "worldpressinstitute.org",
-      "queued_at": "2026-12-07T11:27:41.822543+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/world-press-institute-fellowship/",
-      "summary_tr": "World Press Institute tarafından düzenlenen bu program, ABD dışındaki ülkelerde çalışan gazetecilere ABD'deki medya kuruluşlarını ve gazetecilik uygulamalarını yerinde inceleme fırsatı sunan tam burslu bir programdır.",
-      "title_tr": "World Press Institute 2027 Gazetecilik Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "2027-03-30",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ücretli staj",
-      "highlights_tr": [
-        "6 haftalık tasarım stajı",
-        "İstanbul lokasyonlu",
-        "Figma ve tasarım araçları deneyimi"
-      ],
-      "id": "f02d24d8c4b0",
-      "is_opportunity": true,
-      "organization": "Commencis",
-      "organization_domain": "commencis.com",
-      "queued_at": "2026-12-07T11:29:33.155372+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52/",
-      "summary_tr": "İstanbul'da gerçekleşecek 6 haftalık tasarım odaklı yaz stajı programı. Katılımcılar gerçek projelerde yer alacak, mentorluk desteği alacak ve tasarım süreçlerini deneyimleyecekler.",
-      "title_tr": "Commencis Future Commencer Yaz Stajı Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel alımı"
-      ],
-      "icon": "landmark",
-      "id": "f94317b787de",
-      "is_opportunity": true,
-      "organization": "ANKARA KALKINMA AJANSI",
-      "organization_domain": "ankaraka.org.tr",
-      "queued_at": "2026-12-07T11:29:59.140929+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
-      "summary_tr": "Ankara Kalkınma Ajansı tarafından sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
-      "title_tr": "Ankara Kalkınma Ajansı Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_alerted": true,
-      "visual_kind": "institution"
-    },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
       "category": "is",
@@ -2780,33 +2650,6 @@
       "title_tr": "İspanya'da Kısa Dönem ESC Gönüllülük Projesi",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.isdb.org/scholarships/scholarship-programs",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "Applicants must be citizens of an IsDB member country or belong to a Muslim community in a non-member country, depending on the scholarship programme.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, aylık ödenek, sağlık ve ulaşım)",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Tam burslu (eğitim, yaşam ve ulaşım desteği)",
-        "Tıp, mühendislik ve teknoloji gibi çeşitli alanlar"
-      ],
-      "id": "5076bace92f0",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Islamic Development Bank",
-      "organization_domain": "isdb.org",
-      "queued_at": "2026-12-10T04:05:50.543916+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/islamic-development-bank-scholarship/",
-      "summary_tr": "İslam Kalkınma Bankası (IsDB), üye ülkelerden ve üye olmayan ülkelerdeki Müslüman topluluklardan öğrenciler için lisans, yüksek lisans, doktora ve doktora sonrası seviyelerinde tam burslu eğitim imkanı sunmaktadır.",
-      "title_tr": "Islamic Development Bank Burs Programı 2027-2028",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
@@ -5266,6 +5109,166 @@
       "title_tr": "Devlet Arşivleri Başkanlığı 4/B Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.matsprogram.org/apply",
+      "category": "hibe",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "The MATS Summer 2027 Research Fellowship is open to applicants from all countries.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "Yapay zeka alanında araştırma fırsatı",
+        "Aylık 6.400$ burs ve konaklama",
+        "Tüm ülkelerden başvuru kabul ediliyor"
+      ],
+      "id": "4bc8fdd867f0",
+      "image_queries": [
+        "Berkeley California campus",
+        "USA university students",
+        "research lab"
+      ],
+      "is_opportunity": true,
+      "organization": "Machine Learning Alignment & Theory Scholars (MATS)",
+      "organization_domain": "matsprogram.org",
+      "queued_at": "2026-12-21T18:53:45.761531+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/mats-summer-2027-fellowship/",
+      "summary_tr": "MATS, yapay zeka güvenliği, uyum, güvenlik ve yönetişim üzerine uluslararası bir araştırma bursu sunuyor. Burs, ABD ve İngiltere'de gerçekleşecek ve 12 hafta sürecek.",
+      "title_tr": "MATS 2027 ABD Araştırma Bursu (Tam Burslu)",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeMAohx4praDFBahW-KqbGFnk3SibUT0L4_cKStNNlVekYb3w/viewform",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "STK'lar ve engelli hakları odaklı",
+        "İklim politikaları ve müzakereleri",
+        "23-24 Aralık 2026'da İzmir'de"
+      ],
+      "id": "59578c430b17",
+      "image_queries": [
+        "Izmir Turkey city",
+        "Turkey climate activism",
+        "people discussing policy"
+      ],
+      "is_opportunity": true,
+      "organization": "İzmir Kent Konseyi Engelli Meclisi",
+      "organization_domain": "",
+      "queued_at": "2026-12-21T18:54:06.060091+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/davetlisiniz-engellilik-alaninda-calisan-sivil-toplum-kuruluslari-icin-iklim-muzakerelerine-katilim-kapasitesi-gelistirme-calismasi/",
+      "summary_tr": "İzmir Kent Konseyi Engelli Meclisi, engellilik alanında çalışan STK'lar için iklim müzakerelerine katılım kapasitesi geliştirme çalışması düzenliyor. Etkinlik 23-24 Aralık 2026 tarihlerinde İzmir'de gerçekleşecek.",
+      "title_tr": "Engellilik STK'ları için İklim Müzakereleri Kapasite Geliştirme Çalışması",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.youthall.com/en/efturkey/sales-marketing-intern_6/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Gerçek projelerde sorumluluk",
+        "Birebir mentorluk",
+        "İstanbul ofisinde staj"
+      ],
+      "id": "760a8cb4ae6b",
+      "image_queries": [
+        "Istanbul city view",
+        "Turkey office work",
+        "business internship"
+      ],
+      "is_opportunity": true,
+      "organization": "EF Education First",
+      "organization_domain": "ef.com.tr",
+      "queued_at": "2026-12-21T18:54:12.679805+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/en/efturkey/sales-marketing-intern_6/",
+      "summary_tr": "EF Education First'in İstanbul ofisinde, 3. ve 4. sınıf öğrencileri ile yeni mezunlara yönelik Satış & Pazarlama stajyeri pozisyonu. Staj süresi 1-3 ay arasında esnek başlangıçlıdır.",
+      "title_tr": "Satış & Pazarlama Stajyeri",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 0,
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşı olmak",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sürekli işçi alımı"
+      ],
+      "icon": "landmark",
+      "id": "91c8961b0043",
+      "image_queries": [
+        "Turkish coast guard building",
+        "Turkey government institution",
+        "government office interior"
+      ],
+      "is_opportunity": true,
+      "organization": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "",
+      "queued_at": "2026-12-21T18:54:28.045053+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+      "summary_tr": "Kıyı Emniyeti Genel Müdürlüğü, Kariyer Kapısı üzerinden 12 kişilik sürekli işçi alımı yapacaktır. Başvuru şartları ve son başvuru tarihi Kariyer Kapısı'nda belirtilmiştir.",
+      "title_tr": "Kıyı Emniyeti Genel Müdürlüğü Personel Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://stipendiumhungaricum.hu/apply/",
+      "category": "burs",
+      "country_tr": "Macaristan",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "International students from eligible countries can apply (except EU/EE nationals).",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "Tam burslu eğitim ve yaşam masrafları",
+        "Lisans, Yüksek Lisans ve Doktora programları",
+        "Son başvuru tarihi: 15 Ocak 2027"
+      ],
+      "id": "92633c054a71",
+      "image_queries": [
+        "Pecs Hungary university campus",
+        "Hungary university students",
+        "students studying abroad"
+      ],
+      "is_opportunity": true,
+      "organization": "University of Pecs",
+      "organization_domain": "pte.hu",
+      "queued_at": "2026-12-21T18:54:46.378084+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
+      "summary_tr": "Macaristan'daki Pecs Üniversitesi'nde lisans, yüksek lisans ve doktora programları için uluslararası öğrencilere yönelik tam burslu Stipendium Hungaricum Burs Programı 2027. Başvurular 15 Ocak 2027'ye kadar kabul ediliyor.",
+      "title_tr": "University of Pecs Burs Programu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -5725,6 +5728,12 @@
       "title": "AFAD Afet ve Acil Durum Yönetimi Denetçi Yardımcısı Alımı Yapacak",
       "ts": "2026-11-16T11:05:12.998686+00:00"
     },
+    "130d9135343b": {
+      "reason": "Türkiye'ye kapalı: African professionals working in conservation, wildlife protection, environmental management, biodiversity research and ",
+      "status": "rejected",
+      "title": "AWF–Wall Fellowships 2027: Three Leadership, Geospatial and Environmental Policy Fellowships for Young African Professio",
+      "ts": "2026-12-21T18:54:40.023465+00:00"
+    },
     "135d31f75b1f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6169,6 +6178,12 @@
       "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
       "ts": "2026-12-07T11:32:09.292998+00:00"
     },
+    "24ab5ea3e8a8": {
+      "reason": "Türkiye'ye kapalı: The Local Leads opportunity described in the announcement is specifically intended for OpenAI Forum members across the U",
+      "status": "rejected",
+      "title": "OpenAI Forum Local Leads 2027: Volunteer Opportunity to Bring AI Conversations to Communities Across the United States",
+      "ts": "2026-12-21T18:53:53.225785+00:00"
+    },
     "255b1a20120d": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6464,10 +6479,10 @@
       "ts": "2026-11-20T11:36:07.929012+00:00"
     },
     "32b0c48dfab8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "World Press Institute 2027 Gazetecilik Bursu",
-      "ts": "2026-12-07T11:27:41.822566+00:00"
+      "ts": "2026-12-21T18:52:58.169327+00:00"
     },
     "32c288aa71d3": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
@@ -7141,6 +7156,12 @@
       "title": "Ashton Araştırma Bursu 2027",
       "ts": "2026-12-18T16:12:21.821636+00:00"
     },
+    "4bc8fdd867f0": {
+      "reason": "",
+      "status": "queued",
+      "title": "MATS 2027 ABD Araştırma Bursu (Tam Burslu)",
+      "ts": "2026-12-21T18:53:45.761555+00:00"
+    },
     "4bd1aa8ef5ce": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -7465,6 +7486,12 @@
       "title": "UK Youth: Youth Sector Development Partnership Manager",
       "ts": "2026-11-22T21:44:30.248354+00:00"
     },
+    "59578c430b17": {
+      "reason": "",
+      "status": "queued",
+      "title": "Engellilik STK'ları için İklim Müzakereleri Kapasite Geliştirme Çalışması",
+      "ts": "2026-12-21T18:54:06.060105+00:00"
+    },
     "597559930cd7": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7729,6 +7756,12 @@
       "title": "Central Bank of Kenya Internship Program 2026: Apply for a One-Year Banking and Financial Sector Internship",
       "ts": "2026-11-25T04:54:28.261022+00:00"
     },
+    "63a621c26b07": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "University of Rochester Summer Program 2027 in USA",
+      "ts": "2026-12-21T18:53:59.279853+00:00"
+    },
     "63cb7dfd1d1b": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7915,6 +7948,12 @@
       "title": "UNITAR 2026 Dönemi Staj Programları",
       "ts": "2026-11-28T03:52:45.269947+00:00"
     },
+    "699c968a054f": {
+      "reason": "Türkiye'ye kapalı: United States Social Security number",
+      "status": "rejected",
+      "title": "Sojourners Fellowship Program 2027–2028 in the USA: Fully Funded Fellowship Offering $700 Monthly Stipend, Free Accommod",
+      "ts": "2026-12-21T18:54:51.837843+00:00"
+    },
     "69ae4f68838d": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7932,6 +7971,12 @@
       "status": "expired",
       "title": "Goldman Sachs 10000 Kadın Online Programı 2027",
       "ts": "2026-12-10T04:04:45.998288+00:00"
+    },
+    "69fac25bf11f": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "OHCHR Minorities Fellowship 2027 in Switzerland (Fully Funded)",
+      "ts": "2026-12-21T18:54:34.141487+00:00"
     },
     "6a515b959674": {
       "reason": "",
@@ -8143,6 +8188,12 @@
       "title": "ÜNİDES 8. Dönem Proje Destek Programı",
       "ts": "2026-12-18T21:07:47.868502+00:00"
     },
+    "760a8cb4ae6b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Satış & Pazarlama Stajyeri",
+      "ts": "2026-12-21T18:54:12.679818+00:00"
+    },
     "76d234630269": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -8294,10 +8345,10 @@
       "ts": "2026-12-08T13:07:47.114625+00:00"
     },
     "7dedb052dd3c": {
-      "reason": "Türkiye'nin 'Sending Partner' (gönderen ortak) ülkeler listesinde olup olmadığı metinde belirtilmemiştir.",
-      "status": "pending",
-      "title": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
-      "ts": "2026-12-14T15:36:40.466681+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Stipendium Hungaricum 2027/28 Macaristan Hükümet Bursu",
+      "ts": "2026-12-21T18:52:58.169546+00:00"
     },
     "7df3040c08dd": {
       "reason": "",
@@ -8869,6 +8920,12 @@
       "title": "Commonwealth Study Conferences 2027",
       "ts": "2026-11-28T12:55:36.401248+00:00"
     },
+    "91c8961b0043": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kıyı Emniyeti Genel Müdürlüğü Personel Alımı",
+      "ts": "2026-12-21T18:54:28.045069+00:00"
+    },
     "91ce4022bba5": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8892,6 +8949,12 @@
       "status": "expired",
       "title": "ETH Zurich Yaz Araştırma Bursu ve Staj Programı 2027",
       "ts": "2026-12-05T01:45:50.331153+00:00"
+    },
+    "92633c054a71": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of Pecs Burs Programu 2027",
+      "ts": "2026-12-21T18:54:46.378099+00:00"
     },
     "92ad70fc0afc": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11018,10 +11081,10 @@
       "ts": "2026-12-11T10:09:31.289495+00:00"
     },
     "f02d24d8c4b0": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Commencis Future Commencer Yaz Stajı Programı",
-      "ts": "2026-12-07T11:29:33.155395+00:00"
+      "ts": "2026-12-21T18:52:58.169340+00:00"
     },
     "f0aef4d3310d": {
       "reason": "",
@@ -11192,10 +11255,10 @@
       "ts": "2026-11-26T19:35:10.953206+00:00"
     },
     "f94317b787de": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Ankara Kalkınma Ajansı Personel Alımı",
-      "ts": "2026-12-07T11:29:59.140951+00:00"
+      "ts": "2026-12-21T18:52:58.169346+00:00"
     },
     "f969288f4d9b": {
       "reason": "son başvuru geçti",
@@ -11282,10 +11345,10 @@
       "ts": "2026-12-04T09:56:59.402646+00:00"
     },
     "fccbbf6b9cf5": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "Global Change Summit 2027 in Germany | Fully Funded",
-      "ts": "2026-12-14T15:34:43.241353+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Global Change Summit 2027 - Berlin, Almanya",
+      "ts": "2026-12-21T18:52:58.169568+00:00"
     },
     "fcd078c82efe": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11374,11 +11437,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "slovakya'da yapay zeka ve bt araçları eğitim kursu",
-    "güçlü stk güçlü yapı semineri",
-    "sdg 5 toplumsal cinsiyet eşitliği burs programı 2027",
-    "aiesec scale up tunus gönüllülük projesi",
-    "almanya'da 8 günlük erasmus gençlik değişimi projesi",
     "yenching academy 2027 yüksek lisans bursu",
     "chatham house araştırma görevlisi pozisyonu",
     "lego foundation strateji departmanı öğrenci çalışanı",
@@ -11773,6 +11831,11 @@
     "sheikh saud bin saqr al qasimi vakfı 2027 araştırma hibeleri",
     "council of the federation gençlik staj programı 2027 2028",
     "women in food safety profesyonel ağı",
-    "boston new urban mechanics yaz stajı programı 2027"
+    "boston new urban mechanics yaz stajı programı 2027",
+    "mats 2027 abd araştırma bursu tam burslu",
+    "engellilik stk'ları için i klim müzakereleri kapasite geliştirme çalışması",
+    "satış pazarlama stajyeri",
+    "kıyı emniyeti genel müdürlüğü personel alımı",
+    "university of pecs burs programu 2027"
   ]
 }

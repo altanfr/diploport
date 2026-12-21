@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.isdb.org/scholarships/scholarship-programs",
+    "category": "burs",
+    "country_tr": "Çok ülkeli",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Tam burs (öğrenim ücreti, aylık ödenek, sağlık ve ulaşım)",
+    "highlights_tr": [
+      "Lisans, yüksek lisans ve doktora seviyeleri",
+      "Tam burslu (eğitim, yaşam ve ulaşım desteği)",
+      "Tıp, mühendislik ve teknoloji gibi çeşitli alanlar"
+    ],
+    "id": "5076bace92f0",
+    "image": "images/5076bace92f0.jpg",
+    "organization": "Islamic Development Bank",
+    "published_at": "2026-12-21T18:54:54.320197+00:00",
+    "summary_tr": "İslam Kalkınma Bankası (IsDB), üye ülkelerden ve üye olmayan ülkelerdeki Müslüman topluluklardan öğrenciler için lisans, yüksek lisans, doktora ve doktora sonrası seviyelerinde tam burslu eğitim imkanı sunmaktadır.",
+    "thumb": "images/t/5076bace92f0.jpg",
+    "title_tr": "Islamic Development Bank Burs Programı 2027-2028"
+  },
+  {
     "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScMJZEcp3QOlQXTfZGYxwjg5aDRX2lQX8-_7pVS4voK3BPUfA/viewform?usp=send_form",
     "category": "egitim",
     "country_tr": "Letonya",
