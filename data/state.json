@@ -649,7 +649,13 @@
     "saints-cdt.ai/apply-for-a-studentship",
     "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA",
     "gradapp.nus.edu.sg/portal/app_manage",
-    "kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9"
+    "kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+    "internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027",
+    "portal.matsprogram.org/sign-in?returnTo=%2Fapply%2Fsummer-2027",
+    "youth.europa.eu/solidarity/opportunity/33008_en",
+    "studyinjapan.go.jp/en/smap-stopj-applications-teacher.html",
+    "abdigm.meb.gov.tr/www/macaristan-hukmeti-bursu-duyurusu-2027-2028/icerik/2927/tr",
+    "yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html"
   ],
   "outbox": [
     {
@@ -1011,6 +1017,16 @@
       "source": "Youthall",
       "title": "Nevada Kampüs Elçiliği Programı",
       "ts": "2026-12-22T08:48:32.444829+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+      "attempts": 0,
+      "caption": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı\n\nSivas Bilim ve Teknoloji Üniversitesi Rektörlüğü tarafından yayımlanan sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c\nTüm fırsatlar: https://diploport.dev/#b7aa7462e831\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "b7aa7462e831",
+      "photo_query": "logo: www.sivas.edu.tr (web sitesi (www.sivas.edu.tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-22T16:42:45.639056+00:00"
     }
   ],
   "pending": {
@@ -1414,35 +1430,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
-    },
-    "47286e9c7005": {
-      "apply_link_id": 1,
-      "apply_url": "https://learning.intracen.org/course/info.php?id=146",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "The courses are offered in different languages, including English, French, and Persian. This provides learning opportunities for participants with different language preferences and professional backgrounds.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Tamamen online ve ücretsiz eğitim",
-        "Yaklaşık 2 haftalık kısa süreli programlar",
-        "Başarı durumunda elektronik sertifika imkanı"
-      ],
-      "id": "47286e9c7005",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 253,
-      "organization": "International Trade Centre",
-      "organization_domain": "intracen.org",
-      "queued_at": "2026-12-15T12:39:06.879267+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/15/free-online-business-and-trade-courses-by-the-international-trade-centre-itc-supply-chain-management-business-planning-innovation-and-more/",
-      "summary_tr": "International Trade Centre (ITC) tarafından sunulan; tedarik zinciri yönetimi, iş planlama ve inovasyon gibi konularda ücretsiz, sertifikalı online eğitim programları.",
-      "title_tr": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
     },
     "5281f1506970": {
       "apply_link_id": 2,
@@ -1877,6 +1864,39 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
+    "d585474df3aa": {
+      "apply_link_id": 1,
+      "apply_url": "https://internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027/",
+      "category": "gonulluluk",
+      "country_tr": "Azerbaycan",
+      "deadline": "2027-03-15",
+      "eligibility_evidence": "Open to applicants from all nationalities.",
+      "fee_required": true,
+      "funding_tr": "Tam burslu (uçak bileti, konaklama, yemek dahil)",
+      "highlights_tr": [
+        "16-45 yaş arası herkes başvurabilir",
+        "5 günlük tam kapsamlı program",
+        "İngilizce dil sertifikası gerekmiyor"
+      ],
+      "id": "d585474df3aa",
+      "image_queries": [
+        "Baku Azerbaijan city",
+        "Azerbaijan cultural exchange",
+        "international youth volunteers"
+      ],
+      "is_opportunity": true,
+      "message_id": 346,
+      "organization": "International Volunteer Fellowship",
+      "organization_domain": "internationalvolunteerfellowship.org",
+      "queued_at": "2026-12-22T16:41:25.311773+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
+      "summary_tr": "Bakü'de gerçekleşecek 5 günlük uluslararası gönüllülük ve liderlik programı. Öğrenciler, mezunlar ve genç profesyoneller için kültürlerarası değişim ve kişisel gelişim fırsatı sunar.",
+      "title_tr": "International Volunteer Fellowship 2027 - Azerbaycan",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
+    },
     "d8bc1c1c2f37": {
       "apply_link_id": 2,
       "apply_url": "https://www.bdsy.org/program",
@@ -2307,111 +2327,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://www.isdb.org/scholarships",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "ISDB Member Countries: Afghanistan, Albania, Algeria, Azerbaijan, Bahrain, Bangladesh, Benin, Brunei Darussalam, Burkina Faso, Cameroon, Chad, Comoros, Cote d’Ivoire, Djibouti, Egypt, Gabon, Gambia, Guinea, Guinea-Bissau, Guyana, Indonesia, Iran, Iraq, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lebanon, Libya, Malaysia, Maldives, Mali, Mauritania, Morocco, Mozambique, Niger, Nigeria, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Senegal, Sierra Leone, Somalia, Sudan, Suriname, Syria, Tajikistan, Togo, Tunisia, Turkey, Turkmenistan, Uganda, United Arab Emirates, Uzbekistan, Yemen.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (öğrenim ücreti, konaklama, uçak bileti, aylık burs, kitap/giyim ve sağlık ödeneği)",
-      "highlights_tr": [
-        "Lisans, yüksek lisans, doktora ve doktora sonrası",
-        "Tam burslu (eğitim, yaşam, seyahat masrafları dahil)",
-        "Başvuru ücreti bulunmamaktadır"
-      ],
-      "id": "d02680d2b854",
-      "is_opportunity": true,
-      "organization": "Islamic Development Bank",
-      "organization_domain": "isdb.org",
-      "queued_at": "2026-12-08T13:11:08.105913+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
-      "summary_tr": "İslam Kalkınma Bankası (IsDB), üye ülkelerden öğrencilere lisans, yüksek lisans, doktora ve doktora sonrası seviyelerinde tam burslu eğitim imkanı sunmaktadır.",
-      "title_tr": "Islamic Development Bank (IsDB) 2027 Burs Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://istanbulphotoawards.com/competitor",
-      "category": "yarisma",
-      "country_tr": "Online",
-      "deadline": "2027-01-28",
-      "eligibility_evidence": "The Istanbul Photo Awards are free to enter and are open to professional photographers from around the world.",
-      "fee_required": false,
-      "funding_tr": "Nakit ödüller",
-      "highlights_tr": [
-        "Profesyonel fotoğrafçılara açık",
-        "Katılım ücretsiz",
-        "Kategorilere göre nakit ödüller"
-      ],
-      "id": "7df3040c08dd",
-      "is_opportunity": true,
-      "organization": "Anadolu Ajansı",
-      "organization_domain": "aa.com.tr",
-      "queued_at": "2026-12-08T13:12:04.224826+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/istanbul-photo-awards/",
-      "summary_tr": "Anadolu Ajansı tarafından düzenlenen, dünya genelindeki profesyonel fotoğrafçıların katılımına açık, haber fotoğrafçılığı odaklı uluslararası bir yarışmadır.",
-      "title_tr": "Istanbul Photo Awards 2027 Fotoğraf Yarışması",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://beykozkundura.com/",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-10",
-      "eligibility_evidence": "Türkiye, İran, Gürcistan, Azerbaycan ve Ermenistan vatandaşı yönetmenler başvurabilir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "İlk veya ikinci uzun metraj film projesi şartı",
-        "8-13 Nisan 2027 tarihleri arasında",
-        "Türkiye ve çevre ülkelerden yönetmenlere açık"
-      ],
-      "id": "3b8cfa5449d8",
-      "is_opportunity": true,
-      "organization": "Beykoz Kundura",
-      "organization_domain": "beykozkundura.com",
-      "queued_at": "2026-12-08T13:12:13.174172+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/istanbul-cinecollective-basvurulari-basladi/",
-      "summary_tr": "İstanbul CinéCollective, ilk veya ikinci uzun metraj filmi üzerinde çalışan yönetmenlere yönelik, Beykoz Kundura'da gerçekleşecek uluslararası bir kapasite geliştirme programıdır.",
-      "title_tr": "İstanbul CinéCollective Kapasite Geliştirme Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "b7aa7462e831",
-      "is_opportunity": true,
-      "organization": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "sivas.edu.tr",
-      "queued_at": "2026-12-09T00:41:38.851674+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
-      "summary_tr": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü tarafından yayımlanan sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://kariyer.baykartech.com/tr/staj/",
@@ -5283,6 +5198,142 @@
       "title_tr": "T.C. Sağlık Bakanlığı Sürekli İşçi Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://portal.matsprogram.org/sign-in?returnTo=%2Fapply%2Fsummer-2027",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "Applicants from different academic and professional backgrounds are welcome to apply, including biochemistry, mathematics, computer science, machine learning, and public policy.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (aylık 6.400$ stipend, konaklama, seyahat ve vize desteği)",
+      "highlights_tr": [
+        "Aylık 6.400$ stipend ve ücretsiz konaklama",
+        "Yapay zeka güvenliği üzerine 6 farklı araştırma alanı",
+        "Lisans, lisansüstü ve profesyonellere açık"
+      ],
+      "id": "01e89ea30114",
+      "is_opportunity": true,
+      "organization": "MATS",
+      "organization_domain": "matsprogram.org",
+      "queued_at": "2026-12-22T16:41:41.721985+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/mats-summer-fellowship-in-usa/",
+      "summary_tr": "MATS Yaz 2027 programı, yapay zeka güvenliği ve riskleri üzerine araştırma yapmak isteyen lisans, lisansüstü öğrencileri ve profesyoneller için ABD'de tam kapsamlı bir araştırma bursu sunmaktadır.",
+      "title_tr": "MATS Yaz 2027 Yapay Zeka Araştırma Bursu (ABD)",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/33008_en",
+      "category": "gonulluluk",
+      "country_tr": "Yunanistan",
+      "deadline": "2027-05-15",
+      "eligibility_evidence": "Türkiye’den gençlerin de başvurabileceği proje kapsamında 6 gönüllü bir araya gelecek.",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek desteği ve cep harçlığı karşılanır",
+      "highlights_tr": [
+        "Selanik'te 1 Haziran - 10 Temmuz 2027 tarihleri arasında",
+        "Konaklama, yemek ve cep harçlığı desteği sağlanıyor",
+        "Engelli gençlerle çalışma ve sosyal ekonomi odaklı"
+      ],
+      "id": "e36ac2c28f55",
+      "image_queries": [
+        "Thessaloniki Greece city",
+        "Greece youth volunteers",
+        "volunteers working together"
+      ],
+      "is_opportunity": true,
+      "organization": "Epomeni Stasi",
+      "organization_domain": "",
+      "queued_at": "2026-12-22T16:41:48.059815+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/katilimci-cagrisi-yunanistanda-esc-gonulluluk-projesi/",
+      "summary_tr": "Yunanistan'ın Selanik kentinde engelli gençlerin sosyal hayata katılımını desteklemek amacıyla düzenlenecek ESC gönüllülük projesi için başvurular başladı.",
+      "title_tr": "Yunanistan’da ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-teacher.html",
+      "category": "burs",
+      "country_tr": "Japonya",
+      "deadline": "",
+      "eligibility_evidence": "Applicants must be nationals of a country that has diplomatic relations with Japan.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (uçak bileti, aylık ödenek, okul ücreti)",
+      "highlights_tr": [
+        "1992 ve sonrası doğumlu olma şartı",
+        "En az 5 yıl öğretmenlik deneyimi",
+        "Aylık 143.000 Yen burs desteği"
+      ],
+      "id": "41724e73b6d7",
+      "is_opportunity": true,
+      "organization": "Ministry of Education, Culture, Sports, Science, and Technology (MEXT)",
+      "organization_domain": "mext.go.jp",
+      "queued_at": "2026-12-22T16:42:03.845885+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/mext-teachers-training-student-scholarship-in-japan/",
+      "summary_tr": "Japonya Hükümeti tarafından sunulan bu program, ilk ve ortaöğretim öğretmenlerinin Japon üniversitelerinde eğitim ve araştırma yapmalarını sağlayan tam burslu bir öğretmen eğitimi programıdır.",
+      "title_tr": "MEXT Öğretmen Eğitimi Burs Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://abdigm.meb.gov.tr/www/macaristan-hukmeti-bursu-duyurusu-2027-2028/icerik/2927/tr",
+      "category": "burs",
+      "country_tr": "Macaristan",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmayan adayların başvuruları dikkate alınmayacaktır.",
+      "fee_required": false,
+      "funding_tr": "Tam burs",
+      "highlights_tr": [
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "Toplam 200 kişilik burs kontenjanı",
+        "18 yaşını doldurmuş olma şartı"
+      ],
+      "id": "895d62087ec2",
+      "is_opportunity": true,
+      "organization": "T.C. Milli Eğitim Bakanlığı",
+      "organization_domain": "meb.gov.tr",
+      "queued_at": "2026-12-22T16:42:32.124690+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/macaristan-hukumet-bursu-icin-basvurular-acildi/",
+      "summary_tr": "Macaristan Hükûmeti tarafından lisans, yüksek lisans, doktora ve araştırma seviyelerinde toplam 200 kişilik burs programı başvuruları başlamıştır.",
+      "title_tr": "Macaristan Hükûmet Bursu 2027-2028",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-28",
+      "eligibility_evidence": "Yabancı uyruklu adaylar tercih yapamayacaktır.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı istihdam",
+      "highlights_tr": [
+        "18-40 yaş aralığı",
+        "İŞKUR üzerinden başvuru",
+        "Türkiye genelinde istihdam"
+      ],
+      "id": "c01cceb1ddb5",
+      "is_opportunity": true,
+      "organization": "T.C. Sağlık Bakanlığı",
+      "organization_domain": "saglik.gov.tr",
+      "queued_at": "2026-12-22T16:42:39.178468+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/saglik-bakanligi-8-939-surekli-isci-alimi-duyurusu/",
+      "summary_tr": "T.C. Sağlık Bakanlığı, taşra teşkilatında görevlendirilmek üzere 8.939 sürekli işçi alımı yapacağını duyurdu. Başvurular İŞKUR üzerinden online olarak gerçekleştirilecektir.",
+      "title_tr": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5321,6 +5372,12 @@
       "status": "expired",
       "title": "Rekabet Kurumu Rekabet Uzman Yardımcılığı Giriş Sınavı",
       "ts": "2026-12-09T00:40:40.821727+00:00"
+    },
+    "01e89ea30114": {
+      "reason": "",
+      "status": "queued",
+      "title": "MATS Yaz 2027 Yapay Zeka Araştırma Bursu (ABD)",
+      "ts": "2026-12-22T16:41:41.722012+00:00"
     },
     "01f8891e9b75": {
       "reason": "bekleme süresi doldu",
@@ -6715,10 +6772,10 @@
       "ts": "2026-12-22T01:22:28.921339+00:00"
     },
     "3b8cfa5449d8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İstanbul CinéCollective Kapasite Geliştirme Programı",
-      "ts": "2026-12-08T13:12:13.174191+00:00"
+      "ts": "2026-12-22T16:41:04.873176+00:00"
     },
     "3ba044acba21": {
       "reason": "",
@@ -6869,6 +6926,12 @@
       "status": "expired",
       "title": "University of Tokyo Yaz Stajı (UTSIP Kashiwa) 2027",
       "ts": "2026-11-20T20:04:55.177989+00:00"
+    },
+    "41724e73b6d7": {
+      "reason": "",
+      "status": "queued",
+      "title": "MEXT Öğretmen Eğitimi Burs Programı 2027",
+      "ts": "2026-12-22T16:42:03.845912+00:00"
     },
     "41e162b6e868": {
       "reason": "bekleme süresi doldu",
@@ -7021,10 +7084,10 @@
       "ts": "2026-12-08T13:11:45.093447+00:00"
     },
     "47286e9c7005": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Free Online Business and Trade Courses by the International Trade Centre (ITC): Supply Chain Management, Business Planni",
-      "ts": "2026-12-15T12:39:06.879283+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
+      "ts": "2026-12-22T16:41:04.873677+00:00"
     },
     "473e94252169": {
       "reason": "",
@@ -8389,10 +8452,10 @@
       "ts": "2026-12-21T18:52:58.169546+00:00"
     },
     "7df3040c08dd": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Istanbul Photo Awards 2027 Fotoğraf Yarışması",
-      "ts": "2026-12-08T13:12:04.224844+00:00"
+      "ts": "2026-12-22T16:41:04.873163+00:00"
     },
     "7e317cf99d38": {
       "reason": "bekleme süresi doldu",
@@ -8729,6 +8792,12 @@
       "status": "expired",
       "title": "CERN Uluslararası Lise Öğretmenleri Programı 2027",
       "ts": "2026-12-17T22:46:14.248989+00:00"
+    },
+    "895d62087ec2": {
+      "reason": "",
+      "status": "queued",
+      "title": "Macaristan Hükûmet Bursu 2027-2028",
+      "ts": "2026-12-22T16:42:32.124716+00:00"
     },
     "89ab8af4accc": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -9426,6 +9495,12 @@
       "title": "UNITAR Saha Ziyaretleri ve Çevrimiçi Eğitim Programı 2027",
       "ts": "2026-11-13T16:15:07.388882+00:00"
     },
+    "a6fef668795a": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
+      "ts": "2026-12-22T16:42:13.506772+00:00"
+    },
     "a73d6d0605e3": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9503,6 +9578,12 @@
       "status": "expired",
       "title": "Cambridge Digital Minds Fellowship 2027",
       "ts": "2026-12-21T01:59:54.936691+00:00"
+    },
+    "aae6f6331c20": {
+      "reason": "Türkiye'ye kapalı: Be from the Asia-Pacific region.",
+      "status": "rejected",
+      "title": "19th APNG Camp 2027 in Malaysia (Fully Funded)",
+      "ts": "2026-12-22T16:41:54.961880+00:00"
     },
     "ab17b962f612": {
       "reason": "",
@@ -9996,6 +10077,12 @@
       "title": "Giving Women Project Circle 2027 Kapasite Geliştirme Programı",
       "ts": "2026-12-02T16:05:07.428688+00:00"
     },
+    "c01cceb1ddb5": {
+      "reason": "",
+      "status": "queued",
+      "title": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
+      "ts": "2026-12-22T16:42:39.178490+00:00"
+    },
     "c07659b86534": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -10381,10 +10468,10 @@
       "ts": "2026-11-05T02:25:12.125346+00:00"
     },
     "d02680d2b854": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Islamic Development Bank (IsDB) 2027 Burs Programı",
-      "ts": "2026-12-08T13:11:08.105934+00:00"
+      "ts": "2026-12-22T16:41:04.873133+00:00"
     },
     "d05a06e143d4": {
       "reason": "bekleme süresi doldu",
@@ -10493,6 +10580,12 @@
       "status": "expired",
       "title": "2027 Burak Özgüner Öğrenci Teşvik Bursu",
       "ts": "2026-11-27T21:15:29.873516+00:00"
+    },
+    "d585474df3aa": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
+      "ts": "2026-12-22T16:41:25.311800+00:00"
     },
     "d5e5ec64414e": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10806,6 +10899,12 @@
       "title": "RESCO Erasmus Mundus Bursu 2027, Avrupa'da Eğitim",
       "ts": "2026-12-10T19:36:41.265737+00:00"
     },
+    "e36ac2c28f55": {
+      "reason": "",
+      "status": "queued",
+      "title": "Yunanistan’da ESC Gönüllülük Projesi",
+      "ts": "2026-12-22T16:41:48.059847+00:00"
+    },
     "e36c9354f621": {
       "reason": "",
       "status": "queued",
@@ -11015,6 +11114,12 @@
       "status": "rejected",
       "title": "Erasmus Mundus EMLE Scholarship 2027 | Fully Funded",
       "ts": "2026-11-20T20:06:03.789014+00:00"
+    },
+    "ebaa1953c645": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "IPARD III Programı On Üçüncü Başvuru Çağrı İlanı Yayınlandı",
+      "ts": "2026-12-22T16:42:22.347082+00:00"
     },
     "ebb4635dca46": {
       "reason": "bekleme süresi doldu",
@@ -11505,12 +11610,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "knight science journalism fellowship 2027 mit",
-    "it infrastructure stajı",
-    "sahil güvenlik komutanlığı 2026 yılı devlet memuru alımı",
-    "birmingham international academy future makers challenge 2027",
-    "digital democracy edinburgh 2027 seyahat desteği",
-    "allbritton journalism institute 2027 2029 gazetecilik bursu",
     "future of privacy forum fpf abd politika staj programı",
     "uk youth youth sector development partnership manager",
     "fikrin toprağa değsin hızlandırma programı",
@@ -11904,6 +12003,12 @@
     "university of york saints cdt doktora bursları",
     "aspen institute scowcroft nye fellowship 2027",
     "nus iris araştırma stajı 2027 singapur",
-    "t c sağlık bakanlığı sürekli i şçi alımı"
+    "t c sağlık bakanlığı sürekli i şçi alımı",
+    "international volunteer fellowship 2027 azerbaycan",
+    "mats yaz 2027 yapay zeka araştırma bursu abd",
+    "yunanistan'da esc gönüllülük projesi",
+    "mext öğretmen eğitimi burs programı 2027",
+    "macaristan hükûmet bursu 2027 2028",
+    "sağlık bakanlığı 8 939 sürekli i şçi alımı"
   ]
 }
