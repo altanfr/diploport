@@ -644,7 +644,10 @@
     "docs.google.com/forms/d/e/1FAIpQLSeMAohx4praDFBahW-KqbGFnk3SibUT0L4_cKStNNlVekYb3w/viewform",
     "youthall.com/en/efturkey/sales-marketing-intern_6",
     "kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
-    "stipendiumhungaricum.hu/apply"
+    "stipendiumhungaricum.hu/apply",
+    "english.globalhealthhub.nl/documents/2026/12/17/vacancy-youth-advisory-body-global-health-hub-netherlands",
+    "saints-cdt.ai/apply-for-a-studentship",
+    "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA"
   ],
   "outbox": [
     {
@@ -1225,35 +1228,6 @@
       "unclear_reason_tr": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
       "visual_kind": "institution"
     },
-    "3145c9334ba0": {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScO-ypj4h4cLH-FUVbLzU4AXWw7Hh_6VmGc90mVnrvtu5GINg/viewform",
-      "category": "is",
-      "country_tr": "Online",
-      "deadline": "2026-12-21",
-      "eligibility_evidence": "The Global Resilience Partnership (GRP) is inviting applications for the position of Programme Officer, an exciting international career opportunity",
-      "fee_required": false,
-      "funding_tr": "Ücretli (Bağımsız yüklenici sözleşmesi)",
-      "highlights_tr": [
-        "Tam zamanlı ve tamamen uzaktan çalışma imkanı",
-        "9 aylık sözleşmeli pozisyon (yenilenebilir)",
-        "İklim direnci ve inovasyon odaklı çalışma"
-      ],
-      "id": "3145c9334ba0",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 268,
-      "organization": "Global Resilience Partnership",
-      "organization_domain": "globalresiliencepartnership.org",
-      "queued_at": "2026-12-17T05:43:42.742885+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/",
-      "summary_tr": "Global Resilience Partnership (GRP), iklim direnci, inovasyon ve hibe yönetimi alanlarında çalışacak, tam zamanlı ve uzaktan çalışmaya uygun bir Program Sorumlusu arıyor.",
-      "title_tr": "Global Resilience Partnership (GRP) Program Sorumlusu İlanı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "32c288aa71d3": {
       "apply_link_id": 3,
       "apply_url": "https://ughe.org/master-of-science-in-global-health-delivery-mghd/",
@@ -1366,6 +1340,34 @@
       "title_tr": "UK Government Economic Service Derece Çıraklık Programı 2027",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
+    "3b3a6a2aac74": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.saints-cdt.ai/apply-for-a-studentship/",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Yapay zeka alanında doktora araştırması",
+        "University of York bünyesinde eğitim",
+        "Araştırma ve yapılandırılmış eğitim programı"
+      ],
+      "id": "3b3a6a2aac74",
+      "is_opportunity": true,
+      "message_id": 340,
+      "organization": "University of York",
+      "organization_domain": "york.ac.uk",
+      "queued_at": "2026-12-22T01:22:28.921316+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/university-of-york-saints-cdt-2027-2028-studentships-applications-now-open-for-advanced-research-and-training-in-artificial-intelligence/",
+      "summary_tr": "University of York bünyesindeki SAINTS CDT, yapay zeka alanında doktora araştırması yapmak isteyen adaylar için 2027/2028 akademik yılı burs başvurularını açtı.",
+      "title_tr": "University of York SAINTS CDT Doktora Bursları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
       "visual_kind": "institution"
     },
     "434c0418d482": {
@@ -1774,39 +1776,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "b885d627d0d9": {
-      "apply_link_id": 1,
-      "apply_url": "https://cires.colorado.edu/award-programs/visiting-fellows-program",
-      "category": "is",
-      "country_tr": "ABD",
-      "deadline": "2026-12-21",
-      "eligibility_evidence": "CIRES has welcomed over 350 scientists from around the globe throughout its existence.",
-      "fee_required": false,
-      "funding_tr": "Yıllık 70.000 USD maaş, araştırma bütçesi ve yer değiştirme desteği",
-      "highlights_tr": [
-        "Yıllık 70.000 USD maaş ve araştırma bütçesi",
-        "Doktora mezuniyetinden sonra en fazla 4 yıl geçmiş olma şartı",
-        "Çevre bilimleri ve iklim araştırmaları odaklı"
-      ],
-      "id": "b885d627d0d9",
-      "image_queries": [
-        "University of Colorado Boulder campus",
-        "USA university research laboratory",
-        "scientists working in laboratory"
-      ],
-      "is_opportunity": true,
-      "message_id": 254,
-      "organization": "Cooperative Institute for Research in Environmental Sciences",
-      "organization_domain": "cires.colorado.edu",
-      "queued_at": "2026-12-15T12:39:24.400727+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/cires-postdoctoral-visiting-fellowships/",
-      "summary_tr": "ABD'deki University of Colorado Boulder bünyesinde bulunan CIRES, çevre bilimleri, iklim çalışmaları ve yer sistemleri alanlarında doktora derecesine sahip araştırmacılar için iki yıllık ücretli doktora sonrası araştırma bursu sunmaktadır.",
-      "title_tr": "CIRES Doktora Sonrası Araştırmacı Bursu 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "c5f55644f3ad": {
       "apply_link_id": 3,
       "apply_url": "https://unidir.org/call-for-applications-unidir-women-in-ai/",
@@ -1833,6 +1802,34 @@
       "title_tr": "UNIDIR Kadınlar için Yapay Zeka Eğitim Kampı 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "institution"
+    },
+    "cb2c4a694a85": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA",
+      "category": "is",
+      "country_tr": "ABD",
+      "deadline": "",
+      "eligibility_evidence": "The announcement does not specify a nationality restriction. However, it also does not confirm visa sponsorship or eligibility for applicants who would need immigration assistance to work in the United States.",
+      "fee_required": false,
+      "funding_tr": "Saatlik 25$ ücret ve yan haklar",
+      "highlights_tr": [
+        "Saatlik 25$ ücret ve yan haklar",
+        "Washington DC'de 6 aylık çalışma",
+        "Dış politika ve güvenlik odaklı"
+      ],
+      "id": "cb2c4a694a85",
+      "is_opportunity": true,
+      "message_id": 341,
+      "organization": "Aspen Institute",
+      "organization_domain": "aspeninstitute.org",
+      "queued_at": "2026-12-22T01:22:43.788056+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/aspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa/",
+      "summary_tr": "Aspen Institute tarafından Washington DC'de düzenlenen, dış politika ve ulusal güvenlik alanlarında 6 aylık ücretli profesyonel çalışma programı.",
+      "title_tr": "Aspen Institute Scowcroft-Nye Fellowship 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Programın vize sponsorluğu sağlayıp sağlamadığı veya çalışma izni olmayan yabancı uyruklulara açık olup olmadığı belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "d36d3870759c": {
@@ -1990,6 +1987,34 @@
       "title_tr": "Stanford University AI Governance Policy Fellowship 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "f24072a1018b": {
+      "apply_link_id": 2,
+      "apply_url": "https://english.globalhealthhub.nl/documents/2026/12/17/vacancy-youth-advisory-body-global-health-hub-netherlands",
+      "category": "diger",
+      "country_tr": "Online",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Küresel sağlık politikalarına katılım",
+        "Öğrenciler ve genç profesyonellere açık",
+        "Savunuculuk ve iletişim becerileri geliştirme"
+      ],
+      "id": "f24072a1018b",
+      "is_opportunity": true,
+      "message_id": 339,
+      "organization": "Global Health Hub Netherlands",
+      "organization_domain": "globalhealthhub.nl",
+      "queued_at": "2026-12-22T01:22:22.504096+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/21/youth-advisory-body-2027-apply-to-join-the-global-health-hub-netherlands-and-shape-the-future-of-global-health/",
+      "summary_tr": "Global Health Hub Netherlands, küresel sağlık politikaları ve stratejileri üzerine danışmanlık yapacak yeni Gençlik Danışma Kurulu üyeleri arıyor. Öğrenciler ve genç profesyoneller için ağ kurma ve savunuculuk fırsatı sunulmaktadır.",
+      "title_tr": "Global Health Hub Netherlands Gençlik Danışma Kurulu Üyeliği",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
       "visual_kind": "institution"
     },
     "fd3ef70fb694": {
@@ -5920,6 +5945,12 @@
       "title": "Asia House 2027/2028 Araştırma Bursu",
       "ts": "2026-12-05T01:45:50.331115+00:00"
     },
+    "1b179dc834de": {
+      "reason": "Türkiye'ye kapalı: Young Africans interested in resource governance, transformational leadership, energy policy, research, and sustainable ",
+      "status": "rejected",
+      "title": "Apply for the 2027 Next Generation Resource Governance Leaders Program in Africa: ACEP Opens Applications for the 12th C",
+      "ts": "2026-12-22T01:22:10.657627+00:00"
+    },
     "1b1ca32a3a4a": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -6437,10 +6468,10 @@
       "ts": "2026-11-25T04:53:01.087985+00:00"
     },
     "3145c9334ba0": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate ",
-      "ts": "2026-12-17T05:43:42.742901+00:00"
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "Global Resilience Partnership (GRP) Program Sorumlusu İlanı",
+      "ts": "2026-12-22T01:21:45.164310+00:00"
     },
     "3159bbe55024": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6687,6 +6718,12 @@
       "status": "expired",
       "title": "27. İzmir Uluslararası Kısa Film Festivali",
       "ts": "2026-11-19T03:19:44.523294+00:00"
+    },
+    "3b3a6a2aac74": {
+      "reason": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
+      "status": "pending",
+      "title": "University of York SAINTS CDT 2027/2028 Studentships: Applications Now Open for Advanced Research and Training in Artifi",
+      "ts": "2026-12-22T01:22:28.921339+00:00"
     },
     "3b8cfa5449d8": {
       "reason": "",
@@ -7300,6 +7337,12 @@
       "title": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
       "ts": "2026-12-16T17:55:47.171229+00:00"
     },
+    "51e102270e48": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "UNESCO Kalinga Prize 2026/2027: Applications Open for the Prestigious $40,000 International Award Recognising Excellence",
+      "ts": "2026-12-22T01:22:05.302879+00:00"
+    },
     "52077fa88042": {
       "reason": "Türkiye'ye kapalı: Applications and nominations are open to eligible young people across the African continent.",
       "status": "rejected",
@@ -7371,6 +7414,12 @@
       "status": "rejected",
       "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
       "ts": "2026-12-02T16:06:41.497625+00:00"
+    },
+    "55277dbe318b": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "WANEP–Denmark Youth & Women, Peace and Security Call for Proposals 2027: Funding Opportunity for Civil Society Organizat",
+      "ts": "2026-12-22T01:22:38.146366+00:00"
     },
     "5551085692ac": {
       "reason": "",
@@ -9803,10 +9852,10 @@
       "ts": "2026-12-20T22:20:00.922954+00:00"
     },
     "b885d627d0d9": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "CIRES Postdoctoral Visiting Fellowships 2027",
-      "ts": "2026-12-15T12:39:24.400743+00:00"
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "CIRES Doktora Sonrası Araştırmacı Bursu 2027",
+      "ts": "2026-12-22T01:21:45.164345+00:00"
     },
     "b8bdbe35dc5a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10156,6 +10205,12 @@
       "title": "2027–2028 CEGA Fellowship Program at UC Berkeley: Research Fellowship for East and West African Social Scientists",
       "ts": "2026-11-15T22:46:04.282742+00:00"
     },
+    "c8a377a610b2": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "IOM CAPACITY Research and Innovation Partner 2027–2028: Request for Proposals to Develop Innovative Approaches to Migrat",
+      "ts": "2026-12-22T01:22:15.907866+00:00"
+    },
     "c977a33b6051": {
       "reason": "",
       "status": "queued",
@@ -10209,6 +10264,12 @@
       "status": "rejected",
       "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
       "ts": "2026-12-05T19:14:31.617827+00:00"
+    },
+    "cb2c4a694a85": {
+      "reason": "Programın vize sponsorluğu sağlayıp sağlamadığı veya çalışma izni olmayan yabancı uyruklulara açık olup olmadığı belirtilmemiştir.",
+      "status": "pending",
+      "title": "Aspen Institute Scowcroft-Nye Fellowship 2027: Paid Six-Month Fellowship in Washington, DC, USA",
+      "ts": "2026-12-22T01:22:43.788079+00:00"
     },
     "cb6e118c1d7f": {
       "reason": "bekleme süresi doldu",
@@ -11110,6 +11171,12 @@
       "title": "Norm Holding DigiConnect Online Gelişim Programı 2027 Kış",
       "ts": "2026-12-10T04:04:45.998282+00:00"
     },
+    "f24072a1018b": {
+      "reason": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
+      "status": "pending",
+      "title": "Youth Advisory Body 2027: Apply to Join the Global Health Hub Netherlands and Shape the Future of Global Health",
+      "ts": "2026-12-22T01:22:22.504116+00:00"
+    },
     "f27eef681eab": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -11437,9 +11504,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "yenching academy 2027 yüksek lisans bursu",
-    "chatham house araştırma görevlisi pozisyonu",
-    "lego foundation strateji departmanı öğrenci çalışanı",
     "erasmus mundus emle hukuk ve ekonomi yüksek lisans bursu",
     "dicle kalkınma ajansı di ka uzman personel alımı",
     "knight science journalism fellowship 2027 mit",
@@ -11836,6 +11900,9 @@
     "engellilik stk'ları için i klim müzakereleri kapasite geliştirme çalışması",
     "satış pazarlama stajyeri",
     "kıyı emniyeti genel müdürlüğü personel alımı",
-    "university of pecs burs programu 2027"
+    "university of pecs burs programu 2027",
+    "global health hub netherlands gençlik danışma kurulu üyeliği",
+    "university of york saints cdt doktora bursları",
+    "aspen institute scowcroft nye fellowship 2027"
   ]
 }
