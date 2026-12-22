@@ -647,7 +647,9 @@
     "stipendiumhungaricum.hu/apply",
     "english.globalhealthhub.nl/documents/2026/12/17/vacancy-youth-advisory-body-global-health-hub-netherlands",
     "saints-cdt.ai/apply-for-a-studentship",
-    "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA"
+    "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA",
+    "gradapp.nus.edu.sg/portal/app_manage",
+    "kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9"
   ],
   "outbox": [
     {
@@ -999,6 +1001,16 @@
       "source": "Opportunities Circle",
       "title": "Islamic Development Bank Burs Programı 2027-2028",
       "ts": "2026-12-21T18:54:54.350358+00:00"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
+      "attempts": 0,
+      "caption": "Nevada Kampüs Elçiliği Programı\n\nNevada Coffee'nin 6 aylık kampüs elçiliği programı, üniversite öğrencilerine pazarlama ve iletişim süreçlerini deneyimleme fırsatı sunar.\n\n- 6 aylık kampüs elçiliği programı\n- Türkiye genelinde 30-40 elçi\n- Kahve ve ikram ayrıcalıkları\n\nBaşvuru: https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/\nTüm fırsatlar: https://diploport.dev/#667c867b6a24\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "667c867b6a24",
+      "photo_query": "logo: nevadacoffee.com (web sitesi (nevadacoffee.com))",
+      "source": "Youthall",
+      "title": "Nevada Kampüs Elçiliği Programı",
+      "ts": "2026-12-22T08:48:32.444829+00:00"
     }
   ],
   "pending": {
@@ -2296,61 +2308,6 @@
   ],
   "queue": [
     {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "A Grubu kariyer meslek ilanı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "9cadfde36302",
-      "is_opportunity": true,
-      "organization": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-      "organization_domain": "kgm.gov.tr",
-      "queued_at": "2026-12-08T01:57:00.335495+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
-      "summary_tr": "Karayolları Genel Müdürlüğü bünyesinde görevlendirilmek üzere Müfettiş Yardımcılığı giriş sınavı düzenlenmektedir. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla yapılmaktadır.",
-      "title_tr": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows/frequently-asked-questions-predoctoral",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-01-04",
-      "eligibility_evidence": "However, applicants from all backgrounds and academic disciplines are welcome.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (yaşam masrafları, eğitim ücreti, sağlık sigortası ve ulaşım desteği)",
-      "highlights_tr": [
-        "İki yıllık tam zamanlı araştırma deneyimi",
-        "Akademik kariyer ve doktora hazırlığı için ideal",
-        "Tüm disiplinlerden yeni mezunlara açık"
-      ],
-      "id": "f4062e34eb5b",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Stanford University",
-      "organization_domain": "stanford.edu",
-      "queued_at": "2026-12-08T01:57:22.115083+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
-      "summary_tr": "Stanford Üniversitesi King Center, yeni mezunlar için iki yıllık, tam zamanlı ve tam kapsamlı bir doktora öncesi araştırma bursu programı sunmaktadır.",
-      "title_tr": "Stanford King Center Doktora Öncesi Araştırma Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 2,
       "apply_url": "https://www.isdb.org/scholarships",
       "category": "burs",
@@ -2595,32 +2552,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
-      "category": "gonulluluk",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "İlk dönemde Türkiye genelinde 30-40 marka elçisiyle başlıyoruz.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "6 aylık kampüs elçiliği programı",
-        "Türkiye genelinde 30-40 elçi",
-        "Kahve ve ikram ayrıcalıkları"
-      ],
-      "id": "667c867b6a24",
-      "is_opportunity": true,
-      "organization": "Nevada Coffee",
-      "organization_domain": "",
-      "queued_at": "2026-12-09T12:45:41.498294+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
-      "summary_tr": "Nevada Coffee'nin 6 aylık kampüs elçiliği programı, üniversite öğrencilerine pazarlama ve iletişim süreçlerini deneyimleme fırsatı sunar.",
-      "title_tr": "Nevada Kampüs Elçiliği Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
@@ -5294,6 +5225,64 @@
       "title_tr": "University of Pecs Burs Programu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://gradapp.nus.edu.sg/portal/app_manage",
+      "category": "staj",
+      "country_tr": "Singapur",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "The Internship and Research Immersion in Singapore (IRIS)@NUS is organized by NUS Graduate School and welcomes exceptional students from ASEAN countries and around the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (yol ve aylık ödenek dahil)",
+      "highlights_tr": [
+        "Tam burslu araştırma stajı",
+        "Lisans ve yüksek lisans öğrencileri için",
+        "Kampüs içi konaklama imkanı"
+      ],
+      "id": "fe8f4a9f2cfb",
+      "image_queries": [
+        "National University of Singapore campus",
+        "Singapore university students research",
+        "students working in research lab"
+      ],
+      "is_opportunity": true,
+      "organization": "National University of Singapore",
+      "organization_domain": "nus.edu.sg",
+      "queued_at": "2026-12-22T08:47:29.652183+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/nus-iris-internship/",
+      "summary_tr": "National University of Singapore (NUS) tarafından düzenlenen IRIS programı, lisans ve yüksek lisans öğrencilerine 2-3 aylık tam kapsamlı bir araştırma stajı imkanı sunmaktadır.",
+      "title_tr": "NUS IRIS Araştırma Stajı 2027, Singapur",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı istihdam",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sürekli işçi kadrosu"
+      ],
+      "icon": "landmark",
+      "id": "e90ccb01f680",
+      "is_opportunity": true,
+      "organization": "SAĞLIK BAKANLIĞI",
+      "organization_domain": "saglik.gov.tr",
+      "queued_at": "2026-12-22T08:47:44.603693+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+      "summary_tr": "T.C. Sağlık Bakanlığı taşra teşkilatı hizmet birimlerinde görevlendirilmek üzere 8.939 sürekli işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "T.C. Sağlık Bakanlığı Sürekli İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -9222,10 +9211,10 @@
       "ts": "2026-11-24T00:47:29.533336+00:00"
     },
     "9cadfde36302": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Karayolları Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı",
-      "ts": "2026-12-08T01:57:00.335508+00:00"
+      "ts": "2026-12-22T08:47:07.724609+00:00"
     },
     "9cd5e42b6401": {
       "reason": "son başvuru geçti",
@@ -10985,6 +10974,12 @@
       "title": "BSH WE Power Kadın Mühendislik ve Satış Staj Programı",
       "ts": "2026-11-10T17:49:30.799800+00:00"
     },
+    "e90ccb01f680": {
+      "reason": "",
+      "status": "queued",
+      "title": "T.C. Sağlık Bakanlığı Sürekli İşçi Alımı",
+      "ts": "2026-12-22T08:47:44.603715+00:00"
+    },
     "e9a754959642": {
       "reason": "",
       "status": "queued",
@@ -11220,10 +11215,10 @@
       "ts": "2026-11-02T18:25:57.575666+00:00"
     },
     "f4062e34eb5b": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Stanford King Center Doktora Öncesi Araştırma Bursu",
-      "ts": "2026-12-08T01:57:22.115095+00:00"
+      "ts": "2026-12-22T08:47:07.724635+00:00"
     },
     "f4bd68191c7a": {
       "reason": "bekleme süresi doldu",
@@ -11477,6 +11472,12 @@
       "title": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027",
       "ts": "2026-12-14T15:35:59.841231+00:00"
     },
+    "fe8f4a9f2cfb": {
+      "reason": "",
+      "status": "queued",
+      "title": "NUS IRIS Araştırma Stajı 2027, Singapur",
+      "ts": "2026-12-22T08:47:29.652203+00:00"
+    },
     "ff6568bdf019": {
       "reason": "Türkiye'ye kapalı: Applicants must be nationals of one of the 44 Least Developed Countries listed by the programme.",
       "status": "rejected",
@@ -11504,8 +11505,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "erasmus mundus emle hukuk ve ekonomi yüksek lisans bursu",
-    "dicle kalkınma ajansı di ka uzman personel alımı",
     "knight science journalism fellowship 2027 mit",
     "it infrastructure stajı",
     "sahil güvenlik komutanlığı 2026 yılı devlet memuru alımı",
@@ -11903,6 +11902,8 @@
     "university of pecs burs programu 2027",
     "global health hub netherlands gençlik danışma kurulu üyeliği",
     "university of york saints cdt doktora bursları",
-    "aspen institute scowcroft nye fellowship 2027"
+    "aspen institute scowcroft nye fellowship 2027",
+    "nus iris araştırma stajı 2027 singapur",
+    "t c sağlık bakanlığı sürekli i şçi alımı"
   ]
 }
