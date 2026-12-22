@@ -655,7 +655,16 @@
     "youth.europa.eu/solidarity/opportunity/33008_en",
     "studyinjapan.go.jp/en/smap-stopj-applications-teacher.html",
     "abdigm.meb.gov.tr/www/macaristan-hukmeti-bursu-duyurusu-2027-2028/icerik/2927/tr",
-    "yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html"
+    "yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
+    "wto.wd103.myworkdayjobs.com/en-US/External/job/CWR/Intern_JR104610",
+    "unidir.org/job/research-assistant-weapons-of-mass-destruction-programme-261210",
+    "connect.hks.harvard.edu/carrfellowships/s?_gl=1%2A7uq04y%2A_gcl_au%2AMTg0NTg3MzM3MS4xNzk1NDMyMTEz%2A_ga%2ANTA4NjI3ODEwLjE3ODY0MTU5NjY.%2A_ga_72NC9RC7VN%2AczE3OTc5MzAyMDgkbzMwJGcxJHQxNzk3OTQ4ODk4JGo1OSRsMCRoNTI0NDkxODI1",
+    "emailmeform.com/builder/form/q88i8b1e7n2Ah51Fzdo8",
+    "openai.com/careers/search",
+    "unfccc.int/secretariat/employment/recruitment",
+    "aaif.io/ambassadors",
+    "unescochairhrhr.org/research/student-fellows",
+    "hubspot.com/products/marketing/forms"
   ],
   "outbox": [
     {
@@ -1312,35 +1321,6 @@
       "unclear_reason_tr": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "35ad73077f27": {
-      "apply_link_id": 3,
-      "apply_url": "https://careers.who.int/careersection/intern/jobdetail.ftl?job=2605133",
-      "category": "staj",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-22",
-      "eligibility_evidence": "This full-time internship is designed for students and eligible recent graduates from relevant academic backgrounds",
-      "fee_required": false,
-      "funding_tr": "Yaşam ödeneği ve yemek fişi verilir",
-      "highlights_tr": [
-        "24 hafta süreli tam zamanlı staj",
-        "Sağlık ekonomisi ve politikası odaklı",
-        "Cenevre'de WHO merkezinde çalışma imkanı"
-      ],
-      "id": "35ad73077f27",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 291,
-      "organization": "World Health Organization",
-      "organization_domain": "who.int",
-      "queued_at": "2026-12-18T09:29:38.801122+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
-      "summary_tr": "Dünya Sağlık Örgütü (WHO), Cenevre'deki merkezinde 24 haftalık, sağlık ekonomisi ve politikaları üzerine odaklanan tam zamanlı bir staj programı sunuyor.",
-      "title_tr": "WHO Performans, Finansman ve Sunum Departmanı Stajı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "35cc092b4e7c": {
       "apply_link_id": 1,
       "apply_url": "https://ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
@@ -1515,6 +1495,35 @@
       "title_tr": "Davis-Putter Bursu: Öğrenci Aktivistler İçin 15.000$'a Kadar Destek",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
+      "visual_kind": "institution"
+    },
+    "7673d49cfa90": {
+      "apply_link_id": 1,
+      "apply_url": "https://openai.com/careers/search/",
+      "category": "is",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "The recruitment listing includes opportunities in the United States, the United Kingdom, Europe, Asia-Pacific, the Middle East and other international markets.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Dünya genelinde 893 farklı açık pozisyon",
+        "Teknik, idari ve operasyonel departmanlar",
+        "Uzaktan çalışma seçenekleri mevcut"
+      ],
+      "id": "7673d49cfa90",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 350,
+      "organization": "OpenAI",
+      "organization_domain": "openai.com",
+      "queued_at": "2026-12-22T21:58:48.197702+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/openai-careers-2027-893-global-job-vacancies-across-ai-research-engineering-technology-business-sales-and-operations/",
+      "summary_tr": "OpenAI, yapay zeka araştırmaları, mühendislik, satış, pazarlama ve operasyon gibi çeşitli alanlarda dünya genelinde 893 farklı pozisyon için işe alım yapmaktadır.",
+      "title_tr": "OpenAI Küresel Kariyer Fırsatları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "80f2989ea659": {
@@ -1775,6 +1784,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "b46a96e8c486": {
+      "apply_link_id": 2,
+      "apply_url": "https://www.hubspot.com/products/marketing/forms",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The Public Voices Fellowship 2027 on the Prevention of Childhood Sexual Violence is inviting applications from exceptional leaders, researchers, professionals, advocates, policymakers and community leaders.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "18 yaş ve üzeri herkes başvurabilir",
+        "İngilizce dilinde çevrimiçi eğitim",
+        "Bir yıl süren tam burslu program"
+      ],
+      "id": "b46a96e8c486",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 352,
+      "organization": "To Zero",
+      "organization_domain": "to-zero.org",
+      "queued_at": "2026-12-22T21:59:24.837095+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/public-voices-fellowship-2027-fully-funded-global-fellowship-on-preventing-childhood-sexual-violence-apply-by-15-january-2027/",
+      "summary_tr": "To Zero ve The OpEd Project tarafından düzenlenen, çocuk cinsel istismarını önleme alanında çalışan uzmanlara yönelik bir yıllık, çevrimiçi liderlik ve medya eğitimi programıdır.",
+      "title_tr": "Public Voices Fellowship 2027: Çocuk Cinsel İstismarını Önleme",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "c5f55644f3ad": {
       "apply_link_id": 3,
       "apply_url": "https://unidir.org/call-for-applications-unidir-women-in-ai/",
@@ -1992,6 +2030,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
+    "e25ce9da8882": {
+      "apply_link_id": 1,
+      "apply_url": "https://connect.hks.harvard.edu/carrfellowships/s/?_gl=1%2A7uq04y%2A_gcl_au%2AMTg0NTg3MzM3MS4xNzk1NDMyMTEz%2A_ga%2ANTA4NjI3ODEwLjE3ODY0MTU5NjY.%2A_ga_72NC9RC7VN%2AczE3OTc5MzAyMDgkbzMwJGcxJHQxNzk3OTQ4ODk4JGo1OSRsMCRoNTI0NDkxODI1",
+      "category": "diger",
+      "country_tr": "ABD",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "It welcomes both emerging and established scholars and practitioners, including postdoctoral researchers, academics on sabbatical, human rights defenders, senior leaders in international organisations and heads of human rights organisations.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz (Maddi destek sağlanmaz)",
+      "highlights_tr": [
+        "Akademik ve profesyonel üyelik programı",
+        "1 Eylül 2027 - 30 Haziran 2028 arası",
+        "Maddi destek içermeyen gönüllü üyelik"
+      ],
+      "id": "e25ce9da8882",
+      "is_opportunity": true,
+      "message_id": 349,
+      "organization": "Harvard Kennedy School",
+      "organization_domain": "hks.harvard.edu",
+      "queued_at": "2026-12-22T21:58:33.638280+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/harvard-kennedy-school-carr-ryan-center-fellowship-2027-2028-apply-for-a-human-rights-research-fellowship-at-harvard-university/",
+      "summary_tr": "Harvard Kennedy School Carr-Ryan Center, insan hakları alanında çalışan araştırmacı ve profesyoneller için bir akademik üyelik programı sunmaktadır. Program, bağımsız araştırma ve Harvard ortamına erişim imkanı sağlar.",
+      "title_tr": "Harvard Kennedy School Carr-Ryan Center Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "f12e3f29466b": {
       "apply_link_id": 2,
       "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981",
@@ -2076,6 +2142,34 @@
       "title_tr": "2027 Springboard Çocuk Refahı Ödülü",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya coğrafi kısıtlamalar hakkında net bir bilgi verilmemiştir.",
+      "visual_kind": "institution"
+    },
+    "ff743f07edcf": {
+      "apply_link_id": 1,
+      "apply_url": "https://unfccc.int/secretariat/employment/recruitment",
+      "category": "staj",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-03",
+      "eligibility_evidence": "The United Nations Framework Convention on Climate Change (UNFCCC) is inviting applications for its 2027 Ocean and Climate Change Internship Assignment",
+      "fee_required": false,
+      "funding_tr": "Aylık 992 EUR (sadece Almanya'da bulunulan süre için)",
+      "highlights_tr": [
+        "6 ay süreli profesyonel staj",
+        "İyi derecede İngilizce şartı",
+        "Bonn, Almanya'da çalışma imkanı"
+      ],
+      "id": "ff743f07edcf",
+      "is_opportunity": true,
+      "message_id": 351,
+      "organization": "United Nations Framework Convention on Climate Change",
+      "organization_domain": "unfccc.int",
+      "queued_at": "2026-12-22T21:58:57.294256+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unfccc-ocean-and-climate-change-internship-2027-in-germany-apply-for-a-six-month-un-internship-with-a-monthly-stipend-of-eur-992/",
+      "summary_tr": "UNFCCC, Bonn'daki merkezinde 6 ay sürecek, okyanus ve iklim değişikliği politikaları üzerine çalışacak iki stajyer arıyor.",
+      "title_tr": "UNFCCC Okyanus ve İklim Değişikliği Staj Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     }
   },
@@ -2836,37 +2930,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/human-seeds-a-training-for-trainers-in-peace-education-and-mediation.15601/",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "2026-12-22",
-      "eligibility_evidence": "Human Seeds, yedi farklı ülkeden gençlik çalışanlarını, eğitimcileri ve toplum temelli çalışmalar yürüten profesyonelleri bir araya getiren uluslararası bir Eğitmenlerin Eğitimi (Train-the-Trainers) programıdır.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "1-8 Mart 2027 tarihleri arasında gerçekleşecek",
-        "Gençlik çalışanları ve eğitimcilere yönelik",
-        "Barış eğitimi ve arabuluculuk odaklı"
-      ],
-      "id": "6df17204318e",
-      "image_queries": [
-        "Solsona Spain landscape",
-        "Spain youth training",
-        "international workshop group"
-      ],
-      "is_opportunity": true,
-      "organization": "SALTO-YOUTH",
-      "organization_domain": "salto-youth.net",
-      "queued_at": "2026-12-12T04:09:50.518821+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/ispanyada-erasmus-egitim-kursuna-davetlisiniz/",
-      "summary_tr": "İspanya'nın Solsona kentinde düzenlenecek olan Human Seeds, barış eğitimi, arabuluculuk ve çatışma dönüşümü konularında gençlik çalışanları ve eğitimcilere yönelik uluslararası bir eğitmen eğitimi programıdır.",
-      "title_tr": "İspanya'da Barış Eğitimi ve Arabuluculuk Kursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -5334,6 +5397,142 @@
       "title_tr": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://wto.wd103.myworkdayjobs.com/en-US/External/job/CWR/Intern_JR104610",
+      "category": "staj",
+      "country_tr": "İsviçre",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Applications are open to eligible nationals of WTO member states and countries or customs territories engaged in accession negotiations.",
+      "fee_required": false,
+      "funding_tr": "Günlük 60 CHF ödenek",
+      "highlights_tr": [
+        "Lisansüstü öğrencileri ve yeni mezunlar için",
+        "6 ay süreli tam zamanlı staj",
+        "Minimum 21 yaş şartı"
+      ],
+      "id": "9737df841226",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "World Trade Organization (WTO)",
+      "organization_domain": "wto.org",
+      "queued_at": "2026-12-22T21:58:19.795875+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/",
+      "summary_tr": "Dünya Ticaret Örgütü (WTO), Cenevre'deki Etik, Risk ve Uyum Ofisi'nde lisansüstü öğrencileri ve yeni mezunlar için 6 aylık ücretli staj imkanı sunuyor.",
+      "title_tr": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://unidir.org/job/research-assistant-weapons-of-mass-destruction-programme-261210/",
+      "category": "is",
+      "country_tr": "İsviçre",
+      "deadline": "2026-12-30",
+      "eligibility_evidence": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting qualified candidates to apply for its Research Assistant (Resident) – Weapons of Mass Destruction Programme position in Geneva, Switzerland.",
+      "fee_required": false,
+      "funding_tr": "IICA-1 maaş sınıflandırması",
+      "highlights_tr": [
+        "Yüksek lisans derecesi zorunludur",
+        "En az 2 yıl profesyonel deneyim gereklidir",
+        "İleri düzeyde İngilizce yeterliliği şarttır"
+      ],
+      "id": "dc71f70399e6",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "United Nations Institute for Disarmament Research (UNIDIR)",
+      "organization_domain": "unidir.org",
+      "queued_at": "2026-12-22T21:58:26.736816+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unidir-research-assistant-job-2027-in-geneva-switzerland-apply-for-a-12-month-full-time-united-nations-opportunity/",
+      "summary_tr": "UNIDIR, Cenevre'de Kitle İmha Silahları Programı bünyesinde 12 aylık tam zamanlı bir araştırma asistanı arıyor. Pozisyon, nükleer silahsızlanma ve risk azaltma konularında araştırma ve idari destek sağlamayı içermektedir.",
+      "title_tr": "UNIDIR Araştırma Asistanı Pozisyonu - Cenevre",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.emailmeform.com/builder/form/q88i8b1e7n2Ah51Fzdo8",
+      "category": "staj",
+      "country_tr": "Online",
+      "deadline": "2027-01-03",
+      "eligibility_evidence": "The programme is open to students and recent graduates worldwide, with no general location restrictions except for individuals in countries under international sanctions.",
+      "fee_required": false,
+      "funding_tr": "1.000$ başarı bursu",
+      "highlights_tr": [
+        "Dünya genelinde öğrencilere ve yeni mezunlara açık",
+        "12-14 hafta süren uzaktan çalışma imkanı",
+        "Program sonunda 1.000$ başarı bursu"
+      ],
+      "id": "4fc2b60e761b",
+      "is_opportunity": true,
+      "organization": "Constellations Fellowship",
+      "organization_domain": "",
+      "queued_at": "2026-12-22T21:58:39.846877+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/",
+      "summary_tr": "Constellations Fellowship, iklim değişikliği ve sürdürülebilirlik alanlarında çalışan kuruluşlarda öğrencilere ve yeni mezunlara yönelik 12-14 haftalık, uzaktan ve yarı zamanlı staj imkanları sunmaktadır.",
+      "title_tr": "Constellations Fellowship 2027 Uzaktan Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://aaif.io/ambassadors",
+      "category": "diger",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "The ambassador page lists 143 people across 41 countries, including the United States, India, the Netherlands, Canada, Mexico, Pakistan, Turkey and the Philippines.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz (Gönüllülük esasına dayalı)",
+      "highlights_tr": [
+        "Açık kaynaklı yapay zeka projeleri üzerine odaklanır",
+        "Ayda bir kez teknik içerik üretme taahhüdü",
+        "Dünya çapında katılımcılara açık gönüllülük programı"
+      ],
+      "id": "07985949716e",
+      "is_opportunity": true,
+      "organization": "Agentic AI Foundation",
+      "organization_domain": "aaif.io",
+      "queued_at": "2026-12-22T21:59:04.411583+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/aaif-ambassador-program-2027-represent-open-source-agentic-ai/",
+      "summary_tr": "Agentic AI Foundation (AAIF), açık kaynaklı yapay zeka projelerini tanıtacak ve topluluklara öğretecek elçiler arıyor. Seçilen elçilerin ayda bir kez teknik içerik üretmesi beklenmektedir.",
+      "title_tr": "AAIF Ambassador Program 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://unescochairhrhr.org/research/student-fellows",
+      "category": "diger",
+      "country_tr": "Online",
+      "deadline": "2026-12-24",
+      "eligibility_evidence": "The announcement welcomes applicants from diverse geographic backgrounds and does not state a nationality restriction.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Lisans, yüksek lisans ve doktora öğrencilerine açık",
+        "Ocak-Ağustos 2027 tarihleri arasında 8 ay sürecek",
+        "Online katılım imkanı (non-residency)"
+      ],
+      "id": "da4dbbc98498",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "UNESCO Chair on Health, Race and Human Rights",
+      "organization_domain": "unescochairhrhr.org",
+      "queued_at": "2026-12-22T21:59:10.888336+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/",
+      "summary_tr": "UNESCO Chair on Health, Race and Human Rights tarafından düzenlenen, lisans ve lisansüstü öğrencilere yönelik 8 aylık online araştırma ve profesyonel gelişim programıdır.",
+      "title_tr": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5540,6 +5739,12 @@
       "status": "expired",
       "title": "İzmir: Her Yerde Turizme Erişiyoruz Erasmus+ Gençlik Katılımı",
       "ts": "2026-11-27T21:15:29.873610+00:00"
+    },
+    "07985949716e": {
+      "reason": "",
+      "status": "queued",
+      "title": "AAIF Ambassador Program 2027",
+      "ts": "2026-12-22T21:59:04.411599+00:00"
     },
     "0833644949f7": {
       "reason": "",
@@ -6652,10 +6857,10 @@
       "ts": "2026-12-02T16:05:07.428415+00:00"
     },
     "35ad73077f27": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy ",
-      "ts": "2026-12-18T09:29:38.801140+00:00"
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "WHO Performans, Finansman ve Sunum Departmanı Stajı",
+      "ts": "2026-12-22T21:57:57.768069+00:00"
     },
     "35cc092b4e7c": {
       "reason": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
@@ -7340,6 +7545,12 @@
       "status": "expired",
       "title": "World Agriculture Forum (WAF) 2027 Uzaktan Staj Programı",
       "ts": "2026-11-26T00:16:32.419791+00:00"
+    },
+    "4fc2b60e761b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Constellations Fellowship 2027 Uzaktan Staj Programı",
+      "ts": "2026-12-22T21:58:39.846894+00:00"
     },
     "4ff00d0971cf": {
       "reason": "bekleme süresi doldu",
@@ -8128,10 +8339,10 @@
       "ts": "2026-11-21T01:29:57.386871+00:00"
     },
     "6df17204318e": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "İspanya'da Barış Eğitimi ve Arabuluculuk Kursu",
-      "ts": "2026-12-12T04:09:50.518841+00:00"
+      "ts": "2026-12-22T21:57:57.767900+00:00"
     },
     "6e1f1dc0d798": {
       "reason": "Türkiye'ye kapalı: Applicants must currently live in Canada.",
@@ -8294,6 +8505,12 @@
       "status": "queued",
       "title": "Satış & Pazarlama Stajyeri",
       "ts": "2026-12-21T18:54:12.679818+00:00"
+    },
+    "7673d49cfa90": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "OpenAI Careers 2027: 893 Global Job Vacancies Across AI Research, Engineering, Technology, Business, Sales and Operation",
+      "ts": "2026-12-22T21:58:48.197717+00:00"
     },
     "76d234630269": {
       "reason": "son başvuru geçti",
@@ -9147,6 +9364,12 @@
       "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
       "ts": "2026-12-03T18:10:36.337031+00:00"
     },
+    "9737df841226": {
+      "reason": "",
+      "status": "queued",
+      "title": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
+      "ts": "2026-12-22T21:58:19.795890+00:00"
+    },
     "97ad684c557e": {
       "reason": "Türkiye'ye kapalı: Although the fellowship is largely remote, participants must reside in the United States throughout the programme and at",
       "status": "rejected",
@@ -9819,6 +10042,12 @@
       "title": "UNESCO Internship Programme 2027",
       "ts": "2026-11-23T12:22:01.700887+00:00"
     },
+    "b46a96e8c486": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Public Voices Fellowship 2027: Fully Funded Global Fellowship on Preventing Childhood Sexual Violence – Apply by 15 Janu",
+      "ts": "2026-12-22T21:59:24.837110+00:00"
+    },
     "b4774d3c6d16": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -10377,6 +10606,12 @@
       "title": "Taiwan ICDF 2027 Tam Burslu Lisans, Yüksek Lisans ve Doktora Programı",
       "ts": "2026-12-17T05:43:17.826836+00:00"
     },
+    "cbce74c61c86": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "U.S. Embassy Morocco English Speakers Job Fair 2027: Apply for Up to $25,000 in Grant Fundin",
+      "ts": "2026-12-22T21:59:18.556062+00:00"
+    },
     "cc0e6b3f38f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -10707,6 +10942,12 @@
       "title": "Almanya , Stuttgart : Uzun Dönem Erasmus+ Projesi",
       "ts": "2026-12-11T10:11:20.358418+00:00"
     },
+    "da4dbbc98498": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
+      "ts": "2026-12-22T21:59:10.888351+00:00"
+    },
     "db89e5ef8212": {
       "reason": "",
       "status": "queued",
@@ -10724,6 +10965,12 @@
       "status": "expired",
       "title": "Ida B. Wells Society 2027 Araştırmacı Gazetecilik Bursu",
       "ts": "2026-12-03T18:09:45.068818+00:00"
+    },
+    "dc71f70399e6": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNIDIR Araştırma Asistanı Pozisyonu - Cenevre",
+      "ts": "2026-12-22T21:58:26.736830+00:00"
     },
     "dc852ae18f0a": {
       "reason": "bekleme süresi doldu",
@@ -10886,6 +11133,12 @@
       "status": "rejected",
       "title": "BM Minorities Fellowship Programme 2027 Başvuruları Açıldı",
       "ts": "2026-12-05T19:14:58.559435+00:00"
+    },
+    "e25ce9da8882": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Harvard Kennedy School Carr-Ryan Center Fellowship 2027–2028: Apply for a Human Rights Research Fellowship at Harvard Un",
+      "ts": "2026-12-22T21:58:33.638294+00:00"
     },
     "e29ed9b23db2": {
       "reason": "",
@@ -11589,6 +11842,12 @@
       "title": "UN Journalism Fellowship 2027 in Qatar (Fully Funded)",
       "ts": "2026-10-29T00:46:17.136784+00:00"
     },
+    "ff743f07edcf": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "UNFCCC Ocean and Climate Change Internship 2027 in Germany: Apply for a Six-Month UN Internship with a Monthly Stipend o",
+      "ts": "2026-12-22T21:58:57.294268+00:00"
+    },
     "ff802dc84075": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -11610,15 +11869,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "future of privacy forum fpf abd politika staj programı",
-    "uk youth youth sector development partnership manager",
-    "fikrin toprağa değsin hızlandırma programı",
-    "çimsa colab lisans proje mentorluk programı",
-    "azerbaycan'da esc gönüllülük projesi",
-    "polonya'da erasmus eğitim kursu a laboratory for creativity",
-    "world agriculture forum waf 2027 uzaktan staj programı",
-    "almanya'da erasmus gençlik değişimi beyond barriers",
-    "sosyal güvenlik kurumu müfettiş yardımcılığı giriş sınavı",
     "plan international gana i ş i lanları",
     "berlin'de 8 günlük erasmus gençlik değişimi",
     "columbia university stanley park i klim finansı bursu",
@@ -12009,6 +12259,15 @@
     "yunanistan'da esc gönüllülük projesi",
     "mext öğretmen eğitimi burs programı 2027",
     "macaristan hükûmet bursu 2027 2028",
-    "sağlık bakanlığı 8 939 sürekli i şçi alımı"
+    "sağlık bakanlığı 8 939 sürekli i şçi alımı",
+    "wto etik risk ve uyum ofisi staj programı 2027",
+    "unidir araştırma asistanı pozisyonu cenevre",
+    "harvard kennedy school carr ryan center araştırma bursu",
+    "constellations fellowship 2027 uzaktan staj programı",
+    "openai küresel kariyer fırsatları",
+    "unfccc okyanus ve i klim değişikliği staj programı 2027",
+    "aaif ambassador program 2027",
+    "unesco chair sağlık irk ve i nsan hakları öğrenci bursu 2027",
+    "public voices fellowship 2027 çocuk cinsel i stismarını önleme"
   ]
 }
