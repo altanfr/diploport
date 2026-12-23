@@ -672,7 +672,11 @@
     "youthall.com/tr/Shell/insan-kaynaklari-stajyeri-kisa-donem_1351",
     "imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships",
     "youthall.com/tr/learneco/learnecohub-genc-elciler-program_7",
-    "tuketici.ticaret.gov.tr/haberler/30uncu-kez-verilecek-olan-tuketici-odulleri-sahiplerini-ariyor"
+    "tuketici.ticaret.gov.tr/haberler/30uncu-kez-verilecek-olan-tuketici-odulleri-sahiplerini-ariyor",
+    "youth.europa.eu/solidarity/opportunity/55638_en",
+    "youth.europa.eu/solidarity/opportunity/55640_en",
+    "fastretailing.wd3.myworkdayjobs.com/gmp2026/job/XMLNAME--Global--Fast-Retailing-s-Global-Management-Program-2027_R00000004183460",
+    "unesco.org.tr/Home/AnnouncementDetail/6846"
   ],
   "outbox": [
     {
@@ -1178,34 +1182,6 @@
       "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
-    "0bef869f6eb7": {
-      "apply_link_id": 1,
-      "apply_url": "https://changemakerxchange.org/ai/",
-      "category": "hibe",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-06",
-      "eligibility_evidence": "The four recruitment regions are Asia Pacific, Europe, MENA/SWANA, and the United States and Canada.",
-      "fee_required": false,
-      "funding_tr": "Bireysel burs ve kapasite geliştirme desteği",
-      "highlights_tr": [
-        "Bireysel burs ve uzman mentorluk desteği",
-        "Bölgesel yüz yüze zirve katılımı zorunludur",
-        "Sorumlu teknoloji ve yapay zeka odaklı projeler"
-      ],
-      "id": "0bef869f6eb7",
-      "is_opportunity": true,
-      "message_id": 261,
-      "organization": "ChangemakerXchange",
-      "organization_domain": "changemakerxchange.org",
-      "queued_at": "2026-12-16T17:56:11.218082+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/",
-      "summary_tr": "ChangemakerXchange tarafından yürütülen bu program, sorumlu yapay zeka ve teknoloji alanında çalışan, sosyal veya çevresel etki yaratan yenilikçi gençleri desteklemeyi amaçlamaktadır.",
-      "title_tr": "Changemakers for Responsible Tech & AI Programı 2026-2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "0d10114d09fd": {
@@ -1721,34 +1697,6 @@
       "title_tr": "Council of the Federation Gençlik Staj Programı 2027-2028",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
-    "a608dbb346a4": {
-      "apply_link_id": 3,
-      "apply_url": "https://jobs.osce.org/employment-types/junior-professional-officer-programme",
-      "category": "is",
-      "country_tr": "Avusturya ve diğer OSCE ülkeleri",
-      "deadline": "2027-01-20",
-      "eligibility_evidence": "The programme is designed for qualified young professionals from OSCE participating States and Partners for Co-operation.",
-      "fee_required": false,
-      "funding_tr": "Tam maaşlı ve devlet destekli",
-      "highlights_tr": [
-        "32 yaş altı olma şartı",
-        "İleri düzey İngilizce yeterliliği",
-        "En az 1-2 yıl mesleki deneyim"
-      ],
-      "id": "a608dbb346a4",
-      "is_opportunity": true,
-      "message_id": 262,
-      "organization": "Organization for Security and Co-operation in Europe",
-      "organization_domain": "osce.org",
-      "queued_at": "2026-12-16T17:57:43.508227+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/16/osce-junior-professional-officer-programme-2027-2029-29-paid-government-funded-international-career-opportunities-for-young-professionals-in-peace-security-and-diplomacy/",
-      "summary_tr": "OSCE, 29 genç profesyonel için 2 yıllık uluslararası kariyer fırsatı sunuyor. İlk yıl Viyana'da, ikinci yıl farklı bir OSCE biriminde görev yapılacaktır. Adayların ulusal makamlarca aday gösterilmesi ve fonlanması gerekmektedir.",
-      "title_tr": "OSCE Junior Professional Officer (JPO) Programı 2027-2029",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "a9c49110565f": {
@@ -3417,32 +3365,6 @@
       "title_tr": "Aalto University Excellence Yüksek Lisans Bursu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://takeoff.turkishairlines.com/tr/jobpostings/5f9f22d3-1b6a-4531-878f-a5a325d5ae20",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-23",
-      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı veya mavi kart sahibi olmak,",
-      "fee_required": false,
-      "funding_tr": "Ücretli yarı zamanlı çalışma",
-      "highlights_tr": [
-        "Haftada en az 2 gün çalışma imkanı",
-        "18 aya kadar yarı zamanlı çalışma süresi",
-        "İstanbul'da görev alma fırsatı"
-      ],
-      "id": "ddffb6555384",
-      "is_opportunity": true,
-      "organization": "Türk Hava Yolları",
-      "organization_domain": "turkishairlines.com",
-      "queued_at": "2026-12-16T23:59:37.454392+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/thy-universite-ogrencileri-icin-part-time-calisma-firsati-basvurulari-basladi/",
-      "summary_tr": "Türk Hava Yolları, üniversite 3. sınıf öğrencileri için 18 aya kadar yarı zamanlı çalışma imkânı sunan Take-Off 101 programı kapsamında yetenekli gençleri arıyor.",
-      "title_tr": "Türk Hava Yolları Take-Off 101 Yarı Zamanlı Çalışma Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_link_id": 1,
@@ -5486,6 +5408,124 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55638_en",
+      "category": "gonulluluk",
+      "country_tr": "Bulgaristan",
+      "deadline": "2027-01-30",
+      "eligibility_evidence": "Türkiye’den gençlerin de başvurabileceği proje kapsamında gönüllüler, okullarda ve sosyal hizmet kuruluşlarında düzenlenecek çeşitli etkinliklerde görev alacak.",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek, seyahat ve cep harçlığı karşılanır",
+      "highlights_tr": [
+        "21-30 yaş aralığı",
+        "Konaklama, yemek ve seyahat desteği",
+        "42 hafta süreli gönüllülük"
+      ],
+      "id": "d7199cb57b6a",
+      "is_opportunity": true,
+      "organization": "Foundation “For Tomorrow”",
+      "organization_domain": "",
+      "queued_at": "2026-12-23T22:51:52.072779+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/bulgaristanda-10-aylik-esc-gonulluluk-projesi/",
+      "summary_tr": "Bulgaristan'ın Blagoevgrad kentinde, özel gereksinimli gençlerin sosyal hayata katılımını desteklemek amacıyla 10 aylık ESC gönüllülük projesi.",
+      "title_tr": "Bulgaristan’da 10 Aylık ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55640_en",
+      "category": "gonulluluk",
+      "country_tr": "Slovenya",
+      "deadline": "2027-01-30",
+      "eligibility_evidence": "Türkiye’den başvuru kabul edilmekle birlikte adayların vizeye ihtiyaç duymaması gerekmektedir.",
+      "fee_required": false,
+      "funding_tr": "ESC kapsamında konaklama ve diğer imkanlar sağlanır",
+      "highlights_tr": [
+        "31 yaş altı gençler başvurabilir",
+        "Ekolojik tarım ve permakültür odaklı",
+        "23 Mart - 17 Mayıs 2027 tarihleri arasında"
+      ],
+      "id": "b10a066273dc",
+      "image_queries": [
+        "Zreče Slovenia landscape",
+        "Slovenia ecological farm",
+        "volunteers working farm"
+      ],
+      "is_opportunity": true,
+      "organization": "Društvo Nega Zemlje in Duha",
+      "organization_domain": "",
+      "queued_at": "2026-12-23T22:52:06.859971+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/slovenyada-ekolojik-ciftlikte-esc-gonulluluk-projesi/",
+      "summary_tr": "Slovenya'nın Zreče kentinde ekolojik tarım ve sürdürülebilir yaşam alanlarında 23 Mart - 17 Mayıs 2027 tarihleri arasında gerçekleştirilecek kısa dönem ESC gönüllülük projesi.",
+      "title_tr": "Slovenya'da Ekolojik Çiftlikte ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/gmp2026/job/XMLNAME--Global--Fast-Retailing-s-Global-Management-Program-2027_R00000004183460",
+      "category": "egitim",
+      "country_tr": "Japonya",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "Applications are open to undergraduate and postgraduate students from around the world, and students from all academic disciplines are encouraged to consider applying.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (program masrafları karşılanır)",
+      "highlights_tr": [
+        "Lisans ve lisansüstü öğrencilere açık",
+        "6 günlük yoğun liderlik eğitimi",
+        "Tüm bölümlerden başvuru kabul ediliyor"
+      ],
+      "id": "e5d4d7b0464b",
+      "image_queries": [
+        "Tokyo business district",
+        "Japan university students",
+        "students working together"
+      ],
+      "is_opportunity": true,
+      "organization": "Fast Retailing Co., Ltd.",
+      "organization_domain": "fastretailing.com",
+      "queued_at": "2026-12-23T22:52:38.490029+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/23/uniqlo-global-management-program-2027-in-japan-fully-funded-six-day-leadership-programme-for-undergraduate-and-postgraduate-students-worldwide/",
+      "summary_tr": "Fast Retailing tarafından düzenlenen, Tokyo'da gerçekleşecek 6 günlük yoğun liderlik ve iş geliştirme programı. Lisans ve lisansüstü öğrencilerine açıktır.",
+      "title_tr": "UNIQLO Global Management Program 2027 - Japonya",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.unesco.org.tr/Home/AnnouncementDetail/6846",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "a) Türkiye Cumhuriyeti vatandaşı olmak,",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Ankara'da 20 iş günü süreli staj",
+        "Lisans 2. sınıfı bitirmiş olma şartı",
+        "Yabancı dil yeterlilik belgesi gereklidir"
+      ],
+      "id": "db33b7d07a09",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "UNESCO Türkiye Millî Komisyonu",
+      "organization_domain": "unesco.org.tr",
+      "queued_at": "2026-12-23T22:52:45.784836+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/unesco-turkiye-milli-komisyonu-2027-kis-donemi-staj-programi-basvurularinizi-bekliyor/",
+      "summary_tr": "UNESCO Türkiye Millî Komisyonu, Ankara'da 20 iş günü sürecek kış dönemi staj programı için lisans öğrencisi stajyerler arıyor.",
+      "title_tr": "UNESCO Türkiye Millî Komisyonu 2027 Kış Dönemi Staj Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5838,10 +5878,10 @@
       "ts": "2026-12-03T18:09:45.068548+00:00"
     },
     "0bef869f6eb7": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Changemakers for Responsible Tech & AI 2026–2027: Apply for a Global Programme Supporting Innovators Building Ethical, I",
-      "ts": "2026-12-16T17:56:11.218103+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Changemakers for Responsible Tech & AI Programı 2026-2027",
+      "ts": "2026-12-23T22:51:25.488632+00:00"
     },
     "0c1216ba08b3": {
       "reason": "bekleme süresi doldu",
@@ -7379,6 +7419,12 @@
       "title": "Boehringer Ingelheim İnsan Kaynakları Stajyeri",
       "ts": "2026-11-13T22:34:34.615965+00:00"
     },
+    "49a0b5eed2e3": {
+      "reason": "Türkiye'ye kapalı: Applicants must have lived in the United Kingdom for a total of at least five calendar years within the ten years preced",
+      "status": "rejected",
+      "title": "British Council English Language Assistants Programme 2027–2028: Paid Teaching Opportunities Abroad",
+      "ts": "2026-12-23T22:51:59.173853+00:00"
+    },
     "49bd515fd3d4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7558,6 +7604,12 @@
       "status": "expired",
       "title": "Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli (Şoför) Alımı",
       "ts": "2026-12-12T04:08:54.560293+00:00"
+    },
+    "5007f0aadd8b": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Kuzey Anadolu Kalkınma Ajansı (KUZKA) Uzman Personel Alımı Duyurusu",
+      "ts": "2026-12-23T22:52:32.585884+00:00"
     },
     "5076bace92f0": {
       "reason": "",
@@ -8807,6 +8859,12 @@
       "title": "Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı",
       "ts": "2026-12-16T17:57:00.257626+00:00"
     },
+    "823a0faa972d": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Devlet Tiyatroları Genel Müdürlüğü Sözleşmeli Personel Alımı Yapacak",
+      "ts": "2026-12-23T22:52:21.159186+00:00"
+    },
     "8256cacd469b": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -9281,6 +9339,12 @@
       "title": "FutureFoodS 2026 Uluslararası Ortak Çağrısı için Başvurular Açıldı",
       "ts": "2026-12-01T01:52:59.077016+00:00"
     },
+    "920797819cbd": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "GIZ Civil Society Gender Equality Forum 2027: Call for Expressions of Interest for Serbian Organisations | Berlin Proces",
+      "ts": "2026-12-23T22:52:15.148850+00:00"
+    },
     "9220b9bd1202": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9720,10 +9784,10 @@
       "ts": "2026-11-04T15:25:48.143803+00:00"
     },
     "a608dbb346a4": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "OSCE Junior Professional Officer Programme 2027–2029: 29 Paid, Government-Funded International Career Opportunities for ",
-      "ts": "2026-12-16T17:57:43.508246+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "OSCE Junior Professional Officer (JPO) Programı 2027-2029",
+      "ts": "2026-12-23T22:51:25.488692+00:00"
     },
     "a640651a2bb3": {
       "reason": "",
@@ -9881,6 +9945,12 @@
       "title": "Anadolu Ajansı Kış Dönemi Staj Programı",
       "ts": "2026-11-20T03:06:15.153397+00:00"
     },
+    "ad119145ac5a": {
+      "reason": "Türkiye'ye kapalı: The Youth Ambassadors Program – U.S.A. 2027 is offering exciting, fully funded international and domestic cultural excha",
+      "status": "rejected",
+      "title": "Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Students and Adul",
+      "ts": "2026-12-23T22:52:26.441938+00:00"
+    },
     "ad1f6f9d1e0f": {
       "reason": "Türkiye'ye kapalı: International students currently studying at universities in the United States can apply for the RIPS-LA Program. Studen",
       "status": "rejected",
@@ -9988,6 +10058,12 @@
       "status": "expired",
       "title": "University of Oslo International Summer School 2027",
       "ts": "2026-12-17T05:43:17.826830+00:00"
+    },
+    "b10a066273dc": {
+      "reason": "",
+      "status": "queued",
+      "title": "Slovenya'da Ekolojik Çiftlikte ESC Gönüllülük Projesi",
+      "ts": "2026-12-23T22:52:06.859989+00:00"
     },
     "b128c337302d": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -10234,6 +10310,12 @@
       "status": "expired",
       "title": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
       "ts": "2026-12-21T01:59:54.936358+00:00"
+    },
+    "bace9945e832": {
+      "reason": "Türkiye'ye kapalı: Verify that you meet the Canadian citizenship or immigration-status requirement.",
+      "status": "rejected",
+      "title": "Canadian Water Resources Association (CWRA) Scholarships 2027: Apply for Graduate Funding Worth Up to $5,000 in Canada",
+      "ts": "2026-12-23T22:51:45.470007+00:00"
     },
     "bb0202a353f8": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -10847,6 +10929,12 @@
       "title": "WIPO Young Experts Program 2027-28 in Switzerland | Fully Funded",
       "ts": "2026-12-09T12:45:28.349658+00:00"
     },
+    "d7199cb57b6a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Bulgaristan’da 10 Aylık ESC Gönüllülük Projesi",
+      "ts": "2026-12-23T22:51:52.072795+00:00"
+    },
     "d7495c0ce5a6": {
       "reason": "",
       "status": "queued",
@@ -10967,6 +11055,12 @@
       "title": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
       "ts": "2026-12-22T21:59:10.888351+00:00"
     },
+    "db33b7d07a09": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNESCO Türkiye Millî Komisyonu 2027 Kış Dönemi Staj Programı",
+      "ts": "2026-12-23T22:52:45.784855+00:00"
+    },
     "db89e5ef8212": {
       "reason": "",
       "status": "queued",
@@ -11058,10 +11152,10 @@
       "ts": "2026-12-19T13:11:13.339933+00:00"
     },
     "ddffb6555384": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Türk Hava Yolları Take-Off 101 Yarı Zamanlı Çalışma Programı",
-      "ts": "2026-12-16T23:59:37.454410+00:00"
+      "ts": "2026-12-23T22:51:25.488446+00:00"
     },
     "de06ebee2d99": {
       "reason": "bekleme süresi doldu",
@@ -11254,6 +11348,12 @@
       "status": "rejected",
       "title": "SAP Young Professionals Program 2027: Free SAP Certification and Digital Consulting Training for Graduates in 13 Countri",
       "ts": "2026-11-30T11:30:34.252650+00:00"
+    },
+    "e5d4d7b0464b": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNIQLO Global Management Program 2027 - Japonya",
+      "ts": "2026-12-23T22:52:38.490048+00:00"
     },
     "e5e88ba30b6f": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11900,10 +12000,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "portekiz'de esc gönüllülük projesi",
-    "erase indifference challenge 2026",
-    "pbs accelerator fellowship 2027 2028",
-    "unv eğitim tasarımcısı ve kolaylaştırıcı havuzu 2027",
     "fransa mulhouse kısa dönem erasmus esc gönüllülük projesi",
     "unitar i letişim ve grafik tasarım stajı 2027",
     "tu delft excellence bursları 2027",
@@ -12299,6 +12395,10 @@
     "i nsan kaynakları stajyeri kısa dönem",
     "imperial inspires bursu 2027 birleşik krallık",
     "learnecohub genç elçiler programı",
-    "ticaret bakanlığı 30 tüketici ödülleri"
+    "ticaret bakanlığı 30 tüketici ödülleri",
+    "bulgaristan'da 10 aylık esc gönüllülük projesi",
+    "slovenya'da ekolojik çiftlikte esc gönüllülük projesi",
+    "uniqlo global management program 2027 japonya",
+    "unesco türkiye millî komisyonu 2027 kış dönemi staj programı"
   ]
 }
