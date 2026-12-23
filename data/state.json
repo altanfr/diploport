@@ -666,7 +666,13 @@
     "unescochairhrhr.org/research/student-fellows",
     "hubspot.com/products/marketing/forms",
     "youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15",
-    "kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11"
+    "kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+    "tigp.sinica.edu.tw/pages/3127",
+    "morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21304",
+    "youthall.com/tr/Shell/insan-kaynaklari-stajyeri-kisa-donem_1351",
+    "imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships",
+    "youthall.com/tr/learneco/learnecohub-genc-elciler-program_7",
+    "tuketici.ticaret.gov.tr/haberler/30uncu-kez-verilecek-olan-tuketici-odulleri-sahiplerini-ariyor"
   ],
   "outbox": [
     {
@@ -1048,6 +1054,16 @@
       "source": "Erasmusgram",
       "title": "İspanya'da Kısa Dönem ESC Gönüllülük Projesi",
       "ts": "2026-12-23T09:52:31.606987+00:00"
+    },
+    {
+      "apply_url": "https://jobs.greenclimate.fund/en/sites/CX_1001?_gl=1%2Amd8mfc%2A_ga%2ANzk4NjM4MzIwLjE3OTY4ODE5NzY.%2A_ga_1G93H3NSBL%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajUkbDAkaDA.%2A_ga_R4E8SRK8JR%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajYkbDAkaDA.",
+      "attempts": 0,
+      "caption": "Green Climate Fund Staj Programı - Güney Kore 2027\n\nGreen Climate Fund, Güney Kore'nin Incheon şehrindeki merkezinde yüksek lisans veya doktora öğrencileri ile yeni mezunlar için 6 aylık ücretli staj imkanı sunmaktadır.\n\n- Aylık 1600 USD ödenek ve uçak bileti desteği\n- Yüksek lisans/doktora öğrencisi veya yeni mezun olma\n- İleri düzeyde İngilizce yeterliliği\n\nBaşvuru: https://jobs.greenclimate.fund/en/sites/CX_1001?_gl=1%2Amd8mfc%2A_ga%2ANzk4NjM4MzIwLjE3OTY4ODE5NzY.%2A_ga_1G93H3NSBL%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajUkbDAkaDA.%2A_ga_R4E8SRK8JR%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajYkbDAkaDA.\nTüm fırsatlar: https://diploport.dev/#fb57cb8337e9\n\n#diploport #fırsat #türkgençler #staj #yurtdışıstaj #stajilanları",
+      "id": "fb57cb8337e9",
+      "photo_query": "logo: Yeşil İklim Fonu (Vikipedi (tr))",
+      "source": "Opportunities Circle",
+      "title": "Green Climate Fund Staj Programı - Güney Kore 2027",
+      "ts": "2026-12-23T17:15:04.520239+00:00"
     }
   ],
   "pending": {
@@ -1134,6 +1150,34 @@
       "title_tr": "CodePath İlkbahar 2027 Ücretsiz Yazılım ve Yapay Zeka Kursları",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Programın Türkiye'den katılımcılara açık olup olmadığına dair net bir bilgi metinde yer almamaktadır.",
+      "visual_kind": "institution"
+    },
+    "0a871ccb21d2": {
+      "apply_link_id": 1,
+      "apply_url": "https://tuketici.ticaret.gov.tr/haberler/30uncu-kez-verilecek-olan-tuketici-odulleri-sahiplerini-ariyor",
+      "category": "yarisma",
+      "country_tr": "Türkiye",
+      "deadline": "2027-04-09",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ödül verilecektir",
+      "highlights_tr": [
+        "Altı farklı kategoride ödül",
+        "2026 yılı faaliyetleri değerlendirilecek",
+        "T.C. Ticaret Bakanlığı tarafından düzenleniyor"
+      ],
+      "id": "0a871ccb21d2",
+      "is_opportunity": true,
+      "message_id": 359,
+      "organization": "T.C. Ticaret Bakanlığı",
+      "organization_domain": "ticaret.gov.tr",
+      "queued_at": "2026-12-23T17:15:01.913822+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ticaret-bakanligi-30-tuketici-odulleri-basvurulari-acildi/",
+      "summary_tr": "T.C. Ticaret Bakanlığı tarafından tüketici bilincini geliştirmek ve tüketici haklarını teşvik etmek amacıyla 2026 yılı faaliyetleri baz alınarak altı farklı dalda ödül verilecektir.",
+      "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
       "visual_kind": "institution"
     },
     "0bef869f6eb7": {
@@ -2372,93 +2416,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://jobs.greenclimate.fund/en/sites/CX_1001/jobs?_gl=1%2Arsgwbq%2A_ga%2ANDg3MTk4MDExLjE3ODg2OTE5NTM.%2A_ga_1G93H3NSBL%2AczE3OTY4MTgzMzUkbzIkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw%2A_ga_R4E8SRK8JR%2AczE3OTY4MTgzMzUkbzMkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw&keyword=internship&mode=location",
-      "category": "staj",
-      "country_tr": "Güney Kore",
-      "deadline": "2027-01-07",
-      "eligibility_evidence": "The GCF aims to attract candidates from diverse backgrounds and nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (aylık 1600 USD, uçak bileti ve sağlık sigortası)",
-      "highlights_tr": [
-        "Aylık 1600 USD maaş ve ulaşım desteği",
-        "6 ay süreli staj imkanı",
-        "Yüksek lisans ve doktora öğrencilerine açık"
-      ],
-      "id": "58378450ce8f",
-      "is_opportunity": true,
-      "organization": "Green Climate Fund",
-      "organization_domain": "greenclimate.fund",
-      "queued_at": "2026-12-09T12:41:56.767247+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/gcf-internship-2027-south-korea/",
-      "summary_tr": "Güney Kore'nin Incheon şehrinde bulunan Green Climate Fund merkezinde 6 ay sürecek, yüksek lisans ve doktora öğrencilerine veya yeni mezunlara yönelik tam kapsamlı staj programı.",
-      "title_tr": "Green Climate Fund (GCF) 2027 Staj Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55520_en",
-      "category": "gonulluluk",
-      "country_tr": "Portekiz",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Türk vatandaşlarının Yeşil Pasaport, AB Pasaportu veya geçerli Schengen vizesine sahip olması gerekmektedir.",
-      "fee_required": false,
-      "funding_tr": "Konaklama ve temel imkanlar karşılanır",
-      "highlights_tr": [
-        "Yaş aralığı: 18-30",
-        "Proje yeri: Barcelos, Portekiz",
-        "Son başvuru tarihi: 31 Aralık 2026"
-      ],
-      "id": "3f95dbed2938",
-      "image_queries": [
-        "Barcelos Portugal city street",
-        "Portugal European volunteers outdoors",
-        "volunteers working in community garden"
-      ],
-      "is_opportunity": true,
-      "organization": "IAFA",
-      "organization_domain": "",
-      "queued_at": "2026-12-09T12:45:35.209763+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/portekizde-uzun-donem-esc-gonulluluk-projesi-basvurularinizi-bekliyor/",
-      "summary_tr": "Portekiz'in Barcelos kentinde düzenlenecek 38 günlük ESC gönüllülük projesi katılımcılarını bekliyor.",
-      "title_tr": "Portekiz'de Uzun Dönem ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaş",
-      "highlights_tr": [
-        "Munzur Üniversitesi kadrosu",
-        "4-B sözleşmeli pozisyon",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "84f69475909b",
-      "is_opportunity": true,
-      "organization": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "munzur.edu.tr",
-      "queued_at": "2026-12-09T12:46:00.482995+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-      "summary_tr": "Munzur Üniversitesi Rektörlüğü tarafından 4-B sözleşmeli personel alımı yapılacağı duyuruldu. Başvurular Kariyer Kapısı üzerinden alınmaktadır.",
-      "title_tr": "Munzur Üniversitesi Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
       "category": "is",
       "country_tr": "Türkiye",
@@ -2743,34 +2700,6 @@
       "summary_tr": "İstanbul İşletme Enstitüsü tarafından sunulan, A1-A2 seviyelerini kapsayan, 16 saatlik video dersler ve interaktif araçlarla desteklenen sertifikalı online Almanca eğitim programı.",
       "title_tr": "İstanbul İşletme Enstitüsü Ücretsiz Online Almanca Kursu (A1-A2)",
       "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://jobs.greenclimate.fund/en/sites/CX_1001?_gl=1%2Amd8mfc%2A_ga%2ANzk4NjM4MzIwLjE3OTY4ODE5NzY.%2A_ga_1G93H3NSBL%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajUkbDAkaDA.%2A_ga_R4E8SRK8JR%2AczE3OTY4ODE5NzYkbzEkZzEkdDE3OTY4ODI5MjMkajYkbDAkaDA.",
-      "category": "staj",
-      "country_tr": "Güney Kore",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all nationalities are eligible to apply for this international internship.",
-      "fee_required": false,
-      "funding_tr": "Aylık 1600 USD ödenek, sağlık sigortası ve gidiş-dönüş uçak bileti",
-      "highlights_tr": [
-        "Aylık 1600 USD ödenek ve uçak bileti desteği",
-        "Yüksek lisans/doktora öğrencisi veya yeni mezun olma",
-        "İleri düzeyde İngilizce yeterliliği"
-      ],
-      "id": "fb57cb8337e9",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Green Climate Fund",
-      "organization_domain": "greenclimate.fund",
-      "queued_at": "2026-12-12T04:09:42.897545+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/green-climate-fund-internship/",
-      "summary_tr": "Green Climate Fund, Güney Kore'nin Incheon şehrindeki merkezinde yüksek lisans veya doktora öğrencileri ile yeni mezunlar için 6 aylık ücretli staj imkanı sunmaktadır.",
-      "title_tr": "Green Climate Fund Staj Programı - Güney Kore 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
       "visual_kind": "institution"
     },
     {
@@ -5427,6 +5356,136 @@
       "title_tr": "Balıkesir Üniversitesi Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://tigp.sinica.edu.tw/pages/3127",
+      "category": "staj",
+      "country_tr": "Tayvan",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "Applicants from all around the world are eligible to apply",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (uçak bileti, konaklama ve aylık maaş)",
+      "highlights_tr": [
+        "Tam burslu: Uçak, konaklama ve aylık 950 USD maaş",
+        "Lisans, yüksek lisans öğrencileri ve yeni mezunlara açık",
+        "Dil yeterlilik sınavı (IELTS/TOEFL) şartı yok"
+      ],
+      "id": "2d9f9fdb3d81",
+      "is_opportunity": true,
+      "organization": "Academia Sinica",
+      "organization_domain": "sinica.edu.tw",
+      "queued_at": "2026-12-23T17:13:31.571154+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/tigp-taiwan-international-internship-program-2027/",
+      "summary_tr": "Academia Sinica bünyesinde Tayvan'da gerçekleşecek, lisans ve yüksek lisans öğrencileri ile yeni mezunlara açık, tam burslu 2 aylık bilimsel araştırma staj programıdır.",
+      "title_tr": "TIGP Tayvan Uluslararası Staj Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21304",
+      "category": "staj",
+      "country_tr": "Tayvan",
+      "deadline": "2027-01-24",
+      "eligibility_evidence": "The Morgan Stanley Taiwan Internship is open to bachelor’s and master’s students.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans öğrencileri için",
+        "İyi derecede İngilizce şartı",
+        "Yaz veya 6 aylık staj seçenekleri"
+      ],
+      "id": "ecaf7117887e",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Morgan Stanley",
+      "organization_domain": "morganstanley.com",
+      "queued_at": "2026-12-23T17:13:43.107120+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/morgan-stanley-taiwan-internship/",
+      "summary_tr": "Morgan Stanley, Tayvan'ın Taipei şehrinde lisans ve yüksek lisans öğrencileri için yaz dönemi veya altı aylık staj imkanları sunmaktadır.",
+      "title_tr": "Morgan Stanley Tayvan Staj Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/Shell/insan-kaynaklari-stajyeri-kisa-donem_1351/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Üniversite 3. veya 4. sınıf öğrencisi olma şartı",
+        "Haftada en az 3 gün ofisten çalışma",
+        "İyi seviyede İngilizce bilgisi"
+      ],
+      "id": "606b3af37a62",
+      "is_opportunity": true,
+      "organization": "",
+      "organization_domain": "",
+      "queued_at": "2026-12-23T17:14:17.961752+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/Shell/insan-kaynaklari-stajyeri-kisa-donem_1351/",
+      "summary_tr": "İnsan Kaynakları ekibinde işe alım ve operasyonel süreçlerde destek verecek, haftada en az 3 gün ofisten çalışabilecek 3. veya 4. sınıf öğrencisi stajyer aranıyor.",
+      "title_tr": "İnsan Kaynakları Stajyeri (Kısa Dönem)",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-02-05",
+      "eligibility_evidence": "The scholarship is open to international students from all countries who qualify for the Overseas tuition fee rate.",
+      "fee_required": false,
+      "funding_tr": "Yıllık 15.000 GBP destek",
+      "highlights_tr": [
+        "Yıllık 15.000 GBP finansal destek",
+        "Lisans ve seçili yüksek lisans programları",
+        "Akademik başarı ve potansiyel esaslı değerlendirme"
+      ],
+      "id": "0fcc19e12429",
+      "is_opportunity": true,
+      "organization": "Imperial College London",
+      "organization_domain": "imperial.ac.uk",
+      "queued_at": "2026-12-23T17:14:32.689747+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/imperial-inspires-scholarship-in-uk/",
+      "summary_tr": "Imperial College London, lisans ve seçili yüksek lisans programlarına başvuran uluslararası öğrenciler için yıllık 15.000 GBP değerinde kısmi burs imkanı sunmaktadır.",
+      "title_tr": "Imperial Inspires Bursu 2027 - Birleşik Krallık",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/learneco/learnecohub-genc-elciler-program_7/",
+      "category": "diger",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "LearnecoHub olarak Türkiye’nin dört bir yanından merak eden, üreten, öğrenmekten keyif alan ve çevresinde fark yaratmak isteyen lise öğrencilerini bir araya getiriyoruz.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Lise öğrencilerine özel",
+        "Kişisel gelişim portfolyosu oluşturma",
+        "Sertifika imkanı"
+      ],
+      "id": "fbfa21b16739",
+      "is_opportunity": true,
+      "organization": "LearnecoHub",
+      "organization_domain": "",
+      "queued_at": "2026-12-23T17:14:46.215427+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/learneco/learnecohub-genc-elciler-program_7/",
+      "summary_tr": "Lise öğrencilerine yönelik, liderlik, girişimcilik ve proje yönetimi gibi alanlarda eğitim ve deneyim fırsatları sunan bir elçilik programıdır.",
+      "title_tr": "LearnecoHub Genç Elçiler Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5730,6 +5789,12 @@
       "title": "CodePath Spring 2027: Free Online Coding and AI Engineering Courses to Launch Your Tech Career",
       "ts": "2026-12-17T22:46:37.253114+00:00"
     },
+    "0a871ccb21d2": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "Ticaret Bakanlığı 30. Tüketici Ödülleri Başvuruları Açıldı",
+      "ts": "2026-12-23T17:15:01.913841+00:00"
+    },
     "0a8ba774fa41": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -5849,6 +5914,12 @@
       "status": "expired",
       "title": "DİTİB 2026-2027 Eğitim Öğretim Dönemi Öğrenim Yardımı",
       "ts": "2026-11-15T22:45:43.244908+00:00"
+    },
+    "0fcc19e12429": {
+      "reason": "",
+      "status": "queued",
+      "title": "Imperial Inspires Bursu 2027 - Birleşik Krallık",
+      "ts": "2026-12-23T17:14:32.689764+00:00"
     },
     "100d8b4dbae2": {
       "reason": "bekleme süresi doldu",
@@ -6017,6 +6088,12 @@
       "status": "expired",
       "title": "Amazon 2027 Veri Mühendisliği Stajı (Birleşik Krallık)",
       "ts": "2026-12-12T04:08:54.560301+00:00"
+    },
+    "1736565dd102": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Dubai Business Associates Program 2027 (Fully Funded)",
+      "ts": "2026-12-23T17:14:25.322397+00:00"
     },
     "1760f8288825": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -6456,6 +6533,12 @@
       "title": "Broad Summer Research Program 2027 in USA | Fully Funded",
       "ts": "2026-11-29T19:15:35.119043+00:00"
     },
+    "29fd3d6dd73a": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Kültür ve Turizm Bakanlığı 6 Sözleşmeli Restoratör Alacak",
+      "ts": "2026-12-23T17:13:50.941612+00:00"
+    },
     "2a43048e6795": {
       "reason": "Türkiye'ye kapalı: Candidates must be legally authorized to work in the country where the position is based.",
       "status": "rejected",
@@ -6467,6 +6550,12 @@
       "status": "expired",
       "title": "New York Times Gazetecilik Bursu ve Fellowship Programı 2026",
       "ts": "2026-11-16T20:59:14.686189+00:00"
+    },
+    "2b40eef98491": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "TCDD 77 Sürekli İşçi Alımı Yapacak",
+      "ts": "2026-12-23T17:14:39.829952+00:00"
     },
     "2b5180d38077": {
       "reason": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
@@ -6539,6 +6628,12 @@
       "status": "rejected",
       "title": "CEPS Climate Leadership Program 2027 in Belgium | Fully Funded",
       "ts": "2026-11-07T08:42:16.929227+00:00"
+    },
+    "2d9f9fdb3d81": {
+      "reason": "",
+      "status": "queued",
+      "title": "TIGP Tayvan Uluslararası Staj Programı 2027",
+      "ts": "2026-12-23T17:13:31.571174+00:00"
     },
     "2dc3f8e0f293": {
       "reason": "bekleme süresi doldu",
@@ -6810,6 +6905,12 @@
       "title": "University of Cambridge CRASSH Visiting Fellowships 2027-28",
       "ts": "2026-11-24T21:09:01.870769+00:00"
     },
+    "37531a5f6039": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Trakya Kalkınma Ajansından Gıda Sanayine 500 Bin TL’ye Kadar Destek",
+      "ts": "2026-12-23T17:14:52.346717+00:00"
+    },
     "37f1e19e7d56": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6991,10 +7092,10 @@
       "ts": "2026-10-29T09:48:17.218454+00:00"
     },
     "3f95dbed2938": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Portekiz'de Uzun Dönem ESC Gönüllülük Projesi",
-      "ts": "2026-12-09T12:45:35.209787+00:00"
+      "ts": "2026-12-23T17:13:10.017809+00:00"
     },
     "405630d9298e": {
       "reason": "son başvuru geçti",
@@ -7669,10 +7770,10 @@
       "ts": "2026-11-26T19:35:30.853219+00:00"
     },
     "58378450ce8f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Green Climate Fund (GCF) 2027 Staj Programı",
-      "ts": "2026-12-09T12:41:56.767268+00:00"
+      "ts": "2026-12-23T17:13:10.017788+00:00"
     },
     "587f4385946a": {
       "reason": "bekleme süresi doldu",
@@ -7865,6 +7966,12 @@
       "status": "expired",
       "title": "Mısır Hükûmeti Bursları",
       "ts": "2026-11-27T21:15:29.873497+00:00"
+    },
+    "606b3af37a62": {
+      "reason": "",
+      "status": "queued",
+      "title": "İnsan Kaynakları Stajyeri (Kısa Dönem)",
+      "ts": "2026-12-23T17:14:17.961772+00:00"
     },
     "60a49036148a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8797,10 +8904,10 @@
       "ts": "2026-12-21T02:00:18.560753+00:00"
     },
     "84f69475909b": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Munzur Üniversitesi Sözleşmeli Personel Alımı",
-      "ts": "2026-12-09T12:46:00.483018+00:00"
+      "ts": "2026-12-23T17:13:10.017819+00:00"
     },
     "8529ed92dfdc": {
       "reason": "bekleme süresi doldu",
@@ -11328,6 +11435,12 @@
       "title": "Ghent University Scholarships in Belgium 2027 | Fully Funded",
       "ts": "2026-12-01T01:55:10.196284+00:00"
     },
+    "ecaf7117887e": {
+      "reason": "",
+      "status": "queued",
+      "title": "Morgan Stanley Tayvan Staj Programı 2027",
+      "ts": "2026-12-23T17:13:43.107138+00:00"
+    },
     "ed5d9ceae165": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -11670,6 +11783,12 @@
       "title": "AFAD Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı",
       "ts": "2026-11-16T11:05:01.595117+00:00"
     },
+    "fbfa21b16739": {
+      "reason": "",
+      "status": "queued",
+      "title": "LearnecoHub Genç Elçiler Programı",
+      "ts": "2026-12-23T17:14:46.215442+00:00"
+    },
     "fc429d15ac4b": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly)",
       "status": "rejected",
@@ -11781,12 +11900,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "columbia university stanley park i klim finansı bursu",
-    "i zmir her yerde turizme erişiyoruz erasmus gençlik katılımı",
-    "ocean culture 2027 hikaye anlatıcılığı hibeleri",
-    "jpmorganchase reentry program 2027 15 haftalık ücretli fellowship",
-    "portekiz barcelos kısa dönem avrupa dayanışma programı projesi",
-    "un fao başarı ödülü 2027",
     "portekiz'de esc gönüllülük projesi",
     "erase indifference challenge 2026",
     "pbs accelerator fellowship 2027 2028",
@@ -12180,6 +12293,12 @@
     "unesco chair sağlık irk ve i nsan hakları öğrenci bursu 2027",
     "public voices fellowship 2027 çocuk cinsel i stismarını önleme",
     "binyaprak i ş arama kız kardeşlik çemberleri",
-    "balıkesir üniversitesi sözleşmeli personel alımı"
+    "balıkesir üniversitesi sözleşmeli personel alımı",
+    "tigp tayvan uluslararası staj programı 2027",
+    "morgan stanley tayvan staj programı 2027",
+    "i nsan kaynakları stajyeri kısa dönem",
+    "imperial inspires bursu 2027 birleşik krallık",
+    "learnecohub genç elçiler programı",
+    "ticaret bakanlığı 30 tüketici ödülleri"
   ]
 }
