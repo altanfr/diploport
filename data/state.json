@@ -664,7 +664,9 @@
     "unfccc.int/secretariat/employment/recruitment",
     "aaif.io/ambassadors",
     "unescochairhrhr.org/research/student-fellows",
-    "hubspot.com/products/marketing/forms"
+    "hubspot.com/products/marketing/forms",
+    "youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15",
+    "kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11"
   ],
   "outbox": [
     {
@@ -1036,6 +1038,16 @@
       "source": "Kariyer Kapısı",
       "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-22T16:42:45.639056+00:00"
+    },
+    {
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55515_en",
+      "attempts": 0,
+      "caption": "İspanya'da Kısa Dönem ESC Gönüllülük Projesi\n\nİspanya'nın Betanzos şehrinde 2 Şubat - 11 Mart 2027 tarihleri arasında gerçekleşecek, organik tarım, ağaçlandırma ve kültürel faaliyetleri kapsayan 38 günlük kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük projesi.\n\n- 18-30 yaş aralığı\n- 38 gün süreli gönüllülük\n- Youthpass sertifikası verilecek\n\nBaşvuru: https://youth.europa.eu/solidarity/opportunity/55515_en\nTüm fırsatlar: https://diploport.dev/#905518c51384\n\nGörsel: Kim Ampie / Unsplash\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "905518c51384",
+      "photo_query": "volunteers community outdoor",
+      "source": "Erasmusgram",
+      "title": "İspanya'da Kısa Dönem ESC Gönüllülük Projesi",
+      "ts": "2026-12-23T09:52:31.606987+00:00"
     }
   ],
   "pending": {
@@ -1377,39 +1389,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
       "visual_kind": "institution"
-    },
-    "434c0418d482": {
-      "apply_link_id": 2,
-      "apply_url": "https://lnkd.in/dcYazE4e",
-      "category": "burs",
-      "country_tr": "Almanya",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "Accommodation can be a significant consideration for international and domestic students relocating for postgraduate study.",
-      "fee_required": false,
-      "funding_tr": "5.000 Euro burs, 6 ay ücretsiz konaklama ve mentorluk",
-      "highlights_tr": [
-        "B2 seviyesinde Almanca dil yeterliliği gereklidir",
-        "Girişimcilik odaklı yüksek lisans bursu",
-        "Başvurular 31 Ocak 2027 tarihine kadar açıktır"
-      ],
-      "id": "434c0418d482",
-      "image_queries": [
-        "Nuremberg Germany university campus",
-        "Germany university students",
-        "students working in coworking space"
-      ],
-      "is_opportunity": true,
-      "message_id": 258,
-      "organization": "Technische Hochschule Nürnberg Georg Simon Ohm",
-      "organization_domain": "th-nuernberg.de",
-      "queued_at": "2026-12-16T06:32:17.182422+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/16/10-master-startup-scholarships-in-germany-2027-e5000-funding-free-accommodation-and-startup-mentorship-at-makers-home-and-th-nurnberg/",
-      "summary_tr": "TH Nürnberg'de CERES Yüksek Lisans programına kabul edilen girişimci adayları için 5.000 Euro değerinde burs, ücretsiz konaklama ve mentorluk desteği sağlayan bir programdır.",
-      "title_tr": "Almanya'da Makers Home Yüksek Lisans Girişimcilik Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
     },
     "5281f1506970": {
       "apply_link_id": 2,
@@ -2058,35 +2037,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "f12e3f29466b": {
-      "apply_link_id": 2,
-      "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981",
-      "category": "is",
-      "country_tr": "ABD",
-      "deadline": "",
-      "eligibility_evidence": "The international AI program aims to bring together professionals from different academic disciplines because effective AI governance requires knowledge and perspectives from multiple areas.",
-      "fee_required": false,
-      "funding_tr": "Yıllık 80.581$ - 115.000$ arası maaş ve yan haklar",
-      "highlights_tr": [
-        "Lisans derecesi ve 2 yıl deneyim şartı",
-        "Yıllık 80.581$ - 115.000$ arası maaş",
-        "Yapay zeka politikaları üzerine araştırma"
-      ],
-      "id": "f12e3f29466b",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 257,
-      "organization": "Stanford University",
-      "organization_domain": "stanford.edu",
-      "queued_at": "2026-12-16T06:31:46.872601+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/stanford-university-ai-governance-policy-fellowship/",
-      "summary_tr": "Stanford Üniversitesi AI Governance Lab bünyesinde, yapay zeka yönetişimi ve kamu politikası alanlarında araştırma yapacak profesyoneller için tam zamanlı, ücretli bir fellowship programıdır.",
-      "title_tr": "Stanford University AI Governance Policy Fellowship 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "f24072a1018b": {
       "apply_link_id": 2,
       "apply_url": "https://english.globalhealthhub.nl/documents/2026/12/17/vacancy-youth-advisory-body-global-health-hub-netherlands",
@@ -2507,32 +2457,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55515_en",
-      "category": "gonulluluk",
-      "country_tr": "İspanya",
-      "deadline": "",
-      "eligibility_evidence": "Yeşil pasaport, Avrupa Birliği pasaportu veya geçerli Schengen vizesine sahip Türk vatandaşları, İletişim kurabilecek seviyede İngilizce bilenler, İngilizce CV ve motivasyon mektubu hazırlayanlar başvuruda bulunabilir.",
-      "fee_required": false,
-      "funding_tr": "Konaklama ve ulaşım imkânları sağlanmaktadır",
-      "highlights_tr": [
-        "18-30 yaş aralığı",
-        "38 gün süreli gönüllülük",
-        "Youthpass sertifikası verilecek"
-      ],
-      "id": "905518c51384",
-      "is_opportunity": true,
-      "organization": "Avrupa Dayanışma Programı",
-      "organization_domain": "youth.europa.eu",
-      "queued_at": "2026-12-10T04:05:29.802576+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-betanzos-kisa-donem-erasmus-projesi/",
-      "summary_tr": "İspanya'nın Betanzos şehrinde 2 Şubat - 11 Mart 2027 tarihleri arasında gerçekleşecek, organik tarım, ağaçlandırma ve kültürel faaliyetleri kapsayan 38 günlük kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük projesi.",
-      "title_tr": "İspanya'da Kısa Dönem ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
@@ -5451,6 +5375,58 @@
       "title_tr": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15/",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "18-29 yaş arası kadınlara özel",
+        "6 haftalık çevrim içi program",
+        "Kariyer ve mülakat hazırlık desteği"
+      ],
+      "id": "8d4fcd3f5429",
+      "is_opportunity": true,
+      "organization": "BinYaprak",
+      "organization_domain": "binyaprak.com",
+      "queued_at": "2026-12-23T09:52:13.919895+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15/",
+      "summary_tr": "BinYaprak tarafından düzenlenen bu çevrim içi program, Gaziantep, Adıyaman ve Hatay'da yaşayan 18-29 yaş arası genç kadınlara kariyer rehberliği ve iş arama desteği sunmaktadır.",
+      "title_tr": "BinYaprak İş Arama Kız Kardeşlik Çemberleri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "a29d9db14116",
+      "is_opportunity": true,
+      "organization": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "balikesir.edu.tr",
+      "queued_at": "2026-12-23T09:52:29.227785+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+      "summary_tr": "Balıkesir Üniversitesi Rektörlüğü tarafından sözleşmeli personel alımı yapılacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla gerçekleştirilmektedir.",
+      "title_tr": "Balıkesir Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5555,6 +5531,12 @@
       "status": "rejected",
       "title": "EY Foundation Step Into Business Programme 2027: Business Training, Six Months of Coaching and a £2,000 Startup Grant fo",
       "ts": "2026-11-13T22:36:03.843117+00:00"
+    },
+    "03c1384b936c": {
+      "reason": "Türkiye'ye kapalı: Applicants must reside in the UK, Isle of Man, or Channel Islands (‘ordinarily resident’ requirement for tax purposes).",
+      "status": "rejected",
+      "title": "British Academy Conferences 2028-29 | Up to £20,000",
+      "ts": "2026-12-23T09:52:07.265142+00:00"
     },
     "03d6bd7b5b98": {
       "reason": "son başvuru geçti",
@@ -7105,10 +7087,10 @@
       "ts": "2026-11-27T12:08:41.568504+00:00"
     },
     "434c0418d482": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "10 Master Startup Scholarships in Germany 2027: €5,000 Funding, Free Accommodation and Startup Mentorship at Makers Home",
-      "ts": "2026-12-16T06:32:17.182442+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Almanya'da Makers Home Yüksek Lisans Girişimcilik Bursu",
+      "ts": "2026-12-23T09:51:48.340237+00:00"
     },
     "43b12c9fe2a6": {
       "reason": "",
@@ -9048,6 +9030,12 @@
       "title": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
       "ts": "2026-12-16T06:31:01.355485+00:00"
     },
+    "8d4fcd3f5429": {
+      "reason": "",
+      "status": "queued",
+      "title": "BinYaprak İş Arama Kız Kardeşlik Çemberleri",
+      "ts": "2026-12-23T09:52:13.919921+00:00"
+    },
     "8d6585902d2b": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -9539,6 +9527,12 @@
       "status": "rejected",
       "title": "UCLA Public Health Scholars Training Program 2027: $4,000 Stipend, Free Campus Housing and an 8-Week Public Health Inter",
       "ts": "2026-11-06T00:18:35.980172+00:00"
+    },
+    "a29d9db14116": {
+      "reason": "",
+      "status": "queued",
+      "title": "Balıkesir Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-23T09:52:29.227806+00:00"
     },
     "a2d9f963d0df": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -11431,10 +11425,10 @@
       "ts": "2026-11-21T01:29:04.288969+00:00"
     },
     "f12e3f29466b": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Stanford University AI Governance Policy Fellowship 2027 in USA",
-      "ts": "2026-12-16T06:31:46.872620+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Stanford University AI Governance Policy Fellowship 2027",
+      "ts": "2026-12-23T09:51:48.340289+00:00"
     },
     "f20b857a5596": {
       "reason": "bekleme süresi doldu",
@@ -11787,8 +11781,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "plan international gana i ş i lanları",
-    "berlin'de 8 günlük erasmus gençlik değişimi",
     "columbia university stanley park i klim finansı bursu",
     "i zmir her yerde turizme erişiyoruz erasmus gençlik katılımı",
     "ocean culture 2027 hikaye anlatıcılığı hibeleri",
@@ -12186,6 +12178,8 @@
     "unfccc okyanus ve i klim değişikliği staj programı 2027",
     "aaif ambassador program 2027",
     "unesco chair sağlık irk ve i nsan hakları öğrenci bursu 2027",
-    "public voices fellowship 2027 çocuk cinsel i stismarını önleme"
+    "public voices fellowship 2027 çocuk cinsel i stismarını önleme",
+    "binyaprak i ş arama kız kardeşlik çemberleri",
+    "balıkesir üniversitesi sözleşmeli personel alımı"
   ]
 }
