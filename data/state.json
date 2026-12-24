@@ -676,7 +676,10 @@
     "youth.europa.eu/solidarity/opportunity/55638_en",
     "youth.europa.eu/solidarity/opportunity/55640_en",
     "fastretailing.wd3.myworkdayjobs.com/gmp2026/job/XMLNAME--Global--Fast-Retailing-s-Global-Management-Program-2027_R00000004183460",
-    "unesco.org.tr/Home/AnnouncementDetail/6846"
+    "unesco.org.tr/Home/AnnouncementDetail/6846",
+    "novonordisk.com/careers/find-a-job/career-search-results.html?searchText=graduate&countries=Denmark%3BUnited+States%3BChina+Mainland%3BAustralia%3BBangladesh%3BBelgium%3BBrazil%3BCanada%3BChile%3BColombia%3BCzech+Republic%3BEgypt%3BFinland%3BFrance%3BGermany%3BHong+Kong%3BIndia%3BIndonesia%3BIsrael%3BItaly%3BJapan%3BMalaysia%3BMexico%3BPhilippines%3BSingapore%3BSouth+Korea%3BSpain%3BSwitzerland%3BTaiwan%3BThailand%3BTurkey%3BUkraine%3BUnited+Arab+Emirates%3BUnited+Kingdom%3BVietnam&categories=Business+Support+%26+Administration%3BClinical+Development%3BCommercial+Marketing%3BCorporate+Affairs%3BData+%26+AI%3BDigital+%26+IT%3BEducation%3BEngineering+%26+Technical%3BFinance%3BHuman+Resource+Management%3BLegal%2C+Compliance+%26+Audit%3BManufacturing%3BMarket+Access%3BProcurement%3BProject+Management+%26+Agile%3BQuality%3BReg+Affairs+%26+Safety+Pharmacovigilance%3BResearch%3BSupply+Chain%3BBusiness+Development+%26+Strategy%3BMedical+Affairs%3BSales",
+    "emildai.eu/admissions/scholarships-and-fee-waivers",
+    "university.open.ac.uk/employment/funded-studentship-public-leadership-and-social-enterprise"
   ],
   "outbox": [
     {
@@ -1323,34 +1326,6 @@
       "title_tr": "University of Global Health Equity (UGHE) Yüksek Lisans Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "330951de6bf3": {
-      "apply_link_id": 7,
-      "apply_url": "https://www.eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
-      "category": "staj",
-      "country_tr": "Cabo Verde",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Aylık hibe desteği sağlanır",
-      "highlights_tr": [
-        "6 aya kadar süreli staj",
-        "İleri düzeyde Portekizce ve İngilizce şartı",
-        "Mezuniyet sonrası 1 yıldan az iş deneyimi"
-      ],
-      "id": "330951de6bf3",
-      "is_opportunity": true,
-      "message_id": 265,
-      "organization": "European Union Delegation to Cabo Verde",
-      "organization_domain": "eeas.europa.eu",
-      "queued_at": "2026-12-16T23:59:28.907327+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/",
-      "summary_tr": "AB Cabo Verde Delegasyonu, Siyaset, Basın ve Bilgi Bölümü'nde 6 aylık ücretli staj imkanı sunuyor. Program, yeni mezunlara diplomatik görevlerde pratik deneyim kazandırmayı amaçlamaktadır.",
-      "title_tr": "AB Cabo Verde Delegasyonu 2027 Dönemi Staj Programı",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
       "visual_kind": "institution"
     },
     "35cc092b4e7c": {
@@ -5526,6 +5501,91 @@
       "title_tr": "UNESCO Türkiye Millî Komisyonu 2027 Kış Dönemi Staj Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://www.novonordisk.com/careers/find-a-job/career-search-results.html?searchText=graduate&countries=Denmark%3BUnited+States%3BChina+Mainland%3BAustralia%3BBangladesh%3BBelgium%3BBrazil%3BCanada%3BChile%3BColombia%3BCzech+Republic%3BEgypt%3BFinland%3BFrance%3BGermany%3BHong+Kong%3BIndia%3BIndonesia%3BIsrael%3BItaly%3BJapan%3BMalaysia%3BMexico%3BPhilippines%3BSingapore%3BSouth+Korea%3BSpain%3BSwitzerland%3BTaiwan%3BThailand%3BTurkey%3BUkraine%3BUnited+Arab+Emirates%3BUnited+Kingdom%3BVietnam&categories=Business+Support+%26+Administration%3BClinical+Development%3BCommercial+Marketing%3BCorporate+Affairs%3BData+%26+AI%3BDigital+%26+IT%3BEducation%3BEngineering+%26+Technical%3BFinance%3BHuman+Resource+Management%3BLegal%2C+Compliance+%26+Audit%3BManufacturing%3BMarket+Access%3BProcurement%3BProject+Management+%26+Agile%3BQuality%3BReg+Affairs+%26+Safety+Pharmacovigilance%3BResearch%3BSupply+Chain%3BBusiness+Development+%26+Strategy%3BMedical+Affairs%3BSales",
+      "category": "is",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "The positions are distributed across different locations, particularly in Denmark, with additional opportunities in Turkey, China, Australia, Singapore, the United States, and India.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Türkiye'de çalışma imkanı",
+        "Mezunlar ve yeni mezunlar için uygun",
+        "Çeşitli departmanlarda kariyer yolları"
+      ],
+      "id": "9022d2192127",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Novo Nordisk A/S",
+      "organization_domain": "novonordisk.com",
+      "queued_at": "2026-12-24T03:13:04.646250+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/23/novo-nordisk-graduate-jobs-2027-30-graduate-career-opportunities-in-denmark-the-united-states-india-china-singapore-turkey-and-australia/",
+      "summary_tr": "Novo Nordisk, Türkiye dahil çeşitli ülkelerde mezunlar ve erken kariyer profesyonelleri için iş ve mezun programı fırsatları sunmaktadır.",
+      "title_tr": "Novo Nordisk Mezun Kariyer Fırsatları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://emildai.eu/admissions/scholarships-and-fee-waivers/",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-17",
+      "eligibility_evidence": "Importantly, applicants from all nationalities are eligible to be considered for the funding opportunities offered by EMILDAI, provided their applications are complete and they meet the programme’s eligibility requirements.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (aylık 1400 Euro ve eğitim ücreti muafiyeti)",
+      "highlights_tr": [
+        "Aylık 1400 Euro yaşam desteği",
+        "Tüm milliyetlerden adaylara açık",
+        "2 yıllık yüksek lisans programı"
+      ],
+      "id": "5ec49a3801b0",
+      "image_queries": [
+        "European university campus",
+        "Europe international students",
+        "students studying library"
+      ],
+      "is_opportunity": true,
+      "organization": "European Master in Law, Data and Artificial Intelligence",
+      "organization_domain": "emildai.eu",
+      "queued_at": "2026-12-24T03:13:12.631040+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
+      "summary_tr": "EMILDAI, hukuk, veri ve yapay zeka alanlarında 2 yıllık uluslararası yüksek lisans programı için burslu öğrenci kabul ediyor. Program, Erasmus Mundus kapsamında tam burs ve ücret muafiyeti seçenekleri sunmaktadır.",
+      "title_tr": "EMILDAI 2027-2029 Avrupa Birliği Yüksek Lisans Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://university.open.ac.uk/employment/funded-studentship-public-leadership-and-social-enterprise",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık veya Online",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "International applicants intending to study outside the UK, including distance learners based in other countries, can be considered for a tuition fee bursary covering course fees for three years",
+      "fee_required": false,
+      "funding_tr": "Tam burs veya eğitim ücreti bursu",
+      "highlights_tr": [
+        "Doktora seviyesinde araştırma fırsatı",
+        "İngiltere'de kampüs veya uzaktan eğitim",
+        "Son başvuru tarihi 31 Ocak 2027"
+      ],
+      "id": "297eba98c514",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "The Open University",
+      "organization_domain": "open.ac.uk",
+      "queued_at": "2026-12-24T03:13:20.277382+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+      "summary_tr": "The Open University, kamu liderliği ve sosyal girişimcilik alanında doktora araştırması için burslu pozisyonlar sunuyor. İngiltere'de kampüs içi veya dünyanın her yerinden uzaktan eğitim seçenekleri mevcuttur.",
+      "title_tr": "The Open University Doktora Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6567,6 +6627,12 @@
       "title": "Erasmus Mundus EMLE 2027-2028 Yüksek Lisans Bursu Başvuruları Devam Ediyor",
       "ts": "2026-11-29T19:16:14.126946+00:00"
     },
+    "297eba98c514": {
+      "reason": "",
+      "status": "queued",
+      "title": "The Open University Doktora Araştırma Bursu",
+      "ts": "2026-12-24T03:13:20.277399+00:00"
+    },
     "298d747daa7f": {
       "reason": "Türkiye'ye kapalı: Applicants must be legally authorized to work in the United States at the time of applying.",
       "status": "rejected",
@@ -6814,10 +6880,10 @@
       "ts": "2026-12-14T00:50:52.195186+00:00"
     },
     "330951de6bf3": {
-      "reason": "Metinde Türkiye vatandaşlarının başvuru yapıp yapamayacağına dair açık bir ifade bulunmamaktadır.",
-      "status": "pending",
-      "title": "EU Delegation to Cabo Verde Funded Traineeship 2027: Apply for a Six-Month Political, Press and Information Internship",
-      "ts": "2026-12-16T23:59:28.907347+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "AB Cabo Verde Delegasyonu 2027 Dönemi Staj Programı",
+      "ts": "2026-12-24T03:12:43.274156+00:00"
     },
     "3319c88778df": {
       "reason": "bekleme süresi doldu",
@@ -7970,6 +8036,12 @@
       "status": "rejected",
       "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı Duyurusu",
       "ts": "2026-12-09T00:41:52.706742+00:00"
+    },
+    "5ec49a3801b0": {
+      "reason": "",
+      "status": "queued",
+      "title": "EMILDAI 2027-2029 Avrupa Birliği Yüksek Lisans Bursu",
+      "ts": "2026-12-24T03:13:12.631059+00:00"
     },
     "5ed3c8faf27a": {
       "reason": "son başvuru geçti",
@@ -9266,6 +9338,12 @@
       "status": "rejected",
       "title": "Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı Duyurusu",
       "ts": "2026-12-04T09:57:05.600475+00:00"
+    },
+    "9022d2192127": {
+      "reason": "",
+      "status": "queued",
+      "title": "Novo Nordisk Mezun Kariyer Fırsatları",
+      "ts": "2026-12-24T03:13:04.646268+00:00"
     },
     "90315cde71f6": {
       "reason": "son başvuru geçti",
@@ -12000,9 +12078,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "fransa mulhouse kısa dönem erasmus esc gönüllülük projesi",
-    "unitar i letişim ve grafik tasarım stajı 2027",
-    "tu delft excellence bursları 2027",
     "new economy leaders academy 2027 liderlik ve mentorluk programı",
     "camp rising sun 2027 uluslararası liderlik programı",
     "itu genel sekreteri gençlik danışma kurulu üyeliği",
@@ -12399,6 +12474,9 @@
     "bulgaristan'da 10 aylık esc gönüllülük projesi",
     "slovenya'da ekolojik çiftlikte esc gönüllülük projesi",
     "uniqlo global management program 2027 japonya",
-    "unesco türkiye millî komisyonu 2027 kış dönemi staj programı"
+    "unesco türkiye millî komisyonu 2027 kış dönemi staj programı",
+    "novo nordisk mezun kariyer fırsatları",
+    "emildai 2027 2029 avrupa birliği yüksek lisans bursu",
+    "the open university doktora araştırma bursu"
   ]
 }
