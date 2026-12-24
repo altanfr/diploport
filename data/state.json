@@ -692,7 +692,9 @@
     "bristol.ac.uk/international/fees-finance/scholarships",
     "salto-youth.net/tools/european-training-calendar/training/plan-facilitate-empower-training-of-trainers-and-project-managers-for-quality-human-rights-education.15639",
     "docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
-    "salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656"
+    "salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656",
+    "ahmetyesevi.org/haberler/yeni-donem-burs-basvurulari-basladi",
+    "docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform"
   ],
   "outbox": [
     {
@@ -1162,34 +1164,6 @@
       "title_tr": "MIT Climate and Energy Prize 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "0a75b253e3ae": {
-      "apply_link_id": 1,
-      "apply_url": "https://apply.codepath.org/organizations/codepathorg/application/oneapp-funnel/versions/general/requirements/?_gl=1%2A1wu837z%2A_gcl_au%2AMTU1MjMwMjk3NS4xNzk3NTA0OTQ0",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "The programme information does not establish guaranteed employment, salary outcomes, or universal eligibility for applicants from every country.",
-      "fee_required": false,
-      "funding_tr": "Tamamen ücretsiz",
-      "highlights_tr": [
-        "10 hafta süren çevrimiçi eğitim",
-        "Yapay zeka ve yazılım odaklı müfredat",
-        "Sektör uzmanlarından eğitmen desteği"
-      ],
-      "id": "0a75b253e3ae",
-      "is_opportunity": true,
-      "message_id": 282,
-      "organization": "CodePath",
-      "organization_domain": "codepath.org",
-      "queued_at": "2026-12-17T22:46:37.253096+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/codepath-spring-2027-free-online-coding-and-ai-engineering-courses-to-launch-your-tech-career/",
-      "summary_tr": "CodePath, yazılım mühendisliği, yapay zeka, siber güvenlik ve web geliştirme alanlarında 10 hafta süren, eğitmen eşliğinde çevrimiçi teknik eğitim programları sunmaktadır.",
-      "title_tr": "CodePath İlkbahar 2027 Ücretsiz Yazılım ve Yapay Zeka Kursları",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın Türkiye'den katılımcılara açık olup olmadığına dair net bir bilgi metinde yer almamaktadır.",
       "visual_kind": "institution"
     },
     "0a871ccb21d2": {
@@ -2296,38 +2270,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2027-02-07",
-      "eligibility_evidence": "The Youth Empowerment Fellowship Türkiye 2027 is open to applicants from all countries.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (uçak bileti, konaklama ve yemekler dahil)",
-      "highlights_tr": [
-        "17-50 yaş arası başvuruya açık",
-        "Dil belgesi (IELTS/TOEFL) şartı yok",
-        "Ulaşım ve konaklama desteği sağlanıyor"
-      ],
-      "id": "5479eb7b9365",
-      "image_queries": [
-        "Istanbul city skyline",
-        "Turkey youth conference",
-        "international youth summit"
-      ],
-      "is_opportunity": true,
-      "organization": "UNU Global Health",
-      "organization_domain": "unu.edu",
-      "queued_at": "2026-12-10T19:37:57.003395+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/yef-turkiye-2027/",
-      "summary_tr": "İstanbul'da düzenlenecek olan Youth Empowerment Fellowship, 120 genç lideri, öğrenciyi ve profesyoneli bir araya getiren 4 günlük uluslararası bir programdır.",
-      "title_tr": "Youth Empowerment Fellowship Türkiye 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
@@ -3507,32 +3449,6 @@
       "title_tr": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631/",
-      "category": "egitim",
-      "country_tr": "İtalya",
-      "deadline": "2026-12-24",
-      "eligibility_evidence": "Eğitim kursu, farklı Avrupa ülkelerinden gençlik çalışanlarını bir araya getirecek.",
-      "fee_required": false,
-      "funding_tr": "Erasmus+ kapsamında karşılanmaktadır",
-      "highlights_tr": [
-        "18-24 Ocak 2027 tarihleri arasında",
-        "Göç alanında çalışanlara yönelik",
-        "Sanat, aktivizm ve sosyal girişimcilik odaklı"
-      ],
-      "id": "509b7c675086",
-      "is_opportunity": true,
-      "organization": "SALTO-YOUTH",
-      "organization_domain": "salto-youth.net",
-      "queued_at": "2026-12-17T12:54:31.988299+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/katilimci-cagrisi-italyada-erasmus-egitim-kursu/",
-      "summary_tr": "Palermo, İtalya'da gerçekleşecek olan bu Erasmus+ eğitim kursu, göç alanında çalışan gençlik çalışanlarını bir araya getirerek aidiyet, katılım ve sosyal iş birliği konularında kapasite geliştirmeyi amaçlamaktadır.",
-      "title_tr": "İtalya'da Erasmus+ Eğitim Kursu: Connecting Communities",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_url": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
@@ -5022,33 +4938,6 @@
       "visual_kind": "institution"
     },
     {
-      "apply_link_id": 1,
-      "apply_url": "https://unescochairhrhr.org/research/student-fellows",
-      "category": "diger",
-      "country_tr": "Online",
-      "deadline": "2026-12-24",
-      "eligibility_evidence": "The announcement welcomes applicants from diverse geographic backgrounds and does not state a nationality restriction.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora öğrencilerine açık",
-        "Ocak-Ağustos 2027 tarihleri arasında 8 ay sürecek",
-        "Online katılım imkanı (non-residency)"
-      ],
-      "id": "da4dbbc98498",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "UNESCO Chair on Health, Race and Human Rights",
-      "organization_domain": "unescochairhrhr.org",
-      "queued_at": "2026-12-22T21:59:10.888336+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/",
-      "summary_tr": "UNESCO Chair on Health, Race and Human Rights tarafından düzenlenen, lisans ve lisansüstü öğrencilere yönelik 8 aylık online araştırma ve profesyonel gelişim programıdır.",
-      "title_tr": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://www.youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15/",
       "category": "egitim",
       "country_tr": "Türkiye",
@@ -5690,6 +5579,59 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://ahmetyesevi.org/haberler/yeni-donem-burs-basvurulari-basladi",
+      "category": "burs",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-03",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
+      "fee_required": false,
+      "funding_tr": "12 ay süreli burs",
+      "highlights_tr": [
+        "12 ay boyunca kesintisiz ödeme",
+        "Akademik başarı önceliği",
+        "Üniversite öğrencileri için"
+      ],
+      "id": "a9c422a10b53",
+      "is_opportunity": true,
+      "organization": "Ahmet Yesevi Vakfı",
+      "organization_domain": "ahmetyesevi.org",
+      "queued_at": "2026-12-24T23:28:59.257774+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ahmet-yesevi-vakfi-12-ay-sureli-universite-bursu-basvurulari-basladi/",
+      "summary_tr": "Ahmet Yesevi Vakfı, üniversite eğitimine devam eden, akademik başarısı olan ve maddi desteğe ihtiyaç duyan öğrenciler için burs başvurularını başlattı.",
+      "title_tr": "Ahmet Yesevi Vakfı 12 Ay Süreli Üniversite Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "",
+      "eligibility_evidence": "Türkiye’nin de aralarında bulunduğu altı farklı ülkeden katılımcıları uluslararası bir ortamda buluşturacak.",
+      "fee_required": false,
+      "funding_tr": "Konaklama ve faaliyet giderleri karşılanır",
+      "highlights_tr": [
+        "18-30 yaş arası katılımcılar",
+        "20-28 Ocak 2027 tarihleri arasında",
+        "Çevre ve sürdürülebilirlik odaklı"
+      ],
+      "id": "223fa573fad1",
+      "is_opportunity": true,
+      "organization": "Erasmusgram",
+      "organization_domain": "",
+      "queued_at": "2026-12-24T23:29:05.771370+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/ispanya-miraflores-de-la-sierra-7-gun-genclik-degisimi/",
+      "summary_tr": "İspanya'nın Miraflores de la Sierra kentinde düzenlenecek olan MOVE GREEN gençlik değişimi, çevre bilinci ve sosyal kapsayıcılık konularında 18-30 yaş arası gençleri bir araya getiriyor.",
+      "title_tr": "İspanya'da MOVE GREEN Gençlik Değişimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -5988,10 +5930,10 @@
       "ts": "2026-11-19T21:28:25.158243+00:00"
     },
     "0a75b253e3ae": {
-      "reason": "Programın Türkiye'den katılımcılara açık olup olmadığına dair net bir bilgi metinde yer almamaktadır.",
-      "status": "pending",
-      "title": "CodePath Spring 2027: Free Online Coding and AI Engineering Courses to Launch Your Tech Career",
-      "ts": "2026-12-17T22:46:37.253114+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "CodePath İlkbahar 2027 Ücretsiz Yazılım ve Yapay Zeka Kursları",
+      "ts": "2026-12-24T23:26:38.697046+00:00"
     },
     "0a871ccb21d2": {
       "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
@@ -6592,6 +6534,12 @@
       "status": "published",
       "title": "Green Games Lab Erasmus+ Eğitim Kursu",
       "ts": "2026-11-09T17:28:16.274158+00:00"
+    },
+    "223fa573fad1": {
+      "reason": "",
+      "status": "queued",
+      "title": "İspanya'da MOVE GREEN Gençlik Değişimi",
+      "ts": "2026-12-24T23:29:05.771390+00:00"
     },
     "22d670f20a19": {
       "reason": "bekleme süresi doldu",
@@ -7818,10 +7766,10 @@
       "ts": "2026-12-02T16:07:03.598328+00:00"
     },
     "509b7c675086": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "İtalya'da Erasmus+ Eğitim Kursu: Connecting Communities",
-      "ts": "2026-12-17T12:54:31.988316+00:00"
+      "ts": "2026-12-24T23:26:38.696868+00:00"
     },
     "50d48e122963": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7896,10 +7844,10 @@
       "ts": "2026-11-19T12:55:54.872162+00:00"
     },
     "5479eb7b9365": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Youth Empowerment Fellowship Türkiye 2027",
-      "ts": "2026-12-10T19:37:57.003433+00:00"
+      "ts": "2026-12-24T23:26:38.696766+00:00"
     },
     "5484b42a3419": {
       "reason": "bekleme süresi doldu",
@@ -8944,6 +8892,12 @@
       "status": "expired",
       "title": "a16z FDE Fellowship 2027: Yapay Zeka Liderleri İçin 8 Haftalık Burs",
       "ts": "2026-12-08T13:07:47.114625+00:00"
+    },
+    "7d7593e7de57": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Finlandiya, Pargas: 5 Günlük Uluslararası Eğitim Projesi",
+      "ts": "2026-12-24T23:29:13.648906+00:00"
     },
     "7dedb052dd3c": {
       "reason": "bekleme süresi doldu",
@@ -10121,6 +10075,12 @@
       "title": "Letonya , Liepaja : Kısa Dönem Erasmus+ Projesi",
       "ts": "2026-11-28T20:54:56.628090+00:00"
     },
+    "a9c422a10b53": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ahmet Yesevi Vakfı 12 Ay Süreli Üniversite Bursu",
+      "ts": "2026-12-24T23:28:59.257794+00:00"
+    },
     "a9c49110565f": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "status": "pending",
@@ -10565,6 +10525,12 @@
       "title": "LSE Bloomberg Philanthropies Kamu Hizmeti Bursu 2027/28",
       "ts": "2026-12-21T01:59:54.936358+00:00"
     },
+    "baa217151169": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "İspanya, Alcalá la Real: Kısa Dönem Yurt Dışı Projesi",
+      "ts": "2026-12-24T23:28:52.629371+00:00"
+    },
     "bace9945e832": {
       "reason": "Türkiye'ye kapalı: Verify that you meet the Canadian citizenship or immigration-status requirement.",
       "status": "rejected",
@@ -10870,6 +10836,12 @@
       "status": "rejected",
       "title": "IOM CAPACITY Research and Innovation Partner 2027–2028: Request for Proposals to Develop Innovative Approaches to Migrat",
       "ts": "2026-12-22T01:22:15.907866+00:00"
+    },
+    "c96e2a835132": {
+      "reason": "Türkiye'ye kapalı: An important eligibility condition is that Aziz Foundation scholarships are only available to applicants who qualify for",
+      "status": "rejected",
+      "title": "Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Scholarships for British Muslim Students",
+      "ts": "2026-12-24T23:27:08.181912+00:00"
     },
     "c977a33b6051": {
       "reason": "",
@@ -11316,10 +11288,10 @@
       "ts": "2026-12-11T10:11:20.358418+00:00"
     },
     "da4dbbc98498": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
-      "ts": "2026-12-22T21:59:10.888351+00:00"
+      "ts": "2026-12-24T23:26:38.696974+00:00"
     },
     "db33b7d07a09": {
       "reason": "",
@@ -12278,8 +12250,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "university of gothenburg ekonomi doktora pozisyonları",
-    "fransızca konuşma pratiği atölyesi",
     "oecd geçici genç politika analisti pozisyonu",
     "sırbistan'da adra serbia ile esc gönüllülük projesi",
     "portekiz évora 8 günlük erasmus gençlik değişimi",
@@ -12677,6 +12647,8 @@
     "university of bristol think big bursları 2027",
     "i spanya'da i nsan hakları eğitimi kursu",
     "quaker united nations summer school 2027",
-    "finlandiya'da rise kapsayıcılık ve eşitlik eğitim kursu"
+    "finlandiya'da rise kapsayıcılık ve eşitlik eğitim kursu",
+    "ahmet yesevi vakfı 12 ay süreli üniversite bursu",
+    "i spanya'da move green gençlik değişimi"
   ]
 }

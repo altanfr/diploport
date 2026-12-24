@@ -1,19 +1,13 @@
-# Son çalışma (2026-12-24 21:40 TR)
+# Son çalışma (2026-12-25 02:26 TR)
 
-Kuyruk: 122 · Onay bekleyen: 32 · Hazırlanan: 473e94252169
-Logosu bulunamadığı için bekleyen ilanlar (assets/org_logos/ altına logo eklenebilir): TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) — TİKA Sözleşmeli Alan Uzmanı Alım İlanı
-Bulunan yeni ilan: 11 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
-Kaynaklar: Opportunities Corners: 1 yeni / 6 kayıt · Opportunities For Youth: 4 yeni / 10 kayıt · Erasmusgram: 1 yeni / 8 kayıt · Opportunities Circle: 2 yeni / 10 kayıt · AB İlan: 3 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 0 yeni / 41 kayıt
+Kuyruk: 121 · Onay bekleyen: 31 · Hazırlanan: -
+Bulunan yeni ilan: 5 · Bu çalışmada işlenmesi planlanan: 5 · Raporlanan: 5
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 1 yeni / 10 kayıt · Erasmusgram: 4 yeni / 8 kayıt · Opportunities Circle: 0 yeni / 10 kayıt · AB İlan: 0 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 0 yeni / 39 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| onayda | Opportunities Corners | European Youth Assembly 2027 - Amsterdam | Katılım ücreti var. · son tarih: 2026-12-25 · link: https://thecips.org/eya2027/ref/15/ · foto: Amsterdam city canal / Netherlands youth conference / international youth summit |
-| kuyrukta | Opportunities For Youth | UNU-IAS 2027 Lisansüstü Programları ve Bursları | kanıt: The admissions opportunity is open to prospective students interested in pursuing a Master of Science (MSc) in Sustainability or a Doctor of Philosophy (PhD) in Sustainab · son tarih: 2027-01-18 · link: https://unu.edu/ias/admissions/degree-programmes · foto: Tokyo university campus / Japan international students / students studying library |
-| kuyrukta | Erasmusgram | UEFA 2027 Konferans Ligi Finali İstanbul Gönüllülük Programı | kanıt: İyi derecede Türkçe veya İngilizce bilenler, · son tarih: - · link: https://volunteercommunity.uefa.com/2026/08/31/pre-registrations-for-the-club-finals-2027-are-now-open/ · görsel: kurum logosu aranacak (UEFA; stok foto yok) |
-| kuyrukta | Opportunities Circle | NSTC Uluslararası Staj Programı 2027 - Tayvan | kanıt: NSTC fellowship in Taiwan is available to students from all around the world. · son tarih: 2027-01-22 · link: https://iipp.stpi.niar.org.tw/account/toReg · görsel: kurum logosu aranacak (National Science and Technology Council; stok foto yok) |
-| elendi | AB İlan | EIT Urban Mobility Student Venture Builder Açık Çağrısı Başvurularınızı Bekliyor | fırsat değil (haber/liste/reklam) |
-| onayda | Opportunities For Youth | BlueDot Impact Deep Field Fellowship 2027 | Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı. · son tarih: 2027-01-24 · link: https://bluedot.org/programs/deep-field · foto: San Francisco campus / USA university students / students studying together |
-| onayda | Opportunities Circle | University of Bristol Think Big Bursları 2027 | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-03-19 · link: https://www.bristol.ac.uk/international/fees-finance/scholarships/ · foto: University of Bristol campus / United Kingdom university students / students walking campus |
-| kuyrukta | AB İlan | İspanya'da İnsan Hakları Eğitimi Kursu | kanıt: Kaynak Türkiye merkezli (AB İlan) · son tarih: 2027-01-02 · link: https://www.salto-youth.net/tools/european-training-calendar/training/plan-facilitate-empower-training-of-trainers-and-project-managers-for-quality-human-rights-education.15639/ · foto: Guriezo Spain landscape / Spain youth training workshop / international youth workshop |
-| onayda | Opportunities For Youth | Quaker United Nations Summer School 2027 | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-01-06 · link: https://docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform |
-| kuyrukta | AB İlan | Finlandiya'da RISE: Kapsayıcılık ve Eşitlik Eğitim Kursu | kanıt: Kaynak Türkiye merkezli (AB İlan) · son tarih: 2027-01-18 · link: https://www.salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656/ · foto: Pargas Finland landscape / Finland youth workshop / international training course |
+| elendi | Opportunities For Youth | Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Schola | Türkiye'ye kapalı: An important eligibility condition is that Aziz Foundation scholarships are only available to applicants who qualify for |
+| elendi | Erasmusgram | İspanya, Alcalá la Real: Kısa Dönem Yurt Dışı Projesi | tekrar |
+| kuyrukta | Erasmusgram | Ahmet Yesevi Vakfı 12 Ay Süreli Üniversite Bursu | kanıt: Kaynak Türkiye merkezli (Erasmusgram) · son tarih: 2027-01-03 · link: https://ahmetyesevi.org/haberler/yeni-donem-burs-basvurulari-basladi · görsel: kurum logosu aranacak (Ahmet Yesevi Vakfı; stok foto yok) |
+| kuyrukta | Erasmusgram | İspanya'da MOVE GREEN Gençlik Değişimi | kanıt: Türkiye’nin de aralarında bulunduğu altı farklı ülkeden katılımcıları uluslararası bir ortamda buluşturacak. · son tarih: - · link: https://docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform |
+| elendi | Erasmusgram | Finlandiya, Pargas: 5 Günlük Uluslararası Eğitim Projesi | tekrar |
