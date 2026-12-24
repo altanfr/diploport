@@ -683,7 +683,16 @@
     "london.globalpeacechain.org",
     "pll.harvard.edu",
     "kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
-    "kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364"
+    "kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+    "thecips.org/eya2027/ref/15",
+    "unu.edu/ias/admissions/degree-programmes",
+    "volunteercommunity.uefa.com/2026/08/31/pre-registrations-for-the-club-finals-2027-are-now-open",
+    "iipp.stpi.niar.org.tw/account/toReg",
+    "bluedot.org/programs/deep-field",
+    "bristol.ac.uk/international/fees-finance/scholarships",
+    "salto-youth.net/tools/european-training-calendar/training/plan-facilitate-empower-training-of-trainers-and-project-managers-for-quality-human-rights-education.15639",
+    "docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
+    "salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656"
   ],
   "outbox": [
     {
@@ -1085,6 +1094,16 @@
       "source": "Youthall",
       "title": "14. TSKB Sürdürülebilirlik Atölyesi",
       "ts": "2026-12-24T11:27:52.564548+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+      "attempts": 0,
+      "caption": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı\n\nMarmara Üniversitesi Rektörlüğü, Türkiye Cumhuriyeti vatandaşlarına yönelik sözleşmeli personel alımı yapacaktır. Başvuru şartları ve detaylar Kariyer Kapısı üzerinden öğrenilebilir.\n\n- Sözleşmeli personel alımı\n- Başvurular Kariyer Kapısı üzerinden\n- Türkiye Cumhuriyeti vatandaşlarına açık\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18\nTüm fırsatlar: https://diploport.dev/#473e94252169\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "473e94252169",
+      "photo_query": "logo: Marmara Üniversitesi (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
+      "ts": "2026-12-24T18:44:07.161977+00:00"
     }
   ],
   "pending": {
@@ -1230,90 +1249,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "25a3ac14a390": {
-      "apply_link_id": 12,
-      "apply_url": "https://www.aiscafrica.org/",
-      "category": "yarisma",
-      "country_tr": "Ruanda",
-      "deadline": "2027-01-22",
-      "eligibility_evidence": "It also provides opportunities for African diaspora entrepreneurs, international researchers, and non-African founders developing AI solutions for African markets, provided their companies meet the stated requirements.",
-      "fee_required": false,
-      "funding_tr": "200.000$ nakit ve 100.000$ bilişim kaynağına kadar ödül",
-      "highlights_tr": [
-        "Afrika pazarına yönelik AI çözümleri",
-        "Toplam 900.000$ ödül havuzu",
-        "Finalistler için ulaşım ve konaklama karşılanır"
-      ],
-      "id": "25a3ac14a390",
-      "is_opportunity": true,
-      "message_id": 279,
-      "organization": "Cassava Technologies and AISCA",
-      "organization_domain": "aiscafrica.org",
-      "queued_at": "2026-12-17T18:24:14.931474+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/africa-aipreneur-prize-2027-win-up-to-200000-in-cash-100000-in-ai-computing-resources-and-additional-business-support-for-african-ai-startups/",
-      "summary_tr": "Afrika pazarına yönelik yapay zeka çözümleri geliştiren, halihazırda çalışan bir ürünü ve kullanıcı kitlesi olan şirketlere yönelik düzenlenen bir girişimcilik yarışmasıdır.",
-      "title_tr": "Africa AiPreneur Prize 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "2b5180d38077": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.careerfairy.io/portal",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Dünya Bankası staj programı hakkında bilgi",
-        "Kariyer gelişimi ve başvuru hazırlığı",
-        "Uluslararası kalkınma alanında rehberlik"
-      ],
-      "id": "2b5180d38077",
-      "is_opportunity": true,
-      "message_id": 274,
-      "organization": "World Bank Group",
-      "organization_domain": "worldbank.org",
-      "queued_at": "2026-12-17T12:54:10.729774+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/world-bank-group-pioneers-spring-summer-cycle-2027-internship-information-session-for-students-and-aspiring-international-development-professionals/",
-      "summary_tr": "World Bank Group'un Pioneers staj programı hakkında bilgi edinmek, kariyer beklentilerini anlamak ve başvuru süreçlerine hazırlanmak için düzenlenen çevrimiçi bilgilendirme oturumu.",
-      "title_tr": "World Bank Group Pioneers Staj Bilgilendirme Oturumu",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
-    "32c288aa71d3": {
-      "apply_link_id": 3,
-      "apply_url": "https://ughe.org/master-of-science-in-global-health-delivery-mghd/",
-      "category": "egitim",
-      "country_tr": "Ruanda",
-      "deadline": "",
-      "eligibility_evidence": "The programme therefore equips students with the ability to examine these challenges and develop solutions that consider the needs of individuals, communities, healthcare institutions and entire populations.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "18 aylık yüksek lisans programı",
-        "Ruanda'da eğitim imkanı",
-        "Küresel sağlık ve liderlik odaklı"
-      ],
-      "id": "32c288aa71d3",
-      "is_opportunity": true,
-      "message_id": 278,
-      "organization": "University of Global Health Equity",
-      "organization_domain": "ughe.org",
-      "queued_at": "2026-12-17T18:23:34.007496+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/master-of-science-in-global-health-delivery-mghd-at-ughe-an-18-month-advanced-programme-preparing-global-health-leaders-to-transform-healthcare-worldwide/",
-      "summary_tr": "Ruanda'daki University of Global Health Equity (UGHE), küresel sağlık sistemlerini dönüştürmeyi amaçlayan 18 aylık disiplinlerarası Küresel Sağlık Hizmetleri Yüksek Lisans (MGHD) programına başvuruları kabul ediyor.",
-      "title_tr": "University of Global Health Equity (UGHE) Yüksek Lisans Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "35cc092b4e7c": {
       "apply_link_id": 1,
       "apply_url": "https://ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
@@ -1342,6 +1277,39 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
       "visual_kind": "institution"
+    },
+    "3836a3ff6af1": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-03-19",
+      "eligibility_evidence": "Applicants must be international students and have overseas student status for fee-paying purposes.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs (öğrenim ücreti indirimi)",
+      "highlights_tr": [
+        "Lisans ve lisansüstü programlar için",
+        "Öğrenim ücreti indirimi sağlar",
+        "Uluslararası öğrencilere açık"
+      ],
+      "id": "3836a3ff6af1",
+      "image_queries": [
+        "University of Bristol campus",
+        "United Kingdom university students",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "message_id": 370,
+      "organization": "University of Bristol",
+      "organization_domain": "bristol.ac.uk",
+      "queued_at": "2026-12-24T18:43:40.548960+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/think-big-scholarships-in-uk/",
+      "summary_tr": "University of Bristol, uluslararası lisans ve lisansüstü öğrencileri için 2027 akademik yılına yönelik Think Big burs programı başvurularını kabul etmektedir.",
+      "title_tr": "University of Bristol Think Big Bursları 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "3b3a6a2aac74": {
       "apply_link_id": 1,
@@ -1399,6 +1367,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "5bf61771a171": {
+      "apply_link_id": 1,
+      "apply_url": "https://thecips.org/eya2027/ref/15/",
+      "category": "egitim",
+      "country_tr": "Hollanda",
+      "deadline": "2026-12-25",
+      "eligibility_evidence": "Applicants from all countries and academic backgrounds can apply.",
+      "fee_required": true,
+      "funding_tr": "Tam burslu, kısmi burslu ve ücretsiz katılım seçenekleri",
+      "highlights_tr": [
+        "17-47 yaş arası başvuruya açık",
+        "Tam ve kısmi burs imkanları",
+        "17-20 Mart 2027 tarihleri arasında"
+      ],
+      "id": "5bf61771a171",
+      "image_queries": [
+        "Amsterdam city canal",
+        "Netherlands youth conference",
+        "international youth summit"
+      ],
+      "is_opportunity": true,
+      "message_id": 368,
+      "organization": "Center for International Policy and Sustainability (CIPS)",
+      "organization_domain": "thecips.org",
+      "queued_at": "2026-12-24T18:41:18.988531+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
+      "summary_tr": "Amsterdam'da düzenlenecek olan European Youth Assembly 2027, genç liderleri, öğrencileri ve profesyonelleri politika, sürdürülebilirlik ve inovasyon konularında bir araya getiren uluslararası bir gençlik konferansıdır.",
+      "title_tr": "European Youth Assembly 2027 - Amsterdam",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
     },
     "66f39631acfb": {
       "apply_link_id": 2,
@@ -1513,6 +1514,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "84bd72314d38": {
+      "apply_link_id": 2,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
+      "category": "egitim",
+      "country_tr": "İsviçre",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "The programme offers an opportunity for young people from diverse backgrounds to engage in learning, dialogue, and discussions in an international environment connected to the work of the United Nations.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "20-26 yaş aralığı",
+        "İleri düzey İngilizce şartı",
+        "5-15 Temmuz 2027 tarihleri arasında"
+      ],
+      "id": "84bd72314d38",
+      "is_opportunity": true,
+      "message_id": 371,
+      "organization": "Quaker United Nations Office",
+      "organization_domain": "quno.org",
+      "queued_at": "2026-12-24T18:43:53.254774+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
+      "summary_tr": "İsviçre'de gerçekleşecek olan Quaker United Nations Summer School, 20-26 yaş arası gençlere uluslararası ilişkiler ve Birleşmiş Milletler çalışmaları üzerine eğitim ve diyalog imkanı sunuyor.",
+      "title_tr": "Quaker United Nations Summer School 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "86524912d4c3": {
       "apply_link_id": 2,
@@ -1773,38 +1802,38 @@
       "unclear_reason_tr": "Programın vize sponsorluğu sağlayıp sağlamadığı veya çalışma izni olmayan yabancı uyruklulara açık olup olmadığı belirtilmemiştir.",
       "visual_kind": "institution"
     },
-    "d36d3870759c": {
-      "apply_link_id": 1,
-      "apply_url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+    "d0dbccdbfda6": {
+      "apply_link_id": 3,
+      "apply_url": "https://bluedot.org/programs/deep-field",
       "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2027-01-22",
-      "eligibility_evidence": "Applicants must be non-Chinese citizens.",
-      "fee_required": true,
-      "funding_tr": "Tam burs (öğrenim ücreti, konaklama, aylık harçlık ve sağlık sigortası)",
+      "country_tr": "ABD",
+      "deadline": "2027-01-24",
+      "eligibility_evidence": "The programme is intended for people from a wide range of academic, professional and personal backgrounds who have decided to pursue work that helps make AI go well.",
+      "fee_required": false,
+      "funding_tr": "Tam burs, uçuşlar, konaklama, yemek ve 10.000$ burs",
       "highlights_tr": [
-        "Yüksek lisans ve doktora seviyesinde tam burs",
-        "İngilizce veya Çince eğitim seçenekleri",
-        "400 RMB başvuru ücreti bulunmaktadır"
+        "8 haftalık yoğun yüz yüze eğitim",
+        "Ulaşım, konaklama ve yemek masrafları karşılanır",
+        "10.000$ hazırlık süreci bursu"
       ],
-      "id": "d36d3870759c",
+      "id": "d0dbccdbfda6",
       "image_queries": [
-        "Beihang University campus",
-        "China university students",
-        "students walking campus"
+        "San Francisco campus",
+        "USA university students",
+        "students studying together"
       ],
       "is_opportunity": true,
-      "message_id": 275,
-      "organization": "Beihang University",
-      "organization_domain": "buaa.edu.cn",
-      "queued_at": "2026-12-17T12:55:06.478455+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/beihang-university-csc-scholarship/",
-      "summary_tr": "Beihang Üniversitesi, uluslararası öğrenciler için Çin Hükümeti (CSC) tarafından finanse edilen yüksek lisans ve doktora burs programı sunmaktadır.",
-      "title_tr": "Beihang University CSC Bursu 2027",
+      "message_id": 369,
+      "organization": "BlueDot Impact",
+      "organization_domain": "bluedot.org",
+      "queued_at": "2026-12-24T18:43:33.099730+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
+      "summary_tr": "BlueDot Impact tarafından düzenlenen, yapay zeka güvenliği alanında kariyer yapmak isteyenler için San Francisco'da gerçekleşecek 8 haftalık tam kapsamlı ve tam destekli bir fellowship programıdır.",
+      "title_tr": "BlueDot Impact Deep Field Fellowship 2027",
       "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "institution"
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "scene"
     },
     "d585474df3aa": {
       "apply_link_id": 1,
@@ -2326,35 +2355,7 @@
       "title_tr": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Sözleşmeli personel alımı",
-        "Başvurular Kariyer Kapısı üzerinden",
-        "Türkiye Cumhuriyeti vatandaşlarına açık"
-      ],
-      "icon": "landmark",
-      "id": "473e94252169",
-      "is_opportunity": true,
-      "organization": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "",
-      "queued_at": "2026-12-11T10:12:11.241339+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
-      "summary_tr": "Marmara Üniversitesi Rektörlüğü, Türkiye Cumhuriyeti vatandaşlarına yönelik sözleşmeli personel alımı yapacaktır. Başvuru şartları ve detaylar Kariyer Kapısı üzerinden öğrenilebilir.",
-      "title_tr": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -5537,6 +5538,158 @@
       "title_tr": "Ankara Hacı Bayram Veli Üniversitesi Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 4,
+      "apply_url": "https://unu.edu/ias/admissions/degree-programmes",
+      "category": "burs",
+      "country_tr": "Japonya",
+      "deadline": "2027-01-18",
+      "eligibility_evidence": "The admissions opportunity is open to prospective students interested in pursuing a Master of Science (MSc) in Sustainability or a Doctor of Philosophy (PhD) in Sustainability Science.",
+      "fee_required": false,
+      "funding_tr": "Kısmi veya tam burs imkanları mevcut",
+      "highlights_tr": [
+        "Tokyo'da tam zamanlı eğitim",
+        "İngilizce eğitim dili",
+        "MEXT ve jfUNU burs seçenekleri"
+      ],
+      "id": "a9cd80640a1e",
+      "image_queries": [
+        "Tokyo university campus",
+        "Japan international students",
+        "students studying library"
+      ],
+      "is_opportunity": true,
+      "organization": "United Nations University Institute for the Advanced Study of Sustainability",
+      "organization_domain": "unu.edu",
+      "queued_at": "2026-12-24T18:41:28.288946+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/",
+      "summary_tr": "Tokyo'daki Birleşmiş Milletler Üniversitesi (UNU-IAS), Sürdürülebilirlik alanında yüksek lisans ve doktora programları için başvuruları kabul ediyor. Programlar İngilizce olup Eylül 2027'de başlayacaktır.",
+      "title_tr": "UNU-IAS 2027 Lisansüstü Programları ve Bursları",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://volunteercommunity.uefa.com/2026/08/31/pre-registrations-for-the-club-finals-2027-are-now-open/",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "İyi derecede Türkçe veya İngilizce bilenler,",
+      "fee_required": false,
+      "funding_tr": "Yemek ve içecek karşılanır",
+      "highlights_tr": [
+        "18 yaşını doldurmuş olma şartı",
+        "Türkçe veya İngilizce dil yeterliliği",
+        "Uluslararası spor etkinliği deneyimi"
+      ],
+      "id": "d2262d7057b5",
+      "is_opportunity": true,
+      "organization": "UEFA",
+      "organization_domain": "uefa.com",
+      "queued_at": "2026-12-24T18:41:35.491174+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/uefa-istanbuldaki-final-icin-gonulluler-ariyor/",
+      "summary_tr": "UEFA, İstanbul'da düzenlenecek 2027 Konferans Ligi finali için gönüllüler arıyor. 18 yaşını doldurmuş, Türkçe veya İngilizce bilen adaylar ön kayıt yaptırabilir.",
+      "title_tr": "UEFA 2027 Konferans Ligi Finali İstanbul Gönüllülük Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://iipp.stpi.niar.org.tw/account/toReg",
+      "category": "staj",
+      "country_tr": "Tayvan",
+      "deadline": "2027-01-22",
+      "eligibility_evidence": "NSTC fellowship in Taiwan is available to students from all around the world.",
+      "fee_required": false,
+      "funding_tr": "Günlük 1.000 NT$ harçlık",
+      "highlights_tr": [
+        "Lisans 3. sınıf ve üzeri veya lisansüstü öğrenciler",
+        "Günlük 1.000 NT$ ödeme",
+        "En az B1 seviyesinde İngilizce yeterliliği"
+      ],
+      "id": "634b7973f4c0",
+      "image_queries": [
+        "Taiwan research laboratory",
+        "Taiwan university campus",
+        "science technology internship"
+      ],
+      "is_opportunity": true,
+      "organization": "National Science and Technology Council",
+      "organization_domain": "nstc.gov.tw",
+      "queued_at": "2026-12-24T18:43:20.903191+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/nstc-international-internship/",
+      "summary_tr": "Tayvan'daki akademik ve araştırma kurumlarında bilim ve teknoloji alanında 60-90 günlük ücretli staj programı.",
+      "title_tr": "NSTC Uluslararası Staj Programı 2027 - Tayvan",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/plan-facilitate-empower-training-of-trainers-and-project-managers-for-quality-human-rights-education.15639/",
+      "category": "egitim",
+      "country_tr": "İspanya",
+      "deadline": "2027-01-02",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "12-19 Ocak 2027 tarihleri arasında",
+        "Gençlik çalışanları ve eğitmenlere yönelik",
+        "İnsan hakları ve proje yönetimi odaklı"
+      ],
+      "id": "8bfa78f3aefc",
+      "image_queries": [
+        "Guriezo Spain landscape",
+        "Spain youth training workshop",
+        "international youth workshop"
+      ],
+      "is_opportunity": true,
+      "organization": "SALTO-YOUTH",
+      "organization_domain": "salto-youth.net",
+      "queued_at": "2026-12-24T18:43:47.379122+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ispanyada-erasmus-egitim-kursu-firsati-4/",
+      "summary_tr": "İspanya'nın Guriezo kentinde 12-19 Ocak 2027 tarihleri arasında düzenlenecek olan, gençlik çalışanlarına ve eğitmenlere yönelik proje yönetimi ve kolaylaştırıcılık becerileri kazandırmayı amaçlayan eğitim kursu.",
+      "title_tr": "İspanya'da İnsan Hakları Eğitimi Kursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656/",
+      "category": "egitim",
+      "country_tr": "Finlandiya",
+      "deadline": "2027-01-18",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Erasmus+ kapsamında konaklama ve yemek karşılanır",
+      "highlights_tr": [
+        "22-26 Şubat 2027 tarihleri arasında",
+        "Gençlik çalışanları ve liderleri için",
+        "Yaygın eğitim ve atölye çalışmaları"
+      ],
+      "id": "76e7a9feb8a9",
+      "image_queries": [
+        "Pargas Finland landscape",
+        "Finland youth workshop",
+        "international training course"
+      ],
+      "is_opportunity": true,
+      "organization": "SALTO-YOUTH",
+      "organization_domain": "salto-youth.net",
+      "queued_at": "2026-12-24T18:44:01.932593+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/finlandiyada-kapsayicilik-ve-esitlik-erasmus-egitim-kursuna-davetlisiniz/",
+      "summary_tr": "Finlandiya'nın Pargas şehrinde düzenlenecek olan RISE eğitim kursu, gençlik çalışanlarını ırkçılıkla mücadele, ayrımcılığın önlenmesi ve kapsayıcı ortamlar oluşturma konularında güçlendirmeyi amaçlayan uluslararası bir programdır.",
+      "title_tr": "Finlandiya'da RISE: Kapsayıcılık ve Eşitlik Eğitim Kursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -6507,10 +6660,10 @@
       "ts": "2026-11-16T21:00:44.385732+00:00"
     },
     "25a3ac14a390": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Africa AiPreneur Prize 2027: Win Up to $200,000 in Cash, $100,000 in AI Computing Resources and Additional Business Supp",
-      "ts": "2026-12-17T18:24:14.931492+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Africa AiPreneur Prize 2027",
+      "ts": "2026-12-24T18:40:55.470222+00:00"
     },
     "25d3bec36652": {
       "reason": "bekleme süresi doldu",
@@ -6621,10 +6774,10 @@
       "ts": "2026-12-23T17:14:39.829952+00:00"
     },
     "2b5180d38077": {
-      "reason": "Metinde staj programı veya bilgilendirme oturumu için herhangi bir milliyet kısıtlaması veya uygunluk kriteri belirtilmemiştir.",
-      "status": "pending",
-      "title": "World Bank Group Pioneers Spring/Summer Cycle 2027: Internship Information Session for Students and Aspiring Internation",
-      "ts": "2026-12-17T12:54:10.729794+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "World Bank Group Pioneers Staj Bilgilendirme Oturumu",
+      "ts": "2026-12-24T18:40:55.470232+00:00"
     },
     "2b6a9790d8a8": {
       "reason": "bekleme süresi doldu",
@@ -6825,10 +6978,10 @@
       "ts": "2026-12-21T18:52:58.169327+00:00"
     },
     "32c288aa71d3": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Master of Science in Global Health Delivery (MGHD) at UGHE: An 18-Month Advanced Programme Preparing Global Health Leade",
-      "ts": "2026-12-17T18:23:34.007515+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of Global Health Equity (UGHE) Yüksek Lisans Programı",
+      "ts": "2026-12-24T18:40:55.470238+00:00"
     },
     "32da584f607a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6979,6 +7132,12 @@
       "status": "expired",
       "title": "VBC Summer School 2027 Avusturya",
       "ts": "2026-12-08T13:07:47.114580+00:00"
+    },
+    "3836a3ff6af1": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Think Big Scholarships 2027 at University of Bristol | Study in UK",
+      "ts": "2026-12-24T18:43:40.548977+00:00"
     },
     "3871c062601f": {
       "reason": "bekleme süresi doldu",
@@ -7952,6 +8111,12 @@
       "title": "Stipendium Hungaricum Scholarship 2027 | Fully Funded | Hungary Government Scholarship",
       "ts": "2026-12-16T06:32:33.987185+00:00"
     },
+    "5bf61771a171": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "European Youth Assembly 2027 in the Netherlands (Fully Funded)",
+      "ts": "2026-12-24T18:41:18.988549+00:00"
+    },
     "5c3d11ff6613": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8161,6 +8326,12 @@
       "status": "queued",
       "title": "USTC 2027 Çin Burs Programı",
       "ts": "2026-12-17T18:24:21.673454+00:00"
+    },
+    "634b7973f4c0": {
+      "reason": "",
+      "status": "queued",
+      "title": "NSTC Uluslararası Staj Programı 2027 - Tayvan",
+      "ts": "2026-12-24T18:43:20.903207+00:00"
     },
     "6369f2a4c542": {
       "reason": "Türkiye'ye kapalı: The programme is open to Kenyan candidates.",
@@ -8624,6 +8795,12 @@
       "title": "WTO 2027 Staj Programı: Fikri Mülkiyet ve Kamu Alımları",
       "ts": "2026-12-14T00:49:41.944975+00:00"
     },
+    "76e7a9feb8a9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Finlandiya'da RISE: Kapsayıcılık ve Eşitlik Eğitim Kursu",
+      "ts": "2026-12-24T18:44:01.932615+00:00"
+    },
     "774081d58ee3": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8990,6 +9167,12 @@
       "title": "Çin : 4 Gün Uluslararası Seminer – Masraflar Karşılanıyor",
       "ts": "2026-12-16T17:57:55.568804+00:00"
     },
+    "84bd72314d38": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Quaker United Nations Summer School 2027 in Switzerland: Applications Now Open for Young People Aged 20–26",
+      "ts": "2026-12-24T18:43:53.254791+00:00"
+    },
     "84c0b5d3ce3b": {
       "reason": "Türkiye'ye kapalı: However, eligibility is restricted to students currently enrolled in a Columbia University degree programme during the c",
       "status": "rejected",
@@ -9223,6 +9406,12 @@
       "status": "rejected",
       "title": "Purdue University Summer Fellowship 2027 in USA | Fully Funded",
       "ts": "2026-11-15T17:42:24.095985+00:00"
+    },
+    "8bfa78f3aefc": {
+      "reason": "",
+      "status": "queued",
+      "title": "İspanya'da İnsan Hakları Eğitimi Kursu",
+      "ts": "2026-12-24T18:43:47.379144+00:00"
     },
     "8cc51e5ccb3b": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -9614,6 +9803,12 @@
       "title": "University of Toronto India Foundation Research Catalyst Grants 2027–2028: Apply for Up to INR 15 Lakhs to Advance Urban",
       "ts": "2026-11-23T02:41:30.042334+00:00"
     },
+    "9ba5d0554d28": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "EIT Urban Mobility Student Venture Builder Açık Çağrısı Başvurularınızı Bekliyor",
+      "ts": "2026-12-24T18:43:26.841869+00:00"
+    },
     "9bfef12920c8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9931,6 +10126,12 @@
       "status": "pending",
       "title": "Women in Food Safety: Join a Global Community of Female Professionals, Build Industry Connections, and Advance Your Care",
       "ts": "2026-12-21T08:48:46.519009+00:00"
+    },
+    "a9cd80640a1e": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNU-IAS 2027 Lisansüstü Programları ve Bursları",
+      "ts": "2026-12-24T18:41:28.288967+00:00"
     },
     "aa5fec31c2f3": {
       "reason": "bekleme süresi doldu",
@@ -10868,6 +11069,12 @@
       "title": "Dublin City University Ücretsiz Online Kurslar",
       "ts": "2026-11-08T15:07:02.750037+00:00"
     },
+    "d0dbccdbfda6": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipend, Flights an",
+      "ts": "2026-12-24T18:43:33.099747+00:00"
+    },
     "d133f69a3c88": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -10897,6 +11104,12 @@
       "status": "rejected",
       "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
       "ts": "2026-11-26T09:31:58.594514+00:00"
+    },
+    "d2262d7057b5": {
+      "reason": "",
+      "status": "queued",
+      "title": "UEFA 2027 Konferans Ligi Finali İstanbul Gönüllülük Programı",
+      "ts": "2026-12-24T18:41:35.491194+00:00"
     },
     "d27d35c2d88b": {
       "reason": "Türkiye'ye kapalı: This centralized recruitment initiative serves as a gateway for talented professionals, recent graduates, policy enthusi",
@@ -10929,10 +11142,10 @@
       "ts": "2026-12-08T13:07:47.114597+00:00"
     },
     "d36d3870759c": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "Beihang University CSC Scholarship 2027 in China | Fully Funded",
-      "ts": "2026-12-17T12:55:06.478476+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Beihang University CSC Bursu 2027",
+      "ts": "2026-12-24T18:40:55.470264+00:00"
     },
     "d3ad8450748e": {
       "reason": "bekleme süresi doldu",
@@ -12065,15 +12278,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "brezilya'da esc gönüllülük projesi",
-    "ef education first i stanbul satış ve pazarlama stajı",
-    "adli tıp kurumu başkanlığı sözleşmeli personel alımı",
-    "uk mission geneva i nsani yardım ve göç staj programı",
-    "geleceği yeniliyoruz sosyal dönüşüm ve toplumsal adalet modülü",
-    "asia house 2027 2028 araştırma bursu",
-    "eth zurich yaz araştırma bursu ve staj programı 2027",
-    "ets kariyere erken rezervasyon staj programı",
-    "new york business excellence proje takım üyeliği",
     "university of gothenburg ekonomi doktora pozisyonları",
     "fransızca konuşma pratiği atölyesi",
     "oecd geçici genç politika analisti pozisyonu",
@@ -12464,6 +12668,15 @@
     "global peace summit london 2027",
     "harvard üniversitesi ücretsiz online kursları 2027",
     "çevre ve şehircilik uzman yardımcılığı alım i lanı",
-    "ankara hacı bayram veli üniversitesi sözleşmeli personel alımı"
+    "ankara hacı bayram veli üniversitesi sözleşmeli personel alımı",
+    "european youth assembly 2027 amsterdam",
+    "unu ias 2027 lisansüstü programları ve bursları",
+    "uefa 2027 konferans ligi finali i stanbul gönüllülük programı",
+    "nstc uluslararası staj programı 2027 tayvan",
+    "bluedot impact deep field fellowship 2027",
+    "university of bristol think big bursları 2027",
+    "i spanya'da i nsan hakları eğitimi kursu",
+    "quaker united nations summer school 2027",
+    "finlandiya'da rise kapsayıcılık ve eşitlik eğitim kursu"
   ]
 }
