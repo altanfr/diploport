@@ -679,7 +679,11 @@
     "unesco.org.tr/Home/AnnouncementDetail/6846",
     "novonordisk.com/careers/find-a-job/career-search-results.html?searchText=graduate&countries=Denmark%3BUnited+States%3BChina+Mainland%3BAustralia%3BBangladesh%3BBelgium%3BBrazil%3BCanada%3BChile%3BColombia%3BCzech+Republic%3BEgypt%3BFinland%3BFrance%3BGermany%3BHong+Kong%3BIndia%3BIndonesia%3BIsrael%3BItaly%3BJapan%3BMalaysia%3BMexico%3BPhilippines%3BSingapore%3BSouth+Korea%3BSpain%3BSwitzerland%3BTaiwan%3BThailand%3BTurkey%3BUkraine%3BUnited+Arab+Emirates%3BUnited+Kingdom%3BVietnam&categories=Business+Support+%26+Administration%3BClinical+Development%3BCommercial+Marketing%3BCorporate+Affairs%3BData+%26+AI%3BDigital+%26+IT%3BEducation%3BEngineering+%26+Technical%3BFinance%3BHuman+Resource+Management%3BLegal%2C+Compliance+%26+Audit%3BManufacturing%3BMarket+Access%3BProcurement%3BProject+Management+%26+Agile%3BQuality%3BReg+Affairs+%26+Safety+Pharmacovigilance%3BResearch%3BSupply+Chain%3BBusiness+Development+%26+Strategy%3BMedical+Affairs%3BSales",
     "emildai.eu/admissions/scholarships-and-fee-waivers",
-    "university.open.ac.uk/employment/funded-studentship-public-leadership-and-social-enterprise"
+    "university.open.ac.uk/employment/funded-studentship-public-leadership-and-social-enterprise",
+    "london.globalpeacechain.org",
+    "pll.harvard.edu",
+    "kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+    "kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364"
   ],
   "outbox": [
     {
@@ -1071,6 +1075,16 @@
       "source": "Opportunities Circle",
       "title": "Green Climate Fund Staj Programı - Güney Kore 2027",
       "ts": "2026-12-23T17:15:04.520239+00:00"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/",
+      "attempts": 0,
+      "caption": "14. TSKB Sürdürülebilirlik Atölyesi\n\nTSKB tarafından düzenlenen, üniversite öğrencilerinin sürdürülebilirlik konularında vaka analizi yapacağı ve profesyonellerle bir araya geleceği bir günlük atölye çalışmasıdır.\n\n- Üniversite 3. ve 4. sınıf öğrencilerine açık\n- İstanbul'da yüz yüze gerçekleşecek\n- Sürdürülebilirlik odaklı vaka analizi\n\nBaşvuru: https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/\nTüm fırsatlar: https://diploport.dev/#c12623df0df7\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "c12623df0df7",
+      "photo_query": "logo: TSKB (ilan sayfasındaki şirket logosu)",
+      "source": "Youthall",
+      "title": "14. TSKB Sürdürülebilirlik Atölyesi",
+      "ts": "2026-12-24T11:27:52.564548+00:00"
     }
   ],
   "pending": {
@@ -1240,34 +1254,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/17/africa-aipreneur-prize-2027-win-up-to-200000-in-cash-100000-in-ai-computing-resources-and-additional-business-support-for-african-ai-startups/",
       "summary_tr": "Afrika pazarına yönelik yapay zeka çözümleri geliştiren, halihazırda çalışan bir ürünü ve kullanıcı kitlesi olan şirketlere yönelik düzenlenen bir girişimcilik yarışmasıdır.",
       "title_tr": "Africa AiPreneur Prize 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "25d3bec36652": {
-      "apply_link_id": 1,
-      "apply_url": "https://vitalvoicesapply.smapply.us/prog/visionaries/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-04",
-      "eligibility_evidence": "The Vital Voices VV Visionaries Program 2027 is inviting applications from emerging women leaders around the world",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim",
-      "highlights_tr": [
-        "7 haftalık çevrimiçi liderlik eğitimi",
-        "Sosyal girişimci kadınlara yönelik",
-        "Uluslararası ağa katılım imkanı"
-      ],
-      "id": "25d3bec36652",
-      "is_opportunity": true,
-      "message_id": 271,
-      "organization": "Vital Voices Global Partnership",
-      "organization_domain": "vitalvoices.org",
-      "queued_at": "2026-12-17T05:45:23.126317+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/vital-voices-vv-visionaries-program-2027-applications-open-for-women-social-impact-leaders-worldwide/",
-      "summary_tr": "Vital Voices VV Visionaries Programı, sosyal etki yaratan kadın liderler için tasarlanmış 7 haftalık çevrimiçi bir liderlik geliştirme eğitimidir.",
-      "title_tr": "Vital Voices VV Visionaries 2027 Liderlik Programı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1585,34 +1571,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/21/sheikh-saud-bin-saqr-al-qasimi-foundation-2027-research-grants-apply-for-funding-of-up-to-usd-136000-for-research-projects-worldwide/",
       "summary_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı, BAE'de ve özellikle Ras Al Khaimah'ta yürütülecek, eğitim, sosyal politika ve toplumsal kalkınma odaklı akademik araştırma projeleri için dünya genelinden araştırmacılara hibe desteği sunmaktadır.",
       "title_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "9378e793e51d": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.giga-hamburg.de/en/press/endowment-fellowship-2027-at-the-giga-institute-for-latin-american-studies",
-      "category": "burs",
-      "country_tr": "Almanya",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "The fellowship is specifically intended for researchers based outside Europe.",
-      "fee_required": false,
-      "funding_tr": "5.000 Euro destek",
-      "highlights_tr": [
-        "Doktora derecesi şartı",
-        "Avrupa dışında ikamet etme şartı",
-        "Latin Amerika siyaseti üzerine araştırma"
-      ],
-      "id": "9378e793e51d",
-      "is_opportunity": true,
-      "message_id": 270,
-      "organization": "German Institute for Global and Area Studies (GIGA)",
-      "organization_domain": "giga-hamburg.de",
-      "queued_at": "2026-12-17T05:44:50.416714+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/giga-endowment-fellowship-2027-in-germany-e5000-funding-for-international-researchers-in-latin-american-politics/",
-      "summary_tr": "GIGA, Latin Amerika siyaseti üzerine çalışan, Avrupa dışında ikamet eden ve doktora derecesine sahip araştırmacılar için Hamburg'da 1 hafta ile 1 ay arası sürecek kısa dönemli bir araştırma bursu sunmaktadır.",
-      "title_tr": "GIGA Endowment Fellowship 2027 Araştırma Bursu",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -2032,35 +1990,6 @@
       "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
       "visual_kind": "institution"
     },
-    "fd3ef70fb694": {
-      "apply_link_id": 1,
-      "apply_url": "https://springboardprize.org/",
-      "category": "hibe",
-      "country_tr": "Belirtilmemiş",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Proje geliştirme desteği",
-      "highlights_tr": [
-        "Erken aşama sosyal girişim projeleri",
-        "Çocuk refahı alanında yenilikçi çözümler",
-        "Bireysel ve kurumsal başvurulara açık"
-      ],
-      "id": "fd3ef70fb694",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 269,
-      "organization": "Aviv Foundation",
-      "organization_domain": "",
-      "queued_at": "2026-12-17T05:44:22.884244+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/2027-springboard-prize-for-child-welfare-applications-open-january-11-funding-innovative-solutions-to-transform-the-lives-of-children-and-families/",
-      "summary_tr": "Aviv Foundation tarafından desteklenen Springboard Ödülü, çocuk refahı sistemini iyileştirmeyi amaçlayan yenilikçi ve erken aşamadaki projeleri desteklemektedir.",
-      "title_tr": "2027 Springboard Çocuk Refahı Ödülü",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya coğrafi kısıtlamalar hakkında net bir bilgi verilmemiştir.",
-      "visual_kind": "institution"
-    },
     "ff743f07edcf": {
       "apply_link_id": 1,
       "apply_url": "https://unfccc.int/secretariat/employment/recruitment",
@@ -2338,90 +2267,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "ebd3971b32f1",
-      "is_opportunity": true,
-      "organization": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "btu.edu.tr",
-      "queued_at": "2026-12-10T04:06:10.568234+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-      "summary_tr": "Bursa Teknik Üniversitesi Rektörlüğü bünyesinde görevlendirilmek üzere 2 sözleşmeli destek personeli alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Bursa Teknik Üniversitesi Sözleşmeli Destek Personeli Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://headwayinstitute.org/global-youth-convention-2027-berlin/ref/90/",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "2027-03-10",
-      "eligibility_evidence": "The Global Youth Convention 2027 is open to applicants from all nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (uçak bileti, konaklama, yemek dahil)",
-      "highlights_tr": [
-        "18-45 yaş arası başvuruya açık",
-        "Tam burslu katılım imkanı",
-        "4 gün sürecek uluslararası etkinlik"
-      ],
-      "id": "d7495c0ce5a6",
-      "image_queries": [
-        "Berlin Brandenburg Gate",
-        "Germany youth conference",
-        "international youth summit"
-      ],
-      "is_opportunity": true,
-      "organization": "HISA – Public Policy Research Institute",
-      "organization_domain": "hisa.org",
-      "queued_at": "2026-12-10T04:06:22.682602+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
-      "summary_tr": "Berlin'de düzenlenecek olan Global Youth Convention 2027, genç liderleri, öğrencileri ve profesyonelleri bir araya getiren 4 günlük uluslararası bir etkinliktir. 300 kişiye tam burs imkanı sunulmaktadır.",
-      "title_tr": "Global Youth Convention 2027 Berlin",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ulaşım masrafları karşılanır",
-      "highlights_tr": [
-        "Üniversite 3. ve 4. sınıf öğrencilerine açık",
-        "İstanbul'da yüz yüze gerçekleşecek",
-        "Sürdürülebilirlik odaklı vaka analizi"
-      ],
-      "id": "c12623df0df7",
-      "is_opportunity": true,
-      "organization": "TSKB",
-      "organization_domain": "tskb.com.tr",
-      "queued_at": "2026-12-10T19:37:50.793678+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/TSKB/14-tskb-surdurulebilirlik-atolyesi_9/",
-      "summary_tr": "TSKB tarafından düzenlenen, üniversite öğrencilerinin sürdürülebilirlik konularında vaka analizi yapacağı ve profesyonellerle bir araya geleceği bir günlük atölye çalışmasıdır.",
-      "title_tr": "14. TSKB Sürdürülebilirlik Atölyesi",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
@@ -5586,6 +5431,112 @@
       "title_tr": "The Open University Doktora Araştırma Bursu",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://london.globalpeacechain.org/",
+      "category": "egitim",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-02-20",
+      "eligibility_evidence": "Open to applicants from all countries.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (uçak bileti, konaklama ve yemekler dahil)",
+      "highlights_tr": [
+        "18-40 yaş arası herkese açık",
+        "Tam burslu katılım imkanı",
+        "İngilizce yeterlilik şartı"
+      ],
+      "id": "43bd9f2ddfbc",
+      "is_opportunity": true,
+      "organization": "Global Peace Chain",
+      "organization_domain": "globalpeacechain.org",
+      "queued_at": "2026-12-24T11:24:51.263613+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/global-peace-summit-london-2027/",
+      "summary_tr": "Londra'da gerçekleşecek olan Global Peace Summit 2027, genç liderleri, diplomatları ve öğrencileri barış inşası ve diplomasi konularında bir araya getiren 3 günlük uluslararası bir zirvedir.",
+      "title_tr": "Global Peace Summit London 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://pll.harvard.edu/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Free online course at Harvard University is open to people from all over the world.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz eğitim",
+      "highlights_tr": [
+        "Dünyanın her yerinden katılıma açık",
+        "Yaş veya akademik geçmiş kısıtlaması yok",
+        "Kendi hızınızda öğrenme imkanı"
+      ],
+      "id": "db361f263598",
+      "is_opportunity": true,
+      "organization": "Harvard University",
+      "organization_domain": "harvard.edu",
+      "queued_at": "2026-12-24T11:24:56.723394+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/harvard-university-free-online-courses/",
+      "summary_tr": "Harvard Üniversitesi tarafından sunulan, bilgisayar bilimlerinden sosyal bilimlere kadar geniş bir yelpazede yer alan ücretsiz online kurslar.",
+      "title_tr": "Harvard Üniversitesi Ücretsiz Online Kursları 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "A Grubu kariyer meslek pozisyonu",
+        "T.C. vatandaşlarına özel",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "3a9f8d65ab7a",
+      "is_opportunity": true,
+      "organization": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "organization_domain": "csb.gov.tr",
+      "queued_at": "2026-12-24T11:25:17.975440+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+      "summary_tr": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı bünyesinde A Grubu kariyer meslek personeli olarak görevlendirilmek üzere uzman yardımcısı alımı yapılacaktır.",
+      "title_tr": "Çevre ve Şehircilik Uzman Yardımcılığı Alım İlanı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "4/B sözleşmeli personel statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Türkiye Cumhuriyeti vatandaşlarına açık"
+      ],
+      "icon": "landmark",
+      "id": "6878ced1f54f",
+      "is_opportunity": true,
+      "organization": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "hbv.edu.tr",
+      "queued_at": "2026-12-24T11:25:24.341520+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+      "summary_tr": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü tarafından 4/B statüsünde sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Ankara Hacı Bayram Veli Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6285,6 +6236,12 @@
       "title": "GovTech İstanbul ile Yenilikçi Teknolojilere 5 Milyon TL’ye Kadar Destek",
       "ts": "2026-11-30T11:31:01.633621+00:00"
     },
+    "1b40105a62bb": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "IRA-SME 39. Çağrısı için Başvurular Açıldı",
+      "ts": "2026-12-24T11:25:03.520701+00:00"
+    },
     "1b67dbcb75a2": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6556,10 +6513,10 @@
       "ts": "2026-12-17T18:24:14.931492+00:00"
     },
     "25d3bec36652": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Vital Voices VV Visionaries Program 2027: Applications Open for Women Social Impact Leaders Worldwide",
-      "ts": "2026-12-17T05:45:23.126340+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Vital Voices VV Visionaries 2027 Liderlik Programı",
+      "ts": "2026-12-24T11:24:26.094816+00:00"
     },
     "26243880caa4": {
       "reason": "bekleme süresi doldu",
@@ -7065,6 +7022,12 @@
       "title": "RENEW-BOOSTER Eurocluster: KOBİ’lere 60.000 Avro Destek",
       "ts": "2026-11-12T10:59:59.143556+00:00"
     },
+    "3a9f8d65ab7a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Çevre ve Şehircilik Uzman Yardımcılığı Alım İlanı",
+      "ts": "2026-12-24T11:25:17.975455+00:00"
+    },
     "3adaf9d79437": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7304,6 +7267,12 @@
       "status": "published",
       "title": "YEO - Purchasing Specialist",
       "ts": "2026-11-21T17:27:23.309807+00:00"
+    },
+    "43bd9f2ddfbc": {
+      "reason": "",
+      "status": "queued",
+      "title": "Global Peace Summit London 2027",
+      "ts": "2026-12-24T11:24:51.263630+00:00"
     },
     "440932cc6804": {
       "reason": "bekleme süresi doldu",
@@ -8360,6 +8329,12 @@
       "status": "expired",
       "title": "Geleceği Yeniliyoruz: Sosyal Dönüşüm ve Toplumsal Adalet Modülü",
       "ts": "2026-12-04T18:59:52.744451+00:00"
+    },
+    "6878ced1f54f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ankara Hacı Bayram Veli Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-24T11:25:24.341539+00:00"
     },
     "68a2f9b7fca4": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9448,10 +9423,10 @@
       "ts": "2026-12-11T10:09:31.289520+00:00"
     },
     "9378e793e51d": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "GIGA Endowment Fellowship 2027 in Germany: €5,000 Funding for International Researchers in Latin American Politics",
-      "ts": "2026-12-17T05:44:50.416733+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "GIGA Endowment Fellowship 2027 Araştırma Bursu",
+      "ts": "2026-12-24T11:24:26.094862+00:00"
     },
     "9380f780c548": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11014,10 +10989,10 @@
       "ts": "2026-12-23T22:51:52.072795+00:00"
     },
     "d7495c0ce5a6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Global Youth Convention 2027 Berlin",
-      "ts": "2026-12-10T04:06:22.682626+00:00"
+      "ts": "2026-12-24T11:24:26.094457+00:00"
     },
     "d757d2a29201": {
       "reason": "bekleme süresi doldu",
@@ -11138,6 +11113,12 @@
       "status": "queued",
       "title": "UNESCO Türkiye Millî Komisyonu 2027 Kış Dönemi Staj Programı",
       "ts": "2026-12-23T22:52:45.784855+00:00"
+    },
+    "db361f263598": {
+      "reason": "",
+      "status": "queued",
+      "title": "Harvard Üniversitesi Ücretsiz Online Kursları 2027",
+      "ts": "2026-12-24T11:24:56.723408+00:00"
     },
     "db89e5ef8212": {
       "reason": "",
@@ -11584,10 +11565,10 @@
       "ts": "2026-11-24T21:08:21.930238+00:00"
     },
     "ebd3971b32f1": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Bursa Teknik Üniversitesi Sözleşmeli Destek Personeli Alımı",
-      "ts": "2026-12-10T04:06:10.568256+00:00"
+      "ts": "2026-12-24T11:24:26.094432+00:00"
     },
     "ebdcb2e1bff9": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11877,6 +11858,12 @@
       "title": "Erase Indifference Challenge 2026",
       "ts": "2026-11-26T19:35:10.953206+00:00"
     },
+    "f9312788da2e": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+      "ts": "2026-12-24T11:25:30.122827+00:00"
+    },
     "f94317b787de": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -12004,10 +11991,10 @@
       "ts": "2026-11-19T13:00:28.179689+00:00"
     },
     "fd3ef70fb694": {
-      "reason": "Metinde başvuru yapabilecek ülkeler veya coğrafi kısıtlamalar hakkında net bir bilgi verilmemiştir.",
-      "status": "pending",
-      "title": "2027 Springboard Prize for Child Welfare: Applications Open January 11 – Funding Innovative Solutions to Transform the L",
-      "ts": "2026-12-17T05:44:22.884261+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "2027 Springboard Çocuk Refahı Ödülü",
+      "ts": "2026-12-24T11:24:26.094914+00:00"
     },
     "fd4a76690f14": {
       "reason": "bekleme süresi doldu",
@@ -12078,10 +12065,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "new economy leaders academy 2027 liderlik ve mentorluk programı",
-    "camp rising sun 2027 uluslararası liderlik programı",
-    "itu genel sekreteri gençlik danışma kurulu üyeliği",
-    "bank of canada doktora araştırmacısı pozisyonları",
     "brezilya'da esc gönüllülük projesi",
     "ef education first i stanbul satış ve pazarlama stajı",
     "adli tıp kurumu başkanlığı sözleşmeli personel alımı",
@@ -12477,6 +12460,10 @@
     "unesco türkiye millî komisyonu 2027 kış dönemi staj programı",
     "novo nordisk mezun kariyer fırsatları",
     "emildai 2027 2029 avrupa birliği yüksek lisans bursu",
-    "the open university doktora araştırma bursu"
+    "the open university doktora araştırma bursu",
+    "global peace summit london 2027",
+    "harvard üniversitesi ücretsiz online kursları 2027",
+    "çevre ve şehircilik uzman yardımcılığı alım i lanı",
+    "ankara hacı bayram veli üniversitesi sözleşmeli personel alımı"
   ]
 }
