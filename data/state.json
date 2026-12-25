@@ -694,7 +694,8 @@
     "docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
     "salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656",
     "ahmetyesevi.org/haberler/yeni-donem-burs-basvurulari-basladi",
-    "docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform"
+    "docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform",
+    "kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818"
   ],
   "outbox": [
     {
@@ -5632,6 +5633,33 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "7 sözleşmeli personel alımı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "e4c2265c5b49",
+      "is_opportunity": true,
+      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "organization_domain": "ktb.gov.tr",
+      "queued_at": "2026-12-25T05:51:09.915584+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818",
+      "summary_tr": "Kültür ve Turizm Bakanlığı Döner Sermaye İşletmesi Merkez Müdürlüğü bünyesinde 7 sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -11569,6 +11597,12 @@
       "title": "Oxford Pershing Square Yüksek Lisans Bursu 2027-2028",
       "ts": "2026-11-16T11:03:41.061515+00:00"
     },
+    "e4c2265c5b49": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alımı",
+      "ts": "2026-12-25T05:51:09.915610+00:00"
+    },
     "e4da285b4a60": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -12250,7 +12284,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "oecd geçici genç politika analisti pozisyonu",
     "sırbistan'da adra serbia ile esc gönüllülük projesi",
     "portekiz évora 8 günlük erasmus gençlik değişimi",
     "unitar 2026 dönemi staj programları",
@@ -12649,6 +12682,7 @@
     "quaker united nations summer school 2027",
     "finlandiya'da rise kapsayıcılık ve eşitlik eğitim kursu",
     "ahmet yesevi vakfı 12 ay süreli üniversite bursu",
-    "i spanya'da move green gençlik değişimi"
+    "i spanya'da move green gençlik değişimi",
+    "kültür ve turizm bakanlığı sözleşmeli personel alımı"
   ]
 }
