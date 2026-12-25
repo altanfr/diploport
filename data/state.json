@@ -695,7 +695,12 @@
     "salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656",
     "ahmetyesevi.org/haberler/yeni-donem-burs-basvurulari-basladi",
     "docs.google.com/forms/d/e/1FAIpQLSeRcq4SjsJqQqXj4vrV9a7tzUwaC1kcViK9W8qBKl4zvCsjxw/viewform",
-    "kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818"
+    "kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818",
+    "forms.business-school.ed.ac.uk/online-mba-scholarship-form",
+    "kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+    "fusep.ustc.edu.cn/apply",
+    "kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+    "kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770"
   ],
   "outbox": [
     {
@@ -1107,37 +1112,19 @@
       "source": "Kariyer Kapısı",
       "title": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
       "ts": "2026-12-24T18:44:07.161977+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
+      "attempts": 0,
+      "caption": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi\n\nAlmanya'nın Münih şehrinde düzenlenecek olan Tales of Transformation 2.0 Erasmus+ projesi, medya okuryazarlığı, insan hakları ve barışçıl iletişim konularında gençlere eğitim imkanı sunuyor.\n\n- 18 yaşını doldurmuş olmak\n- En az B2 seviyesinde İngilizce\n- Konaklama ve yemek masrafları dahil\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform\nTüm fırsatlar: https://diploport.dev/#0c7d090e874c\n\nGörsel: Anna Sullivan / Unsplash\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "0c7d090e874c",
+      "photo_query": "Munich Pullach landscape",
+      "source": "Erasmusgram",
+      "title": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi",
+      "ts": "2026-12-25T13:41:25.092348+00:00"
     }
   ],
   "pending": {
-    "00e20084be74": {
-      "apply_link_id": 6,
-      "apply_url": "https://www.unesco.org/en/prizes/global-citizenship-education",
-      "category": "yarisma",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-03-23",
-      "eligibility_evidence": "The UNESCO Prize for Global Citizenship Education (GCED) 2027 is now open for applications and nominations, offering an important international opportunity for youth-led organisations, individuals, educational institutions, non-governmental organisations (NGOs) and other entities working to promote global citizenship education.",
-      "fee_required": false,
-      "funding_tr": "50.000 ABD Doları ödül",
-      "highlights_tr": [
-        "Gençlik örgütleri ve bireyler için 50.000$ ödül",
-        "En az bir yıldır uygulanan projeler için",
-        "UNESCO veya partner STK adaylığı gereklidir"
-      ],
-      "id": "00e20084be74",
-      "is_opportunity": true,
-      "message_id": 287,
-      "organization": "UNESCO",
-      "organization_domain": "unesco.org",
-      "queued_at": "2026-12-18T09:28:30.043497+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/18/unesco-prize-for-global-citizenship-education-2027-apply-for-a-us50000-global-award-recognising-outstanding-initiatives-promoting-peace-equality-and-inclusive-education/",
-      "summary_tr": "UNESCO, küresel vatandaşlık eğitimi alanında barış, eşitlik ve kapsayıcılığı teşvik eden başarılı girişimleri 50.000 dolarlık ödülle destekliyor. Başvurular gençlik örgütleri, bireyler ve STK'lara açıktır.",
-      "title_tr": "UNESCO Küresel Vatandaşlık Eğitimi Ödülü 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
     "04499edc393d": {
       "apply_link_id": 2,
       "apply_url": "https://cep.mit.edu/",
@@ -1193,35 +1180,6 @@
       "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
-    "0d10114d09fd": {
-      "apply_link_id": 3,
-      "apply_url": "https://www.climate.columbia.edu/global-impact-lab",
-      "category": "hibe",
-      "country_tr": "ABD",
-      "deadline": "2027-02-26",
-      "eligibility_evidence": "The Global Impact Lab Accelerator is designed to support interdisciplinary teams developing innovative approaches to some of the world’s most urgent climate, environmental, Earth, and societal challenges.",
-      "fee_required": false,
-      "funding_tr": "50.000 dolara kadar hibe desteği",
-      "highlights_tr": [
-        "50.000 dolara kadar hibe desteği",
-        "Columbia Üniversitesi bağlantılı ekip üyesi zorunluluğu",
-        "İklim ve sürdürülebilirlik odaklı projeler"
-      ],
-      "id": "0d10114d09fd",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 290,
-      "organization": "Columbia Climate School",
-      "organization_domain": "climate.columbia.edu",
-      "queued_at": "2026-12-18T09:29:26.219209+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/columbia-climate-school-global-impact-lab-accelerator-2027-apply-for-up-to-50000-in-grant-funding-to-develop-innovative-climate-and-sustainability-solutions/",
-      "summary_tr": "Columbia Climate School, iklim ve sürdürülebilirlik alanında yenilikçi çözümler geliştiren disiplinlerarası ekiplere 50.000 dolara kadar hibe ve mentorluk desteği sunuyor.",
-      "title_tr": "Columbia Climate School Global Impact Lab Hızlandırma Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "35cc092b4e7c": {
@@ -1405,34 +1363,6 @@
       "unclear_reason_tr": "Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir.",
       "visual_kind": "institution"
     },
-    "70bd5a1eaa82": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.davisputter.org/apply",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-04-01",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "15.000$'a kadar ihtiyaç temelli burs",
-      "highlights_tr": [
-        "15.000$'a kadar finansal destek",
-        "Sosyal adalet odaklı aktivizm şartı",
-        "Yükseköğrenim öğrencilerine açık"
-      ],
-      "id": "70bd5a1eaa82",
-      "is_opportunity": true,
-      "message_id": 289,
-      "organization": "Davis-Putter Scholarship Fund",
-      "organization_domain": "davisputter.org",
-      "queued_at": "2026-12-18T09:29:19.403834+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/17/davis-putter-scholarship-2027-grants-of-up-to-15000-for-student-activists-and-social-justice-organisers/",
-      "summary_tr": "Davis-Putter Bursu, ilerici sosyal hareketlerde aktif rol alan ve finansal desteğe ihtiyaç duyan, yükseköğrenim gören veya öğrenim görmeyi planlayan öğrencilere yönelik bir burs programıdır.",
-      "title_tr": "Davis-Putter Bursu: Öğrenci Aktivistler İçin 15.000$'a Kadar Destek",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
-      "visual_kind": "institution"
-    },
     "7673d49cfa90": {
       "apply_link_id": 1,
       "apply_url": "https://openai.com/careers/search/",
@@ -1577,35 +1507,6 @@
       "title_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "96c25442da70": {
-      "apply_link_id": 1,
-      "apply_url": "https://job-boards.greenhouse.io/claudecorps?error=true",
-      "category": "is",
-      "country_tr": "ABD",
-      "deadline": "2027-02-28",
-      "eligibility_evidence": "Applicants must be authorized to work in the United States.",
-      "fee_required": false,
-      "funding_tr": "Yıllık 85.000$ maaş ve yan haklar",
-      "highlights_tr": [
-        "Yıllık 85.000$ maaş ve yan haklar",
-        "12 aylık tam zamanlı çalışma",
-        "ABD çalışma izni şartı bulunmaktadır"
-      ],
-      "id": "96c25442da70",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 288,
-      "organization": "Anthropic",
-      "organization_domain": "anthropic.com",
-      "queued_at": "2026-12-18T09:28:36.654835+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/anthropic-claude-corps-fellowships/",
-      "summary_tr": "Anthropic tarafından düzenlenen Claude Corps, genç profesyonellerin yapay zeka araçlarını kullanarak ABD'deki sivil toplum kuruluşlarında sosyal etki yaratmalarını sağlayan 12 aylık ücretli bir fellowship programıdır.",
-      "title_tr": "Anthropic Claude Corps 2027 Fellowship Programı",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir.",
       "visual_kind": "institution"
     },
     "a38d206e4c11": {
@@ -1994,6 +1895,34 @@
       "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
       "visual_kind": "institution"
     },
+    "fd57441022ea": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.forms.business-school.ed.ac.uk/online-mba-scholarship-form",
+      "category": "burs",
+      "country_tr": "Online",
+      "deadline": "2027-02-17",
+      "eligibility_evidence": "the Edinburgh Online MBA Diversity Scholarships 2027 are an excellent opportunity for professionals from around the world.",
+      "fee_required": false,
+      "funding_tr": "2.500 £ - 10.000 £ arası kısmi burs",
+      "highlights_tr": [
+        "Online MBA programı için kısmi burs",
+        "2.500 £ - 10.000 £ arası destek",
+        "Dünya genelinden başvurulara açık"
+      ],
+      "id": "fd57441022ea",
+      "is_opportunity": true,
+      "message_id": 379,
+      "organization": "University of Edinburgh Business School",
+      "organization_domain": "business-school.ed.ac.uk",
+      "queued_at": "2026-12-25T13:38:09.944897+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
+      "summary_tr": "University of Edinburgh Business School tarafından sunulan bu burs, Online MBA programına kabul alan ve çeşitliliğe katkı sağlayacak profesyonellere 2.500 £ ile 10.000 £ arasında finansal destek sağlamaktadır.",
+      "title_tr": "University of Edinburgh Online MBA Çeşitlilik Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
     "ff743f07edcf": {
       "apply_link_id": 1,
       "apply_url": "https://unfccc.int/secretariat/employment/recruitment",
@@ -2272,96 +2201,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Başvuru Kariyer Kapısı üzerinden",
-        "Son başvuru tarihi belirtilmemiş"
-      ],
-      "icon": "landmark",
-      "id": "e44f195b2ba6",
-      "is_opportunity": true,
-      "organization": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
-      "organization_domain": "tika.gov.tr",
-      "queued_at": "2026-12-11T10:11:52.435391+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
-      "summary_tr": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA), sözleşmeli alan uzmanı alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle yapılacaktır.",
-      "title_tr": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_alerted": true,
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "35 yaşını doldurmamış olmak",
-        "KPSS P48 puan türünden en az 70 puan",
-        "Sınav yeri: Ankara"
-      ],
-      "id": "157e89c4abb8",
-      "is_opportunity": true,
-      "organization": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü",
-      "organization_domain": "tcdd.gov.tr",
-      "queued_at": "2026-12-11T10:12:23.779680+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/tcdd-genel-mudurlugu-mufettis-yardimcisi-alimi-duyurusu/",
-      "summary_tr": "TCDD, Teftiş Kurulu Başkanlığı bünyesinde görevlendirilmek üzere 3 Müfettiş Yardımcısı alımı yapacaktır. Yazılı giriş sınavı 24 Ocak 2027'de Ankara'da yapılacaktır.",
-      "title_tr": "TCDD Müfettiş Yardımcısı Alımı Sınav Duyurusu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 0,
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Sözleşmeli personel alımı",
-        "Psikolog pozisyonu",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "d1a1fb2c968b",
-      "image_queries": [
-        "Çanakkale Onsekiz Mart University campus",
-        "Turkey university psychology",
-        "university campus"
-      ],
-      "is_opportunity": true,
-      "organization": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "comu.edu.tr",
-      "queued_at": "2026-12-11T10:12:30.690516+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
-      "summary_tr": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü, 657 sayılı Kanun'un 4/B maddesine göre sözleşmeli personel (psikolog) alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişiyle gerçekleştirilecektir.",
-      "title_tr": "Çanakkale Onsekiz Mart Üniversitesi'ne Sözleşmeli Psikolog Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 2,
       "apply_url": "https://www.centerforfinancialinclusion.org/ai-research-fellowship-call-for-applications/",
       "category": "diger",
@@ -2412,6 +2251,7 @@
       "summary_tr": "İstanbul İşletme Enstitüsü tarafından sunulan, A1-A2 seviyelerini kapsayan, 16 saatlik video dersler ve interaktif araçlarla desteklenen sertifikalı online Almanca eğitim programı.",
       "title_tr": "İstanbul İşletme Enstitüsü Ücretsiz Online Almanca Kursu (A1-A2)",
       "turkey_eligible": "yes",
+      "visual_alerted": true,
       "visual_kind": "institution"
     },
     {
@@ -2577,38 +2417,6 @@
       "title_tr": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
-      "category": "egitim",
-      "country_tr": "Almanya",
-      "deadline": "",
-      "eligibility_evidence": "Katılımcı Ülkeler: Almanya, İtalya, Polonya, Macaristan, İspanya, Türkiye, İzlanda",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanmaktadır",
-      "highlights_tr": [
-        "18 yaşını doldurmuş olmak",
-        "En az B2 seviyesinde İngilizce",
-        "Konaklama ve yemek masrafları dahil"
-      ],
-      "id": "0c7d090e874c",
-      "image_queries": [
-        "Munich Pullach landscape",
-        "Germany youth exchange",
-        "international students workshop"
-      ],
-      "is_opportunity": true,
-      "organization": "planIMPACT e.V.",
-      "organization_domain": "",
-      "queued_at": "2026-12-13T09:06:04.822897+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/almanya-munih-6-gun-erasmus-projesi-masraflar-karsilaniyor/",
-      "summary_tr": "Almanya'nın Münih şehrinde düzenlenecek olan Tales of Transformation 2.0 Erasmus+ projesi, medya okuryazarlığı, insan hakları ve barışçıl iletişim konularında gençlere eğitim imkanı sunuyor.",
-      "title_tr": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -5660,6 +5468,118 @@
       "title_tr": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "B Grubu memur kadroları",
+        "Başvurular Kariyer Kapısı üzerinden"
+      ],
+      "icon": "landmark",
+      "id": "9ebb17aed516",
+      "is_opportunity": true,
+      "organization": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "organization_domain": "tekirdag.bel.tr",
+      "queued_at": "2026-12-25T13:38:34.028068+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+      "summary_tr": "Tekirdağ Büyükşehir Belediyesi tarafından B Grubu memur kadrolarına ilk defa atanmak üzere personel alımı yapılacaktır.",
+      "title_tr": "Tekirdağ Büyükşehir Belediyesi Memur Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://fusep.ustc.edu.cn/apply/",
+      "category": "egitim",
+      "country_tr": "Çin",
+      "deadline": "2027-03-20",
+      "eligibility_evidence": "The USTC Summer Exchange Program is open to students from all around the world.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (öğrenim, kayıt, konaklama, seyahat ve yemek dahil)",
+      "highlights_tr": [
+        "6 haftalık tam burslu araştırma deneyimi",
+        "Lisans ve lisansüstü öğrencilere açık",
+        "Fen, mühendislik ve tıp alanlarında araştırma"
+      ],
+      "id": "326735e64dd2",
+      "image_queries": [
+        "University of Science and Technology of China campus",
+        "China university research laboratory",
+        "international students science research"
+      ],
+      "is_opportunity": true,
+      "organization": "University of Science and Technology of China",
+      "organization_domain": "ustc.edu.cn",
+      "queued_at": "2026-12-25T13:39:04.572308+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/fusep-summer-exchange-program-in-china/",
+      "summary_tr": "Çin Bilim ve Teknoloji Üniversitesi (USTC) tarafından düzenlenen FuSEP, dünya genelinden lisans ve lisansüstü öğrencilere 6 haftalık uygulamalı araştırma deneyimi sunan tam burslu bir yaz programıdır.",
+      "title_tr": "FuSEP Yaz Değişim Programı 2027 - Çin",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına özel",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "9392a4ddd4e5",
+      "is_opportunity": true,
+      "organization": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "dhmi.gov.tr",
+      "queued_at": "2026-12-25T13:40:59.639190+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+      "summary_tr": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü bünyesinde sözleşmeli stajyer ve asistan hava trafik kontrolörü alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet ile gerçekleştirilecektir.",
+      "title_tr": "DHMİ Stajyer ve Asistan Hava Trafik Kontrolörü Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "107147415f4b",
+      "is_opportunity": true,
+      "organization": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "dhmi.gov.tr",
+      "queued_at": "2026-12-25T13:41:13.085656+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+      "summary_tr": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü bünyesinde sözleşmeli ARFF memuru alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Devlet Hava Meydanları İşletmesi ARFF Memuru Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5676,10 +5596,10 @@
       "ts": "2026-12-02T16:05:07.428650+00:00"
     },
     "00e20084be74": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "UNESCO Prize for Global Citizenship Education 2027: Apply for a US$50,000 Global Award Recognising Outstanding Initiativ",
-      "ts": "2026-12-18T09:28:30.043517+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "UNESCO Küresel Vatandaşlık Eğitimi Ödülü 2027",
+      "ts": "2026-12-25T13:35:56.685083+00:00"
     },
     "010eb148041f": {
       "reason": "Türkiye'ye kapalı: Applicants must be US citizens and possess a valid US passport.",
@@ -5704,6 +5624,12 @@
       "status": "queued",
       "title": "MATS Yaz 2027 Yapay Zeka Araştırma Bursu (ABD)",
       "ts": "2026-12-22T16:41:41.722012+00:00"
+    },
+    "01ed48f0a9bb": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "İsveç KTH Üniversitesi 2027 Yüksek Lisans Bursu Başvuruları Açıldı",
+      "ts": "2026-12-25T13:41:20.585486+00:00"
     },
     "01f8891e9b75": {
       "reason": "bekleme süresi doldu",
@@ -5909,6 +5835,12 @@
       "title": "AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI (AFAD) - Afet ve Acil Durum Yönetimi Denetçi Yardımcısı Giriş Sınavı İlanı (2026)",
       "ts": "2026-11-16T11:05:20.407612+00:00"
     },
+    "08e345af5641": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Yerel Güçlenmeye Destek Fonu IV Hibe Başvuruları Açıldı",
+      "ts": "2026-12-25T13:38:18.499786+00:00"
+    },
     "0904abee1ecd": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6048,10 +5980,10 @@
       "ts": "2026-12-08T13:09:34.232455+00:00"
     },
     "0d10114d09fd": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Columbia Climate School Global Impact Lab Accelerator 2027: Apply for Up to $50,000 in Grant Funding to Develop Innovati",
-      "ts": "2026-12-18T09:29:26.219228+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Columbia Climate School Global Impact Lab Hızlandırma Programı",
+      "ts": "2026-12-25T13:35:56.685093+00:00"
     },
     "0e4fa848ac43": {
       "reason": "bekleme süresi doldu",
@@ -6106,6 +6038,12 @@
       "status": "expired",
       "title": "AstraZeneca Young Health Programme Bursu 2027",
       "ts": "2026-12-16T06:31:01.355584+00:00"
+    },
+    "107147415f4b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Devlet Hava Meydanları İşletmesi ARFF Memuru Alımı",
+      "ts": "2026-12-25T13:41:13.085677+00:00"
     },
     "107a2621e7fd": {
       "reason": "Türkiye'ye kapalı: Confirm that you are the founder, co-founder, or senior-most decision-maker of an organisation that serves people in Pak",
@@ -6228,10 +6166,10 @@
       "ts": "2026-11-18T13:55:56.126326+00:00"
     },
     "157e89c4abb8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TCDD Müfettiş Yardımcısı Alımı Sınav Duyurusu",
-      "ts": "2026-12-11T10:12:23.779696+00:00"
+      "ts": "2026-12-25T13:35:56.684825+00:00"
     },
     "15c761e237c7": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6941,6 +6879,12 @@
       "title": "Fransa'da Türkçe Dil Asistanlığı Programı",
       "ts": "2026-12-11T10:09:31.289487+00:00"
     },
+    "326735e64dd2": {
+      "reason": "",
+      "status": "queued",
+      "title": "FuSEP Yaz Değişim Programı 2027 - Çin",
+      "ts": "2026-12-25T13:39:04.572326+00:00"
+    },
     "32812191855b": {
       "reason": "Türkiye'ye kapalı: Eligible applicants must be aged 18 or over, have the right to reside in the United Kingdom, and live in or serve a comm",
       "status": "rejected",
@@ -7408,6 +7352,12 @@
       "status": "queued",
       "title": "Global Peace Summit London 2027",
       "ts": "2026-12-24T11:24:51.263630+00:00"
+    },
+    "43f4684aeb9c": {
+      "reason": "Türkiye'ye kapalı: Applications are open to qualified professionals who are citizens of Commonwealth countries and meet the required academ",
+      "status": "rejected",
+      "title": "Commonwealth Secretariat Data and Policy Analyst Job 2027: Earn £57,554 Per Year in London",
+      "ts": "2026-12-25T13:36:21.073048+00:00"
     },
     "440932cc6804": {
       "reason": "bekleme süresi doldu",
@@ -7972,6 +7922,12 @@
       "status": "expired",
       "title": "PTT ve Türk Telekom Vakfı 2026-2027 Öğrenim Desteği",
       "ts": "2026-12-12T04:08:54.560471+00:00"
+    },
+    "5776239eb445": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Japonya’da NIG-INTERN 2027 Araştırma Stajı Fırsatı",
+      "ts": "2026-12-25T13:39:14.712980+00:00"
     },
     "578e6d05a3d0": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -8658,10 +8614,10 @@
       "ts": "2026-12-05T01:47:35.410103+00:00"
     },
     "70bd5a1eaa82": {
-      "reason": "Metinde bursun sadece ABD'deki öğrenciler için mi yoksa uluslararası öğrencilere de açık olup olmadığına dair net bir ifade bulunmamaktadır.",
-      "status": "pending",
-      "title": "Davis-Putter Scholarship 2027: Grants of Up to $15,000 for Student Activists and Social Justice Organisers",
-      "ts": "2026-12-18T09:29:19.403854+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Davis-Putter Bursu: Öğrenci Aktivistler İçin 15.000$'a Kadar Destek",
+      "ts": "2026-12-25T13:35:56.685107+00:00"
     },
     "70c2eb3f09a3": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -9605,6 +9561,12 @@
       "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
       "ts": "2026-12-05T01:47:17.309783+00:00"
     },
+    "9392a4ddd4e5": {
+      "reason": "",
+      "status": "queued",
+      "title": "DHMİ Stajyer ve Asistan Hava Trafik Kontrolörü Alımı",
+      "ts": "2026-12-25T13:40:59.639211+00:00"
+    },
     "944605f639d0": {
       "reason": "Türkiye'ye kapalı: Applicants must hold the nationality of one of the eligible countries listed in the selection criteria of the Eric Bleum",
       "status": "rejected",
@@ -9654,10 +9616,10 @@
       "ts": "2026-12-07T11:26:58.349319+00:00"
     },
     "96c25442da70": {
-      "reason": "Başvuru için ABD'de çalışma izni şartı bulunmaktadır; Türkiye'den başvuranların bu izne sahip olup olmadığı belirtilmemiştir.",
-      "status": "pending",
-      "title": "Anthropic Claude Corps Fellowships 2027 in USA | Paid Fellowships",
-      "ts": "2026-12-18T09:28:36.654854+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Anthropic Claude Corps 2027 Fellowship Programı",
+      "ts": "2026-12-25T13:35:56.685118+00:00"
     },
     "96ea0a38469d": {
       "reason": "Türkiye'ye kapalı: Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships",
@@ -9880,6 +9842,12 @@
       "status": "rejected",
       "title": "Almanya , Witten : Uzun Dönem Erasmus+ Projesi",
       "ts": "2026-11-24T00:49:04.849531+00:00"
+    },
+    "9ebb17aed516": {
+      "reason": "",
+      "status": "queued",
+      "title": "Tekirdağ Büyükşehir Belediyesi Memur Alımı",
+      "ts": "2026-12-25T13:38:34.028089+00:00"
     },
     "9ed7989e5167": {
       "reason": "Türkiye'ye kapalı: The international scholarship is open to students from 25 developing countries, including Africa, Asia, and Latin Americ",
@@ -11094,10 +11062,10 @@
       "ts": "2026-11-23T12:21:54.342036+00:00"
     },
     "d1a1fb2c968b": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Çanakkale Onsekiz Mart Üniversitesi'ne Sözleşmeli Psikolog Alımı",
-      "ts": "2026-12-11T10:12:30.690533+00:00"
+      "ts": "2026-12-25T13:35:56.684833+00:00"
     },
     "d1db6dc982b1": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11580,10 +11548,10 @@
       "ts": "2026-12-17T18:24:36.444109+00:00"
     },
     "e44f195b2ba6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
-      "ts": "2026-12-11T10:11:52.435408+00:00"
+      "ts": "2026-12-25T13:35:56.684803+00:00"
     },
     "e473564bcaec": {
       "reason": "",
@@ -11957,6 +11925,12 @@
       "title": "Stockholm School of Economics 2027 Doktora Pozisyonları",
       "ts": "2026-12-03T18:09:45.068832+00:00"
     },
+    "f3182c449085": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 30 Çevre ve Şehircilik Uzman Yardımcısı Alımı Duyurusu",
+      "ts": "2026-12-25T13:41:05.776888+00:00"
+    },
     "f3421285b563": {
       "reason": "",
       "status": "queued",
@@ -12221,6 +12195,12 @@
       "title": "NUS Amgen Scholars Program 2027 - Singapur",
       "ts": "2026-11-17T22:16:02.556753+00:00"
     },
+    "fd57441022ea": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Edinburgh Online MBA Diversity Scholarships 2027 in UK",
+      "ts": "2026-12-25T13:38:09.944917+00:00"
+    },
     "fdb7a4916aa7": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -12284,11 +12264,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "sırbistan'da adra serbia ile esc gönüllülük projesi",
-    "portekiz évora 8 günlük erasmus gençlik değişimi",
-    "unitar 2026 dönemi staj programları",
-    "world economic forum erken kariyer programı 2027",
-    "google makine mühendisliği stajı 2027 tayvan",
     "aselsan a yetenek 3 programı",
     "university of richmond lisans burs programı 2027",
     "yücel kültür vakfı yabancı dil bursu",
@@ -12683,6 +12658,11 @@
     "finlandiya'da rise kapsayıcılık ve eşitlik eğitim kursu",
     "ahmet yesevi vakfı 12 ay süreli üniversite bursu",
     "i spanya'da move green gençlik değişimi",
-    "kültür ve turizm bakanlığı sözleşmeli personel alımı"
+    "kültür ve turizm bakanlığı sözleşmeli personel alımı",
+    "university of edinburgh online mba çeşitlilik bursu 2027",
+    "tekirdağ büyükşehir belediyesi memur alımı",
+    "fusep yaz değişim programı 2027 çin",
+    "dhmi stajyer ve asistan hava trafik kontrolörü alımı",
+    "devlet hava meydanları i şletmesi arff memuru alımı"
   ]
 }
