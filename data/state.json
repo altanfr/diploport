@@ -8505,6 +8505,12 @@
       "title": "Hukuk Stajyeri",
       "ts": "2026-12-03T18:11:10.562934+00:00"
     },
+    "6b47586d266f": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI",
+      "ts": "2026-12-25T19:47:45.056932+00:00"
+    },
     "6b6f56694b5f": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -10550,6 +10556,12 @@
       "status": "expired",
       "title": "Digital Humanism Fellowship 2027-28 Avusturya'da",
       "ts": "2026-12-10T04:04:45.998459+00:00"
+    },
+    "bc6698313c42": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "OECD’den Üniversite Öğrencilerine Uluslararası Staj Fırsatı",
+      "ts": "2026-12-25T19:47:30.292149+00:00"
     },
     "bdb37cf31331": {
       "reason": "",
