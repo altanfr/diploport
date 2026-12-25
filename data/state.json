@@ -700,7 +700,8 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
     "fusep.ustc.edu.cn/apply",
     "kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
-    "kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770"
+    "kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+    "futurelearn.com/partners/arden-university"
   ],
   "outbox": [
     {
@@ -1301,39 +1302,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "5bf61771a171": {
-      "apply_link_id": 1,
-      "apply_url": "https://thecips.org/eya2027/ref/15/",
-      "category": "egitim",
-      "country_tr": "Hollanda",
-      "deadline": "2026-12-25",
-      "eligibility_evidence": "Applicants from all countries and academic backgrounds can apply.",
-      "fee_required": true,
-      "funding_tr": "Tam burslu, kısmi burslu ve ücretsiz katılım seçenekleri",
-      "highlights_tr": [
-        "17-47 yaş arası başvuruya açık",
-        "Tam ve kısmi burs imkanları",
-        "17-20 Mart 2027 tarihleri arasında"
-      ],
-      "id": "5bf61771a171",
-      "image_queries": [
-        "Amsterdam city canal",
-        "Netherlands youth conference",
-        "international youth summit"
-      ],
-      "is_opportunity": true,
-      "message_id": 368,
-      "organization": "Center for International Policy and Sustainability (CIPS)",
-      "organization_domain": "thecips.org",
-      "queued_at": "2026-12-24T18:41:18.988531+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
-      "summary_tr": "Amsterdam'da düzenlenecek olan European Youth Assembly 2027, genç liderleri, öğrencileri ve profesyonelleri politika, sürdürülebilirlik ve inovasyon konularında bir araya getiren uluslararası bir gençlik konferansıdır.",
-      "title_tr": "European Youth Assembly 2027 - Amsterdam",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
-    },
     "66f39631acfb": {
       "apply_link_id": 2,
       "apply_url": "https://www.boston.gov/departments/new-urban-mechanics/summer-fellowship",
@@ -1622,34 +1590,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "c5f55644f3ad": {
-      "apply_link_id": 3,
-      "apply_url": "https://unidir.org/call-for-applications-unidir-women-in-ai/",
-      "category": "egitim",
-      "country_tr": "Kenya",
-      "deadline": "2027-01-20",
-      "eligibility_evidence": "The bootcamp is intended for women diplomats and government representatives who represent UN Member States",
-      "fee_required": false,
-      "funding_tr": "Eğitim ücretsizdir, sınırlı seyahat desteği olabilir",
-      "highlights_tr": [
-        "Kadın diplomat ve devlet temsilcilerine özel",
-        "Nairobi, Kenya'da 3 günlük yoğun eğitim",
-        "İleri düzeyde İngilizce yeterliliği gereklidir"
-      ],
-      "id": "c5f55644f3ad",
-      "is_opportunity": true,
-      "message_id": 296,
-      "organization": "United Nations Institute for Disarmament Research",
-      "organization_domain": "unidir.org",
-      "queued_at": "2026-12-18T21:08:12.113011+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
-      "summary_tr": "UNIDIR tarafından Nairobi'de düzenlenen bu üç günlük eğitim, yapay zeka, askeri uygulamalar ve uluslararası güvenlik konularında kadın diplomat ve devlet temsilcilerine yönelik yoğun bir program sunmaktadır.",
-      "title_tr": "UNIDIR Kadınlar için Yapay Zeka Eğitim Kampı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
-      "visual_kind": "institution"
-    },
     "cb2c4a694a85": {
       "apply_link_id": 1,
       "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA",
@@ -1805,39 +1745,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Programın uluslararası öğrencilere açık olup olmadığı ve çalışma izni süreçleri belirtilmemiştir.",
       "visual_kind": "institution"
-    },
-    "e0c0e60e7ff2": {
-      "apply_link_id": 4,
-      "apply_url": "https://fenix-mais.iscte-iul.pt/accountCreation",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-07",
-      "eligibility_evidence": "This international master’s programme, funded by the European Union, offers an excellent opportunity for graduates and professionals interested in humanitarian action, global health, forced displacement, emergency response, and international development.",
-      "fee_required": false,
-      "funding_tr": "Aylık 1400 Euro burs, eğitim ücreti muafiyeti ve sigorta",
-      "highlights_tr": [
-        "Aylık 1400 Euro burs desteği",
-        "24 ay süreli tam kapsamlı eğitim",
-        "Avrupa ve Afrika'da uluslararası eğitim"
-      ],
-      "id": "e0c0e60e7ff2",
-      "image_queries": [
-        "international students campus",
-        "Europe university students",
-        "students studying together"
-      ],
-      "is_opportunity": true,
-      "message_id": 297,
-      "organization": "European Union",
-      "organization_domain": "humanresponse.eu",
-      "queued_at": "2026-12-18T21:08:26.382821+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
-      "summary_tr": "Erasmus Mundus kapsamında sunulan bu yüksek lisans programı, insani yardım, halk sağlığı ve göç alanlarında uzmanlaşmak isteyen öğrencilere 24 ay boyunca tam burslu eğitim ve uluslararası hareketlilik imkanı sağlamaktadır.",
-      "title_tr": "Erasmus Mundus Human Response Yüksek Lisans Bursu 2027-2029",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
     },
     "e25ce9da8882": {
       "apply_link_id": 1,
@@ -2444,38 +2351,6 @@
       "title_tr": "World Press Photo Contest 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.gnclider.org/duyurular/your-next-step-erasmus-genclik-degisimi-projesi-katilimcilarini-ariyor",
-      "category": "egitim",
-      "country_tr": "Estonya",
-      "deadline": "2026-12-25",
-      "eligibility_evidence": "Türkiye’den katılımcılara uluslararası deneyim kazanma fırsatı sunuyor.",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat desteği sağlanır",
-      "highlights_tr": [
-        "16-25 yaş aralığı",
-        "Konaklama ve yemek karşılanıyor",
-        "7 günlük uluslararası deneyim"
-      ],
-      "id": "9517819e15bb",
-      "image_queries": [
-        "Saku Estonia landscape",
-        "Estonia youth exchange",
-        "international youth workshop"
-      ],
-      "is_opportunity": true,
-      "organization": "Girişimci Genç Liderler Derneği",
-      "organization_domain": "gnclider.org",
-      "queued_at": "2026-12-14T00:50:10.453068+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/estonya-saku-7-gunluk-erasmus-genclik-degisimi/",
-      "summary_tr": "Estonya'nın Saku şehrinde 7-13 Şubat 2027 tarihleri arasında düzenlenecek olan Erasmus+ Gençlik Değişimi projesi, 16-25 yaş arası katılımcıları bekliyor.",
-      "title_tr": "Estonya'da Erasmus+ Gençlik Değişimi: Your Next Step",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
@@ -5580,6 +5455,32 @@
       "title_tr": "Devlet Hava Meydanları İşletmesi ARFF Memuru Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.futurelearn.com/partners/arden-university",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz dijital yükseltmeler",
+      "highlights_tr": [
+        "Dünyanın her yerinden katılım imkanı",
+        "4-5 hafta süren kısa eğitimler",
+        "Esnek haftalık çalışma programı"
+      ],
+      "id": "a7e6c3942e93",
+      "is_opportunity": true,
+      "organization": "Arden University",
+      "organization_domain": "arden.ac.uk",
+      "queued_at": "2026-12-25T23:55:12.575384+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/arden-university-online-courses/",
+      "summary_tr": "Arden University tarafından sunulan, grafik tasarım, akademik yazım ve matematik gibi çeşitli alanlarda 4-5 hafta süren ücretsiz online kısa kurslar.",
+      "title_tr": "Arden University Ücretsiz Online Kursları",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6873,6 +6774,12 @@
       "title": "Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alımı",
       "ts": "2026-12-14T15:36:29.614084+00:00"
     },
+    "31d1dbe8f066": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Fransa , Paris : OECD Uluslararası Staj Programı",
+      "ts": "2026-12-25T23:55:03.845719+00:00"
+    },
     "320c1306d93b": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8044,10 +7951,10 @@
       "ts": "2026-12-16T06:32:33.987185+00:00"
     },
     "5bf61771a171": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "European Youth Assembly 2027 in the Netherlands (Fully Funded)",
-      "ts": "2026-12-24T18:41:18.988549+00:00"
+      "reason": "son başvuru geçti",
+      "status": "expired",
+      "title": "European Youth Assembly 2027 - Amsterdam",
+      "ts": "2026-12-25T23:54:43.941430+00:00"
     },
     "5c3d11ff6613": {
       "reason": "bekleme süresi doldu",
@@ -9592,10 +9499,10 @@
       "ts": "2026-12-12T04:10:11.834194+00:00"
     },
     "9517819e15bb": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Estonya'da Erasmus+ Gençlik Değişimi: Your Next Step",
-      "ts": "2026-12-14T00:50:10.453087+00:00"
+      "ts": "2026-12-25T23:54:43.941154+00:00"
     },
     "95ed379ceaa3": {
       "reason": "bekleme süresi doldu",
@@ -10028,6 +9935,12 @@
       "status": "rejected",
       "title": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Experienc",
       "ts": "2026-12-08T01:54:07.337068+00:00"
+    },
+    "a7e6c3942e93": {
+      "reason": "",
+      "status": "queued",
+      "title": "Arden University Ücretsiz Online Kursları",
+      "ts": "2026-12-25T23:55:12.575401+00:00"
     },
     "a84f71057241": {
       "reason": "",
@@ -10792,10 +10705,10 @@
       "ts": "2026-12-10T19:37:44.210096+00:00"
     },
     "c5f55644f3ad": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
-      "status": "pending",
-      "title": "UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Artificial Inte",
-      "ts": "2026-12-18T21:08:12.113028+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "UNIDIR Kadınlar için Yapay Zeka Eğitim Kampı 2027",
+      "ts": "2026-12-25T23:54:43.941454+00:00"
     },
     "c6362edfd6b3": {
       "reason": "",
@@ -11476,10 +11389,10 @@
       "ts": "2026-12-17T22:46:43.634580+00:00"
     },
     "e0c0e60e7ff2": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Sti",
-      "ts": "2026-12-18T21:08:26.382838+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Erasmus Mundus Human Response Yüksek Lisans Bursu 2027-2029",
+      "ts": "2026-12-25T23:54:43.941467+00:00"
     },
     "e165c7a0da4a": {
       "reason": "bekleme süresi doldu",
@@ -12276,7 +12189,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "aselsan a yetenek 3 programı",
     "university of richmond lisans burs programı 2027",
     "yücel kültür vakfı yabancı dil bursu",
     "aapm dream 2027 tıbbi fizik araştırma bursu",
@@ -12675,6 +12587,7 @@
     "tekirdağ büyükşehir belediyesi memur alımı",
     "fusep yaz değişim programı 2027 çin",
     "dhmi stajyer ve asistan hava trafik kontrolörü alımı",
-    "devlet hava meydanları i şletmesi arff memuru alımı"
+    "devlet hava meydanları i şletmesi arff memuru alımı",
+    "arden university ücretsiz online kursları"
   ]
 }
