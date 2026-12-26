@@ -1682,39 +1682,6 @@
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
     },
-    "d8bc1c1c2f37": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.bdsy.org/program",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-03-12",
-      "eligibility_evidence": "In addition, international students are welcome to apply; limited scholarships are available through non-NIH funding specifically for international applicants.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (konaklama, 2000$ burs ve seyahat desteği)",
-      "highlights_tr": [
-        "Lisans öğrencilerine özel",
-        "6 haftalık yoğun araştırma",
-        "Konaklama ve 2000$ burs desteği"
-      ],
-      "id": "d8bc1c1c2f37",
-      "image_queries": [
-        "Yale University campus",
-        "USA university students",
-        "students working in laboratory"
-      ],
-      "is_opportunity": true,
-      "message_id": 310,
-      "organization": "Yale University",
-      "organization_domain": "yale.edu",
-      "queued_at": "2026-12-19T18:21:28.668962+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/bdsy-summer-program/",
-      "summary_tr": "Yale Üniversitesi'nde düzenlenen 6 haftalık yoğun yaz araştırma programı; biyoistatistik, veri bilimi ve halk sağlığı alanlarında uygulamalı araştırma deneyimi sunar.",
-      "title_tr": "Yale University BDSY Yaz Araştırma Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
     "e25ce9da8882": {
       "apply_link_id": 1,
       "apply_url": "https://connect.hks.harvard.edu/carrfellowships/s/?_gl=1%2A7uq04y%2A_gcl_au%2AMTg0NTg3MzM3MS4xNzk1NDMyMTEz%2A_ga%2ANTA4NjI3ODEwLjE3ODY0MTU5NjY.%2A_ga_72NC9RC7VN%2AczE3OTc5MzAyMDgkbzMwJGcxJHQxNzk3OTQ4ODk4JGo1OSRsMCRoNTI0NDkxODI1",
@@ -2104,90 +2071,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.yenchingglobalsymposium.com/apply27",
-      "category": "egitim",
-      "country_tr": "Çin",
-      "deadline": "2027-01-11",
-      "eligibility_evidence": "The Program is open to all the Nationalities.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (Uçak, konaklama, yemek ve ulaşım dahil)",
-      "highlights_tr": [
-        "Mayıs 1996 sonrası doğumlu olma şartı",
-        "Lisans mezunu veya son sınıf öğrencisi olma",
-        "IELTS veya TOEFL şartı aranmıyor"
-      ],
-      "id": "e9a754959642",
-      "is_opportunity": true,
-      "organization": "Yenching Global Symposium",
-      "organization_domain": "yenchingglobalsymposium.com",
-      "queued_at": "2026-12-12T20:41:17.427539+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
-      "summary_tr": "Çin'in Hainan şehrinde gerçekleşecek olan Yenching Global Symposium 2027, tüm ülkelerden genç liderleri bir araya getiren tam burslu bir konferanstır.",
-      "title_tr": "Yenching Global Symposium 2027 - Çin",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "B Grubu memur alımı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "26af3f7d914c",
-      "is_opportunity": true,
-      "organization": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
-      "organization_domain": "ndk.gov.tr",
-      "queued_at": "2026-12-12T20:42:08.217356+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
-      "summary_tr": "Nükleer Düzenleme Kurumu Başkanlığı tarafından B Grubu memur alımı için giriş sınavı düzenlenecektir. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla yapılacaktır.",
-      "title_tr": "Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://imsoglo.eu/admission-application/",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-02-28",
-      "eligibility_evidence": "The Erasmus IMSOGLO Scholarship is open to international students from all over the world.",
-      "fee_required": false,
-      "funding_tr": "Tam burs (aylık 1400 euro ödenek, eğitim ve sigorta masrafları dahil)",
-      "highlights_tr": [
-        "Aylık 1400 euro yaşam desteği",
-        "2 yıl süreli tam burslu program",
-        "Uluslararası öğrencilere açık"
-      ],
-      "id": "a362652fece5",
-      "image_queries": [
-        "European university campus",
-        "Europe university students",
-        "students studying outdoors"
-      ],
-      "is_opportunity": true,
-      "organization": "IMSOGLO",
-      "organization_domain": "imsoglo.eu",
-      "queued_at": "2026-12-12T20:42:38.371041+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/",
-      "summary_tr": "Toprak ve Küresel Değişim alanında Avrupa'da 2 yıllık tam burslu yüksek lisans programı. Belçika, Avusturya, Almanya ve Danimarka'daki üniversitelerde eğitim imkanı sunar.",
-      "title_tr": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
       "category": "is",
@@ -6395,10 +6278,10 @@
       "ts": "2026-11-06T00:18:10.387650+00:00"
     },
     "26af3f7d914c": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı",
-      "ts": "2026-12-12T20:42:08.217374+00:00"
+      "ts": "2026-12-26T21:43:22.372234+00:00"
     },
     "270e1cf8df6a": {
       "reason": "bekleme süresi doldu",
@@ -9737,10 +9620,10 @@
       "ts": "2026-12-14T00:50:46.211217+00:00"
     },
     "a362652fece5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
-      "ts": "2026-12-12T20:42:38.371063+00:00"
+      "ts": "2026-12-26T21:43:22.372242+00:00"
     },
     "a38d206e4c11": {
       "reason": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
@@ -11081,10 +10964,10 @@
       "ts": "2026-12-15T12:37:53.898904+00:00"
     },
     "d8bc1c1c2f37": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "BDSY Summer Program 2027 in USA | Fully Funded",
-      "ts": "2026-12-19T18:21:28.668975+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Yale University BDSY Yaz Araştırma Programı 2027",
+      "ts": "2026-12-26T21:43:22.372469+00:00"
     },
     "d8ced5eaf4ef": {
       "reason": "",
@@ -11537,10 +11420,10 @@
       "ts": "2026-12-22T08:47:44.603715+00:00"
     },
     "e9a754959642": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Yenching Global Symposium 2027 - Çin",
-      "ts": "2026-12-12T20:41:17.427555+00:00"
+      "ts": "2026-12-26T21:43:22.372218+00:00"
     },
     "ea14ddd7543c": {
       "reason": "",
