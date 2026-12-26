@@ -2108,60 +2108,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://www.centerforfinancialinclusion.org/ai-research-fellowship-call-for-applications/",
-      "category": "diger",
-      "country_tr": "Online",
-      "deadline": "2027-03-01",
-      "eligibility_evidence": "Global applicants are encouraged to apply, making this an opportunity for qualified professionals from different countries and regions to contribute research that can influence international policy debates.",
-      "fee_required": false,
-      "funding_tr": "50.000 USD'ye kadar finansal destek",
-      "highlights_tr": [
-        "12 aylık yarı zamanlı araştırma programı",
-        "50.000 USD'ye kadar finansal destek",
-        "Deneyimli araştırmacılar ve politika uzmanları için"
-      ],
-      "id": "a872ab841e34",
-      "is_opportunity": true,
-      "organization": "Center for Financial Inclusion",
-      "organization_domain": "centerforfinancialinclusion.org",
-      "queued_at": "2026-12-12T04:09:29.429130+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/11/ai-research-fellowship-2027-cfi-invites-global-researchers-and-policy-professionals-to-apply-for-up-to-us50000/",
-      "summary_tr": "Center for Financial Inclusion (CFI), yapay zeka, finansal sistemler ve kapsayıcı finans üzerine araştırma yapacak iki yarı zamanlı araştırmacı arıyor. Program 12 ay sürecek olup küresel başvurulara açıktır.",
-      "title_tr": "CFI 2027 Yapay Zeka Araştırma Bursu",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.iienstitu.com/tr/online-egitimler/almanca-egitimi",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "A1-A2 seviyesinde online eğitim",
-        "Uluslararası geçerli sertifika imkanı",
-        "90 gün boyunca sınırsız erişim"
-      ],
-      "id": "1e09e8cc3c46",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "İstanbul İşletme Enstitüsü",
-      "organization_domain": "iienstitu.com",
-      "queued_at": "2026-12-12T04:09:36.208638+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ucretsiz-almanca-kursu-a1-a2/",
-      "summary_tr": "İstanbul İşletme Enstitüsü tarafından sunulan, A1-A2 seviyelerini kapsayan, 16 saatlik video dersler ve interaktif araçlarla desteklenen sertifikalı online Almanca eğitim programı.",
-      "title_tr": "İstanbul İşletme Enstitüsü Ücretsiz Online Almanca Kursu (A1-A2)",
-      "turkey_eligible": "yes",
-      "visual_alerted": true,
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://www.yenchingglobalsymposium.com/apply27",
       "category": "egitim",
@@ -6265,10 +6211,10 @@
       "ts": "2026-12-14T00:49:41.944880+00:00"
     },
     "1e09e8cc3c46": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İstanbul İşletme Enstitüsü Ücretsiz Online Almanca Kursu (A1-A2)",
-      "ts": "2026-12-12T04:09:36.208664+00:00"
+      "ts": "2026-12-26T05:43:25.873220+00:00"
     },
     "1e5ec320b681": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -9949,10 +9895,10 @@
       "ts": "2026-11-05T10:48:22.550429+00:00"
     },
     "a872ab841e34": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "CFI 2027 Yapay Zeka Araştırma Bursu",
-      "ts": "2026-12-12T04:09:29.429156+00:00"
+      "ts": "2026-12-26T05:43:25.873205+00:00"
     },
     "a8b053689bb4": {
       "reason": "son başvuru geçti",
