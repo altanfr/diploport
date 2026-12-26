@@ -701,7 +701,10 @@
     "fusep.ustc.edu.cn/apply",
     "kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
     "kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
-    "futurelearn.com/partners/arden-university"
+    "futurelearn.com/partners/arden-university",
+    "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F26%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
+    "st-andrews.ac.uk/research/global-fellowship-scheme/global-fellows",
+    "fondation-hadamard.fr/en/our-programs/transversal-programs/graduate-program/apply-for-a-sophie-germain-scholarship"
   ],
   "outbox": [
     {
@@ -1133,36 +1136,45 @@
       "source": "Opportunities Circle",
       "title": "University of Manchester Çevrimiçi Kursları",
       "ts": "2026-12-26T12:53:19.580002+00:00"
+    },
+    {
+      "apply_url": "https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
+      "attempts": 0,
+      "caption": "Mavi Dış Ticaret Stajyeri\n\nMavi, Sourcing ve Tedarik Zinciri departmanında görevlendirilmek üzere Dış Ticaret Stajyeri arıyor.\n\n- Üniversite öğrencileri için uygun\n- İyi derecede İngilizce bilgisi\n- MS Office programlarına hakimiyet\n\nBaşvuru: https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf\nTüm fırsatlar: https://diploport.dev/#e473564bcaec\n\n#diploport #fırsat #türkgençler #staj #yurtdışıstaj #stajilanları",
+      "id": "e473564bcaec",
+      "photo_query": "logo: Mavi (ilan sayfasındaki şirket logosu)",
+      "source": "Youthall",
+      "title": "Mavi Dış Ticaret Stajyeri",
+      "ts": "2026-12-26T18:02:57.085811+00:00"
     }
   ],
   "pending": {
-    "04499edc393d": {
-      "apply_link_id": 2,
-      "apply_url": "https://cep.mit.edu/",
-      "category": "yarisma",
-      "country_tr": "Online",
-      "deadline": "2027-01-04",
-      "eligibility_evidence": "The MIT Climate and Energy Prize 2027 is now accepting applications from university students and young entrepreneurs around the world.",
+    "09f40a2e94c3": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F26%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
+      "category": "staj",
+      "country_tr": "Fransa",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "However, prospective applicants must still meet the specific enrolment, nationality and experience requirements.",
       "fee_required": false,
-      "funding_tr": "100.000$ toplam ödül",
+      "funding_tr": "Aylık 1.000 Euro katkı payı",
       "highlights_tr": [
-        "Üniversite öğrencileri ve genç girişimciler için",
-        "100.000$ toplam ödül havuzu",
-        "Mentorluk ve iş geliştirme desteği"
+        "Aylık 1.000 Euro maddi destek",
+        "6-12 ay staj süresi",
+        "İngilizce veya Fransızca dil şartı"
       ],
-      "id": "04499edc393d",
-      "image_queries": [],
+      "id": "09f40a2e94c3",
       "is_opportunity": true,
-      "message_id": 306,
-      "organization": "Massachusetts Institute of Technology",
-      "organization_domain": "mit.edu",
-      "queued_at": "2026-12-19T13:11:23.765701+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/mit-climate-and-energy-prize/",
-      "summary_tr": "MIT tarafından düzenlenen, üniversite öğrencisi liderliğindeki iklim ve enerji odaklı girişimler için düzenlenen uluslararası bir iş fikri yarışmasıdır.",
-      "title_tr": "MIT Climate and Energy Prize 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "message_id": 391,
+      "organization": "Organisation for Economic Co-operation and Development",
+      "organization_domain": "oecd.org",
+      "queued_at": "2026-12-26T18:02:24.468559+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/26/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
+      "summary_tr": "OECD'nin Paris'teki Kamu Yönetimi Direktörlüğü bünyesinde, yolsuzlukla mücadele ve açık devlet konularında 6-12 ay süreli tam zamanlı staj programı.",
+      "title_tr": "OECD 2027 Staj Programı: Kamu Yönetimi ve Yolsuzlukla Mücadele",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metin, Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi vermemekte ve başvuru sahiplerinin özel milliyet şartlarını karşılaması gerektiğini belirtmektedir.",
       "visual_kind": "institution"
     },
     "0a871ccb21d2": {
@@ -1191,35 +1203,6 @@
       "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
-    "35cc092b4e7c": {
-      "apply_link_id": 1,
-      "apply_url": "https://ges-careers.hiringplatform.co.uk/104441-2027-ges-degree-apprenticeship-scheme-gesdap/257844-eligibility/en",
-      "category": "staj",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-01-06",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim ve maaşlı çalışma",
-      "highlights_tr": [
-        "Ekonomi alanında ücretsiz lisans derecesi",
-        "Hükümet bünyesinde uygulamalı iş deneyimi",
-        "Analitik beceriler ve politika geliştirme"
-      ],
-      "id": "35cc092b4e7c",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 307,
-      "organization": "Government Economic Service",
-      "organization_domain": "gov.uk",
-      "queued_at": "2026-12-19T13:11:32.346335+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/",
-      "summary_tr": "Birleşik Krallık Hükümeti Ekonomi Servisi tarafından sunulan bu program, katılımcıların ekonomi alanında lisans derecesi alırken aynı zamanda hükümet bünyesinde pratik iş deneyimi kazanmalarını sağlayan bir çıraklık programıdır.",
-      "title_tr": "UK Government Economic Service Derece Çıraklık Programı 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
       "visual_kind": "institution"
     },
     "3836a3ff6af1": {
@@ -1543,34 +1526,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
       "visual_kind": "institution"
     },
-    "ad65d040b45d": {
-      "apply_link_id": 3,
-      "apply_url": "https://www.emersoncollective.com/our-work/internships/emerson-collective-summer-internships",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-01-05",
-      "eligibility_evidence": "The application form includes an option for applicants whose schools are outside the United States.",
-      "fee_required": false,
-      "funding_tr": "Saatlik 25 dolar ücret, yemek ve ulaşım desteği",
-      "highlights_tr": [
-        "Saatlik 25 dolar ücret",
-        "8 hafta süreli tam zamanlı çalışma",
-        "Yemek ve ulaşım desteği sağlanır"
-      ],
-      "id": "ad65d040b45d",
-      "is_opportunity": true,
-      "message_id": 304,
-      "organization": "Emerson Collective",
-      "organization_domain": "emersoncollective.com",
-      "queued_at": "2026-12-19T13:10:57.181561+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
-      "summary_tr": "Emerson Collective ve ortak kuruluşlarında, sosyal etki odaklı projelerde çalışmak üzere üniversite öğrencilerine yönelik 8 haftalık ücretli yaz staj programı.",
-      "title_tr": "Emerson Collective 2027 Yaz Staj Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "b46a96e8c486": {
       "apply_link_id": 2,
       "apply_url": "https://www.hubspot.com/products/marketing/forms",
@@ -1596,6 +1551,39 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/22/public-voices-fellowship-2027-fully-funded-global-fellowship-on-preventing-childhood-sexual-violence-apply-by-15-january-2027/",
       "summary_tr": "To Zero ve The OpEd Project tarafından düzenlenen, çocuk cinsel istismarını önleme alanında çalışan uzmanlara yönelik bir yıllık, çevrimiçi liderlik ve medya eğitimi programıdır.",
       "title_tr": "Public Voices Fellowship 2027: Çocuk Cinsel İstismarını Önleme",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "b80238e8d4ce": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.st-andrews.ac.uk/research/global-fellowship-scheme/global-fellows/",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-03-01",
+      "eligibility_evidence": "This international fellowship in UK welcomes emerging and established scholars from around the world who have demonstrated excellence in their fields.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (stipend, konaklama, uçak bileti)",
+      "highlights_tr": [
+        "Doktora derecesi şartı",
+        "Tam kapsamlı finansal destek",
+        "4 haftaya kadar araştırma ziyareti"
+      ],
+      "id": "b80238e8d4ce",
+      "image_queries": [
+        "University of St Andrews campus",
+        "Scotland university library",
+        "academic research library"
+      ],
+      "is_opportunity": true,
+      "message_id": 392,
+      "organization": "University of St Andrews",
+      "organization_domain": "st-andrews.ac.uk",
+      "queued_at": "2026-12-26T18:02:31.851892+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/university-of-st-andrews-global-fellowship/",
+      "summary_tr": "University of St Andrews tarafından sunulan bu program, Birleşik Krallık dışındaki üniversitelerde çalışan doktora derecesine sahip araştırmacılara 4 haftaya kadar süren tam kapsamlı bir araştırma bursu imkanı sağlamaktadır.",
+      "title_tr": "University of St Andrews Global Fellowship 2027-28",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1727,35 +1715,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "ddfeef094142": {
-      "apply_link_id": 1,
-      "apply_url": "https://jhf.org/internships",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-02-12",
-      "eligibility_evidence": "Applicants outside the United States should contact the Foundation to clarify eligibility, work authorisation, and any immigration requirements associated with the in-person internship.",
-      "fee_required": false,
-      "funding_tr": "Ücretli staj",
-      "highlights_tr": [
-        "12 haftalık ücretli staj programı",
-        "Lisansüstü öğrencilere öncelik verilir",
-        "Sağlık politikası ve inovasyon odaklı"
-      ],
-      "id": "ddfeef094142",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 305,
-      "organization": "Jewish Healthcare Foundation",
-      "organization_domain": "jhf.org",
-      "queued_at": "2026-12-19T13:11:13.339909+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
-      "summary_tr": "Pittsburgh, ABD'de gerçekleşecek 12 haftalık bu staj programı, lisansüstü öğrencilere sağlık inovasyonu, kamu sağlığı ve politika alanlarında profesyonel deneyim kazandırmayı amaçlamaktadır.",
-      "title_tr": "Jewish Healthcare Foundation Yaz Stajı Programı 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın uluslararası öğrencilere açık olup olmadığı ve çalışma izni süreçleri belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
     "e25ce9da8882": {
       "apply_link_id": 1,
       "apply_url": "https://connect.hks.harvard.edu/carrfellowships/s/?_gl=1%2A7uq04y%2A_gcl_au%2AMTg0NTg3MzM3MS4xNzk1NDMyMTEz%2A_ga%2ANTA4NjI3ODEwLjE3ODY0MTU5NjY.%2A_ga_72NC9RC7VN%2AczE3OTc5MzAyMDgkbzMwJGcxJHQxNzk3OTQ4ODk4JGo1OSRsMCRoNTI0NDkxODI1",
@@ -1811,6 +1770,34 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
       "visual_kind": "institution"
+    },
+    "f59b66868985": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.fondation-hadamard.fr/en/our-programs/transversal-programs/graduate-program/apply-for-a-sophie-germain-scholarship/",
+      "category": "burs",
+      "country_tr": "Fransa",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "The European scholarship is open to international students from all over the world (outside Europe).",
+      "fee_required": false,
+      "funding_tr": "Yıllık 11.000 Euro burs, 2.000 Euro seyahat desteği ve konaklama",
+      "highlights_tr": [
+        "Matematik ve Uygulamaları alanında yüksek lisans",
+        "Yıllık 11.000 Euro burs ve konaklama desteği",
+        "Uluslararası öğrencilere açık"
+      ],
+      "id": "f59b66868985",
+      "is_opportunity": true,
+      "message_id": 393,
+      "organization": "Fondation Mathématique Jacques Hadamard",
+      "organization_domain": "fondation-hadamard.fr",
+      "queued_at": "2026-12-26T18:02:54.711969+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/sophie-germain-scholarship/",
+      "summary_tr": "Fransa'da Matematik ve Uygulamaları alanında yüksek lisans yapmak isteyen uluslararası öğrenciler için sunulan, yıllık 11.000 Euro destek ve konaklama imkanı sağlayan bir burs programıdır.",
+      "title_tr": "Sophie Germain 2027 Yüksek Lisans Bursu - Fransa",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "visual_kind": "scene"
     },
     "fd57441022ea": {
       "apply_link_id": 1,
@@ -2142,32 +2129,6 @@
       "title_tr": "Yenching Global Symposium 2027 - Çin",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Üniversite öğrencileri için uygun",
-        "İyi derecede İngilizce bilgisi",
-        "MS Office programlarına hakimiyet"
-      ],
-      "id": "e473564bcaec",
-      "is_opportunity": true,
-      "organization": "Mavi",
-      "organization_domain": "mavi.com",
-      "queued_at": "2026-12-12T20:41:51.950707+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/en/Mavi/foreign-trade-intern_37/",
-      "summary_tr": "Mavi, Sourcing ve Tedarik Zinciri departmanında görevlendirilmek üzere Dış Ticaret Stajyeri arıyor.",
-      "title_tr": "Mavi Dış Ticaret Stajyeri",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
@@ -5564,10 +5525,10 @@
       "ts": "2026-11-14T17:59:10.875682+00:00"
     },
     "04499edc393d": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "MIT Climate and Energy Prize 2027 | Win $100,000 Cash Prize",
-      "ts": "2026-12-19T13:11:23.765724+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "MIT Climate and Energy Prize 2027",
+      "ts": "2026-12-26T18:01:47.934256+00:00"
     },
     "04a59af8d27c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5712,6 +5673,12 @@
       "status": "expired",
       "title": "Bayer Foundation 2026 Araştırma ve Staj Bursu",
       "ts": "2026-11-21T01:28:27.540908+00:00"
+    },
+    "09f40a2e94c3": {
+      "reason": "Metin, Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi vermemekte ve başvuru sahiplerinin özel milliyet şartlarını karşılaması gerektiğini belirtmektedir.",
+      "status": "pending",
+      "title": "OECD Internship Programme 2027 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open Go",
+      "ts": "2026-12-26T18:02:24.468577+00:00"
     },
     "0a426758a166": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -6830,10 +6797,10 @@
       "ts": "2026-12-22T21:57:57.768069+00:00"
     },
     "35cc092b4e7c": {
-      "reason": "Metinde başvuru için gerekli olan vatandaşlık veya oturum izni şartlarına dair net bir bilgi bulunmamaktadır.",
-      "status": "pending",
-      "title": "Launch Your Career in Economics: UK Government Economic Service Degree Apprenticeship Programme 2027 – Earn a Fee-Free E",
-      "ts": "2026-12-19T13:11:32.346355+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "UK Government Economic Service Derece Çıraklık Programı 2027",
+      "ts": "2026-12-26T18:01:47.934272+00:00"
     },
     "35edced7d461": {
       "reason": "Türkiye'ye kapalı: The programme is intended to help participants understand the different functions of a modern banking institution while ",
@@ -10034,10 +10001,10 @@
       "ts": "2026-11-19T12:55:54.872380+00:00"
     },
     "ad65d040b45d": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Imp",
-      "ts": "2026-12-19T13:10:57.181583+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Emerson Collective 2027 Yaz Staj Programı",
+      "ts": "2026-12-26T18:01:47.934299+00:00"
     },
     "ae7295ef4fba": {
       "reason": "bekleme süresi doldu",
@@ -10302,6 +10269,12 @@
       "status": "queued",
       "title": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-09T00:41:38.851698+00:00"
+    },
+    "b80238e8d4ce": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "University of St Andrews Global Fellowship 2027-28 in UK",
+      "ts": "2026-12-26T18:02:31.851909+00:00"
     },
     "b82819d1422c": {
       "reason": "",
@@ -10686,6 +10659,12 @@
       "status": "rejected",
       "title": "2027–2028 CEGA Fellowship Program at UC Berkeley: Research Fellowship for East and West African Social Scientists",
       "ts": "2026-11-15T22:46:04.282742+00:00"
+    },
+    "c87c12ff352f": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Istanbul 2027 European Games Volunteer Program (Funded)",
+      "ts": "2026-12-26T18:02:18.202887+00:00"
     },
     "c8a377a610b2": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11246,10 +11225,10 @@
       "ts": "2026-11-15T17:41:33.567995+00:00"
     },
     "ddfeef094142": {
-      "reason": "Programın uluslararası öğrencilere açık olup olmadığı ve çalışma izni süreçleri belirtilmemiştir.",
-      "status": "pending",
-      "title": "Jewish Healthcare Foundation (JHF) Summer Internship Program 2027: Paid Graduate Internship in Pittsburgh, USA",
-      "ts": "2026-12-19T13:11:13.339933+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Jewish Healthcare Foundation Yaz Stajı Programı 2027",
+      "ts": "2026-12-26T18:01:47.934313+00:00"
     },
     "ddffb6555384": {
       "reason": "son başvuru geçti",
@@ -11827,6 +11806,12 @@
       "title": "Erasmus Mundus M3EP Bursu 2027 Avrupa'da",
       "ts": "2026-12-16T06:31:01.355509+00:00"
     },
+    "f59b66868985": {
+      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
+      "status": "pending",
+      "title": "Sophie Germain Scholarship 2027 in France | Funded",
+      "ts": "2026-12-26T18:02:54.711987+00:00"
+    },
     "f5bbc1db5a86": {
       "reason": "Türkiye'ye kapalı: Must be currently enrolled in a four-year U.S. college for Fall 2026.",
       "status": "rejected",
@@ -12124,9 +12109,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "university of richmond lisans burs programı 2027",
-    "yücel kültür vakfı yabancı dil bursu",
-    "aapm dream 2027 tıbbi fizik araştırma bursu",
     "anso cas twas unesco doktora bursu",
     "university of bergen ücretsiz online kursları",
     "anthropic almanya münih ofisi i ş i lanları",
@@ -12523,6 +12505,9 @@
     "fusep yaz değişim programı 2027 çin",
     "dhmi stajyer ve asistan hava trafik kontrolörü alımı",
     "devlet hava meydanları i şletmesi arff memuru alımı",
-    "arden university ücretsiz online kursları"
+    "arden university ücretsiz online kursları",
+    "oecd 2027 staj programı kamu yönetimi ve yolsuzlukla mücadele",
+    "university of st andrews global fellowship 2027 28",
+    "sophie germain 2027 yüksek lisans bursu fransa"
   ]
 }

@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.mavicompany.com/i/assets/documents/aday-kvkk-tr.pdf",
+    "category": "staj",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Belirtilmemiş",
+    "highlights_tr": [
+      "Üniversite öğrencileri için uygun",
+      "İyi derecede İngilizce bilgisi",
+      "MS Office programlarına hakimiyet"
+    ],
+    "id": "e473564bcaec",
+    "image": "images/e473564bcaec.jpg",
+    "organization": "Mavi",
+    "published_at": "2026-12-26T18:02:57.047216+00:00",
+    "summary_tr": "Mavi, Sourcing ve Tedarik Zinciri departmanında görevlendirilmek üzere Dış Ticaret Stajyeri arıyor.",
+    "thumb": "images/t/e473564bcaec.jpg",
+    "title_tr": "Mavi Dış Ticaret Stajyeri"
+  },
+  {
     "apply_url": "https://www.futurelearn.com/partners/university-of-manchester",
     "category": "egitim",
     "country_tr": "Online",
