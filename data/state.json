@@ -1123,6 +1123,16 @@
       "source": "Erasmusgram",
       "title": "Almanya, Münih: 6 Günlük Erasmus+ Gençlik Eğitimi",
       "ts": "2026-12-25T13:41:25.092348+00:00"
+    },
+    {
+      "apply_url": "https://www.futurelearn.com/partners/university-of-manchester",
+      "attempts": 0,
+      "caption": "University of Manchester Çevrimiçi Kursları\n\nUniversity of Manchester tarafından sunulan, yapay zeka, kodlama ve liderlik gibi çeşitli alanlarda 3-6 hafta süren çevrimiçi eğitim programları.\n\n- Dünya genelinden herkese açık\n- 3-6 hafta süren esnek programlar\n- Çeşitli akademik ve profesyonel alanlar\n\nBaşvuru: https://www.futurelearn.com/partners/university-of-manchester\nTüm fırsatlar: https://diploport.dev/#6ba46ae603f1\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "6ba46ae603f1",
+      "photo_query": "logo: Manchester Üniversitesi (Vikipedi (tr))",
+      "source": "Opportunities Circle",
+      "title": "University of Manchester Çevrimiçi Kursları",
+      "ts": "2026-12-26T12:53:19.580002+00:00"
     }
   ],
   "pending": {
@@ -2216,33 +2226,6 @@
       "title_tr": "Erasmus Mundus IMSOGLO Yüksek Lisans Bursu 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.futurelearn.com/partners/university-of-manchester",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all countries can explore these online courses.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz erişim (abonelik gerekebilir)",
-      "highlights_tr": [
-        "Dünya genelinden herkese açık",
-        "3-6 hafta süren esnek programlar",
-        "Çeşitli akademik ve profesyonel alanlar"
-      ],
-      "id": "6ba46ae603f1",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "University of Manchester",
-      "organization_domain": "manchester.ac.uk",
-      "queued_at": "2026-12-13T09:05:26.527767+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/university-of-manchester-online-courses/",
-      "summary_tr": "University of Manchester tarafından sunulan, yapay zeka, kodlama ve liderlik gibi çeşitli alanlarda 3-6 hafta süren çevrimiçi eğitim programları.",
-      "title_tr": "University of Manchester Çevrimiçi Kursları",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
@@ -9269,6 +9252,12 @@
       "status": "expired",
       "title": "ICRC Global Affairs Associate Traineeship",
       "ts": "2026-12-07T01:51:09.425613+00:00"
+    },
+    "8e9291f37af0": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "UNESCO Prize for Global Citizenship Education 2027 | Win $50,000",
+      "ts": "2026-12-26T12:53:17.065800+00:00"
     },
     "8ef31ab7cfcf": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",

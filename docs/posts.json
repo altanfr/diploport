@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.futurelearn.com/partners/university-of-manchester",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz erişim (abonelik gerekebilir)",
+    "highlights_tr": [
+      "Dünya genelinden herkese açık",
+      "3-6 hafta süren esnek programlar",
+      "Çeşitli akademik ve profesyonel alanlar"
+    ],
+    "id": "6ba46ae603f1",
+    "image": "images/6ba46ae603f1.jpg",
+    "organization": "University of Manchester",
+    "published_at": "2026-12-26T12:53:19.545208+00:00",
+    "summary_tr": "University of Manchester tarafından sunulan, yapay zeka, kodlama ve liderlik gibi çeşitli alanlarda 3-6 hafta süren çevrimiçi eğitim programları.",
+    "thumb": "images/t/6ba46ae603f1.jpg",
+    "title_tr": "University of Manchester Çevrimiçi Kursları"
+  },
+  {
     "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScgwzH3xoeksHE9ajuaSPCS7S_ZUiZ-v8P-6K8lwLOHts5epg/viewform",
     "category": "egitim",
     "country_tr": "Almanya",
