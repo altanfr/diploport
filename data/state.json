@@ -709,7 +709,8 @@
     "portal.eyfon.at/events/cmwgf3fcw000hvks7lhdwktzc?from=home&filter=upcoming",
     "unsw.edu.au/research/hdr/scholarships",
     "fusep.ustc.edu.cn/fusep",
-    "hzdr.de/db/Cms?pNid=2519"
+    "hzdr.de/db/Cms?pNid=2519",
+    "study-uk.britishcouncil.org/scholarships-funding/great-scholarships"
   ],
   "outbox": [
     {
@@ -1733,6 +1734,39 @@
       "title_tr": "International Volunteer Fellowship 2027 - Azerbaycan",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
+    },
+    "d5adcddcb33a": {
+      "apply_link_id": 1,
+      "apply_url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "",
+      "eligibility_evidence": "They are available to students from the following countries: ... Turkey",
+      "fee_required": false,
+      "funding_tr": "10.000 GBP'ye kadar eğitim ücreti desteği",
+      "highlights_tr": [
+        "Yüksek lisans seviyesinde eğitim",
+        "10.000 GBP'ye kadar burs desteği",
+        "Birleşik Krallık'ta eğitim fırsatı"
+      ],
+      "id": "d5adcddcb33a",
+      "image_queries": [
+        "United Kingdom university campus",
+        "UK master degree students",
+        "international students library"
+      ],
+      "is_opportunity": true,
+      "message_id": 406,
+      "organization": "British Council",
+      "organization_domain": "britishcouncil.org",
+      "queued_at": "2026-12-27T20:38:48.208406+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
+      "summary_tr": "British Council tarafından sunulan GREAT bursları, Birleşik Krallık'taki seçkin üniversitelerde yüksek lisans eğitimi almak isteyen Türkiye Cumhuriyeti vatandaşı öğrencilere 10.000 GBP'ye kadar eğitim desteği sağlamaktadır.",
+      "title_tr": "British Council GREAT Yüksek Lisans Bursları 2027-28",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "scene"
     },
     "e25ce9da8882": {
@@ -10448,6 +10482,12 @@
       "title": "COP31’in Ardından: Kadınlar, İklim Adaleti ve Adil Geçiş",
       "ts": "2026-11-23T12:22:17.444849+00:00"
     },
+    "c09bb76f0a91": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Yunanistan, Selanik: Kısa Dönem ESC Projesi",
+      "ts": "2026-12-27T20:38:54.574326+00:00"
+    },
     "c12623df0df7": {
       "reason": "",
       "status": "queued",
@@ -10963,6 +11003,12 @@
       "status": "pending",
       "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
       "ts": "2026-12-22T16:41:25.311800+00:00"
+    },
+    "d5adcddcb33a": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
+      "ts": "2026-12-27T20:38:48.208427+00:00"
     },
     "d5e5ec64414e": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -12089,7 +12135,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i çişleri bakanlığı 4 b sözleşmeli personel alımı",
     "who europe sosyal medya yapay zeka ve gençlik ruh sağlığı topluluğu",
     "ankara yıldırım beyazıt üniversitesi sözleşmeli bilişim personeli alımı",
     "birleşik krallık mevsimlik i şçi vizesi",
@@ -12488,6 +12533,7 @@
     "avusturya'da 6 günlük uluslararası gençlik forumu",
     "unsw lisansüstü araştırma bursları 2027",
     "fusep 2027 yaz araştırma programı çin",
-    "almanya'da hzdr yaz araştırma programı 2027"
+    "almanya'da hzdr yaz araştırma programı 2027",
+    "british council great yüksek lisans bursları 2027 28"
   ]
 }
