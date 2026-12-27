@@ -1146,6 +1146,16 @@
       "source": "Youthall",
       "title": "Mavi Dış Ticaret Stajyeri",
       "ts": "2026-12-26T18:02:57.085811+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+      "attempts": 0,
+      "caption": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı\n\nTarım ve Orman Bakanlığı bünyesinde 128 sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d\nTüm fırsatlar: https://diploport.dev/#3990b6d8fe19\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "3990b6d8fe19",
+      "photo_query": "logo: Tarım ve Orman Bakanlığı (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
+      "ts": "2026-12-27T08:44:18.094951+00:00"
     }
   ],
   "pending": {
@@ -1349,34 +1359,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/22/openai-careers-2027-893-global-job-vacancies-across-ai-research-engineering-technology-business-sales-and-operations/",
       "summary_tr": "OpenAI, yapay zeka araştırmaları, mühendislik, satış, pazarlama ve operasyon gibi çeşitli alanlarda dünya genelinde 893 farklı pozisyon için işe alım yapmaktadır.",
       "title_tr": "OpenAI Küresel Kariyer Fırsatları",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "80f2989ea659": {
-      "apply_link_id": 1,
-      "apply_url": "https://candidatures-erasmusmundus.agroparistech.fr/inscription",
-      "category": "burs",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-01-19",
-      "eligibility_evidence": "The FIPDes programme, officially known as Food Innovation and Product Design, is an Erasmus Mundus Joint Master’s programme designed for students interested in advanced education and professional development",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Erasmus Mundus ortak yüksek lisans programları",
-        "Gıda inovasyonu ve biyoteknoloji alanları",
-        "Ocak 2027 içerisinde farklı son başvuru tarihleri"
-      ],
-      "id": "80f2989ea659",
-      "is_opportunity": true,
-      "message_id": 317,
-      "organization": "AgroParisTech",
-      "organization_domain": "agroparistech.fr",
-      "queued_at": "2026-12-20T06:13:17.717914+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
-      "summary_tr": "FIPDes ve BIOCEB Erasmus Mundus ortak yüksek lisans programları, gıda inovasyonu ve biyoteknoloji alanlarında 2027 akademik dönemi için başvuruları kabul etmektedir.",
-      "title_tr": "Erasmus Mundus FIPDes ve BIOCEB Yüksek Lisans Programları",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -2071,33 +2053,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "3990b6d8fe19",
-      "is_opportunity": true,
-      "organization": "TARIM VE ORMAN BAKANLIĞI",
-      "organization_domain": "tarimorman.gov.tr",
-      "queued_at": "2026-12-13T09:05:51.918360+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
-      "summary_tr": "Tarım ve Orman Bakanlığı bünyesinde 128 sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.worldpressphoto.org/contest/2027",
@@ -8660,10 +8615,10 @@
       "ts": "2026-12-17T00:00:45.786081+00:00"
     },
     "80f2989ea659": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
-      "ts": "2026-12-20T06:13:17.717939+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Erasmus Mundus FIPDes ve BIOCEB Yüksek Lisans Programları",
+      "ts": "2026-12-27T08:44:02.587786+00:00"
     },
     "80f876dbe687": {
       "reason": "fırsat değil (haber/liste/reklam)",
