@@ -704,7 +704,12 @@
     "futurelearn.com/partners/arden-university",
     "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F26%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
     "st-andrews.ac.uk/research/global-fellowship-scheme/global-fellows",
-    "fondation-hadamard.fr/en/our-programs/transversal-programs/graduate-program/apply-for-a-sophie-germain-scholarship"
+    "fondation-hadamard.fr/en/our-programs/transversal-programs/graduate-program/apply-for-a-sophie-germain-scholarship",
+    "ayfnhq.org/store/aff/26",
+    "portal.eyfon.at/events/cmwgf3fcw000hvks7lhdwktzc?from=home&filter=upcoming",
+    "unsw.edu.au/research/hdr/scholarships",
+    "fusep.ustc.edu.cn/fusep",
+    "hzdr.de/db/Cms?pNid=2519"
   ],
   "outbox": [
     {
@@ -1156,6 +1161,16 @@
       "source": "Kariyer Kapısı",
       "title": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı",
       "ts": "2026-12-27T08:44:18.094951+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform",
+      "attempts": 0,
+      "caption": "İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man\n\nİtalya'nın Fabbrica Curone bölgesinde 9-17 Mart 2027 tarihleri arasında gerçekleşecek, toplumsal cinsiyet eşitliği ve barış odaklı 8 günlük Erasmus+ gençlik değişimi projesi.\n\n- 18-30 yaş arası gençler için\n- Konaklama ve yemek masrafları ücretsiz\n- 259 Euro'ya kadar seyahat desteği\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform\nTüm fırsatlar: https://diploport.dev/#e75fcacffe41\n\nGörsel: Yana Marudova / Unsplash\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "e75fcacffe41",
+      "photo_query": "Fabbrica Curone Italy",
+      "source": "Erasmusgram",
+      "title": "İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man",
+      "ts": "2026-12-27T16:05:27.635437+00:00"
     }
   ],
   "pending": {
@@ -1214,6 +1229,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
       "visual_kind": "institution"
+    },
+    "27a719c4a792": {
+      "apply_link_id": 1,
+      "apply_url": "https://portal.eyfon.at/events/cmwgf3fcw000hvks7lhdwktzc?from=home&filter=upcoming",
+      "category": "egitim",
+      "country_tr": "Avusturya",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "Türkiye’den başvuru kabul ediliyor.",
+      "fee_required": true,
+      "funding_tr": "Konaklama ve yemek karşılanıyor",
+      "highlights_tr": [
+        "30 kişilik kontenjan",
+        "Konaklama ve yemek dahil",
+        "Maddi imkana göre katılım ücreti"
+      ],
+      "id": "27a719c4a792",
+      "is_opportunity": true,
+      "message_id": 403,
+      "organization": "European Youth Forum Neumarkt",
+      "organization_domain": "eyfon.at",
+      "queued_at": "2026-12-27T16:04:53.615669+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/avusturya-neumarkt-6-gunluk-uluslararasi-genclik-forumu/",
+      "summary_tr": "Avusturya'nın Neumarkt kasabasında düzenlenecek olan EYFON PeaceDays, Avrupa'nın güncel sorunlarını ele alan 6 günlük uluslararası bir gençlik programıdır.",
+      "title_tr": "Avusturya'da 6 Günlük Uluslararası Gençlik Forumu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
     },
     "3836a3ff6af1": {
       "apply_link_id": 1,
@@ -1304,6 +1347,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "5b33764b422c": {
+      "apply_link_id": 1,
+      "apply_url": "https://ayfnhq.org/store/aff/26/",
+      "category": "egitim",
+      "country_tr": "Japonya",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "The Program is open to applicants from all countries.",
+      "fee_required": true,
+      "funding_tr": "Tam burs (uçuş, vize, konaklama, yemek dahil)",
+      "highlights_tr": [
+        "17-35 yaş arası başvuruya açık",
+        "IELTS şartı aranmıyor",
+        "5 günlük kültürel değişim programı"
+      ],
+      "id": "5b33764b422c",
+      "is_opportunity": true,
+      "message_id": 402,
+      "organization": "AYFN Academy",
+      "organization_domain": "ayfnhq.org",
+      "queued_at": "2026-12-27T16:04:37.647885+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+      "summary_tr": "AYFN tarafından düzenlenen, Japon kültürünü deneyimlemeyi amaçlayan 5 günlük kültürel değişim programı. 17-35 yaş arası katılımcılara açıktır.",
+      "title_tr": "AYFN Japonya Bahar Kültür Kampı 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
+      "visual_kind": "scene"
     },
     "66f39631acfb": {
       "apply_link_id": 2,
@@ -2054,33 +2125,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://www.worldpressphoto.org/contest/2027",
-      "category": "yarisma",
-      "country_tr": "Online",
-      "deadline": "2027-01-13",
-      "eligibility_evidence": "The contest is open to professional photographers working in photojournalism and/or documentary photography from around the world.",
-      "fee_required": false,
-      "funding_tr": "1.000€ - 11.000€ arası ödül",
-      "highlights_tr": [
-        "Profesyonel fotoğrafçılara açık",
-        "11.000 Euro'ya varan ödüller",
-        "Amsterdam'da kazananlar programı"
-      ],
-      "id": "492e8b6240a5",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "World Press Photo",
-      "organization_domain": "worldpressphoto.org",
-      "queued_at": "2026-12-13T09:06:10.962278+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/world-press-photo-contest/",
-      "summary_tr": "Dünyanın dört bir yanındaki profesyonel fotoğrafçılara açık olan World Press Photo Contest 2027, en iyi foto muhabirliği ve belgesel fotoğrafçılık çalışmalarını ödüllendiren uluslararası bir yarışmadır.",
-      "title_tr": "World Press Photo Contest 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
       "category": "is",
       "country_tr": "Türkiye",
@@ -2133,38 +2177,6 @@
       "title_tr": "Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform",
-      "category": "egitim",
-      "country_tr": "İtalya",
-      "deadline": "",
-      "eligibility_evidence": "Türkiye’den 5 Katılımcı Aranıyor",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat desteği karşılanır",
-      "highlights_tr": [
-        "18-30 yaş arası gençler için",
-        "Konaklama ve yemek masrafları ücretsiz",
-        "259 Euro'ya kadar seyahat desteği"
-      ],
-      "id": "e75fcacffe41",
-      "image_queries": [
-        "Fabbrica Curone Italy",
-        "Italy youth exchange",
-        "international youth workshop"
-      ],
-      "is_opportunity": true,
-      "organization": "Associazione Altradimora",
-      "organization_domain": "",
-      "queued_at": "2026-12-14T15:35:54.096567+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/italyada-8-gunluk-erasmus-genclik-degisimi-turkiyeden-5-katilimci-araniyor/",
-      "summary_tr": "İtalya'nın Fabbrica Curone bölgesinde 9-17 Mart 2027 tarihleri arasında gerçekleşecek, toplumsal cinsiyet eşitliği ve barış odaklı 8 günlük Erasmus+ gençlik değişimi projesi.",
-      "title_tr": "İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 2,
@@ -5209,6 +5221,94 @@
       "title_tr": "Arden University Ücretsiz Online Kursları",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 2,
+      "apply_url": "https://www.unsw.edu.au/research/hdr/scholarships",
+      "category": "burs",
+      "country_tr": "Avustralya",
+      "deadline": "",
+      "eligibility_evidence": "Applicants from all around the world are eligible to apply for the UNSW Graduate Scholarships in Australia.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (öğrenim ücreti ve yaşam masrafları)",
+      "highlights_tr": [
+        "Tam burslu lisansüstü araştırma programı",
+        "Yıllık 39.991$ yaşam ödeneği desteği",
+        "Yüksek lisans ve doktora seçenekleri"
+      ],
+      "id": "3abf981c272e",
+      "image_queries": [
+        "University of New South Wales campus",
+        "Australia university students",
+        "students studying in library"
+      ],
+      "is_opportunity": true,
+      "organization": "University of New South Wales",
+      "organization_domain": "unsw.edu.au",
+      "queued_at": "2026-12-27T16:05:01.585753+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/unsw-graduate-scholarships-in-australia/",
+      "summary_tr": "University of New South Wales (UNSW), uluslararası öğrenciler için yüksek lisans ve doktora düzeyinde tam kapsamlı araştırma bursları sunmaktadır.",
+      "title_tr": "UNSW Lisansüstü Araştırma Bursları 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://fusep.ustc.edu.cn/fusep/",
+      "category": "staj",
+      "country_tr": "Çin",
+      "deadline": "2027-03-20",
+      "eligibility_evidence": "Applicants from all around the world are eligible to apply.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (yol, konaklama, sigorta ve eğitim ücreti dahil)",
+      "highlights_tr": [
+        "5 hafta süreli tam burslu araştırma stajı",
+        "Lisans ve yüksek lisans öğrencilerine açık",
+        "IELTS şartı aranmıyor"
+      ],
+      "id": "dfe478d2af15",
+      "is_opportunity": true,
+      "organization": "University of Science and Technology of China",
+      "organization_domain": "ustc.edu.cn",
+      "queued_at": "2026-12-27T16:05:11.588423+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
+      "summary_tr": "Çin'deki University of Science and Technology (USTC) bünyesinde düzenlenen 5 haftalık tam burslu yaz araştırma programı. Lisans ve yüksek lisans öğrencilerine açıktır.",
+      "title_tr": "FuSEP 2027 Yaz Araştırma Programı - Çin",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.hzdr.de/db/Cms?pNid=2519",
+      "category": "staj",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-24",
+      "eligibility_evidence": "Türkiye dahil olmak üzere farklı ülkelerden başvuru kabul ediliyor.",
+      "fee_required": false,
+      "funding_tr": "Maddi destek ve konaklama sağlanır",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans öğrencileri başvurabilir",
+        "Yaklaşık 8 hafta süreli araştırma programı",
+        "İyi derecede İngilizce şartı aranıyor"
+      ],
+      "id": "4d2982bf9602",
+      "image_queries": [
+        "Dresden research laboratory",
+        "Germany university science lab",
+        "students working in laboratory"
+      ],
+      "is_opportunity": true,
+      "organization": "Helmholtz-Zentrum Dresden-Rossendorf",
+      "organization_domain": "hzdr.de",
+      "queued_at": "2026-12-27T16:05:19.601698+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/almanyada-maddi-destekli-yaz-arastirma-programi-2027/",
+      "summary_tr": "Almanya'nın Dresden şehrindeki Helmholtz-Zentrum Dresden-Rossendorf bünyesinde, üniversite öğrencilerine yönelik 8 haftalık maddi destekli yaz araştırma programı.",
+      "title_tr": "Almanya'da HZDR Yaz Araştırma Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5553,6 +5653,12 @@
       "status": "expired",
       "title": "Avrupa Dayanışma Programı (ESC) 2027 Gönüllülük Çağrısı",
       "ts": "2026-12-08T01:53:24.956795+00:00"
+    },
+    "0a9d84d18e06": {
+      "reason": "Türkiye'ye kapalı: Young people under 35 from a Commonwealth member state",
+      "status": "rejected",
+      "title": "Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply",
+      "ts": "2026-12-27T16:04:43.081954+00:00"
     },
     "0ae1f90d4e4d": {
       "reason": "şirket/KOBİ hibesi, gençlere yönelik değil",
@@ -6262,6 +6368,12 @@
       "title": "Polonya, Poznań: Kısa Dönem Avrupa Dayanışma Programı (ESC)",
       "ts": "2026-12-04T09:55:59.500455+00:00"
     },
+    "27a719c4a792": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "Avusturya, Neumarkt: 6 Günlük Uluslararası Gençlik Forumu",
+      "ts": "2026-12-27T16:04:53.615695+00:00"
+    },
     "27b1a060f399": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6748,6 +6860,12 @@
       "title": "Çevre ve Şehircilik Uzman Yardımcılığı Alım İlanı",
       "ts": "2026-12-24T11:25:17.975455+00:00"
     },
+    "3abf981c272e": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNSW Lisansüstü Araştırma Bursları 2027",
+      "ts": "2026-12-27T16:05:01.585777+00:00"
+    },
     "3adaf9d79437": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7169,10 +7287,10 @@
       "ts": "2026-12-04T09:56:36.836155+00:00"
     },
     "492e8b6240a5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "World Press Photo Contest 2027",
-      "ts": "2026-12-13T09:06:10.962296+00:00"
+      "ts": "2026-12-27T16:04:15.633777+00:00"
     },
     "4964de0862b8": {
       "reason": "bekleme süresi doldu",
@@ -7293,6 +7411,12 @@
       "status": "expired",
       "title": "Kurumsal İletişim Uzun Dönem Stajyeri",
       "ts": "2026-11-21T01:28:27.540742+00:00"
+    },
+    "4d2982bf9602": {
+      "reason": "",
+      "status": "queued",
+      "title": "Almanya'da HZDR Yaz Araştırma Programı 2027",
+      "ts": "2026-12-27T16:05:19.601722+00:00"
     },
     "4d79173709e4": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -7659,6 +7783,12 @@
       "status": "expired",
       "title": "NPU President Bursu 2027 - Çin",
       "ts": "2026-11-29T19:11:53.052644+00:00"
+    },
+    "5b33764b422c": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+      "ts": "2026-12-27T16:04:37.647912+00:00"
     },
     "5b650481d03b": {
       "reason": "Türkiye'ye kapalı: ITCILO is offering partial scholarships of €600 to eligible applicants who are nationals of countries included in the OE",
@@ -10840,6 +10970,12 @@
       "title": "WIPO Young Experts Program 2027-28 in Switzerland | Fully Funded",
       "ts": "2026-12-09T12:45:28.349658+00:00"
     },
+    "d606e47499b5": {
+      "reason": "Türkiye'ye kapalı: Firstly, the competition is open to all students currently enrolled in a Columbia University degree program during the c",
+      "status": "rejected",
+      "title": "Columbia University Human Rights Essay Contest 2027",
+      "ts": "2026-12-27T16:05:25.347050+00:00"
+    },
     "d7199cb57b6a": {
       "reason": "",
       "status": "queued",
@@ -11109,6 +11245,12 @@
       "status": "expired",
       "title": "Sahil Güvenlik Komutanlığı 2026 Yılı Devlet Memuru Alımı",
       "ts": "2026-12-02T16:05:07.428410+00:00"
+    },
+    "dfe478d2af15": {
+      "reason": "",
+      "status": "queued",
+      "title": "FuSEP 2027 Yaz Araştırma Programı - Çin",
+      "ts": "2026-12-27T16:05:11.588448+00:00"
     },
     "dffa4556d32c": {
       "reason": "Türkiye'ye kapalı: Salary: $59,500–$80,750 annually for US-based candidates, depending on geographical pay zone.",
@@ -11947,11 +12089,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "anso cas twas unesco doktora bursu",
-    "university of bergen ücretsiz online kursları",
-    "anthropic almanya münih ofisi i ş i lanları",
-    "türk akreditasyon kurumu sözleşmeli koruma ve güvenlik görevlisi alımı",
-    "cop31'in ardından kadınlar i klim adaleti ve adil geçiş",
     "i çişleri bakanlığı 4 b sözleşmeli personel alımı",
     "who europe sosyal medya yapay zeka ve gençlik ruh sağlığı topluluğu",
     "ankara yıldırım beyazıt üniversitesi sözleşmeli bilişim personeli alımı",
@@ -12346,6 +12483,11 @@
     "arden university ücretsiz online kursları",
     "oecd 2027 staj programı kamu yönetimi ve yolsuzlukla mücadele",
     "university of st andrews global fellowship 2027 28",
-    "sophie germain 2027 yüksek lisans bursu fransa"
+    "sophie germain 2027 yüksek lisans bursu fransa",
+    "ayfn japonya bahar kültür kampı 2027",
+    "avusturya'da 6 günlük uluslararası gençlik forumu",
+    "unsw lisansüstü araştırma bursları 2027",
+    "fusep 2027 yaz araştırma programı çin",
+    "almanya'da hzdr yaz araştırma programı 2027"
   ]
 }

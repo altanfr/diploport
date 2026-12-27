@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform",
+    "category": "egitim",
+    "country_tr": "İtalya",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Konaklama, yemek ve seyahat desteği karşılanır",
+    "highlights_tr": [
+      "18-30 yaş arası gençler için",
+      "Konaklama ve yemek masrafları ücretsiz",
+      "259 Euro'ya kadar seyahat desteği"
+    ],
+    "id": "e75fcacffe41",
+    "image": "images/e75fcacffe41.jpg",
+    "organization": "Associazione Altradimora",
+    "published_at": "2026-12-27T16:05:27.576505+00:00",
+    "summary_tr": "İtalya'nın Fabbrica Curone bölgesinde 9-17 Mart 2027 tarihleri arasında gerçekleşecek, toplumsal cinsiyet eşitliği ve barış odaklı 8 günlük Erasmus+ gençlik değişimi projesi.",
+    "thumb": "images/t/e75fcacffe41.jpg",
+    "title_tr": "İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man"
+  },
+  {
     "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
     "category": "is",
     "country_tr": "Türkiye",
