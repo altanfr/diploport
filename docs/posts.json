@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.classcentral.com/collection/free-certificates?free=true",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz eğitim ve bazı kurslarda ücretsiz sertifika",
+    "highlights_tr": [
+      "Dünya genelinde herkese açık",
+      "Yaş sınırı bulunmuyor",
+      "Kendi hızınızda öğrenme imkanı"
+    ],
+    "id": "fe1b026bb62f",
+    "image": "images/fe1b026bb62f.jpg",
+    "organization": "Class Central",
+    "published_at": "2026-12-28T08:04:35.573521+00:00",
+    "summary_tr": "Class Central, Harvard, Stanford ve Google gibi kurumlardan binlerce ücretsiz online kursu tek bir platformda bir araya getiren bir kurs keşif sitesidir. Kurslar esnek ve kendi hızınızda ilerleyebileceğiniz şekilde tasarlanmıştır.",
+    "thumb": "images/t/fe1b026bb62f.jpg",
+    "title_tr": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027"
+  },
+  {
     "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScvVITQ6TNKLMeIp5aqBzCdIKovI-vErF5BkPVbeghE9ETU6Q/viewform",
     "category": "egitim",
     "country_tr": "İtalya",

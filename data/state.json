@@ -711,7 +711,13 @@
     "fusep.ustc.edu.cn/fusep",
     "hzdr.de/db/Cms?pNid=2519",
     "study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
-    "youthall.com/tr/YGA/future-talent-program_15"
+    "youthall.com/tr/YGA/future-talent-program_15",
+    "careers.smartrecruiters.com/OECD/internships---en",
+    "turkseker.gov.tr?ModulID=9&MenuID=52",
+    "youthall.com/tr/boehringeringelheim/pet-unit-marketing-intern_65",
+    "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F28%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027-28+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
+    "kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+    "docs.google.com/forms/d/e/1FAIpQLSfq5ZK8oa1uwF2XxcWqRFOqAC42TkdW90pZFGgnltNOn2vOMg/viewform"
   ],
   "outbox": [
     {
@@ -1173,6 +1179,16 @@
       "source": "Erasmusgram",
       "title": "İtalya'da Erasmus+ Gençlik Değişimi: Dear Woman, Dear Man",
       "ts": "2026-12-27T16:05:27.635437+00:00"
+    },
+    {
+      "apply_url": "https://www.classcentral.com/collection/free-certificates?free=true",
+      "attempts": 0,
+      "caption": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027\n\nClass Central, Harvard, Stanford ve Google gibi kurumlardan binlerce ücretsiz online kursu tek bir platformda bir araya getiren bir kurs keşif sitesidir. Kurslar esnek ve kendi hızınızda ilerleyebileceğiniz şekilde tasarlanmıştır.\n\n- Dünya genelinde herkese açık\n- Yaş sınırı bulunmuyor\n- Kendi hızınızda öğrenme imkanı\n\nBaşvuru: https://www.classcentral.com/collection/free-certificates?free=true\nTüm fırsatlar: https://diploport.dev/#fe1b026bb62f\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "fe1b026bb62f",
+      "photo_query": "logo: www.classcentral.com (web sitesi (www.classcentral.com))",
+      "source": "Opportunities Circle",
+      "title": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027",
+      "ts": "2026-12-28T08:04:35.616718+00:00"
     }
   ],
   "pending": {
@@ -1230,6 +1246,35 @@
       "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
+      "visual_kind": "institution"
+    },
+    "17c2a1a265c4": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F28%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027-28+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
+      "category": "staj",
+      "country_tr": "Fransa",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "However, applicants must pay close attention to the eligibility conditions, particularly the nationality requirements, full-time university enrolment, relevant experience and university agreement.",
+      "fee_required": false,
+      "funding_tr": "Aylık 1.000 Euro katkı payı",
+      "highlights_tr": [
+        "Aylık 1.000 Euro finansal destek",
+        "6-12 ay staj süresi",
+        "İngilizce veya Fransızca dil şartı"
+      ],
+      "id": "17c2a1a265c4",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 412,
+      "organization": "Organisation for Economic Co-operation and Development",
+      "organization_domain": "oecd.org",
+      "queued_at": "2026-12-28T08:04:07.931661+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
+      "summary_tr": "OECD'nin Paris'teki merkezinde, Yolsuzlukla Mücadele ve Kamu Yönetimi bölümlerinde 6-12 ay süreli, tam zamanlı ücretli staj programı.",
+      "title_tr": "OECD 2027-28 Dönemi Staj Programı",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi verilmemiş, başvuru sahiplerinin milliyet şartlarını kontrol etmeleri gerektiği belirtilmiştir.",
       "visual_kind": "institution"
     },
     "27a719c4a792": {
@@ -1321,35 +1366,6 @@
       "unclear_reason_tr": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
       "visual_kind": "institution"
     },
-    "5281f1506970": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.cartercenter.org/news/carter-center-opens-applications-for-the-2027-2028-rosalynn-carter-fellows-for-mental-health-journalism/",
-      "category": "diger",
-      "country_tr": "Çok ülkeli",
-      "deadline": "2027-03-01",
-      "eligibility_evidence": "International journalists are also encouraged to apply.",
-      "fee_required": false,
-      "funding_tr": "10.000$ burs ve Atlanta'da eğitim için seyahat desteği",
-      "highlights_tr": [
-        "En az 3 yıl gazetecilik deneyimi şartı",
-        "Akıl sağlığı ve iklim değişikliği odaklı proje",
-        "10.000$ burs ve Atlanta'da eğitim desteği"
-      ],
-      "id": "5281f1506970",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 327,
-      "organization": "The Carter Center",
-      "organization_domain": "cartercenter.org",
-      "queued_at": "2026-12-21T02:00:29.739253+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/20/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028-apply-for-a-10000-journalism-fellowship/",
-      "summary_tr": "The Carter Center tarafından düzenlenen bu program, akıl sağlığı ve iklim değişikliği ilişkisi üzerine haber yapacak uluslararası gazetecilere 10.000$ destek, eğitim ve mentorluk imkanı sunmaktadır.",
-      "title_tr": "Rosalynn Carter Akıl Sağlığı Gazeteciliği Bursu 2027-2028",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "5b33764b422c": {
       "apply_link_id": 1,
       "apply_url": "https://ayfnhq.org/store/aff/26/",
@@ -1377,6 +1393,35 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "5bef8446d3ca": {
+      "apply_link_id": 1,
+      "apply_url": "https://careers.smartrecruiters.com/OECD/internships---en",
+      "category": "staj",
+      "country_tr": "Fransa",
+      "deadline": "",
+      "eligibility_evidence": "38. Türkiye",
+      "fee_required": false,
+      "funding_tr": "Aylık 1.000 Euro katkı payı",
+      "highlights_tr": [
+        "Aylık 1.000 Euro yaşam desteği",
+        "Tam zamanlı veya hibrit çalışma imkanı",
+        "Üniversite öğrencilerine açık"
+      ],
+      "id": "5bef8446d3ca",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 411,
+      "organization": "OECD",
+      "organization_domain": "oecd.org",
+      "queued_at": "2026-12-28T08:00:31.807256+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2021/",
+      "summary_tr": "OECD, üniversite öğrencilerine Paris merkezli veya hibrit çalışma imkanı sunan, yıl boyu başvurulabilen ücretli bir staj programı yürütmektedir.",
+      "title_tr": "OECD Ücretli Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "institution"
     },
     "66f39631acfb": {
       "apply_link_id": 2,
@@ -1463,34 +1508,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
-    },
-    "86524912d4c3": {
-      "apply_link_id": 2,
-      "apply_url": "https://media.licdn.com/dms/document/media/v2/D4E10AQERTkrt2FFVgg/ads-document-pdf-analyzed/B4EaKKgQ3sKoAU-/0/1797620045309?e=1798246800&v=beta&t=JHI56s1Jgi5GHky8hIM8Nupb0v3SaUbOS1hjgrHeaMY",
-      "category": "diger",
-      "country_tr": "Online",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Yıllık ödenek (stipend) verilir",
-      "highlights_tr": [
-        "Ayda en az 10 saatlik zaman taahhüdü",
-        "Yıllık ödenek (stipend) imkanı",
-        "Gençlik liderliği ve savunuculuk deneyimi"
-      ],
-      "id": "86524912d4c3",
-      "is_opportunity": true,
-      "message_id": 328,
-      "organization": "Plan International USA",
-      "organization_domain": "planusa.org",
-      "queued_at": "2026-12-21T02:00:35.904672+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/",
-      "summary_tr": "Plan International USA, gençlik liderliği, savunuculuk ve kız çocuklarının hakları konularında çalışacak Gençlik Danışma Kurulu üyeleri arıyor. Seçilen üyelerin ayda en az 10 saat ayırması beklenmektedir.",
-      "title_tr": "Plan International USA Gençlik Danışma Kurulu 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir.",
-      "visual_kind": "institution"
     },
     "8db981b4ca3e": {
       "apply_link_id": 2,
@@ -2159,33 +2176,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://www.classcentral.com/collection/free-certificates?free=true",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Learners from all countries can access these online courses.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim ve bazı kurslarda ücretsiz sertifika",
-      "highlights_tr": [
-        "Dünya genelinde herkese açık",
-        "Yaş sınırı bulunmuyor",
-        "Kendi hızınızda öğrenme imkanı"
-      ],
-      "id": "fe1b026bb62f",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Class Central",
-      "organization_domain": "classcentral.com",
-      "queued_at": "2026-12-14T15:35:59.841215+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/class-central-online-courses-with-free-certificates/",
-      "summary_tr": "Class Central, Harvard, Stanford ve Google gibi kurumlardan binlerce ücretsiz online kursu tek bir platformda bir araya getiren bir kurs keşif sitesidir. Kurslar esnek ve kendi hızınızda ilerleyebileceğiniz şekilde tasarlanmıştır.",
-      "title_tr": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_url": "https://www.youthall.com/tr/Youthall/pazarlama-stajyeri_159/",
       "category": "staj",
@@ -5315,6 +5305,111 @@
       "title_tr": "Future Talent Program",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.turkseker.gov.tr/?ModulID=9&MenuID=52",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "Türkiye Şeker Fabrikaları A.Ş. (Türkşeker), 14 ilde bulunan 14 şeker fabrikası ve 2 makine fabrikasında istihdam edilmek üzere toplam 259 sürekli işçi alımı yapacağını duyurdu.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı istihdam",
+      "highlights_tr": [
+        "259 sürekli işçi kontenjanı",
+        "14 farklı ilde çalışma imkanı",
+        "Başvurular İŞKUR üzerinden"
+      ],
+      "id": "b74f66352c67",
+      "is_opportunity": true,
+      "organization": "Türkiye Şeker Fabrikaları A.Ş.",
+      "organization_domain": "turkseker.gov.tr",
+      "queued_at": "2026-12-28T08:02:32.439932+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/turkseker-259-surekli-isci-alimi-yapacak/",
+      "summary_tr": "Türkiye Şeker Fabrikaları A.Ş. (Türkşeker), 14 ildeki fabrikalarında görevlendirilmek üzere 259 sürekli işçi alımı yapacaktır. Başvurular İŞKUR üzerinden alınacaktır.",
+      "title_tr": "Türkşeker 259 Sürekli İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/pet-unit-marketing-intern_65/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Boehringer Ingelheim Türkiye olarak, Animal Health (Hayvan Sağlığı) İş Birimi’mizin Pet ekibinde bizimle birlikte öğrenmeye, üretmeye ve gelişmeye hevesli bir Pet Marketing Intern arıyoruz!",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Haftada 5 gün, en az 6 ay",
+        "İstanbul'da ikamet şartı",
+        "İyi derecede İngilizce"
+      ],
+      "id": "19a2851d0e4c",
+      "is_opportunity": true,
+      "organization": "Boehringer Ingelheim",
+      "organization_domain": "boehringer-ingelheim.com",
+      "queued_at": "2026-12-28T08:02:38.962021+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/boehringeringelheim/pet-unit-marketing-intern_65/",
+      "summary_tr": "Boehringer Ingelheim Türkiye, İstanbul ofisinde görevlendirilmek üzere, haftada 5 gün çalışabilecek, pazarlama alanında kariyer hedefleyen stajyer arıyor.",
+      "title_tr": "Boehringer Ingelheim Pet Marketing Stajyeri",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "d85b4d4d4cf3",
+      "is_opportunity": true,
+      "organization": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "gtu.edu.tr",
+      "queued_at": "2026-12-28T08:04:20.028131+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+      "summary_tr": "Gebze Teknik Üniversitesi Rektörlüğü tarafından yayımlanan sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile yapılmaktadır.",
+      "title_tr": "Gebze Teknik Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfq5ZK8oa1uwF2XxcWqRFOqAC42TkdW90pZFGgnltNOn2vOMg/viewform",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-09",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "İzmir'de ikamet etme şartı",
+        "Deneyim şartı aranmıyor",
+        "Genç kadınların katılımı teşvik ediliyor"
+      ],
+      "id": "4908378c6ae3",
+      "is_opportunity": true,
+      "organization": "Kalkınmada Kadının Sağlık Hakkı Derneği (KADINSA)",
+      "organization_domain": "",
+      "queued_at": "2026-12-28T08:04:26.321393+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/kadinsa-izmirde-yeni-gonullulerini-ariyor/",
+      "summary_tr": "Kalkınmada Kadının Sağlık Hakkı Derneği (KADINSA), İzmir'de kadın sağlığı, iklim değişikliği ve toplumsal cinsiyet eşitliği alanlarında çalışacak gönüllüler arıyor.",
+      "title_tr": "KADINSA İzmir Gönüllülük Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5377,6 +5472,12 @@
       "status": "rejected",
       "title": "2027 Congressional Leadership Academy for Foster Youth: Six-Month Leadership Program to Advocate for Child Welfare Refor",
       "ts": "2026-11-27T12:08:26.525880+00:00"
+    },
+    "023e81e1c5cc": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Taiwan International Internship Program 2027 | Paid Internship",
+      "ts": "2026-12-28T08:00:45.541938+00:00"
     },
     "024a83bbca8c": {
       "reason": "son başvuru geçti",
@@ -5966,6 +6067,12 @@
       "title": "Zafer Kalkınma Ajansı Uzman Personel Alımı",
       "ts": "2026-11-18T13:53:55.725158+00:00"
     },
+    "17c2a1a265c4": {
+      "reason": "Metinde Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi verilmemiş, başvuru sahiplerinin milliyet şartlarını kontrol etmeleri gerektiği belirtilmiştir.",
+      "status": "pending",
+      "title": "OECD Internship Programme 2027-28 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open",
+      "ts": "2026-12-28T08:04:07.931681+00:00"
+    },
     "182441921d08": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6007,6 +6114,12 @@
       "status": "queued",
       "title": "UNESCO Uluslararası Staj Programı",
       "ts": "2026-12-15T12:39:17.519094+00:00"
+    },
+    "19a2851d0e4c": {
+      "reason": "",
+      "status": "queued",
+      "title": "Boehringer Ingelheim Pet Marketing Stajyeri",
+      "ts": "2026-12-28T08:02:38.962040+00:00"
     },
     "19cd5096b081": {
       "reason": "bekleme süresi doldu",
@@ -7292,6 +7405,12 @@
       "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
       "ts": "2026-12-04T09:56:36.836155+00:00"
     },
+    "4908378c6ae3": {
+      "reason": "",
+      "status": "queued",
+      "title": "KADINSA İzmir Gönüllülük Programı",
+      "ts": "2026-12-28T08:04:26.321412+00:00"
+    },
     "492e8b6240a5": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7563,10 +7682,10 @@
       "ts": "2026-11-18T04:16:21.373381+00:00"
     },
     "5281f1506970": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027–2028: Apply for a $10,000 Journalism Fellowship",
-      "ts": "2026-12-21T02:00:29.739272+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Rosalynn Carter Akıl Sağlığı Gazeteciliği Bursu 2027-2028",
+      "ts": "2026-12-28T08:00:07.900292+00:00"
     },
     "52cc8481d8ce": {
       "reason": "",
@@ -7825,6 +7944,12 @@
       "status": "rejected",
       "title": "Stipendium Hungaricum Scholarship 2027 | Fully Funded | Hungary Government Scholarship",
       "ts": "2026-12-16T06:32:33.987185+00:00"
+    },
+    "5bef8446d3ca": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "OECD Paid Internship Programme 2027-28: How to Apply, Eligibility, Benefits & Work Areas",
+      "ts": "2026-12-28T08:00:31.807275+00:00"
     },
     "5bf61771a171": {
       "reason": "son başvuru geçti",
@@ -8468,6 +8593,12 @@
       "title": "Summer Internship 2027: Supply Chain",
       "ts": "2026-11-05T10:47:23.820229+00:00"
     },
+    "745155674e9c": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "AB’den Çocukların Çevrim İçi Güvenliği İçin 2,5 Milyon Avroluk Hibe",
+      "ts": "2026-12-28T08:04:13.927014+00:00"
+    },
     "7530d4fd2531": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8955,10 +9086,10 @@
       "ts": "2026-11-24T10:52:10.748248+00:00"
     },
     "86524912d4c3": {
-      "reason": "Metinde başvuru için yaş, milliyet veya ikametgah şartlarına dair bir bilgi verilmemiştir.",
-      "status": "pending",
-      "title": "Plan International USA Youth Advisory Board 2027: Apply for a Paid Youth Leadership and Advocacy Opportunity",
-      "ts": "2026-12-21T02:00:35.904696+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Plan International USA Gençlik Danışma Kurulu 2027",
+      "ts": "2026-12-28T08:00:07.900318+00:00"
     },
     "86c47676bfb4": {
       "reason": "bekleme süresi doldu",
@@ -9565,6 +9696,12 @@
       "status": "expired",
       "title": "Leadership & Peace Summit Morocco 2027",
       "ts": "2026-11-24T00:47:29.533336+00:00"
+    },
+    "9c996eac66ae": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "VAKIFLAR GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+      "ts": "2026-12-28T08:04:32.611067+00:00"
     },
     "9cadfde36302": {
       "reason": "bekleme süresi doldu",
@@ -10232,6 +10369,12 @@
       "title": "UNESCO Junior Professional Officer (JPO) Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligence, You",
       "ts": "2026-12-17T00:00:26.026528+00:00"
     },
+    "b74f66352c67": {
+      "reason": "",
+      "status": "queued",
+      "title": "Türkşeker 259 Sürekli İşçi Alımı",
+      "ts": "2026-12-28T08:02:32.439955+00:00"
+    },
     "b7889ba2234e": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -10267,6 +10410,12 @@
       "status": "expired",
       "title": "CIRES Doktora Sonrası Araştırmacı Bursu 2027",
       "ts": "2026-12-22T01:21:45.164345+00:00"
+    },
+    "b8ba8bd9987f": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (28.12.2026)",
+      "ts": "2026-12-28T08:02:53.904145+00:00"
     },
     "b8bdbe35dc5a": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11077,6 +11226,12 @@
       "status": "rejected",
       "title": "Queen Elizabeth Commonwealth Scholarships 2027 – Fully Funded Master’s Scholarships in 8 Commonwealth Countries | Apply ",
       "ts": "2026-11-27T12:08:49.085134+00:00"
+    },
+    "d85b4d4d4cf3": {
+      "reason": "",
+      "status": "queued",
+      "title": "Gebze Teknik Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-28T08:04:20.028153+00:00"
     },
     "d868bd3caef2": {
       "reason": "bekleme süresi doldu",
@@ -12119,12 +12274,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "ankara yıldırım beyazıt üniversitesi sözleşmeli bilişim personeli alımı",
-    "birleşik krallık mevsimlik i şçi vizesi",
-    "eiffel burs programı 2027 fransa'da yüksek lisans ve doktora",
-    "şekav 2026 2027 eğitim yılı burs programı",
-    "vienna biocenter yaz okulu 2027",
-    "the liveability challenge 2027 sürdürülebilirlik yarışması",
     "avrupa dayanışma programı esc 2027 gönüllülük çağrısı",
     "radboud üniversitesi yüksek lisans burs programı 2027",
     "vbc summer school 2027 avusturya",
@@ -12518,6 +12667,12 @@
     "fusep 2027 yaz araştırma programı çin",
     "almanya'da hzdr yaz araştırma programı 2027",
     "british council great yüksek lisans bursları 2027 28",
-    "future talent program"
+    "future talent program",
+    "oecd ücretli staj programı",
+    "türkşeker 259 sürekli i şçi alımı",
+    "boehringer ingelheim pet marketing stajyeri",
+    "oecd 2027 28 dönemi staj programı",
+    "gebze teknik üniversitesi sözleşmeli personel alımı",
+    "kadinsa i zmir gönüllülük programı"
   ]
 }
