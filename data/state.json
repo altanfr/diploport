@@ -710,7 +710,8 @@
     "unsw.edu.au/research/hdr/scholarships",
     "fusep.ustc.edu.cn/fusep",
     "hzdr.de/db/Cms?pNid=2519",
-    "study-uk.britishcouncil.org/scholarships-funding/great-scholarships"
+    "study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+    "youthall.com/tr/YGA/future-talent-program_15"
   ],
   "outbox": [
     {
@@ -2158,60 +2159,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Engelli ve eski hükümlü/TMY statüsü",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "1ef0c2f0d7a9",
-      "is_opportunity": true,
-      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-      "organization_domain": "tcdd.gov.tr",
-      "queued_at": "2026-12-14T00:50:33.103680+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
-      "summary_tr": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü bünyesinde engelli ve eski hükümlü/TMY statüsünde işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet ile gerçekleştirilmektedir.",
-      "title_tr": "TCDD Engelli ve Eski Hükümlü İşçi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "4797cb615578",
-      "is_opportunity": true,
-      "organization": "SİBER GÜVENLİK BAŞKANLIĞI",
-      "organization_domain": "",
-      "queued_at": "2026-12-14T00:50:57.978669+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-      "summary_tr": "Siber Güvenlik Başkanlığı tarafından 2026 yılı için sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 2,
       "apply_url": "https://www.classcentral.com/collection/free-certificates?free=true",
@@ -5343,6 +5290,31 @@
       "title_tr": "Almanya'da HZDR Yaz Araştırma Programı 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/YGA/future-talent-program_15/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-17",
+      "eligibility_evidence": "Türkiye’deki bir üniversitede 3. veya 4. sınıf lisans öğrencisiysen başvurabilirsin.",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "Üniversite 3. ve 4. sınıf öğrencilerine özel",
+        "Yapay zeka ve teknoloji odaklı eğitim",
+        "Microsoft, Cisco veya Google sertifika imkanı"
+      ],
+      "id": "c073c8263967",
+      "is_opportunity": true,
+      "organization": "YGA",
+      "organization_domain": "yga.org.tr",
+      "queued_at": "2026-12-28T00:58:58.371204+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/YGA/future-talent-program_15/",
+      "summary_tr": "YGA, UP School, Citi Foundation ve Microsoft iş birliğiyle düzenlenen, üniversite 3. ve 4. sınıf öğrencilerine yönelik yapay zeka odaklı ücretsiz bir kariyer ve eğitim programıdır.",
+      "title_tr": "Future Talent Program",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6187,10 +6159,10 @@
       "ts": "2026-11-16T20:59:14.686171+00:00"
     },
     "1ef0c2f0d7a9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TCDD Engelli ve Eski Hükümlü İşçi Alımı",
-      "ts": "2026-12-14T00:50:33.103698+00:00"
+      "ts": "2026-12-28T00:58:32.712875+00:00"
     },
     "1ef6bfb4d83d": {
       "reason": "",
@@ -7261,10 +7233,10 @@
       "ts": "2026-11-19T21:28:17.323671+00:00"
     },
     "4797cb615578": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
-      "ts": "2026-12-14T00:50:57.978689+00:00"
+      "ts": "2026-12-28T00:58:32.712895+00:00"
     },
     "47a7f83b5bcd": {
       "reason": "son başvuru geçti",
@@ -7541,6 +7513,12 @@
       "status": "rejected",
       "title": "Polonya’da Kısa Dönem ESC Gönüllülük Projesi Fırsatı",
       "ts": "2026-12-02T16:07:03.598328+00:00"
+    },
+    "508210cbb5eb": {
+      "reason": "Türkiye'ye kapalı: Applicants must be able to commute to the Foundation’s Morristown office and be authorized to work in the U.S.",
+      "status": "rejected",
+      "title": "FM Kirby Foundation Summer Internship Program 2027",
+      "ts": "2026-12-28T00:58:52.315224+00:00"
     },
     "509b7c675086": {
       "reason": "son başvuru geçti",
@@ -10464,6 +10442,12 @@
       "title": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
       "ts": "2026-12-22T16:42:39.178490+00:00"
     },
+    "c073c8263967": {
+      "reason": "",
+      "status": "queued",
+      "title": "Future Talent Program",
+      "ts": "2026-12-28T00:58:58.371228+00:00"
+    },
     "c07659b86534": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -12135,7 +12119,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "who europe sosyal medya yapay zeka ve gençlik ruh sağlığı topluluğu",
     "ankara yıldırım beyazıt üniversitesi sözleşmeli bilişim personeli alımı",
     "birleşik krallık mevsimlik i şçi vizesi",
     "eiffel burs programı 2027 fransa'da yüksek lisans ve doktora",
@@ -12534,6 +12517,7 @@
     "unsw lisansüstü araştırma bursları 2027",
     "fusep 2027 yaz araştırma programı çin",
     "almanya'da hzdr yaz araştırma programı 2027",
-    "british council great yüksek lisans bursları 2027 28"
+    "british council great yüksek lisans bursları 2027 28",
+    "future talent program"
   ]
 }
