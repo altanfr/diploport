@@ -717,7 +717,13 @@
     "youthall.com/tr/boehringeringelheim/pet-unit-marketing-intern_65",
     "reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F28%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027-28+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
     "kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
-    "docs.google.com/forms/d/e/1FAIpQLSfq5ZK8oa1uwF2XxcWqRFOqAC42TkdW90pZFGgnltNOn2vOMg/viewform"
+    "docs.google.com/forms/d/e/1FAIpQLSfq5ZK8oa1uwF2XxcWqRFOqAC42TkdW90pZFGgnltNOn2vOMg/viewform",
+    "st-andrews.ac.uk/study-abroad/at-st-andrews/summer-study/blue-carbon",
+    "unevoc.unesco.org/en/tvet-leadership-programme",
+    "youth.europa.eu/solidarity/opportunity/55648_en",
+    "tr.emb-japan.go.jp/itpr_ja/11_000001_01380.html",
+    "youthall.com/tr/AnadoluSigorta/genclik-senatosu-young-vision_37",
+    "theearthprize.org/onboarding"
   ],
   "outbox": [
     {
@@ -1189,6 +1195,16 @@
       "source": "Opportunities Circle",
       "title": "Class Central Ücretsiz Sertifikalı Online Kurslar 2027",
       "ts": "2026-12-28T08:04:35.616718+00:00"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
+      "attempts": 0,
+      "caption": "Boehringer Ingelheim İletişim Stajyeri\n\nBoehringer Ingelheim, kurumsal ilişkiler ve iletişim ekibinde görev alacak, iletişim trendlerini takip eden ve yaratıcı projelerde yer alacak bir stajyer arıyor.\n\n- İletişim ve ilgili bölümler için uygun\n- İyi seviyede İngilizce şartı\n- Global bir sağlık şirketinde deneyim\n\nBaşvuru: https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/\nTüm fırsatlar: https://diploport.dev/#b5363131d08b\n\n#diploport #fırsat #türkgençler #staj #yurtdışıstaj #stajilanları",
+      "id": "b5363131d08b",
+      "photo_query": "logo: Boehringer Ingelheim (Vikipedi (en) sayfa logosu)",
+      "source": "Youthall",
+      "title": "Boehringer Ingelheim İletişim Stajyeri",
+      "ts": "2026-12-28T18:58:54.889291+00:00"
     }
   ],
   "pending": {
@@ -1423,35 +1439,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
-    "66f39631acfb": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.boston.gov/departments/new-urban-mechanics/summer-fellowship",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-01-18",
-      "eligibility_evidence": "International applicants should also independently verify whether they meet the programme’s eligibility requirements and whether they can legally participate in any required in-person activities.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz (Staj ücreti bulunmamaktadır)",
-      "highlights_tr": [
-        "10 haftalık staj süresi",
-        "Kamu yönetimi ve inovasyon odaklı",
-        "Ücretli staj değildir"
-      ],
-      "id": "66f39631acfb",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 334,
-      "organization": "City of Boston",
-      "organization_domain": "boston.gov",
-      "queued_at": "2026-12-21T08:48:53.363392+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
-      "summary_tr": "Boston Belediyesi'nin 10 haftalık yaz stajı programı; kamu hizmeti, kentsel inovasyon ve politika araştırmaları alanlarında projeler yürütmek isteyen adaylara açıktır.",
-      "title_tr": "Boston New Urban Mechanics Yaz Stajı Programı 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir.",
-      "visual_kind": "institution"
-    },
     "7673d49cfa90": {
       "apply_link_id": 1,
       "apply_url": "https://openai.com/careers/search/",
@@ -1508,95 +1495,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
-    },
-    "8db981b4ca3e": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.alqasimifoundation.com/grants",
-      "category": "hibe",
-      "country_tr": "Birleşik Arap Emirlikleri",
-      "deadline": "2027-03-15",
-      "eligibility_evidence": "Researchers from around the world are encouraged to apply, provided their proposed projects meet the programme’s geographical and research-impact requirements.",
-      "fee_required": false,
-      "funding_tr": "16.300$ ile 136.000$ arası hibe desteği",
-      "highlights_tr": [
-        "Doktora ve akademisyenlere yönelik hibe",
-        "BAE'de araştırma sahası zorunluluğu",
-        "Eğitim, sosyal politika ve toplumsal etki temaları"
-      ],
-      "id": "8db981b4ca3e",
-      "image_queries": [
-        "Ras Al Khaimah landscape",
-        "United Arab Emirates university research",
-        "academic research field work"
-      ],
-      "is_opportunity": true,
-      "message_id": 331,
-      "organization": "Sheikh Saud bin Saqr Al Qasimi Foundation for Policy Research",
-      "organization_domain": "alqasimifoundation.com",
-      "queued_at": "2026-12-21T08:48:18.644589+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/sheikh-saud-bin-saqr-al-qasimi-foundation-2027-research-grants-apply-for-funding-of-up-to-usd-136000-for-research-projects-worldwide/",
-      "summary_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı, BAE'de ve özellikle Ras Al Khaimah'ta yürütülecek, eğitim, sosyal politika ve toplumsal kalkınma odaklı akademik araştırma projeleri için dünya genelinden araştırmacılara hibe desteği sunmaktadır.",
-      "title_tr": "Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "a38d206e4c11": {
-      "apply_link_id": 2,
-      "apply_url": "https://canadaspremiers.ca/youth-internship-program/",
-      "category": "staj",
-      "country_tr": "Kanada",
-      "deadline": "2027-02-18",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Yıllık 50.000 CAD maaş ve 3.000 CAD'a kadar taşınma desteği",
-      "highlights_tr": [
-        "Yıllık 50.000 CAD maaş imkanı",
-        "Ottawa'da tam zamanlı çalışma",
-        "Kanada genelinde seyahat fırsatları"
-      ],
-      "id": "a38d206e4c11",
-      "is_opportunity": true,
-      "message_id": 332,
-      "organization": "Council of the Federation Secretariat",
-      "organization_domain": "canadaspremiers.ca",
-      "queued_at": "2026-12-21T08:48:38.579551+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/council-of-the-federation-youth-internship-program-2027-2028-in-canada-earn-cad-50000-annually-and-gain-professional-experience-in-canadian-government-relations/",
-      "summary_tr": "Kanada'da hükümetler arası ilişkiler alanında yeni mezunlara yönelik, Ottawa merkezli, tam zamanlı ve ücretli bir staj programıdır.",
-      "title_tr": "Council of the Federation Gençlik Staj Programı 2027-2028",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
-    "a9c49110565f": {
-      "apply_link_id": 2,
-      "apply_url": "https://women-in-food-safety.mn.co/sign_up?from=https%3A%2F%2Fwomen-in-food-safety.mn.co%2Fusers%2Fonboarding%2Fchoose_plan%3Fplan_id%3D2141945%26prefer_signup%3Dtrue&plan_id=2141945",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Women in Food Safety is a professional networking and learning community designed to bring together women working in or interested in the food safety industry.",
-      "fee_required": true,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Gıda güvenliği alanında çalışan kadınlara özel",
-        "Sektörel ağ kurma ve mentorluk imkanı",
-        "Online atölyeler ve uzman masterclass serileri"
-      ],
-      "id": "a9c49110565f",
-      "is_opportunity": true,
-      "message_id": 333,
-      "organization": "Women in Food Safety",
-      "organization_domain": "",
-      "queued_at": "2026-12-21T08:48:46.518991+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/women-in-food-safety-join-a-global-community-of-female-professionals-build-industry-connections-and-advance-your-career/",
-      "summary_tr": "Gıda güvenliği sektöründeki kadın profesyoneller için ağ kurma, atölye çalışmaları ve eğitim içerikleri sunan küresel bir topluluktur.",
-      "title_tr": "Women in Food Safety Profesyonel Ağı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
-      "visual_kind": "institution"
     },
     "b46a96e8c486": {
       "apply_link_id": 2,
@@ -1656,6 +1554,35 @@
       "source_url": "https://www.opportunitiescircle.com/university-of-st-andrews-global-fellowship/",
       "summary_tr": "University of St Andrews tarafından sunulan bu program, Birleşik Krallık dışındaki üniversitelerde çalışan doktora derecesine sahip araştırmacılara 4 haftaya kadar süren tam kapsamlı bir araştırma bursu imkanı sağlamaktadır.",
       "title_tr": "University of St Andrews Global Fellowship 2027-28",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "ca0dbbf9cccb": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.theearthprize.org/onboarding",
+      "category": "yarisma",
+      "country_tr": "Online",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "Students from anywhere in the world may participate; there are no geographic restrictions.",
+      "fee_required": false,
+      "funding_tr": "10.000 dolara varan proje uygulama ödülleri",
+      "highlights_tr": [
+        "13-19 yaş arası öğrenciler katılabilir",
+        "Bireysel veya 5 kişiye kadar takım başvurusu",
+        "Proje geliştirme için mentorluk desteği"
+      ],
+      "id": "ca0dbbf9cccb",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 415,
+      "organization": "The Earth Foundation",
+      "organization_domain": "theearthprize.org",
+      "queued_at": "2026-12-28T18:58:37.451883+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
+      "summary_tr": "The Earth Prize, 13-19 yaş arası öğrencilerin çevre sürdürülebilirliği üzerine projeler geliştirdiği, mentorluk ve finansal destek sağlayan küresel bir yarışmadır.",
+      "title_tr": "The Earth Prize 2027 Çevre Sürdürülebilirlik Yarışması",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -2177,84 +2104,6 @@
   ],
   "queue": [
     {
-      "apply_url": "https://www.youthall.com/tr/Youthall/pazarlama-stajyeri_159/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "İstanbul’da ikamet etmen ve haftanın en az 3 günü Kadıköy’deki ofisimize gelebilmen,",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "İstanbul'da ikamet zorunluluğu",
-        "Haftada en az 3 gün ofis çalışması",
-        "Üniversite öğrencisi olma şartı"
-      ],
-      "id": "bdb37cf31331",
-      "is_opportunity": true,
-      "organization": "Youthall",
-      "organization_domain": "youthall.com",
-      "queued_at": "2026-12-14T15:36:14.225267+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/Youthall/pazarlama-stajyeri_159/",
-      "summary_tr": "Youthall pazarlama ekibinde yaratıcı fikirler geliştirecek, sosyal medya içerikleri üretecek ve etkinlik süreçlerinde aktif rol alacak üniversite öğrencisi stajyer aranıyor.",
-      "title_tr": "Youthall Pazarlama Stajyeri",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "6 sözleşmeli restoratör alımı",
-        "Kariyer Kapısı üzerinden başvuru",
-        "T.C. vatandaşlarına özel"
-      ],
-      "icon": "landmark",
-      "id": "31a6c41a6ba5",
-      "is_opportunity": true,
-      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
-      "organization_domain": "ktb.gov.tr",
-      "queued_at": "2026-12-14T15:36:29.614070+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-      "summary_tr": "Kültür ve Turizm Bakanlığı bünyesinde görevlendirilmek üzere 6 sözleşmeli restoratör alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.ingilizcefirsatim.org/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-03",
-      "eligibility_evidence": "T.C. vatandaşı olmak",
-      "fee_required": false,
-      "funding_tr": "Tamamen ücretsiz",
-      "highlights_tr": [
-        "12 ay süren ücretsiz online İngilizce eğitimi",
-        "Devlet üniversitesi öğrencilerine özel",
-        "Berlitz Global sertifikası imkanı"
-      ],
-      "id": "dd363880b584",
-      "is_opportunity": true,
-      "organization": "Esas Sosyal",
-      "organization_domain": "esassosyal.org",
-      "queued_at": "2026-12-14T15:37:57.690733+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/esassosyal/hayirli-sabanci-destegiyle-ingilizce-firsatim-programi-2027_228/",
-      "summary_tr": "Türkiye'deki devlet üniversitesi öğrencilerine yönelik, 12 ay süren, online canlı sınıflarda ücretsiz İngilizce eğitimi ve kariyer destek programı.",
-      "title_tr": "Hayırlı Sabancı Desteğiyle İngilizce Fırsatım Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://www.kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642",
       "category": "is",
@@ -2443,31 +2292,6 @@
       "source_url": "https://www.opportunitiescircle.com/jefferson-scholars-foundation-national-fellowship/",
       "summary_tr": "Jefferson Scholars Foundation, ABD'de doktora tezlerini tamamlayan araştırmacılara yönelik 30.000$ değerinde burs ve akademik gelişim desteği sunan bir programdır.",
       "title_tr": "Jefferson Scholars Foundation Ulusal Araştırma Bursu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Türkçe ve İyi seviyede İngilizce bilen, yazılı ve sözlü iletişim becerileri güçlü,",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "İletişim ve ilgili bölümler için uygun",
-        "İyi seviyede İngilizce şartı",
-        "Global bir sağlık şirketinde deneyim"
-      ],
-      "id": "b5363131d08b",
-      "is_opportunity": true,
-      "organization": "Boehringer Ingelheim",
-      "organization_domain": "boehringer-ingelheim.com",
-      "queued_at": "2026-12-16T17:56:45.082626+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
-      "summary_tr": "Boehringer Ingelheim, kurumsal ilişkiler ve iletişim ekibinde görev alacak, iletişim trendlerini takip eden ve yaratıcı projelerde yer alacak bir stajyer arıyor.",
-      "title_tr": "Boehringer Ingelheim İletişim Stajyeri",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -5410,6 +5234,151 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.st-andrews.ac.uk/study-abroad/at-st-andrews/summer-study/blue-carbon/",
+      "category": "egitim",
+      "country_tr": "İskoçya",
+      "deadline": "2027-03-01",
+      "eligibility_evidence": "The Summer Program is open to all nationalities.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (Ulaşım, konaklama, yemek ve kurs ücretleri dahil)",
+      "highlights_tr": [
+        "Tam burslu: Ulaşım, konaklama ve yemek dahil",
+        "2 haftalık akademik yaz programı",
+        "Lisans, lisansüstü öğrencileri ve profesyonellere açık"
+      ],
+      "id": "63b08d95a7f4",
+      "image_queries": [
+        "St Andrews Scotland coast",
+        "Scotland university campus",
+        "students fieldwork research"
+      ],
+      "is_opportunity": true,
+      "organization": "University of St Andrews",
+      "organization_domain": "st-andrews.ac.uk",
+      "queued_at": "2026-12-28T18:57:02.033529+00:00",
+      "source": "Opportunities Corners",
+      "source_url": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+      "summary_tr": "İskoçya'daki University of St Andrews'ta düzenlenen, kıyı karbon depolama bilimi ve politikasına odaklanan 2 haftalık tam burslu yaz programı.",
+      "title_tr": "University of St Andrews Blue Carbon Yaz Kursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.unevoc.unesco.org/en/tvet-leadership-programme",
+      "category": "egitim",
+      "country_tr": "Almanya",
+      "deadline": "2027-01-31",
+      "eligibility_evidence": "130+ countries reached",
+      "fee_required": false,
+      "funding_tr": "Tam burslu (Almanya Federal Bakanlığı tarafından finanse edilmektedir)",
+      "highlights_tr": [
+        "Orta ve üst düzey TVET profesyonellerine yönelik",
+        "Çevrimiçi eğitim ve Bonn'da 5 günlük yüz yüze program",
+        "Katılım ücreti yoktur"
+      ],
+      "id": "2ef7271b69d3",
+      "image_queries": [
+        "Bonn Germany city",
+        "Germany professional training",
+        "international leadership workshop"
+      ],
+      "is_opportunity": true,
+      "organization": "UNESCO-UNEVOC",
+      "organization_domain": "unevoc.unesco.org",
+      "queued_at": "2026-12-28T18:57:08.833127+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/28/unesco-unevoc-tvet-leadership-programme-2027-global-systems-change-training-for-mid-and-senior-level-tvet-leaders/",
+      "summary_tr": "UNESCO-UNEVOC tarafından düzenlenen TVET Liderlik Programı, mesleki eğitim alanındaki orta ve üst düzey yöneticilerin liderlik becerilerini geliştirmeyi amaçlayan, çevrimiçi ve Almanya'da yüz yüze eğitim içeren bir programdır.",
+      "title_tr": "UNESCO-UNEVOC TVET Liderlik Programı 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://youth.europa.eu/solidarity/opportunity/55648_en",
+      "category": "gonulluluk",
+      "country_tr": "Portekiz",
+      "deadline": "2027-06-15",
+      "eligibility_evidence": "Türkiye veya Ukrayna’da ikamet eden,",
+      "fee_required": false,
+      "funding_tr": "Konaklama, yemek, ulaşım ve cep harçlığı karşılanır",
+      "highlights_tr": [
+        "18-30 yaş arası gençler için",
+        "20 günlük gönüllülük deneyimi",
+        "Konaklama, yemek ve ulaşım desteği"
+      ],
+      "id": "44a53761d984",
+      "image_queries": [
+        "Torres Vedras Portugal",
+        "Portugal nature volunteer",
+        "volunteers working outdoors"
+      ],
+      "is_opportunity": true,
+      "organization": "Sociedade de História Natural",
+      "organization_domain": "",
+      "queued_at": "2026-12-28T18:57:15.649106+00:00",
+      "source": "Erasmusgram",
+      "source_url": "https://www.erasmusgram.com/portekiz-torres-vedras-20-gunluk-kisa-donem-esc-projesi/",
+      "summary_tr": "Portekiz'de Sociedade de História Natural bünyesinde doğa, çevre ve paleontoloji alanlarında 20 günlük kısa dönem Avrupa Dayanışma Programı (ESC) gönüllülük fırsatı.",
+      "title_tr": "Portekiz'de 20 Günlük ESC Gönüllülük Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.tr.emb-japan.go.jp/itpr_ja/11_000001_01380.html",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-25",
+      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmak veya Türkiye’de çalışma hakkı sağlayan ve istihdamın sona ermesiyle kaybedilmeyen sürekli bir ikamet statüsüne sahip olmak",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "JLPT N1 seviyesinde Japonca şartı",
+        "Ankara'da çalışma imkanı",
+        "İngilizce ve Türkçe dil yetkinliği"
+      ],
+      "id": "47b27ed536a4",
+      "is_opportunity": true,
+      "organization": "Japonya Büyükelçiliği",
+      "organization_domain": "tr.emb-japan.go.jp",
+      "queued_at": "2026-12-28T18:57:49.762895+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/japonya-buyukelciligi-konsolosluk-birimine-personel-alacak/",
+      "summary_tr": "Japonya Büyükelçiliği, Ankara'daki Konsolosluk Biriminde görevlendirilmek üzere, Japonca, İngilizce ve Türkçe dillerine hakim yerel personel alımı yapacaktır.",
+      "title_tr": "Japonya Büyükelçiliği Konsolosluk Birimi Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/AnadoluSigorta/genclik-senatosu-young-vision_37/",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Türkiye’nin dört bir yanından farklı üniversite ve disiplinlerden gençlerle bir araya geleceğin bu programda",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz katılım",
+      "highlights_tr": [
+        "Altı ay süren gelişim programı",
+        "Üniversite öğrencilerine özel",
+        "İş dünyası ve trendler üzerine eğitim"
+      ],
+      "id": "4c945680cd0a",
+      "is_opportunity": true,
+      "organization": "Anadolu Sigorta",
+      "organization_domain": "anadolusigorta.com.tr",
+      "queued_at": "2026-12-28T18:57:56.594867+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/AnadoluSigorta/genclik-senatosu-young-vision_37/",
+      "summary_tr": "Anadolu Sigorta tarafından düzenlenen, üniversite öğrencilerinin iş dünyası trendlerini keşfedeceği ve profesyonel gelişim sağlayacağı altı aylık bir programdır.",
+      "title_tr": "Anadolu Sigorta Young Vision Gelişim Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5652,6 +5621,12 @@
       "status": "rejected",
       "title": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
       "ts": "2026-12-12T04:10:18.510477+00:00"
+    },
+    "084e3aa35005": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly)",
+      "status": "rejected",
+      "title": "European University Institute Policy Leadership Fellowship 2027–28",
+      "ts": "2026-12-28T18:57:21.036169+00:00"
     },
     "0861922f0bcf": {
       "reason": "Türkiye'ye kapalı: Eligibility: UT Austin PhD students and recent doctoral graduates whose research focuses on security studies.",
@@ -5970,6 +5945,12 @@
       "status": "queued",
       "title": "Devlet Arşivleri Başkanlığı 4/B Sözleşmeli Personel Alımı",
       "ts": "2026-12-21T08:48:12.422358+00:00"
+    },
+    "1464e6f10624": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "GREAT Scholarships UK 2027-28 | British Council",
+      "ts": "2026-12-28T18:58:43.512670+00:00"
     },
     "1477908f72ab": {
       "reason": "Türkiye'ye kapalı: Are you a young entrepreneur in the United Kingdom with a creative business idea or an existing product-based venture th",
@@ -6475,6 +6456,12 @@
       "title": "Universal Youth Leadership Summit Malezya 2027",
       "ts": "2026-11-07T20:12:35.971114+00:00"
     },
+    "27555d30e51c": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - 96 KİŞİLİK PERSONEL ALIM İLANI",
+      "ts": "2026-12-28T18:58:29.674639+00:00"
+    },
     "276be86740ef": {
       "reason": "",
       "status": "published",
@@ -6667,6 +6654,12 @@
       "title": "Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofits in the United States | Anthropic and ",
       "ts": "2026-12-15T12:38:21.090363+00:00"
     },
+    "2ef7271b69d3": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNESCO-UNEVOC TVET Liderlik Programı 2027",
+      "ts": "2026-12-28T18:57:08.833145+00:00"
+    },
     "2efbda7c0630": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -6734,10 +6727,10 @@
       "ts": "2026-11-25T04:53:01.088001+00:00"
     },
     "31a6c41a6ba5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alımı",
-      "ts": "2026-12-14T15:36:29.614084+00:00"
+      "ts": "2026-12-28T18:56:36.734477+00:00"
     },
     "31d1dbe8f066": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -7273,6 +7266,12 @@
       "title": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcısı Alımı Duyurusu",
       "ts": "2026-12-09T12:46:12.787363+00:00"
     },
+    "44a53761d984": {
+      "reason": "",
+      "status": "queued",
+      "title": "Portekiz'de 20 Günlük ESC Gönüllülük Projesi",
+      "ts": "2026-12-28T18:57:15.649124+00:00"
+    },
     "455ec206e4ec": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7368,6 +7367,12 @@
       "status": "expired",
       "title": "Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
       "ts": "2026-12-08T01:53:24.956766+00:00"
+    },
+    "47b27ed536a4": {
+      "reason": "",
+      "status": "queued",
+      "title": "Japonya Büyükelçiliği Konsolosluk Birimi Personel Alımı",
+      "ts": "2026-12-28T18:57:49.762914+00:00"
     },
     "48299a758094": {
       "reason": "Türkiye'ye kapalı: Applicants must be US citizens or hold valid visas that allow them to receive paid work during the summer.",
@@ -7524,6 +7529,12 @@
       "status": "queued",
       "title": "St. Gallen Global Ideas Competition 2027",
       "ts": "2026-12-18T09:28:58.900627+00:00"
+    },
+    "4c945680cd0a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Anadolu Sigorta Young Vision Gelişim Programı",
+      "ts": "2026-12-28T18:57:56.594885+00:00"
     },
     "4cddf0e2a362": {
       "reason": "bekleme süresi doldu",
@@ -8185,6 +8196,12 @@
       "title": "University of Rochester Summer Program 2027 in USA",
       "ts": "2026-12-21T18:53:59.279853+00:00"
     },
+    "63b08d95a7f4": {
+      "reason": "",
+      "status": "queued",
+      "title": "University of St Andrews Blue Carbon Yaz Kursu 2027",
+      "ts": "2026-12-28T18:57:02.033549+00:00"
+    },
     "63cb7dfd1d1b": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8294,10 +8311,10 @@
       "ts": "2026-12-20T22:19:20.837735+00:00"
     },
     "66f39631acfb": {
-      "reason": "Metin, uluslararası başvuru sahiplerinin uygunluğunu veya vize desteği olup olmadığını açıkça belirtmemektedir.",
-      "status": "pending",
-      "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Servi",
-      "ts": "2026-12-21T08:48:53.363408+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Boston New Urban Mechanics Yaz Stajı Programı 2027",
+      "ts": "2026-12-28T18:56:36.734741+00:00"
     },
     "66fc3cd15d4c": {
       "reason": "",
@@ -9091,6 +9108,12 @@
       "title": "Plan International USA Gençlik Danışma Kurulu 2027",
       "ts": "2026-12-28T08:00:07.900318+00:00"
     },
+    "86a9f904e058": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "KASDER’den Çocuklar İçin Hikaye Kitabı: Tendo Benim Kas Arkadaşım",
+      "ts": "2026-12-28T18:58:51.102226+00:00"
+    },
     "86c47676bfb4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9302,10 +9325,10 @@
       "ts": "2026-11-26T19:36:10.954704+00:00"
     },
     "8db981b4ca3e": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Sheikh Saud bin Saqr Al Qasimi Foundation 2027 Research Grants: Apply for Funding of Up to USD 136,000 for Research Proj",
-      "ts": "2026-12-21T08:48:18.644607+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Sheikh Saud bin Saqr Al Qasimi Vakfı 2027 Araştırma Hibeleri",
+      "ts": "2026-12-28T18:56:36.734753+00:00"
     },
     "8dc95d30d1ab": {
       "reason": "bekleme süresi doldu",
@@ -9860,10 +9883,10 @@
       "ts": "2026-12-26T21:43:22.372242+00:00"
     },
     "a38d206e4c11": {
-      "reason": "Metinde başvuru için Kanada çalışma izni veya vatandaşlığı gerekip gerekmediği açıkça belirtilmemiştir.",
-      "status": "pending",
-      "title": "Council of the Federation Youth Internship Program 2027–2028 in Canada: Earn CAD $50,000 Annually and Gain Professional ",
-      "ts": "2026-12-21T08:48:38.579569+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Council of the Federation Gençlik Staj Programı 2027-2028",
+      "ts": "2026-12-28T18:56:36.734759+00:00"
     },
     "a3b28478b1b5": {
       "reason": "bekleme süresi doldu",
@@ -10016,10 +10039,10 @@
       "ts": "2026-12-24T23:28:59.257794+00:00"
     },
     "a9c49110565f": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
-      "status": "pending",
-      "title": "Women in Food Safety: Join a Global Community of Female Professionals, Build Industry Connections, and Advance Your Care",
-      "ts": "2026-12-21T08:48:46.519009+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Women in Food Safety Profesyonel Ağı",
+      "ts": "2026-12-28T18:56:36.734765+00:00"
     },
     "a9cd80640a1e": {
       "reason": "",
@@ -10514,10 +10537,10 @@
       "ts": "2026-12-25T19:47:30.292149+00:00"
     },
     "bdb37cf31331": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Youthall Pazarlama Stajyeri",
-      "ts": "2026-12-14T15:36:14.225280+00:00"
+      "ts": "2026-12-28T18:56:36.734458+00:00"
     },
     "be0488b249a7": {
       "reason": "bekleme süresi doldu",
@@ -10842,6 +10865,12 @@
       "status": "rejected",
       "title": "Aspen Institute Germany RESET 2027 Exchange Program: Fully Funded Transatlantic Democracy Program in Germany and the USA",
       "ts": "2026-12-17T12:54:58.920070+00:00"
+    },
+    "ca0dbbf9cccb": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "The Earth Prize: A Global Environmental Sustainability Competition for Students($100,000+ in prizes)",
+      "ts": "2026-12-28T18:58:37.451901+00:00"
     },
     "ca2e6991ac62": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -11342,10 +11371,10 @@
       "ts": "2026-11-30T11:30:17.456601+00:00"
     },
     "dd363880b584": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Hayırlı Sabancı Desteğiyle İngilizce Fırsatım Programı",
-      "ts": "2026-12-14T15:37:57.690748+00:00"
+      "ts": "2026-12-28T18:56:36.734487+00:00"
     },
     "dd40b00aab0e": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -12274,12 +12303,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "avrupa dayanışma programı esc 2027 gönüllülük çağrısı",
-    "radboud üniversitesi yüksek lisans burs programı 2027",
-    "vbc summer school 2027 avusturya",
-    "global citizen prize 2027 cisco genç liderlik ödülü",
-    "london school of economics ücretsiz online dersleri 2027",
-    "türk alman üniversitesi bilişim personeli alımı",
     "eup ohamr 2027 yılı ortak uluslararası çağrısı başvuruları",
     "a1 a2 seviye almanca konuşma kulübü",
     "a16z fde fellowship 2027 yapay zeka liderleri i çin 8 haftalık burs",
@@ -12673,6 +12696,12 @@
     "boehringer ingelheim pet marketing stajyeri",
     "oecd 2027 28 dönemi staj programı",
     "gebze teknik üniversitesi sözleşmeli personel alımı",
-    "kadinsa i zmir gönüllülük programı"
+    "kadinsa i zmir gönüllülük programı",
+    "university of st andrews blue carbon yaz kursu 2027",
+    "unesco unevoc tvet liderlik programı 2027",
+    "portekiz'de 20 günlük esc gönüllülük projesi",
+    "japonya büyükelçiliği konsolosluk birimi personel alımı",
+    "anadolu sigorta young vision gelişim programı",
+    "the earth prize 2027 çevre sürdürülebilirlik yarışması"
   ]
 }
