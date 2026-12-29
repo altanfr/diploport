@@ -1,12 +1,18 @@
-# Son çalışma (2026-12-29 05:21 TR)
+# Son çalışma (2026-12-29 13:48 TR)
 
-Kuyruk: 117 · Onay bekleyen: 19 · Hazırlanan: -
-Bulunan yeni ilan: 4 · Bu çalışmada işlenmesi planlanan: 4 · Raporlanan: 4
-Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 0 yeni / 10 kayıt · Erasmusgram: 2 yeni / 8 kayıt · Opportunities Circle: 0 yeni / 10 kayıt · AB İlan: 2 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 0 yeni / 35 kayıt
+Kuyruk: 123 · Onay bekleyen: 22 · Hazırlanan: 7f8124798114
+Bulunan yeni ilan: 11 · Bu çalışmada işlenmesi planlanan: 10 · Raporlanan: 10
+Kaynaklar: Opportunities Corners: 0 yeni / 6 kayıt · Opportunities For Youth: 4 yeni / 10 kayıt · Erasmusgram: 0 yeni / 8 kayıt · Opportunities Circle: 1 yeni / 10 kayıt · AB İlan: 4 yeni / 10 kayıt · SALTO-YOUTH Eğitim Takvimi: 0 yeni / 10 kayıt · Youthall: 0 yeni / 18 kayıt · Kariyer Kapısı: 2 yeni / 35 kayıt
 
 | Durum | Kaynak | İlan | Neden / kanıt / link |
 |---|---|---|---|
-| elendi | Erasmusgram | Pegasus : Yurt İçi Uçak Biletlerinde %40 İndirim! | fırsat değil (haber/liste/reklam) |
-| elendi | AB İlan | Portekiz’de 20 Günlük ESC Gönüllülük Projesine Başvurular Açıldı | tekrar |
-| elendi | Erasmusgram | Azerbaycan, Bakü: 2 Aylık ESC Gönüllülük Projesi | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
-| elendi | AB İlan | Kültür ve Turizm Bakanlığı 7 Sözleşmeli Personel Alacak | resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link) |
+| onayda | Opportunities For Youth | PRISM Yapay Zeka Güvenliği Araştırma Bursu 2027 | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-01-08 · link: https://airtable.com/appBASJ7ePy9Suyuv/pagdYlcTLf5JsOUcl/form · görsel: kurum logosu aranacak (Women Who Do Data; stok foto yok) |
+| kuyrukta | Opportunities Circle | İstanbul 2027 Avrupa Oyunları Gönüllü Programı | kanıt: Applicants from Turkey and all other countries can apply for the volunteer program. · son tarih: 2027-01-15 · link: https://volunteer.2027istanbul.org/basvuru |
+| kuyrukta | AB İlan | Brunei Hükümeti 2027-2028 Lisans ve Yüksek Lisans Bursları | kanıt: Milli Eğitim Bakanlığı (MEB) Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü, Brunei Hükümeti tarafından 2027-2028 akademik yılı kapsamında Türk öğrencilere sunulan lisan · son tarih: 2027-02-15 · link: https://abdigm.meb.gov.tr/www/2027-2028-akademik-yili-brunei-hukmeti-darussalam-universitesi-burslari-lisans-ve-yuksek-lisans/icerik/2929/tr |
+| kuyrukta | Kariyer Kapısı | Hazine ve Maliye Bakanlığı Uzman Yardımcılığı Giriş Sınavı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb · görsel: kurum logosu aranacak (HAZİNE VE MALİYE BAKANLIĞI; stok foto yok) |
+| onayda | Opportunities For Youth | Eisenhower Fellowships 2027 Yenilikçi Girişimciler Programı | Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. · son tarih: 2027-02-12 · link: https://www.efworld.org/apply-now/ · görsel: kurum logosu aranacak (Eisenhower Fellowships; stok foto yok) |
+| kuyrukta | AB İlan | UNICEF Education Cannot Wait Uzaktan Ücretli Staj Programı | kanıt: Kaynak Türkiye merkezli (AB İlan) · son tarih: 2027-01-10 · link: https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland · görsel: kurum logosu aranacak (UNICEF; stok foto yok) |
+| kuyrukta | Kariyer Kapısı | Recep Tayyip Erdoğan Üniversitesi Sözleşmeli Personel Alımı | kanıt: ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir. · son tarih: - · ayrıntı metni alınamadı: özet yalnızca başlıktan · link: https://kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e · görsel: kurum logosu aranacak (RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ; stok foto yok) |
+| onayda | Opportunities For Youth | Istituto Svizzero 2027/2028 Sanat ve Akademik Rezidans Programları | Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir. · son tarih: 2027-01-17 · link: https://www.istitutosvizzero.it/residenze/ · foto: Villa Maraini Rome / Italy art residency / creative studio space |
+| kuyrukta | AB İlan | Pi Gençlik Derneği Ücretsiz Almanca Konuşma Kulübü | kanıt: Kaynak Türkiye merkezli (AB İlan) · son tarih: 2026-12-31 · link: https://genclikcalismalari.org/ilan/almanca-konusma-kulubu-a1-a2-10/ · görsel: kurum logosu aranacak (Pi Gençlik Derneği; stok foto yok) |
+| kuyrukta | Opportunities For Youth | European University Institute (EUI) Policy Leader Fellowship | kanıt: Come from any nationality or geographical region. · son tarih: 2027-02-22 · link: https://www.eui.eu/en/public/educational-programmes · foto: Florence Italy university / Italy academic research / professional policy development |

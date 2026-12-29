@@ -723,7 +723,17 @@
     "youth.europa.eu/solidarity/opportunity/55648_en",
     "tr.emb-japan.go.jp/itpr_ja/11_000001_01380.html",
     "youthall.com/tr/AnadoluSigorta/genclik-senatosu-young-vision_37",
-    "theearthprize.org/onboarding"
+    "theearthprize.org/onboarding",
+    "airtable.com/appBASJ7ePy9Suyuv/pagdYlcTLf5JsOUcl/form",
+    "volunteer.2027istanbul.org/basvuru",
+    "abdigm.meb.gov.tr/www/2027-2028-akademik-yili-brunei-hukmeti-darussalam-universitesi-burslari-lisans-ve-yuksek-lisans/icerik/2929/tr",
+    "kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+    "efworld.org/apply-now",
+    "jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland",
+    "kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e",
+    "istitutosvizzero.it/residenze",
+    "genclikcalismalari.org/ilan/almanca-konusma-kulubu-a1-a2-10",
+    "eui.eu/en/public/educational-programmes"
   ],
   "outbox": [
     {
@@ -1205,6 +1215,16 @@
       "source": "Youthall",
       "title": "Boehringer Ingelheim İletişim Stajyeri",
       "ts": "2026-12-28T18:58:54.889291+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+      "attempts": 0,
+      "caption": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı\n\nMardin Artuklu Üniversitesi bünyesinde 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi kapsamında sözleşmeli personel alımı yapılacaktır.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kariyer Kapısı üzerinden başvuru\n- Sözleşmeli personel statüsü\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e\nTüm fırsatlar: https://diploport.dev/#7f8124798114\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "7f8124798114",
+      "photo_query": "logo: Mardin Artuklu Üniversitesi (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı",
+      "ts": "2026-12-29T10:49:59.858855+00:00"
     }
   ],
   "pending": {
@@ -1293,6 +1313,39 @@
       "unclear_reason_tr": "Metinde Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi verilmemiş, başvuru sahiplerinin milliyet şartlarını kontrol etmeleri gerektiği belirtilmiştir.",
       "visual_kind": "institution"
     },
+    "264ce95c78f1": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.istitutosvizzero.it/residenze/",
+      "category": "diger",
+      "country_tr": "İtalya",
+      "deadline": "2027-01-17",
+      "eligibility_evidence": "",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Roma, Milano ve Palermo'da rezidans imkanı",
+        "Sanatçı, araştırmacı ve küratörlere yönelik",
+        "3, 5, 7 veya 10 aylık program seçenekleri"
+      ],
+      "id": "264ce95c78f1",
+      "image_queries": [
+        "Villa Maraini Rome",
+        "Italy art residency",
+        "creative studio space"
+      ],
+      "is_opportunity": true,
+      "message_id": 422,
+      "organization": "Istituto Svizzero",
+      "organization_domain": "istitutosvizzero.it",
+      "queued_at": "2026-12-29T10:49:44.972646+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/29/istituto-svizzero-residencies-2027-2028-apply-for-creative-and-academic-residency-opportunities-in-rome-milan-and-palermo-italy/",
+      "summary_tr": "Istituto Svizzero, Roma, Milano ve Palermo'de sanatçı, araştırmacı ve küratörler için 2027/2028 dönemi rezidans programları için başvuruları kabul ediyor.",
+      "title_tr": "Istituto Svizzero 2027/2028 Sanat ve Akademik Rezidans Programları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
+      "visual_kind": "scene"
+    },
     "27a719c4a792": {
       "apply_link_id": 1,
       "apply_url": "https://portal.eyfon.at/events/cmwgf3fcw000hvks7lhdwktzc?from=home&filter=upcoming",
@@ -1353,6 +1406,35 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
+    },
+    "47394581bdcf": {
+      "apply_link_id": 1,
+      "apply_url": "https://airtable.com/appBASJ7ePy9Suyuv/pagdYlcTLf5JsOUcl/form",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "The programme is fully remote, allowing selected fellows to participate from different parts of the world without relocating to a physical campus or research institution.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "16 haftalık uzaktan araştırma programı",
+        "Haftada en az 20 saatlik çalışma süresi",
+        "Yapay zeka güvenliği üzerine uygulamalı araştırma"
+      ],
+      "id": "47394581bdcf",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 420,
+      "organization": "Women Who Do Data",
+      "organization_domain": "",
+      "queued_at": "2026-12-29T10:48:47.224207+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
+      "summary_tr": "PRISM, yapay zeka güvenliği alanında 16 haftalık, uzaktan yürütülen, mentor destekli ve ekip çalışmasına dayalı bir araştırma programıdır.",
+      "title_tr": "PRISM Yapay Zeka Güvenliği Araştırma Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "5b33764b422c": {
       "apply_link_id": 1,
@@ -1467,6 +1549,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
+    },
+    "97396eb614d1": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.efworld.org/apply-now/",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-02-12",
+      "eligibility_evidence": "The 2027 Innovative Entrepreneurs Program will select international entrepreneurs who have demonstrated success in leading for-profit businesses that generate positive social impact",
+      "fee_required": false,
+      "funding_tr": "ABD'de altı haftalık program masrafları karşılanır",
+      "highlights_tr": [
+        "Sosyal etki odaklı girişimciler için",
+        "ABD'de 6 haftalık deneyim",
+        "32-45 yaş aralığı önerilir"
+      ],
+      "id": "97396eb614d1",
+      "is_opportunity": true,
+      "message_id": 421,
+      "organization": "Eisenhower Fellowships",
+      "organization_domain": "efworld.org",
+      "queued_at": "2026-12-29T10:49:24.839046+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
+      "summary_tr": "Eisenhower Fellowships, sosyal etki yaratan kâr amacı güden işletmeler yöneten uluslararası girişimciler için 6 haftalık ABD programı başvurularını açtı.",
+      "title_tr": "Eisenhower Fellowships 2027 Yenilikçi Girişimciler Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "b46a96e8c486": {
       "apply_link_id": 2,
@@ -2044,33 +2154,6 @@
       "title_tr": "Almanya'da Altyapı İnşaat İşçisi Alımı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "7f8124798114",
-      "is_opportunity": true,
-      "organization": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "artuklu.edu.tr",
-      "queued_at": "2026-12-15T12:38:58.356525+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
-      "summary_tr": "Mardin Artuklu Üniversitesi bünyesinde 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi kapsamında sözleşmeli personel alımı yapılacaktır.",
-      "title_tr": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -5269,6 +5352,198 @@
       "title_tr": "Anadolu Sigorta Young Vision Gelişim Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://volunteer.2027istanbul.org/basvuru",
+      "category": "gonulluluk",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-15",
+      "eligibility_evidence": "Applicants from Turkey and all other countries can apply for the volunteer program.",
+      "fee_required": false,
+      "funding_tr": "Yemek, ulaşım ve üniforma karşılanır",
+      "highlights_tr": [
+        "16 yaş ve üzeri herkes başvurabilir",
+        "Deneyim şartı aranmıyor",
+        "Ücretsiz yemek ve yerel ulaşım desteği"
+      ],
+      "id": "b15c620a387a",
+      "is_opportunity": true,
+      "organization": "Istanbul 2027 European Games",
+      "organization_domain": "2027istanbul.org",
+      "queued_at": "2026-12-29T10:48:53.803152+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/istanbul-european-games-volunteer-program/",
+      "summary_tr": "İstanbul'da düzenlenecek 2027 Avrupa Oyunları için 11.000 gönüllü aranıyor. Katılımcılar çeşitli görev alanlarında destek sağlayacak, eğitim alacak ve uluslararası bir spor etkinliğinde deneyim kazanacaklar.",
+      "title_tr": "İstanbul 2027 Avrupa Oyunları Gönüllü Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://abdigm.meb.gov.tr/www/2027-2028-akademik-yili-brunei-hukmeti-darussalam-universitesi-burslari-lisans-ve-yuksek-lisans/icerik/2929/tr",
+      "category": "burs",
+      "country_tr": "Brunei",
+      "deadline": "2027-02-15",
+      "eligibility_evidence": "Milli Eğitim Bakanlığı (MEB) Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü, Brunei Hükümeti tarafından 2027-2028 akademik yılı kapsamında Türk öğrencilere sunulan lisans ve yüksek lisans burslarını duyurdu.",
+      "fee_required": false,
+      "funding_tr": "Burs imkanı sunuluyor",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans düzeyinde eğitim",
+        "Brunei Darussalam Üniversitesi'nde öğrenim",
+        "Başvurular Brunei Dışişleri Bakanlığı sitesinden"
+      ],
+      "id": "244fa07e97b8",
+      "is_opportunity": true,
+      "organization": "Milli Eğitim Bakanlığı",
+      "organization_domain": "meb.gov.tr",
+      "queued_at": "2026-12-29T10:49:01.222971+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/brunei-hukumeti-2027-2028-lisans-ve-yuksek-lisans-burslari-acildi/",
+      "summary_tr": "Brunei Darussalam Üniversitesi'nde lisans ve yüksek lisans eğitimi almak isteyen Türk öğrenciler için Brunei Hükümeti tarafından burs programı açılmıştır.",
+      "title_tr": "Brunei Hükümeti 2027-2028 Lisans ve Yüksek Lisans Bursları",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı kadrolu pozisyon",
+      "highlights_tr": [
+        "A Grubu kariyer meslek pozisyonu",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Türkiye Cumhuriyeti vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "3c4e6d006b03",
+      "is_opportunity": true,
+      "organization": "HAZİNE VE MALİYE BAKANLIĞI",
+      "organization_domain": "hmb.gov.tr",
+      "queued_at": "2026-12-29T10:49:18.872678+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+      "summary_tr": "Hazine ve Maliye Bakanlığı tarafından açılan A Grubu uzman yardımcılığı giriş sınavı ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
+      "title_tr": "Hazine ve Maliye Bakanlığı Uzman Yardımcılığı Giriş Sınavı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland",
+      "category": "staj",
+      "country_tr": "Online",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Aylık maddi destek sağlanır",
+      "highlights_tr": [
+        "Lisansüstü öğrencisi veya yeni mezun olma şartı",
+        "6 ay süreli, tam zamanlı uzaktan çalışma",
+        "İleri düzeyde İngilizce yeterliliği gereklidir"
+      ],
+      "id": "235e3bd312ca",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "UNICEF",
+      "organization_domain": "unicef.org",
+      "queued_at": "2026-12-29T10:49:31.302288+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/unicef-bunyesinde-iki-farkli-alanda-ucretli-uzaktan-staj-firsati/",
+      "summary_tr": "UNICEF bünyesindeki Education Cannot Wait (ECW), Hibe Yönetimi ve Program Geliştirme alanlarında 6 ay sürecek, uzaktan yürütülecek ücretli stajyerler arıyor.",
+      "title_tr": "UNICEF Education Cannot Wait Uzaktan Ücretli Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "db097ebd69dc",
+      "is_opportunity": true,
+      "organization": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+      "organization_domain": "erdogan.edu.tr",
+      "queued_at": "2026-12-29T10:49:37.664664+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e",
+      "summary_tr": "Recep Tayyip Erdoğan Üniversitesi bünyesinde 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Recep Tayyip Erdoğan Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://genclikcalismalari.org/ilan/almanca-konusma-kulubu-a1-a2-10/",
+      "category": "egitim",
+      "country_tr": "Online",
+      "deadline": "2026-12-31",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "15-30 yaş arası gençler için",
+        "A1-A2 Almanca seviyesi gereklidir",
+        "Ocak ayında 5 oturum şeklinde"
+      ],
+      "id": "e69e54b35584",
+      "is_opportunity": true,
+      "organization": "Pi Gençlik Derneği",
+      "organization_domain": "genclikcalismalari.org",
+      "queued_at": "2026-12-29T10:49:51.925150+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/pi-genclik-derneginden-ucretsiz-almanca-konusma-kulubu/",
+      "summary_tr": "Pi Gençlik Derneği tarafından 15-30 yaş arası gençler için düzenlenen, A1-A2 seviyesinde Almanca konuşma pratiği yapma imkanı sunan ücretsiz çevrim içi etkinlik.",
+      "title_tr": "Pi Gençlik Derneği Ücretsiz Almanca Konuşma Kulübü",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.eui.eu/en/public/educational-programmes",
+      "category": "burs",
+      "country_tr": "İtalya",
+      "deadline": "2027-02-22",
+      "eligibility_evidence": "Come from any nationality or geographical region.",
+      "fee_required": false,
+      "funding_tr": "Tam burslu",
+      "highlights_tr": [
+        "En az 10 yıl mesleki deneyim şartı",
+        "10 ay süreli tam zamanlı program",
+        "Tüm ülkelerden başvurulara açık"
+      ],
+      "id": "89e44a2d62e8",
+      "image_queries": [
+        "Florence Italy university",
+        "Italy academic research",
+        "professional policy development"
+      ],
+      "is_opportunity": true,
+      "organization": "European University Institute",
+      "organization_domain": "eui.eu",
+      "queued_at": "2026-12-29T10:49:57.980001+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
+      "summary_tr": "İtalya'nın Floransa kentinde düzenlenen 10 aylık bu program, deneyimli politika profesyonellerinin küresel sorunlara pratik çözümler geliştirmesini amaçlayan tam burslu bir misafir araştırmacı programıdır.",
+      "title_tr": "European University Institute (EUI) Policy Leader Fellowship",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "scene"
     }
   ],
   "seen": {
@@ -6262,6 +6537,12 @@
       "title": "Polonya’da 6 Aylık ESC Gönüllülük Projesi",
       "ts": "2026-12-11T10:09:31.289467+00:00"
     },
+    "235e3bd312ca": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNICEF Education Cannot Wait Uzaktan Ücretli Staj Programı",
+      "ts": "2026-12-29T10:49:31.302304+00:00"
+    },
     "236d325023ec": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6285,6 +6566,12 @@
       "status": "rejected",
       "title": "Tüplügaz Satış Yöneticisi (Ege Bölge)",
       "ts": "2026-11-26T00:17:52.717472+00:00"
+    },
+    "244fa07e97b8": {
+      "reason": "",
+      "status": "queued",
+      "title": "Brunei Hükümeti 2027-2028 Lisans ve Yüksek Lisans Bursları",
+      "ts": "2026-12-29T10:49:01.222990+00:00"
     },
     "24614a8dbfc0": {
       "reason": "Türkiye'ye kapalı: It will be implemented in four African countries: Côte d’Ivoire, Malawi, Zambia, Tanzania",
@@ -6333,6 +6620,12 @@
       "status": "rejected",
       "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for Applicatio",
       "ts": "2026-11-06T00:18:10.387650+00:00"
+    },
+    "264ce95c78f1": {
+      "reason": "Metinde başvuru yapabilecek uyruklar veya ikamet şartları belirtilmemiştir.",
+      "status": "pending",
+      "title": "Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, Milan and Pale",
+      "ts": "2026-12-29T10:49:44.972670+00:00"
     },
     "26af3f7d914c": {
       "reason": "bekleme süresi doldu",
@@ -6916,6 +7209,12 @@
       "title": "Aspen CE Madeleine K. Albright Leadership Award 2026: Recognizing Young Emerging Leaders Driving Positive Social Change ",
       "ts": "2026-11-19T12:56:37.696662+00:00"
     },
+    "3c4e6d006b03": {
+      "reason": "",
+      "status": "queued",
+      "title": "Hazine ve Maliye Bakanlığı Uzman Yardımcılığı Giriş Sınavı",
+      "ts": "2026-12-29T10:49:18.872696+00:00"
+    },
     "3c5f9496a75e": {
       "reason": "sadece öğretmenlere yönelik",
       "status": "rejected",
@@ -7233,6 +7532,12 @@
       "status": "expired",
       "title": "International Trade Centre (ITC) Ücretsiz Online İş ve Ticaret Kursları",
       "ts": "2026-12-22T16:41:04.873677+00:00"
+    },
+    "47394581bdcf": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
+      "ts": "2026-12-29T10:48:47.224223+00:00"
     },
     "473e94252169": {
       "reason": "",
@@ -9106,6 +9411,12 @@
       "title": "Yenching Global Symposium 2027 in China | Fully Funded | YGS",
       "ts": "2026-12-15T12:38:34.706340+00:00"
     },
+    "89e44a2d62e8": {
+      "reason": "",
+      "status": "queued",
+      "title": "European University Institute (EUI) Policy Leader Fellowship",
+      "ts": "2026-12-29T10:49:57.980020+00:00"
+    },
     "89f309f10a5f": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9483,6 +9794,12 @@
       "status": "queued",
       "title": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
       "ts": "2026-12-22T21:58:19.795890+00:00"
+    },
+    "97396eb614d1": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in",
+      "ts": "2026-12-29T10:49:24.839063+00:00"
     },
     "97ad684c557e": {
       "reason": "Türkiye'ye kapalı: Although the fellowship is largely remote, participants must reside in the United States throughout the programme and at",
@@ -10155,6 +10472,12 @@
       "status": "queued",
       "title": "University of Luxembourg Guillaume Dupaix Yüksek Lisans Bursu",
       "ts": "2026-12-16T23:59:44.272913+00:00"
+    },
+    "b15c620a387a": {
+      "reason": "",
+      "status": "queued",
+      "title": "İstanbul 2027 Avrupa Oyunları Gönüllü Programı",
+      "ts": "2026-12-29T10:48:53.803167+00:00"
     },
     "b1829cbf6dbd": {
       "reason": "bekleme süresi doldu",
@@ -11224,6 +11547,12 @@
       "title": "UNESCO Chair Sağlık, Irk ve İnsan Hakları Öğrenci Bursu 2027",
       "ts": "2026-12-24T23:26:38.696974+00:00"
     },
+    "db097ebd69dc": {
+      "reason": "",
+      "status": "queued",
+      "title": "Recep Tayyip Erdoğan Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-29T10:49:37.664681+00:00"
+    },
     "db33b7d07a09": {
       "reason": "",
       "status": "queued",
@@ -11571,6 +11900,12 @@
       "status": "rejected",
       "title": "BBC Writers Open Call 2026–2027: Submit Your Original Drama or Comedy-Drama Script for BBC Writing Development Opportuni",
       "ts": "2026-11-17T03:48:11.043779+00:00"
+    },
+    "e69e54b35584": {
+      "reason": "",
+      "status": "queued",
+      "title": "Pi Gençlik Derneği Ücretsiz Almanca Konuşma Kulübü",
+      "ts": "2026-12-29T10:49:51.925171+00:00"
     },
     "e70ecf10ffad": {
       "reason": "bekleme süresi doldu",
@@ -12217,16 +12552,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "eup ohamr 2027 yılı ortak uluslararası çağrısı başvuruları",
-    "a1 a2 seviye almanca konuşma kulübü",
-    "a16z fde fellowship 2027 yapay zeka liderleri i çin 8 haftalık burs",
-    "tei jet talent ideathon yarışması",
-    "rekabet kurumu rekabet uzman yardımcılığı giriş sınavı",
-    "healthy futures mastercard bursu 2027 güney afrika",
-    "siemens türkiye engelli öğrenciler i çin yarı zamanlı çalışma",
-    "undp kamerun i çin online gönüllü dijital savunucular arıyor",
-    "nestlé mile 2027 liderlik ve öğrenme deneyimi",
-    "undp destek analisti pozisyonu bonn almanya",
     "svri doktora ve doktora sonrası araştırma bursu",
     "giving women project circle 2027 kapasite geliştirme programı",
     "unicef uk spor danışma kurulu üyeliği",
@@ -12616,6 +12941,16 @@
     "portekiz'de 20 günlük esc gönüllülük projesi",
     "japonya büyükelçiliği konsolosluk birimi personel alımı",
     "anadolu sigorta young vision gelişim programı",
-    "the earth prize 2027 çevre sürdürülebilirlik yarışması"
+    "the earth prize 2027 çevre sürdürülebilirlik yarışması",
+    "prism yapay zeka güvenliği araştırma bursu 2027",
+    "i stanbul 2027 avrupa oyunları gönüllü programı",
+    "brunei hükümeti 2027 2028 lisans ve yüksek lisans bursları",
+    "hazine ve maliye bakanlığı uzman yardımcılığı giriş sınavı",
+    "eisenhower fellowships 2027 yenilikçi girişimciler programı",
+    "unicef education cannot wait uzaktan ücretli staj programı",
+    "recep tayyip erdoğan üniversitesi sözleşmeli personel alımı",
+    "istituto svizzero 2027 2028 sanat ve akademik rezidans programları",
+    "pi gençlik derneği ücretsiz almanca konuşma kulübü",
+    "european university institute eui policy leader fellowship"
   ]
 }
