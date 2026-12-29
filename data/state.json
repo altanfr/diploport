@@ -1354,34 +1354,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
     },
-    "3b3a6a2aac74": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.saints-cdt.ai/apply-for-a-studentship/",
-      "category": "burs",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Yapay zeka alanında doktora araştırması",
-        "University of York bünyesinde eğitim",
-        "Araştırma ve yapılandırılmış eğitim programı"
-      ],
-      "id": "3b3a6a2aac74",
-      "is_opportunity": true,
-      "message_id": 340,
-      "organization": "University of York",
-      "organization_domain": "york.ac.uk",
-      "queued_at": "2026-12-22T01:22:28.921316+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/university-of-york-saints-cdt-2027-2028-studentships-applications-now-open-for-advanced-research-and-training-in-artificial-intelligence/",
-      "summary_tr": "University of York bünyesindeki SAINTS CDT, yapay zeka alanında doktora araştırması yapmak isteyen adaylar için 2027/2028 akademik yılı burs başvurularını açtı.",
-      "title_tr": "University of York SAINTS CDT Doktora Bursları",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
-      "visual_kind": "institution"
-    },
     "5b33764b422c": {
       "apply_link_id": 1,
       "apply_url": "https://ayfnhq.org/store/aff/26/",
@@ -1587,34 +1559,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "cb2c4a694a85": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F21%2Faspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa%2F&title=Aspen+Institute+Scowcroft-Nye+Fellowship+2027%3A+Paid+Six-Month+Fellowship+in+Washington%2C+DC%2C+USA",
-      "category": "is",
-      "country_tr": "ABD",
-      "deadline": "",
-      "eligibility_evidence": "The announcement does not specify a nationality restriction. However, it also does not confirm visa sponsorship or eligibility for applicants who would need immigration assistance to work in the United States.",
-      "fee_required": false,
-      "funding_tr": "Saatlik 25$ ücret ve yan haklar",
-      "highlights_tr": [
-        "Saatlik 25$ ücret ve yan haklar",
-        "Washington DC'de 6 aylık çalışma",
-        "Dış politika ve güvenlik odaklı"
-      ],
-      "id": "cb2c4a694a85",
-      "is_opportunity": true,
-      "message_id": 341,
-      "organization": "Aspen Institute",
-      "organization_domain": "aspeninstitute.org",
-      "queued_at": "2026-12-22T01:22:43.788056+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/aspen-institute-scowcroft-nye-fellowship-2027-paid-six-month-fellowship-in-washington-dc-usa/",
-      "summary_tr": "Aspen Institute tarafından Washington DC'de düzenlenen, dış politika ve ulusal güvenlik alanlarında 6 aylık ücretli profesyonel çalışma programı.",
-      "title_tr": "Aspen Institute Scowcroft-Nye Fellowship 2027",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Programın vize sponsorluğu sağlayıp sağlamadığı veya çalışma izni olmayan yabancı uyruklulara açık olup olmadığı belirtilmemiştir.",
-      "visual_kind": "institution"
-    },
     "d0dbccdbfda6": {
       "apply_link_id": 3,
       "apply_url": "https://bluedot.org/programs/deep-field",
@@ -1740,34 +1684,6 @@
       "title_tr": "Harvard Kennedy School Carr-Ryan Center Araştırma Bursu",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "f24072a1018b": {
-      "apply_link_id": 2,
-      "apply_url": "https://english.globalhealthhub.nl/documents/2026/12/17/vacancy-youth-advisory-body-global-health-hub-netherlands",
-      "category": "diger",
-      "country_tr": "Online",
-      "deadline": "2027-01-10",
-      "eligibility_evidence": "",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Küresel sağlık politikalarına katılım",
-        "Öğrenciler ve genç profesyonellere açık",
-        "Savunuculuk ve iletişim becerileri geliştirme"
-      ],
-      "id": "f24072a1018b",
-      "is_opportunity": true,
-      "message_id": 339,
-      "organization": "Global Health Hub Netherlands",
-      "organization_domain": "globalhealthhub.nl",
-      "queued_at": "2026-12-22T01:22:22.504096+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/21/youth-advisory-body-2027-apply-to-join-the-global-health-hub-netherlands-and-shape-the-future-of-global-health/",
-      "summary_tr": "Global Health Hub Netherlands, küresel sağlık politikaları ve stratejileri üzerine danışmanlık yapacak yeni Gençlik Danışma Kurulu üyeleri arıyor. Öğrenciler ve genç profesyoneller için ağ kurma ve savunuculuk fırsatı sunulmaktadır.",
-      "title_tr": "Global Health Hub Netherlands Gençlik Danışma Kurulu Üyeliği",
-      "turkey_eligible": "unclear",
-      "unclear_reason_tr": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
       "visual_kind": "institution"
     },
     "f59b66868985": {
@@ -4023,32 +3939,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-28",
-      "eligibility_evidence": "Yabancı uyruklu adaylar tercih yapamayacaktır.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı istihdam",
-      "highlights_tr": [
-        "18-40 yaş aralığı",
-        "İŞKUR üzerinden başvuru",
-        "Türkiye genelinde istihdam"
-      ],
-      "id": "c01cceb1ddb5",
-      "is_opportunity": true,
-      "organization": "T.C. Sağlık Bakanlığı",
-      "organization_domain": "saglik.gov.tr",
-      "queued_at": "2026-12-22T16:42:39.178468+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/saglik-bakanligi-8-939-surekli-isci-alimi-duyurusu/",
-      "summary_tr": "T.C. Sağlık Bakanlığı, taşra teşkilatında görevlendirilmek üzere 8.939 sürekli işçi alımı yapacağını duyurdu. Başvurular İŞKUR üzerinden online olarak gerçekleştirilecektir.",
-      "title_tr": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://wto.wd103.myworkdayjobs.com/en-US/External/job/CWR/Intern_JR104610",
       "category": "staj",
       "country_tr": "İsviçre",
@@ -5382,6 +5272,12 @@
     }
   ],
   "seen": {
+    "003b39358bde": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Kültür ve Turizm Bakanlığı 7 Sözleşmeli Personel Alacak",
+      "ts": "2026-12-29T02:23:18.497542+00:00"
+    },
     "0051b2ecc179": {
       "reason": "",
       "status": "queued",
@@ -6991,10 +6887,10 @@
       "ts": "2026-11-19T03:19:44.523294+00:00"
     },
     "3b3a6a2aac74": {
-      "reason": "Metin, uluslararası öğrencilerin uygunluğu veya Türkiye'den başvuru kabul edilip edilmediği konusunda net bir bilgi içermemektedir.",
-      "status": "pending",
-      "title": "University of York SAINTS CDT 2027/2028 Studentships: Applications Now Open for Advanced Research and Training in Artifi",
-      "ts": "2026-12-22T01:22:28.921339+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of York SAINTS CDT Doktora Bursları",
+      "ts": "2026-12-29T02:21:00.920941+00:00"
     },
     "3b8cfa5449d8": {
       "reason": "bekleme süresi doldu",
@@ -7199,6 +7095,12 @@
       "status": "rejected",
       "title": "Summer Programs in Europe in 2027 (Fully Funded)",
       "ts": "2026-11-14T11:25:27.174830+00:00"
+    },
+    "42a560814358": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Pegasus : Yurt İçi Uçak Biletlerinde %40 İndirim!",
+      "ts": "2026-12-29T02:22:58.854467+00:00"
     },
     "4303d61b728c": {
       "reason": "Türkiye'ye kapalı: The programme is available in seven pilot countries: Ghana, Italy, Kenya, Morocco, Rwanda, Tanzania, and Tunisia.",
@@ -9948,6 +9850,12 @@
       "title": "Atina'da Kısa Dönem ESC Gönüllülük Projesi",
       "ts": "2026-11-14T11:26:32.746221+00:00"
     },
+    "a64401fc5fa1": {
+      "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
+      "status": "rejected",
+      "title": "Azerbaycan, Bakü: 2 Aylık ESC Gönüllülük Projesi",
+      "ts": "2026-12-29T02:23:12.393503+00:00"
+    },
     "a65b5a8253e4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -10609,10 +10517,10 @@
       "ts": "2026-12-02T16:05:07.428688+00:00"
     },
     "c01cceb1ddb5": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
-      "ts": "2026-12-22T16:42:39.178490+00:00"
+      "ts": "2026-12-29T02:21:00.920867+00:00"
     },
     "c073c8263967": {
       "reason": "",
@@ -10903,10 +10811,10 @@
       "ts": "2026-12-05T19:14:31.617827+00:00"
     },
     "cb2c4a694a85": {
-      "reason": "Programın vize sponsorluğu sağlayıp sağlamadığı veya çalışma izni olmayan yabancı uyruklulara açık olup olmadığı belirtilmemiştir.",
-      "status": "pending",
-      "title": "Aspen Institute Scowcroft-Nye Fellowship 2027: Paid Six-Month Fellowship in Washington, DC, USA",
-      "ts": "2026-12-22T01:22:43.788079+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Aspen Institute Scowcroft-Nye Fellowship 2027",
+      "ts": "2026-12-29T02:21:00.920955+00:00"
     },
     "cb6e118c1d7f": {
       "reason": "bekleme süresi doldu",
@@ -11460,6 +11368,12 @@
       "title": "Sahil Güvenlik Komutanlığı 2026 Yılı Devlet Memuru Alımı",
       "ts": "2026-12-02T16:05:07.428410+00:00"
     },
+    "dfce7f780fdc": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Portekiz’de 20 Günlük ESC Gönüllülük Projesine Başvurular Açıldı",
+      "ts": "2026-12-29T02:23:05.343104+00:00"
+    },
     "dfe478d2af15": {
       "reason": "",
       "status": "queued",
@@ -11929,10 +11843,10 @@
       "ts": "2026-12-10T04:04:45.998282+00:00"
     },
     "f24072a1018b": {
-      "reason": "Metinde başvuru yapabilecek ülkeler veya vatandaşlık şartları hakkında herhangi bir kısıtlama veya açıklama bulunmamaktadır.",
-      "status": "pending",
-      "title": "Youth Advisory Body 2027: Apply to Join the Global Health Hub Netherlands and Shape the Future of Global Health",
-      "ts": "2026-12-22T01:22:22.504116+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Global Health Hub Netherlands Gençlik Danışma Kurulu Üyeliği",
+      "ts": "2026-12-29T02:21:00.920963+00:00"
     },
     "f27eef681eab": {
       "reason": "fırsat değil (haber/liste/reklam)",
