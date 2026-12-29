@@ -733,7 +733,13 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=f3197781-c62d-476c-a0fa-4e11a3c7764e",
     "istitutosvizzero.it/residenze",
     "genclikcalismalari.org/ilan/almanca-konusma-kulubu-a1-a2-10",
-    "eui.eu/en/public/educational-programmes"
+    "eui.eu/en/public/educational-programmes",
+    "initiatives.weforum.org/hoffmann-planetary-futures/home",
+    "docs.google.com/forms/d/e/1FAIpQLSce8pg0jh-2BmAtocP4ypkyZGMHPFMIIRzVrx2cvrwKNyvW1Q/viewform?usp=send_form",
+    "hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
+    "unhcr.wd3.myworkdayjobs.com/External/job/Copenhagen-HQ-Denmark/Digital-Marketing-Intern_JR2668946-1",
+    "dhmi.gov.tr/Sayfalar/DuyuruDetay.aspx?q=264",
+    "canada.ca/en/immigration-refugees-citizenship/campaigns/high-skilled-workers.html"
   ],
   "outbox": [
     {
@@ -1225,6 +1231,16 @@
       "source": "Kariyer Kapısı",
       "title": "Mardin Artuklu Üniversitesi 4B Sözleşmeli Personel Alımı",
       "ts": "2026-12-29T10:49:59.858855+00:00"
+    },
+    {
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd0KWPvkyLr8MkUk6JUfUa8ZXwJ4RdXyzPxVa2ZKOtJwaJ4aQ/viewform",
+      "attempts": 0,
+      "caption": "Polonya'da 7 Günlük Erasmus+ Gençlik Değişimi\n\nPolonya'nın Łódź şehrinde düzenlenecek 7 günlük Erasmus+ gençlik değişimi projesi, gençlere sivil toplum çalışmaları, proje yönetimi ve aktif vatandaşlık konularında uygulamalı deneyim kazandırmayı amaçlıyor.\n\n- 30 Mart – 5 Nisan 2027 tarihleri arasında\n- Sivil toplum ve proje yönetimi odaklı\n- Uluslararası deneyim ve ağ kurma fırsatı\n\nBaşvuru: https://docs.google.com/forms/d/e/1FAIpQLSd0KWPvkyLr8MkUk6JUfUa8ZXwJ4RdXyzPxVa2ZKOtJwaJ4aQ/viewform\nTüm fırsatlar: https://diploport.dev/#2e044c1332c1\n\nGörsel: Fred Kloet / Unsplash\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "2e044c1332c1",
+      "photo_query": "classroom workshop students",
+      "source": "Erasmusgram",
+      "title": "Polonya'da 7 Günlük Erasmus+ Gençlik Değişimi",
+      "ts": "2026-12-29T18:47:50.001555+00:00"
     }
   ],
   "pending": {
@@ -1406,6 +1422,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
+    },
+    "4175b18f3f8c": {
+      "apply_link_id": 1,
+      "apply_url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+      "category": "diger",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-18",
+      "eligibility_evidence": "Members join a trusted international network of peers from different professional backgrounds and sectors.",
+      "fee_required": false,
+      "funding_tr": "Yalnızca etkinlik masrafları karşılanır",
+      "highlights_tr": [
+        "10-15 yıl arası profesyonel deneyim şartı",
+        "İki yıllık liderlik ve ağ oluşturma programı",
+        "Dünya Ekonomik Forumu ekosistemine erişim"
+      ],
+      "id": "4175b18f3f8c",
+      "is_opportunity": true,
+      "message_id": 425,
+      "organization": "World Economic Forum",
+      "organization_domain": "weforum.org",
+      "queued_at": "2026-12-29T18:46:49.944572+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/29/hoffmann-leaders-for-planetary-futures-global-leadership-programme-for-climate-and-nature-leaders/",
+      "summary_tr": "Dünya Ekonomik Forumu tarafından düzenlenen bu iki yıllık program, iklim ve doğa konularında çalışan, 10-15 yıl deneyimli profesyonellerin liderlik becerilerini geliştirmeyi ve küresel ağlara erişim sağlamayı amaçlamaktadır.",
+      "title_tr": "Hoffmann Leaders for Planetary Futures Liderlik Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "47394581bdcf": {
       "apply_link_id": 1,
@@ -1702,39 +1746,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "scene"
     },
-    "d585474df3aa": {
-      "apply_link_id": 1,
-      "apply_url": "https://internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027/",
-      "category": "gonulluluk",
-      "country_tr": "Azerbaycan",
-      "deadline": "2027-03-15",
-      "eligibility_evidence": "Open to applicants from all nationalities.",
-      "fee_required": true,
-      "funding_tr": "Tam burslu (uçak bileti, konaklama, yemek dahil)",
-      "highlights_tr": [
-        "16-45 yaş arası herkes başvurabilir",
-        "5 günlük tam kapsamlı program",
-        "İngilizce dil sertifikası gerekmiyor"
-      ],
-      "id": "d585474df3aa",
-      "image_queries": [
-        "Baku Azerbaijan city",
-        "Azerbaijan cultural exchange",
-        "international youth volunteers"
-      ],
-      "is_opportunity": true,
-      "message_id": 346,
-      "organization": "International Volunteer Fellowship",
-      "organization_domain": "internationalvolunteerfellowship.org",
-      "queued_at": "2026-12-22T16:41:25.311773+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
-      "summary_tr": "Bakü'de gerçekleşecek 5 günlük uluslararası gönüllülük ve liderlik programı. Öğrenciler, mezunlar ve genç profesyoneller için kültürlerarası değişim ve kişisel gelişim fırsatı sunar.",
-      "title_tr": "International Volunteer Fellowship 2027 - Azerbaycan",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Katılım ücreti var.",
-      "visual_kind": "scene"
-    },
     "d5adcddcb33a": {
       "apply_link_id": 1,
       "apply_url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
@@ -1767,6 +1778,39 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "scene"
+    },
+    "d9e534463477": {
+      "apply_link_id": 1,
+      "apply_url": "https://hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
+      "category": "burs",
+      "country_tr": "Çin",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "Heilongjiang University welcomes international applicants eager to grow in a dynamic and globally connected academic setting",
+      "fee_required": false,
+      "funding_tr": "Tam burs (öğrenim ücreti, konaklama, aylık harçlık ve sağlık sigortası)",
+      "highlights_tr": [
+        "Yüksek lisans ve doktora programları",
+        "Tam burslu (öğrenim, konaklama, aylık harçlık)",
+        "HSK 4 sertifikası gereklidir"
+      ],
+      "id": "d9e534463477",
+      "image_queries": [
+        "Harbin China campus",
+        "China university students",
+        "international students studying"
+      ],
+      "is_opportunity": true,
+      "message_id": 426,
+      "organization": "Heilongjiang University",
+      "organization_domain": "hlju.edu.cn",
+      "queued_at": "2026-12-29T18:47:16.865484+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/heilongjiang-university-csc-scholarship/",
+      "summary_tr": "Heilongjiang Üniversitesi, Çin Hükümeti Bursu (CSC) kapsamında uluslararası öğrencilere yüksek lisans ve doktora düzeyinde tam burslu eğitim imkanı sunmaktadır.",
+      "title_tr": "Heilongjiang University CSC Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "e25ce9da8882": {
       "apply_link_id": 1,
@@ -2129,86 +2173,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.kariyer.net/is-ilani/mavi-yaka-insan-kaynaklari-altyapi-insaat-iscisi-4612642",
-      "category": "is",
-      "country_tr": "Almanya",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "Almanya’da Aylık 3.500 Euro Maaşla İşçi Alımı: Türkiye’den Başvuru Yapılabiliyor",
-      "fee_required": false,
-      "funding_tr": "Aylık 3.500 Euro maaş",
-      "highlights_tr": [
-        "Aylık 3.500 Euro başlangıç maaşı",
-        "Almanca kurs ücreti firma tarafından karşılanıyor",
-        "En az iki yıl mesleki deneyim şartı"
-      ],
-      "id": "4d80510d434f",
-      "is_opportunity": true,
-      "organization": "Mavi Yaka İnsan Kaynakları",
-      "organization_domain": "kariyer.net",
-      "queued_at": "2026-12-15T12:38:28.298585+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/almanyada-aylik-3-500-euro-maasla-isci-alimi-turkiyeden-basvuru-yapilabiliyor/",
-      "summary_tr": "Almanya'nın Gescher-Hochmoor bölgesinde yol ve altyapı projelerinde çalışacak, en az iki yıl deneyimli inşaat işçileri aranıyor.",
-      "title_tr": "Almanya'da Altyapı İnşaat İşçisi Alımı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://careers.unesco.org/go/Internships-and-volunteers/783902/",
-      "category": "staj",
-      "country_tr": "Fransa ve diğer ülkeler",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "İlan kapsamında herhangi bir vatandaşlık sınırlaması belirtilmediği için Türkiye’den adaylar da gerekli koşulları sağlamaları hâlinde başvurabiliyor.",
-      "fee_required": false,
-      "funding_tr": "Maaş ve yaşam giderleri karşılanmıyor",
-      "highlights_tr": [
-        "En az 20 yaşında olma şartı",
-        "İngilizce veya Fransızca dil yetkinliği",
-        "Maaş veya düzenli maddi destek yok"
-      ],
-      "id": "197190771d78",
-      "is_opportunity": true,
-      "organization": "UNESCO",
-      "organization_domain": "unesco.org",
-      "queued_at": "2026-12-15T12:39:17.519079+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/unesco-uluslararasi-staj-programi-2027-basvurulari-acildi/",
-      "summary_tr": "UNESCO, üniversite öğrencileri ve yeni mezunlar için uluslararası staj programı başvurularını açtı. Program, katılımcılara BM bünyesinde profesyonel deneyim kazanma fırsatı sunuyor.",
-      "title_tr": "UNESCO Uluslararası Staj Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd0KWPvkyLr8MkUk6JUfUa8ZXwJ4RdXyzPxVa2ZKOtJwaJ4aQ/viewform",
-      "category": "egitim",
-      "country_tr": "Polonya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Masraflar karşılanıyor",
-      "highlights_tr": [
-        "30 Mart – 5 Nisan 2027 tarihleri arasında",
-        "Sivil toplum ve proje yönetimi odaklı",
-        "Uluslararası deneyim ve ağ kurma fırsatı"
-      ],
-      "id": "2e044c1332c1",
-      "is_opportunity": true,
-      "organization": "LEVEL UP Derneği",
-      "organization_domain": "",
-      "queued_at": "2026-12-16T06:31:32.878708+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/polonya-lodz-7-gun-genclik-degisimi-masraflar-karsilaniyor/",
-      "summary_tr": "Polonya'nın Łódź şehrinde düzenlenecek 7 günlük Erasmus+ gençlik değişimi projesi, gençlere sivil toplum çalışmaları, proje yönetimi ve aktif vatandaşlık konularında uygulamalı deneyim kazandırmayı amaçlıyor.",
-      "title_tr": "Polonya'da 7 Günlük Erasmus+ Gençlik Değişimi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 2,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfaClK_8YigeJD-a2jBi73QF7ZnSj_Mwj0DFlfswzLZjsbzPA/viewform?usp=send_form",
@@ -5544,6 +5508,113 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSce8pg0jh-2BmAtocP4ypkyZGMHPFMIIRzVrx2cvrwKNyvW1Q/viewform?usp=send_form",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz katılım",
+      "highlights_tr": [
+        "18-30 yaş arası genç kadınlar için",
+        "Samsun'da ücretsiz eğitim ve atölyeler",
+        "Youthpass sertifikası verilecek"
+      ],
+      "id": "128ec7e471de",
+      "is_opportunity": true,
+      "organization": "Karadeniz Yeni Ufuklar Derneği",
+      "organization_domain": "",
+      "queued_at": "2026-12-29T18:47:02.668458+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/samsunda-genc-kadinlara-yonelik-erasmus-projesine-basvurular-basladi/",
+      "summary_tr": "KAYUDER tarafından yürütülen Erasmus+ projesi, Samsun'da yaşayan, eğitim veya istihdamda olmayan 18-30 yaş arası genç kadınların kent yaşamına katılımını desteklemeyi amaçlamaktadır.",
+      "title_tr": "Samsun'da Genç Kadınlara Yönelik Erasmus+ Projesi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Copenhagen-HQ-Denmark/Digital-Marketing-Intern_JR2668946-1",
+      "category": "staj",
+      "country_tr": "Danimarka",
+      "deadline": "2027-01-13",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Stajyerlere ödenek sağlanır",
+      "highlights_tr": [
+        "6 ay süreli tam zamanlı staj",
+        "İleri düzey İngilizce şartı",
+        "Öğrenciler ve yeni mezunlar için"
+      ],
+      "id": "af6e8b92c5e1",
+      "is_opportunity": true,
+      "organization": "UNHCR",
+      "organization_domain": "unhcr.org",
+      "queued_at": "2026-12-29T18:47:30.404808+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/unhcrden-danimarkada-6-aylik-dijital-pazarlama-staji-firsati/",
+      "summary_tr": "UNHCR, Kopenhag'daki merkezinde 6 ay sürecek, dijital pazarlama ve sosyal medya yönetimi odaklı tam zamanlı staj programı için başvuruları kabul ediyor.",
+      "title_tr": "UNHCR Danimarka'da Dijital Pazarlama Stajı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://dhmi.gov.tr/Sayfalar/DuyuruDetay.aspx?q=264",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-06",
+      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmak,",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "KPSS P3 puan türünden en az 70 puan şartı",
+        "İngilizce dil yeterlilik belgesi gereklidir",
+        "Başvurular Kariyer Kapısı üzerinden yapılacaktır"
+      ],
+      "id": "b6c3578f157b",
+      "image_queries": [],
+      "is_opportunity": true,
+      "organization": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+      "organization_domain": "dhmi.gov.tr",
+      "queued_at": "2026-12-29T18:47:38.035823+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/dhmi-30-asistan-ve-stajyer-hava-trafik-kontroloru-alacak/",
+      "summary_tr": "Devlet Hava Meydanları İşletmesi (DHMİ), 11 asistan ve 19 stajyer hava trafik kontrolörü olmak üzere toplam 30 personel alımı yapacaktır.",
+      "title_tr": "DHMİ 30 Asistan ve Stajyer Hava Trafik Kontrolörü Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/high-skilled-workers.html",
+      "category": "is",
+      "country_tr": "Kanada",
+      "deadline": "",
+      "eligibility_evidence": "Kanada Göçmenlik, Mülteciler ve Vatandaşlık Bakanlığı (IRCC), sağlık ve sosyal hizmetler alanında eğitim ve mesleki deneyime sahip uluslararası adayları Kanada’nın göçmenlik programlarını incelemeye davet ediyor.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Sağlık ve sosyal hizmet profesyonelleri için",
+        "Son 3 yılda en az 12 ay iş deneyimi şartı",
+        "Express Entry sistemi üzerinden başvuru"
+      ],
+      "id": "b49e43c89182",
+      "is_opportunity": true,
+      "organization": "Immigration, Refugees and Citizenship Canada",
+      "organization_domain": "canada.ca",
+      "queued_at": "2026-12-29T18:47:47.473477+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/kanadadan-saglik-ve-sosyal-hizmet-calisanlarina-cagri/",
+      "summary_tr": "Kanada Göçmenlik Bakanlığı, sağlık ve sosyal hizmet alanında deneyimli uluslararası profesyonelleri Express Entry sistemi üzerinden göçmenlik programlarına başvurmaya davet ediyor.",
+      "title_tr": "Kanada Sağlık ve Sosyal Hizmet Çalışanları Göçmenlik Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5726,6 +5797,12 @@
       "status": "published",
       "title": "NL Scholarship 2027-2028 Hollanda Bursu",
       "ts": "2026-11-21T09:46:52.088331+00:00"
+    },
+    "04eb36a44e8e": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Digital Health Innovation Fund 2026 Competition II: Apply for Approximately $70 Million in Canadian Funding for AI, Heal",
+      "ts": "2026-12-29T18:47:09.352976+00:00"
     },
     "04ebc83cc50c": {
       "reason": "bekleme süresi doldu",
@@ -6069,6 +6146,12 @@
       "title": "Türkiye Şeker Fabrikaları A.Ş. Sözleşmeli Mühendis ve Tekniker Alımı Yapacak",
       "ts": "2026-11-06T21:29:22.592042+00:00"
     },
+    "128ec7e471de": {
+      "reason": "",
+      "status": "queued",
+      "title": "Samsun'da Genç Kadınlara Yönelik Erasmus+ Projesi",
+      "ts": "2026-12-29T18:47:02.668485+00:00"
+    },
     "128f7b83ca74": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6262,10 +6345,10 @@
       "ts": "2026-11-22T15:15:41.873401+00:00"
     },
     "197190771d78": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "UNESCO Uluslararası Staj Programı",
-      "ts": "2026-12-15T12:39:17.519094+00:00"
+      "ts": "2026-12-29T18:46:28.135095+00:00"
     },
     "19a2851d0e4c": {
       "reason": "",
@@ -7353,6 +7436,12 @@
       "title": "MEXT Öğretmen Eğitimi Burs Programı 2027",
       "ts": "2026-12-22T16:42:03.845912+00:00"
     },
+    "4175b18f3f8c": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders",
+      "ts": "2026-12-29T18:46:49.944597+00:00"
+    },
     "41e162b6e868": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7768,10 +7857,10 @@
       "ts": "2026-12-01T19:14:24.827233+00:00"
     },
     "4d80510d434f": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Almanya'da Altyapı İnşaat İşçisi Alımı",
-      "ts": "2026-12-15T12:38:28.298600+00:00"
+      "ts": "2026-12-29T18:46:28.135071+00:00"
     },
     "4db405661b62": {
       "reason": "bekleme süresi doldu",
@@ -9056,6 +9145,12 @@
       "status": "expired",
       "title": "Toyota Boshoku Türkiye Career Dojo Uzun Dönem Staj Programı",
       "ts": "2026-11-20T20:04:55.177810+00:00"
+    },
+    "7eaaa5f0d2b8": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Yücel Kültür Vakfı Genç Sanat Mini Fest 2027 Başlıyor",
+      "ts": "2026-12-29T18:47:23.268199+00:00"
     },
     "7f3e885e0b36": {
       "reason": "bekleme süresi doldu",
@@ -10395,6 +10490,12 @@
       "title": "EF Education First İstanbul Satış ve Pazarlama Stajı",
       "ts": "2026-11-20T11:36:32.105256+00:00"
     },
+    "af6e8b92c5e1": {
+      "reason": "",
+      "status": "queued",
+      "title": "UNHCR Danimarka'da Dijital Pazarlama Stajı",
+      "ts": "2026-12-29T18:47:30.404832+00:00"
+    },
     "afa83233fb06": {
       "reason": "",
       "status": "queued",
@@ -10406,6 +10507,12 @@
       "status": "expired",
       "title": "Caribbean Export Sosyal İnovasyon Danışmanlığı",
       "ts": "2026-11-24T21:08:21.930301+00:00"
+    },
+    "afc7ac925200": {
+      "reason": "Türkiye'ye kapalı: Next, applicants must be enrolled at a university or affiliated with a research institution in Brazil, Tanzania, Indones",
+      "status": "rejected",
+      "title": "GIGA International Summer School 2027 in Germany | Fully Funded",
+      "ts": "2026-12-29T18:46:55.397721+00:00"
     },
     "afd91a34aeb6": {
       "reason": "son başvuru geçti",
@@ -10557,6 +10664,12 @@
       "title": "The Allstate Foundation College Service Grants 2027–2028: Apply for $10,000 to Support Student-Led Community Service Pro",
       "ts": "2026-11-13T00:17:26.536825+00:00"
     },
+    "b49e43c89182": {
+      "reason": "",
+      "status": "queued",
+      "title": "Kanada Sağlık ve Sosyal Hizmet Çalışanları Göçmenlik Programı",
+      "ts": "2026-12-29T18:47:47.473503+00:00"
+    },
     "b4b0c3d5693f": {
       "reason": "Türkiye'ye kapalı: Nalafem is a multigenerational platform of women political leaders working towards the liberation, empowerment and advan",
       "status": "rejected",
@@ -10604,6 +10717,12 @@
       "status": "rejected",
       "title": "Polonya’da Kısa Dönem ESC Projesi Gönüllülerini Bekliyor",
       "ts": "2026-11-12T02:56:49.747290+00:00"
+    },
+    "b6c3578f157b": {
+      "reason": "",
+      "status": "queued",
+      "title": "DHMİ 30 Asistan ve Stajyer Hava Trafik Kontrolörü Alımı",
+      "ts": "2026-12-29T18:47:38.035847+00:00"
     },
     "b6dd0f8340d7": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11392,10 +11511,10 @@
       "ts": "2026-11-27T21:15:29.873516+00:00"
     },
     "d585474df3aa": {
-      "reason": "Katılım ücreti var.",
-      "status": "pending",
-      "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
-      "ts": "2026-12-22T16:41:25.311800+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "International Volunteer Fellowship 2027 - Azerbaycan",
+      "ts": "2026-12-29T18:46:28.135408+00:00"
     },
     "d5adcddcb33a": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
@@ -11528,6 +11647,12 @@
       "status": "expired",
       "title": "Volt Europa Avrupa Parlamentosu Staj Programı",
       "ts": "2026-12-07T01:51:09.425601+00:00"
+    },
+    "d9e534463477": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Heilongjiang University CSC Scholarship 2027 in China | Fully Funded",
+      "ts": "2026-12-29T18:47:16.865510+00:00"
     },
     "da19bd733ec9": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -12552,12 +12677,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "svri doktora ve doktora sonrası araştırma bursu",
-    "giving women project circle 2027 kapasite geliştirme programı",
-    "unicef uk spor danışma kurulu üyeliği",
-    "berlin'de i nsani yardım araştırma bursu 2027",
-    "erasmus mundus imaging scholarship 2027",
-    "almanya'da you and europe yüksek lisans bursu 2027",
     "norm holding digiconnect online gelişim programı 2027 kış",
     "microsoft datacenter academy ile ücretsiz bt eğitimi",
     "goldman sachs 10000 kadın online programı 2027",
@@ -12951,6 +13070,12 @@
     "recep tayyip erdoğan üniversitesi sözleşmeli personel alımı",
     "istituto svizzero 2027 2028 sanat ve akademik rezidans programları",
     "pi gençlik derneği ücretsiz almanca konuşma kulübü",
-    "european university institute eui policy leader fellowship"
+    "european university institute eui policy leader fellowship",
+    "hoffmann leaders for planetary futures liderlik programı",
+    "samsun'da genç kadınlara yönelik erasmus projesi",
+    "heilongjiang university csc bursu 2027",
+    "unhcr danimarka'da dijital pazarlama stajı",
+    "dhmi 30 asistan ve stajyer hava trafik kontrolörü alımı",
+    "kanada sağlık ve sosyal hizmet çalışanları göçmenlik programı"
   ]
 }
