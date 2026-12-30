@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.skills.google/paths/3273",
+    "category": "egitim",
+    "country_tr": "Online",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Ücretsiz eğitim",
+    "highlights_tr": [
+      "Yaklaşık 8 saatlik eğitim süresi",
+      "Başlangıç seviyesine uygun içerik",
+      "Tamamlandığında dijital yetkinlik rozeti"
+    ],
+    "id": "cba8d24e01c9",
+    "image": "images/cba8d24e01c9.jpg",
+    "organization": "Google Cloud",
+    "published_at": "2026-12-30T07:52:19.662277+00:00",
+    "summary_tr": "Google Cloud tarafından sunulan bu çevrimiçi kurs, yapay zeka ajanları, çoklu ajan sistemleri ve Google Cloud teknolojileri ile uygulama geliştirme konularında temel beceriler kazandırmayı amaçlamaktadır.",
+    "thumb": "images/t/cba8d24e01c9.jpg",
+    "title_tr": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu"
+  },
+  {
     "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd0KWPvkyLr8MkUk6JUfUa8ZXwJ4RdXyzPxVa2ZKOtJwaJ4aQ/viewform",
     "category": "egitim",
     "country_tr": "Polonya",

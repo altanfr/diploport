@@ -739,7 +739,11 @@
     "hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
     "unhcr.wd3.myworkdayjobs.com/External/job/Copenhagen-HQ-Denmark/Digital-Marketing-Intern_JR2668946-1",
     "dhmi.gov.tr/Sayfalar/DuyuruDetay.aspx?q=264",
-    "canada.ca/en/immigration-refugees-citizenship/campaigns/high-skilled-workers.html"
+    "canada.ca/en/immigration-refugees-citizenship/campaigns/high-skilled-workers.html",
+    "ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+    "kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+    "erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rlnfcjlbpt0&jnum=80031&orgId=146&returnToSearch=true",
+    "kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a"
   ],
   "outbox": [
     {
@@ -1241,6 +1245,16 @@
       "source": "Erasmusgram",
       "title": "Polonya'da 7 Günlük Erasmus+ Gençlik Değişimi",
       "ts": "2026-12-29T18:47:50.001555+00:00"
+    },
+    {
+      "apply_url": "https://www.skills.google/paths/3273",
+      "attempts": 0,
+      "caption": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu\n\nGoogle Cloud tarafından sunulan bu çevrimiçi kurs, yapay zeka ajanları, çoklu ajan sistemleri ve Google Cloud teknolojileri ile uygulama geliştirme konularında temel beceriler kazandırmayı amaçlamaktadır.\n\n- Yaklaşık 8 saatlik eğitim süresi\n- Başlangıç seviyesine uygun içerik\n- Tamamlandığında dijital yetkinlik rozeti\n\nBaşvuru: https://www.skills.google/paths/3273\nTüm fırsatlar: https://diploport.dev/#cba8d24e01c9\n\n#diploport #fırsat #türkgençler #erasmusplus #gençlikprogramı #eğitim",
+      "id": "cba8d24e01c9",
+      "photo_query": "logo: Google Cloud (Vikipedi (tr) sayfa logosu)",
+      "source": "Opportunities Circle",
+      "title": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
+      "ts": "2026-12-30T07:52:19.698192+00:00"
     }
   ],
   "pending": {
@@ -1479,6 +1493,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
+    },
+    "49fe4f86b2ea": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+      "category": "egitim",
+      "country_tr": "İsviçre",
+      "deadline": "2027-02-28",
+      "eligibility_evidence": "This summer program in Europe brings together motivated students from around the world to explore international issues, engage with UN experts and experience the organization’s work environment.",
+      "fee_required": false,
+      "funding_tr": "Katılım ücretsizdir, ancak konaklama ve ulaşım masrafları katılımcıya aittir.",
+      "highlights_tr": [
+        "22-32 yaş arası lisansüstü öğrencilere açık",
+        "İki haftalık yoğun yaz semineri",
+        "İleri düzey İngilizce yeterliliği şart"
+      ],
+      "id": "49fe4f86b2ea",
+      "is_opportunity": true,
+      "message_id": 431,
+      "organization": "United Nations",
+      "organization_domain": "ungeneva.org",
+      "queued_at": "2026-12-30T07:51:42.040102+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/un-geneva-graduate-study-programme/",
+      "summary_tr": "Birleşmiş Milletler Cenevre Ofisi tarafından düzenlenen, lisansüstü öğrencilere yönelik iki haftalık yoğun bir yaz seminer programıdır.",
+      "title_tr": "UN Geneva Graduate Study Programme 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "scene"
     },
     "5b33764b422c": {
       "apply_link_id": 1,
@@ -2060,60 +2102,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfaClK_8YigeJD-a2jBi73QF7ZnSj_Mwj0DFlfswzLZjsbzPA/viewform?usp=send_form",
-      "category": "egitim",
-      "country_tr": "İtalya",
-      "deadline": "",
-      "eligibility_evidence": "Avrupa Birliği tarafından desteklenen KA152 gençlik değişimi programı kapsamında Türkiye’den de katılımcı yer alacak.",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat desteği karşılanır",
-      "highlights_tr": [
-        "18-30 yaş arası gençler katılabilir",
-        "Konaklama ve yemek masrafları karşılanıyor",
-        "Türkiye'den 7 kişilik kontenjan bulunuyor"
-      ],
-      "id": "1ef6bfb4d83d",
-      "is_opportunity": true,
-      "organization": "European Youth Opportunities Community",
-      "organization_domain": "",
-      "queued_at": "2026-12-16T06:32:24.508852+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/italya-cosenza-7-gun-erasmus-projesi/",
-      "summary_tr": "İtalya'nın Cosenza bölgesinde 11-18 Ocak 2027 tarihleri arasında gerçekleşecek, dijital dönüşüm ve sürdürülebilirlik odaklı 7 günlük Erasmus+ gençlik değişimi projesi.",
-      "title_tr": "İtalya'da Erasmus+ Gençlik Değişimi: Byte the Paper",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli bilişim personeli pozisyonu"
-      ],
-      "icon": "landmark",
-      "id": "d84402dff2f3",
-      "is_opportunity": true,
-      "organization": "ADALET BAKANLIĞI",
-      "organization_domain": "adalet.gov.tr",
-      "queued_at": "2026-12-16T06:32:47.304167+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-      "summary_tr": "Adalet Bakanlığı bünyesinde görevlendirilmek üzere 22 sözleşmeli bilişim personeli alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Adalet Bakanlığı 22 Sözleşmeli Bilişim Personeli Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://www.jeffersonscholars.org/fellowships/national/apply",
       "category": "burs",
@@ -2488,33 +2476,6 @@
       "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
       "summary_tr": "Orman Genel Müdürlüğü bünyesinde görevlendirilmek üzere 76 adet sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
       "title_tr": "Orman Genel Müdürlüğü Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.skills.google/paths/3273",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "",
-      "eligibility_evidence": "Applicants from all countries can access online learning opportunities.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz eğitim",
-      "highlights_tr": [
-        "Yaklaşık 8 saatlik eğitim süresi",
-        "Başlangıç seviyesine uygun içerik",
-        "Tamamlandığında dijital yetkinlik rozeti"
-      ],
-      "id": "cba8d24e01c9",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "Google Cloud",
-      "organization_domain": "cloud.google.com",
-      "queued_at": "2026-12-17T12:54:23.933143+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/agentic-ai-on-google-cloud-free-course/",
-      "summary_tr": "Google Cloud tarafından sunulan bu çevrimiçi kurs, yapay zeka ajanları, çoklu ajan sistemleri ve Google Cloud teknolojileri ile uygulama geliştirme konularında temel beceriler kazandırmayı amaçlamaktadır.",
-      "title_tr": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -5474,6 +5435,87 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "B Grubu memur ve sözleşmeli personel",
+        "Kariyer Kapısı üzerinden başvuru"
+      ],
+      "icon": "landmark",
+      "id": "28d54f7fed2a",
+      "is_opportunity": true,
+      "organization": "TİCARET BAKANLIĞI",
+      "organization_domain": "ticaret.gov.tr",
+      "queued_at": "2026-12-30T07:52:03.165508+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+      "summary_tr": "Ticaret Bakanlığı bünyesinde B Grubu memur ve sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Ticaret Bakanlığı Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rlnfcjlbpt0&jnum=80031&orgId=146&returnToSearch=true",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-05",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "Ankara'da tam zamanlı çalışma",
+        "En az 2 yıl üniversite eğitimi",
+        "İleri düzey İngilizce ve Türkçe"
+      ],
+      "id": "7b0792867f7b",
+      "is_opportunity": true,
+      "organization": "ABD Ankara Büyükelçiliği",
+      "organization_domain": "tr.usembassy.gov",
+      "queued_at": "2026-12-30T07:52:09.370019+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/abd-ankara-buyukelciligi-idari-asistan-alimi-yapacak/",
+      "summary_tr": "ABD Ankara Büyükelçiliği, Yönetim Bölümü'nde tam zamanlı çalışacak bir idari asistan arıyor. Başvurular 5 Ocak 2027 tarihine kadar ERA sistemi üzerinden yapılabilir.",
+      "title_tr": "ABD Ankara Büyükelçiliği İdari Asistan Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "2cb9102b1e4f",
+      "is_opportunity": true,
+      "organization": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "ozal.edu.tr",
+      "queued_at": "2026-12-30T07:52:17.794162+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
+      "summary_tr": "Malatya Turgut Özal Üniversitesi Rektörlüğü tarafından yayımlanan sözleşmeli personel alım ilanıdır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Malatya Turgut Özal Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6323,6 +6365,12 @@
       "title": "İstanbul İşletme Enstitüsü Ücretsiz Online Almanca Kursu (A1-A2)",
       "ts": "2026-12-26T05:43:25.873220+00:00"
     },
+    "1e5b852c1aa5": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Baykar 2027 Yaz Dönemi Staj Başvuruları Başladı",
+      "ts": "2026-12-30T07:51:48.434110+00:00"
+    },
     "1e5ec320b681": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -6372,10 +6420,10 @@
       "ts": "2026-12-28T00:58:32.712875+00:00"
     },
     "1ef6bfb4d83d": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "İtalya'da Erasmus+ Gençlik Değişimi: Byte the Paper",
-      "ts": "2026-12-16T06:32:24.508874+00:00"
+      "ts": "2026-12-30T07:51:17.241384+00:00"
     },
     "1f41993dc1b8": {
       "reason": "",
@@ -6623,6 +6671,12 @@
       "title": "Oak Foundation Programme Officer Job 2026: Earn Approximately $130,000 to Advance the Prevention of Sexual Violence Agai",
       "ts": "2026-11-15T22:46:22.356168+00:00"
     },
+    "28d54f7fed2a": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ticaret Bakanlığı Personel Alımı",
+      "ts": "2026-12-30T07:52:03.165529+00:00"
+    },
     "28e95850d472": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -6730,6 +6784,12 @@
       "status": "published",
       "title": "Aydın Adnan Menderes Üniversitesi Eski Hükümlü Tarım İşçisi Alımı",
       "ts": "2026-11-15T17:44:09.227528+00:00"
+    },
+    "2cb9102b1e4f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Malatya Turgut Özal Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2026-12-30T07:52:17.794180+00:00"
     },
     "2cc5823a258e": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -7612,6 +7672,12 @@
       "status": "expired",
       "title": "Hakimler ve Savcılar Kurulu Başkanlığı 8 Personel Alımı",
       "ts": "2026-12-14T00:49:41.944859+00:00"
+    },
+    "49fe4f86b2ea": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "UN Geneva Graduate Study Programme 2027",
+      "ts": "2026-12-30T07:51:42.040123+00:00"
     },
     "4a003a589fd4": {
       "reason": "bekleme süresi doldu",
@@ -8926,6 +8992,12 @@
       "status": "rejected",
       "title": "İspanya , Tortosa : 7 Gün Erasmus+ Projesi",
       "ts": "2026-11-06T21:29:44.389637+00:00"
+    },
+    "7b0792867f7b": {
+      "reason": "",
+      "status": "queued",
+      "title": "ABD Ankara Büyükelçiliği İdari Asistan Alımı",
+      "ts": "2026-12-30T07:52:09.370037+00:00"
     },
     "7b0dfd565ce4": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11460,10 +11532,10 @@
       "ts": "2026-12-08T13:09:27.441112+00:00"
     },
     "d84402dff2f3": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Adalet Bakanlığı 22 Sözleşmeli Bilişim Personeli Alımı",
-      "ts": "2026-12-16T06:32:47.304188+00:00"
+      "ts": "2026-12-30T07:51:17.241407+00:00"
     },
     "d856a0655f93": {
       "reason": "Türkiye'ye kapalı: Citizens or individuals holding refugee status in a Commonwealth country may apply.",
@@ -11728,6 +11800,12 @@
       "status": "queued",
       "title": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
       "ts": "2026-12-17T22:46:43.634580+00:00"
+    },
+    "e07cb42ced8a": {
+      "reason": "Türkiye'ye kapalı: Importantly, the fellowship is exclusively designed for current residents of California, United States.",
+      "status": "rejected",
+      "title": "2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested i",
+      "ts": "2026-12-30T07:51:35.645599+00:00"
     },
     "e0c0e60e7ff2": {
       "reason": "bekleme süresi doldu",
@@ -12548,10 +12626,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "norm holding digiconnect online gelişim programı 2027 kış",
-    "microsoft datacenter academy ile ücretsiz bt eğitimi",
-    "goldman sachs 10000 kadın online programı 2027",
-    "çekya'da etik i letişim eğitim kursu",
     "otogaz satış yöneticisi ege bölge",
     "vital strategies bölge direktörleri ve küresel program direktörü i ş i lanları",
     "norveç'te erasmus kapsayıcı gönüllülük eğitim kursu",
@@ -12947,6 +13021,10 @@
     "heilongjiang university csc bursu 2027",
     "unhcr danimarka'da dijital pazarlama stajı",
     "dhmi 30 asistan ve stajyer hava trafik kontrolörü alımı",
-    "kanada sağlık ve sosyal hizmet çalışanları göçmenlik programı"
+    "kanada sağlık ve sosyal hizmet çalışanları göçmenlik programı",
+    "un geneva graduate study programme 2027",
+    "ticaret bakanlığı personel alımı",
+    "abd ankara büyükelçiliği i dari asistan alımı",
+    "malatya turgut özal üniversitesi sözleşmeli personel alımı"
   ]
 }
