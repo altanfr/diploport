@@ -747,7 +747,15 @@
     "kuas.ac.jp/en/admission/scholarship",
     "docs.google.com/forms/d/e/1FAIpQLSfrTBGe6tW2JZs7D2zQlTc1nfNWg3THUNllV3cnrFBY4FA7Qw/viewform?usp=send_form",
     "youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2",
-    "undesa.it/index.php/fellowships-programme/callforapplications"
+    "undesa.it/index.php/fellowships-programme/callforapplications",
+    "ee-eu.kobotoolbox.org/x/XlfJMbsE",
+    "each.ut.ee/EACH/admission-requirements",
+    "fco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-9/wid-1/candidate/so/pm/4/pl/1/opp/28068-Head-of-Human-Resources-for-the-T%C3%BCrkiye-Network-TUR26-027124/en-GB",
+    "kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+    "kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+    "jobs.unicef.org/jobs/search?page=3&query=vietnam",
+    "kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+    "kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023"
   ],
   "outbox": [
     {
@@ -1300,34 +1308,6 @@
       "unclear_reason_tr": "Metin, Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi vermemekte ve başvuru sahiplerinin özel milliyet şartlarını karşılaması gerektiğini belirtmektedir.",
       "visual_kind": "institution"
     },
-    "0a871ccb21d2": {
-      "apply_link_id": 1,
-      "apply_url": "https://tuketici.ticaret.gov.tr/haberler/30uncu-kez-verilecek-olan-tuketici-odulleri-sahiplerini-ariyor",
-      "category": "yarisma",
-      "country_tr": "Türkiye",
-      "deadline": "2027-04-09",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ödül verilecektir",
-      "highlights_tr": [
-        "Altı farklı kategoride ödül",
-        "2026 yılı faaliyetleri değerlendirilecek",
-        "T.C. Ticaret Bakanlığı tarafından düzenleniyor"
-      ],
-      "id": "0a871ccb21d2",
-      "is_opportunity": true,
-      "message_id": 359,
-      "organization": "T.C. Ticaret Bakanlığı",
-      "organization_domain": "ticaret.gov.tr",
-      "queued_at": "2026-12-23T17:15:01.913822+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/ticaret-bakanligi-30-tuketici-odulleri-basvurulari-acildi/",
-      "summary_tr": "T.C. Ticaret Bakanlığı tarafından tüketici bilincini geliştirmek ve tüketici haklarını teşvik etmek amacıyla 2026 yılı faaliyetleri baz alınarak altı farklı dalda ödül verilecektir.",
-      "title_tr": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "visual_kind": "institution"
-    },
     "17c2a1a265c4": {
       "apply_link_id": 1,
       "apply_url": "https://www.reddit.com/submit?url=https%3A%2F%2Fopportunitiesforyouth.org%2F2026%2F12%2F28%2Foecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government%2F&title=OECD+Internship+Programme+2027-28+in+France%3A+Paid+Internship+Opportunities+in+Anti-Corruption%2C+Public+Integrity+and+Open+Government",
@@ -1621,6 +1601,35 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
+    "74b1e52aab29": {
+      "apply_link_id": 14,
+      "apply_url": "https://jobs.unicef.org/jobs/search?page=3&query=vietnam",
+      "category": "is",
+      "country_tr": "Vietnam",
+      "deadline": "2027-01-11",
+      "eligibility_evidence": "Several positions are explicitly advertised for Vietnamese nationals only, while other listings do not state a nationality restriction in the search-result summaries.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Vietnam'da çeşitli profesyonel pozisyonlar",
+        "Çoğunluğu sabit süreli sözleşmeli işler",
+        "Başvurular UNICEF kariyer portalı üzerinden"
+      ],
+      "id": "74b1e52aab29",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 438,
+      "organization": "UNICEF",
+      "organization_domain": "unicef.org",
+      "queued_at": "2026-12-30T22:03:26.464308+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/30/unicef-jobs-in-vietnam-2027-12-career-opportunities-in-education-child-protection-health-technology-and-development/",
+      "summary_tr": "UNICEF, Vietnam'ın Hanoi şehrinde eğitim, çocuk koruma, sağlık ve sosyal politika gibi alanlarda 12 farklı profesyonel iş ve danışmanlık pozisyonu için başvuru kabul etmektedir.",
+      "title_tr": "UNICEF Vietnam İş ve Danışmanlık Fırsatları",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "İlanların bazılarının sadece Vietnam vatandaşlarına açık olduğu belirtilmiş, diğerleri için ise milliyet kısıtlaması olup olmadığı net değildir.",
+      "visual_kind": "institution"
+    },
     "84bd72314d38": {
       "apply_link_id": 2,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
@@ -1893,6 +1902,35 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectTimeout); tarayıcıda kontrol et.",
       "visual_kind": "scene"
+    },
+    "fc149863f0c0": {
+      "apply_link_id": 1,
+      "apply_url": "https://ee-eu.kobotoolbox.org/x/XlfJMbsE",
+      "category": "gonulluluk",
+      "country_tr": "Online",
+      "deadline": "2027-01-05",
+      "eligibility_evidence": "The programme is open to young people based in the countries listed in the announcement, as well as individuals involved in global and regional youth movements.",
+      "fee_required": false,
+      "funding_tr": "Aylık 150 Euro burs",
+      "highlights_tr": [
+        "15-29 yaş arası gençler başvurabilir",
+        "Aylık 150 Euro burs desteği",
+        "12 ay süreli online program"
+      ],
+      "id": "fc149863f0c0",
+      "image_queries": [],
+      "is_opportunity": true,
+      "message_id": 437,
+      "organization": "UNFPA",
+      "organization_domain": "unfpa.org",
+      "queued_at": "2026-12-30T22:01:02.683434+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/30/empowered-youth-advisory-group-2027-apply-for-a-e150-monthly-stipend-to-shape-global-comprehensive-sexuality-education/",
+      "summary_tr": "UNFPA ve CHOICE for Youth tarafından düzenlenen, 15-29 yaş arası gençlerin kapsamlı cinsellik eğitimi kaynaklarını geliştirmelerine katkı sağlayacak 12 aylık online danışma grubu programı.",
+      "title_tr": "EmpowerED Gençlik Danışma Grubu 2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Türkiye'nin belirtilen ülkeler listesinde olup olmadığı veya küresel gençlik hareketi kapsamına girip girmediği net değildir.",
+      "visual_kind": "institution"
     },
     "fd57441022ea": {
       "apply_link_id": 1,
@@ -2171,90 +2209,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.jeffersonscholars.org/fellowships/national/apply",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-02-01",
-      "eligibility_evidence": "Applicants from outside the U.S. can also apply for Jefferson Scholars Foundation National Fellowship.",
-      "fee_required": false,
-      "funding_tr": "30.000$ burs ve 5.000$ araştırma desteği",
-      "highlights_tr": [
-        "Doktora adaylarına yöneliktir",
-        "30.000$ yıllık burs desteği",
-        "Akademik mentorluk ve ağ kurma imkanı"
-      ],
-      "id": "afa83233fb06",
-      "image_queries": [
-        "University of Virginia campus",
-        "USA university library",
-        "researcher working in library"
-      ],
-      "is_opportunity": true,
-      "organization": "Jefferson Scholars Foundation",
-      "organization_domain": "jeffersonscholars.org",
-      "queued_at": "2026-12-16T17:56:32.194952+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/jefferson-scholars-foundation-national-fellowship/",
-      "summary_tr": "Jefferson Scholars Foundation, ABD'de doktora tezlerini tamamlayan araştırmacılara yönelik 30.000$ değerinde burs ve akademik gelişim desteği sunan bir programdır.",
-      "title_tr": "Jefferson Scholars Foundation Ulusal Araştırma Bursu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel alımı"
-      ],
-      "icon": "landmark",
-      "id": "81fe122d0502",
-      "is_opportunity": true,
-      "organization": "KUZEY ANADOLU KALKINMA AJANSI",
-      "organization_domain": "kuzka.gov.tr",
-      "queued_at": "2026-12-16T17:57:00.257607+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
-      "summary_tr": "Kuzey Anadolu Kalkınma Ajansı bünyesinde görevlendirilmek üzere 4 uzman personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
-      "title_tr": "Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
-      "category": "burs",
-      "country_tr": "Finlandiya",
-      "deadline": "2027-01-05",
-      "eligibility_evidence": "Applicants from all countries can apply for master’s admission.",
-      "fee_required": false,
-      "funding_tr": "Tam öğrenim ücreti muafiyeti",
-      "highlights_tr": [
-        "Tam öğrenim ücreti muafiyeti",
-        "2 yıllık yüksek lisans programları",
-        "Tüm ülkelerden başvurulara açık"
-      ],
-      "id": "dee757d468c9",
-      "is_opportunity": true,
-      "organization": "Aalto University",
-      "organization_domain": "aalto.fi",
-      "queued_at": "2026-12-16T17:57:30.618097+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
-      "summary_tr": "Finlandiya'daki Aalto Üniversitesi, sanat, işletme ve teknoloji alanlarında yüksek lisans programları için uluslararası öğrencilere tam öğrenim ücreti muafiyeti sağlayan burs imkanı sunmaktadır.",
-      "title_tr": "Aalto University Excellence Yüksek Lisans Bursu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/",
@@ -3875,33 +3829,6 @@
       "title_tr": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://unidir.org/job/research-assistant-weapons-of-mass-destruction-programme-261210/",
-      "category": "is",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-30",
-      "eligibility_evidence": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting qualified candidates to apply for its Research Assistant (Resident) – Weapons of Mass Destruction Programme position in Geneva, Switzerland.",
-      "fee_required": false,
-      "funding_tr": "IICA-1 maaş sınıflandırması",
-      "highlights_tr": [
-        "Yüksek lisans derecesi zorunludur",
-        "En az 2 yıl profesyonel deneyim gereklidir",
-        "İleri düzeyde İngilizce yeterliliği şarttır"
-      ],
-      "id": "dc71f70399e6",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "United Nations Institute for Disarmament Research (UNIDIR)",
-      "organization_domain": "unidir.org",
-      "queued_at": "2026-12-22T21:58:26.736816+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unidir-research-assistant-job-2027-in-geneva-switzerland-apply-for-a-12-month-full-time-united-nations-opportunity/",
-      "summary_tr": "UNIDIR, Cenevre'de Kitle İmha Silahları Programı bünyesinde 12 aylık tam zamanlı bir araştırma asistanı arıyor. Pozisyon, nükleer silahsızlanma ve risk azaltma konularında araştırma ve idari destek sağlamayı içermektedir.",
-      "title_tr": "UNIDIR Araştırma Asistanı Pozisyonu - Cenevre",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -5614,6 +5541,172 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://each.ut.ee/EACH/admission-requirements/",
+      "category": "burs",
+      "country_tr": "Çok ülkeli",
+      "deadline": "2027-01-05",
+      "eligibility_evidence": "Students from all nationalities can apply, subject to the applicable geographical balance requirements.",
+      "fee_required": false,
+      "funding_tr": "Tam burs (aylık 1400 Euro ödenek, okul ücreti ve sigorta dahil)",
+      "highlights_tr": [
+        "Analitik kimya alanında yüksek lisans",
+        "Estonya, İsveç, Fransa ve Finlandiya'da eğitim",
+        "Aylık 1400 Euro yaşam desteği"
+      ],
+      "id": "0484c47e73b9",
+      "image_queries": [
+        "chemistry laboratory research",
+        "Europe university campus",
+        "students in laboratory"
+      ],
+      "is_opportunity": true,
+      "organization": "University of Tartu",
+      "organization_domain": "ut.ee",
+      "queued_at": "2026-12-30T22:01:09.104421+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/erasmus-mundus-each-scholarship/",
+      "summary_tr": "Estonya, İsveç, Fransa ve Finlandiya'daki üniversitelerde analitik kimya alanında iki yıllık tam burslu ortak yüksek lisans programı.",
+      "title_tr": "Erasmus Mundus EACH Analitik Kimya Yüksek Lisans Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://fco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/user-9/wid-1/candidate/so/pm/4/pl/1/opp/28068-Head-of-Human-Resources-for-the-T%C3%BCrkiye-Network-TUR26-027124/en-GB",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-12",
+      "eligibility_evidence": "Türkiye’de yaşama ve çalışma hakkına sahip olmak,",
+      "fee_required": false,
+      "funding_tr": "Maaşlı pozisyon",
+      "highlights_tr": [
+        "İstanbul lokasyonlu tam zamanlı iş",
+        "İngilizce ve Türkçe C1 yetkinliği şart",
+        "İnsan kaynaklarında en az 7 yıl deneyim"
+      ],
+      "id": "cfa5a8ea052a",
+      "is_opportunity": true,
+      "organization": "Birleşik Krallık Dışişleri, İngiliz Milletler Topluluğu ve Kalkınma Ofisi",
+      "organization_domain": "fco.tal.net",
+      "queued_at": "2026-12-30T22:01:15.481217+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ingiltere-baskonsoloslugu-istanbulda-personel-alimi-yapacak/",
+      "summary_tr": "İngiltere İstanbul Başkonsolosluğu, Türkiye ağındaki diplomatik temsilciliklerin İnsan Kaynakları süreçlerini yönetecek bir yönetici arıyor.",
+      "title_tr": "İngiltere Başkonsolosluğu İnsan Kaynakları Yöneticisi Alımı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı kadrolu pozisyon",
+      "highlights_tr": [
+        "B Grubu memur statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşı olma şartı"
+      ],
+      "icon": "landmark",
+      "id": "bcd73aa57811",
+      "is_opportunity": true,
+      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "egm.gov.tr",
+      "queued_at": "2026-12-30T22:01:30.263774+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde B Grubu memur statüsünde kadrolu elektrik teknisyeni alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilecektir.",
+      "title_tr": "Emniyet Genel Müdürlüğü Kadrolu Elektrik Teknisyeni Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı kadrolu pozisyon",
+      "highlights_tr": [
+        "B Grubu memur statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşları için"
+      ],
+      "icon": "landmark",
+      "id": "2d06e00be9e2",
+      "is_opportunity": true,
+      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "egm.gov.tr",
+      "queued_at": "2026-12-30T22:03:20.011676+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde B Grubu memur statüsünde kadrolu avukat alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
+      "title_tr": "Emniyet Genel Müdürlüğü Kadrolu Avukat Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı kadrolu pozisyon",
+      "highlights_tr": [
+        "B Grubu memur statüsü",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "45a8e2091eae",
+      "is_opportunity": true,
+      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "egm.gov.tr",
+      "queued_at": "2026-12-30T22:03:32.675678+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde B Grubu memur statüsünde kadrolu psikolog alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
+      "title_tr": "Emniyet Genel Müdürlüğü Kadrolu Psikolog Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "B Grubu memur kadrosu",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşı olma şartı"
+      ],
+      "icon": "landmark",
+      "id": "b7a75ed88d05",
+      "is_opportunity": true,
+      "organization": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "egm.gov.tr",
+      "queued_at": "2026-12-30T22:03:46.151806+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+      "summary_tr": "Emniyet Genel Müdürlüğü bünyesinde B Grubu memur statüsünde kadrolu mütercim alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
+      "title_tr": "Emniyet Genel Müdürlüğü Kadrolu Mütercim Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5784,6 +5877,12 @@
       "status": "expired",
       "title": "MIT Climate and Energy Prize 2027",
       "ts": "2026-12-26T18:01:47.934256+00:00"
+    },
+    "0484c47e73b9": {
+      "reason": "",
+      "status": "queued",
+      "title": "Erasmus Mundus EACH Analitik Kimya Yüksek Lisans Bursu 2027",
+      "ts": "2026-12-30T22:01:09.104445+00:00"
     },
     "04a59af8d27c": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -5960,10 +6059,10 @@
       "ts": "2026-12-24T23:26:38.697046+00:00"
     },
     "0a871ccb21d2": {
-      "reason": "Resmî başvuru linki bizden açılamadı (bağlantı hatası: ConnectionError); tarayıcıda kontrol et.",
-      "status": "pending",
-      "title": "Ticaret Bakanlığı 30. Tüketici Ödülleri Başvuruları Açıldı",
-      "ts": "2026-12-23T17:15:01.913841+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Ticaret Bakanlığı 30. Tüketici Ödülleri",
+      "ts": "2026-12-30T22:00:40.538363+00:00"
     },
     "0a8ba774fa41": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -6907,6 +7006,12 @@
       "title": "Polonya’da Kısa Dönem ESC Gönüllülük Projesi Katılımcı Çağrısı",
       "ts": "2026-11-12T11:00:14.268261+00:00"
     },
+    "2d06e00be9e2": {
+      "reason": "",
+      "status": "queued",
+      "title": "Emniyet Genel Müdürlüğü Kadrolu Avukat Alımı",
+      "ts": "2026-12-30T22:03:20.011697+00:00"
+    },
     "2d285a55ea30": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -7435,6 +7540,12 @@
       "title": "Portekiz'de Uzun Dönem ESC Gönüllülük Projesi",
       "ts": "2026-12-23T17:13:10.017809+00:00"
     },
+    "3fe790024cf8": {
+      "reason": "Türkiye'ye kapalı: They should also be comfortable with the independent contractor payment arrangement and the requirement to reside in the",
+      "status": "rejected",
+      "title": "New Futures Fellowship 2027 at Data & Society: $10,000 Stipend for AI Policy Researchers in the United States",
+      "ts": "2026-12-30T22:03:13.695718+00:00"
+    },
     "405630d9298e": {
       "reason": "son başvuru geçti",
       "status": "expired",
@@ -7608,6 +7719,12 @@
       "status": "rejected",
       "title": "Summer Internship 2027: Human Resources",
       "ts": "2026-11-04T15:26:42.088840+00:00"
+    },
+    "45a8e2091eae": {
+      "reason": "",
+      "status": "queued",
+      "title": "Emniyet Genel Müdürlüğü Kadrolu Psikolog Alımı",
+      "ts": "2026-12-30T22:03:32.675698+00:00"
     },
     "45ac66783bc3": {
       "reason": "resmî başvuru linki bulunamadı (seçilen link reddedildi: HTTP 404; sayfada 5 aday link: yenchingglobalsymposium.com, reddit.com)",
@@ -8977,6 +9094,12 @@
       "title": "AB’den Çocukların Çevrim İçi Güvenliği İçin 2,5 Milyon Avroluk Hibe",
       "ts": "2026-12-28T08:04:13.927014+00:00"
     },
+    "74b1e52aab29": {
+      "reason": "İlanların bazılarının sadece Vietnam vatandaşlarına açık olduğu belirtilmiş, diğerleri için ise milliyet kısıtlaması olup olmadığı net değildir.",
+      "status": "pending",
+      "title": "UNICEF Jobs in Vietnam 2027: 12 Career Opportunities in Education, Child Protection, Health, Technology and Development",
+      "ts": "2026-12-30T22:03:26.464325+00:00"
+    },
     "7530d4fd2531": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9205,6 +9328,12 @@
       "title": "IEP Ambassador Program: Barış İnşası ve Toplumsal Etki Eğitimi",
       "ts": "2026-12-17T22:46:14.248982+00:00"
     },
+    "7e63e7f1d9fa": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "EU Pakistan Action Grant 2027: €6 Million Funding for Climate Resilience, Youth Economic Empowerment and Gender Equality",
+      "ts": "2026-12-30T22:03:40.191846+00:00"
+    },
     "7e64af0459a8": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -9326,10 +9455,10 @@
       "ts": "2026-11-11T21:55:25.230143+00:00"
     },
     "81fe122d0502": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı",
-      "ts": "2026-12-16T17:57:00.257626+00:00"
+      "ts": "2026-12-30T22:00:40.537971+00:00"
     },
     "823a0faa972d": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -10568,10 +10697,10 @@
       "ts": "2026-12-29T18:47:30.404832+00:00"
     },
     "afa83233fb06": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Jefferson Scholars Foundation Ulusal Araştırma Bursu 2027",
-      "ts": "2026-12-16T17:56:32.194973+00:00"
+      "ts": "2026-12-30T22:00:40.537945+00:00"
     },
     "afb57596ed2c": {
       "reason": "son başvuru geçti",
@@ -10831,6 +10960,12 @@
       "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
       "ts": "2026-12-03T18:11:25.794404+00:00"
     },
+    "b7a75ed88d05": {
+      "reason": "",
+      "status": "queued",
+      "title": "Emniyet Genel Müdürlüğü Kadrolu Mütercim Alımı",
+      "ts": "2026-12-30T22:03:46.151823+00:00"
+    },
     "b7aa7462e831": {
       "reason": "",
       "status": "queued",
@@ -10956,6 +11091,12 @@
       "status": "rejected",
       "title": "OECD’den Üniversite Öğrencilerine Uluslararası Staj Fırsatı",
       "ts": "2026-12-25T19:47:30.292149+00:00"
+    },
+    "bcd73aa57811": {
+      "reason": "",
+      "status": "queued",
+      "title": "Emniyet Genel Müdürlüğü Kadrolu Elektrik Teknisyeni Alımı",
+      "ts": "2026-12-30T22:01:30.263794+00:00"
     },
     "bdb37cf31331": {
       "reason": "bekleme süresi doldu",
@@ -11455,6 +11596,12 @@
       "title": "New Graduates 2027: Manufacturing Manager | Gebze Plant",
       "ts": "2026-11-05T02:25:12.125346+00:00"
     },
+    "cfa5a8ea052a": {
+      "reason": "",
+      "status": "queued",
+      "title": "İngiltere Başkonsolosluğu İnsan Kaynakları Yöneticisi Alımı",
+      "ts": "2026-12-30T22:01:15.481241+00:00"
+    },
     "d02680d2b854": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -11780,10 +11927,10 @@
       "ts": "2026-12-03T18:09:45.068818+00:00"
     },
     "dc71f70399e6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "UNIDIR Araştırma Asistanı Pozisyonu - Cenevre",
-      "ts": "2026-12-22T21:58:26.736830+00:00"
+      "ts": "2026-12-30T22:00:40.538156+00:00"
     },
     "dc852ae18f0a": {
       "reason": "bekleme süresi doldu",
@@ -11882,10 +12029,10 @@
       "ts": "2026-11-21T09:43:23.397385+00:00"
     },
     "dee757d468c9": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Aalto University Excellence Yüksek Lisans Bursu 2027",
-      "ts": "2026-12-16T17:57:30.618117+00:00"
+      "ts": "2026-12-30T22:00:40.537984+00:00"
     },
     "df49766dec45": {
       "reason": "bekleme süresi doldu",
@@ -12661,6 +12808,12 @@
       "title": "LearnecoHub Genç Elçiler Programı",
       "ts": "2026-12-23T17:14:46.215442+00:00"
     },
+    "fc149863f0c0": {
+      "reason": "Türkiye'nin belirtilen ülkeler listesinde olup olmadığı veya küresel gençlik hareketi kapsamına girip girmediği net değildir.",
+      "status": "pending",
+      "title": "EmpowerED Youth Advisory Group 2027: Apply for a €150 Monthly Stipend to Shape Global Comprehensive Sexuality Education",
+      "ts": "2026-12-30T22:01:02.683451+00:00"
+    },
     "fc429d15ac4b": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 3 aday link: opcircleacademy.com, nextgenyouthcamp.com, bit.ly)",
       "status": "rejected",
@@ -12778,14 +12931,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "yale bernstein i nsan hakları araştırma bursu 2027",
-    "culturecivic sanatsal üretim fonu 5 çağrı",
-    "mersin üniversitesi rektörlüğü bilişim personel alımı",
-    "veri görselleştirme ve hikaye anlatıcılığı atölyesi",
-    "otogaz satış yöneticisi marmara bölge",
-    "türkiye su enstitüsü başkanlığı bilgisayar mühendisi alımı",
-    "university of waikato vice chancellor's international excellence scholarship",
-    "sanipak kampüs elçisi programı",
     "university of york natwest yaşam bilimleri hızlandırma programı",
     "who academy ücretsiz online sağlık kursları",
     "sipri direktörlük ofisi staj programı 2027",
@@ -13177,6 +13322,14 @@
     "kyoto university of advanced science 2027 bursu",
     "ahali gençlik derneği retorik ve drama temelli liderlik eğitimi",
     "kkb gençi z 2027 yaz staj programı",
-    "united nations i talyan burs programı 2026 2027"
+    "united nations i talyan burs programı 2026 2027",
+    "empowered gençlik danışma grubu 2027",
+    "erasmus mundus each analitik kimya yüksek lisans bursu 2027",
+    "i ngiltere başkonsolosluğu i nsan kaynakları yöneticisi alımı",
+    "emniyet genel müdürlüğü kadrolu elektrik teknisyeni alımı",
+    "emniyet genel müdürlüğü kadrolu avukat alımı",
+    "unicef vietnam i ş ve danışmanlık fırsatları",
+    "emniyet genel müdürlüğü kadrolu psikolog alımı",
+    "emniyet genel müdürlüğü kadrolu mütercim alımı"
   ]
 }
