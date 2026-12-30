@@ -743,7 +743,11 @@
     "ungeneva.org/en/engage/students-graduates/graduate-study-programme",
     "kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
     "erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rlnfcjlbpt0&jnum=80031&orgId=146&returnToSearch=true",
-    "kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a"
+    "kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
+    "kuas.ac.jp/en/admission/scholarship",
+    "docs.google.com/forms/d/e/1FAIpQLSfrTBGe6tW2JZs7D2zQlTc1nfNWg3THUNllV3cnrFBY4FA7Qw/viewform?usp=send_form",
+    "youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2",
+    "undesa.it/index.php/fellowships-programme/callforapplications"
   ],
   "outbox": [
     {
@@ -1255,6 +1259,16 @@
       "source": "Opportunities Circle",
       "title": "Google Cloud Agentic AI Ücretsiz Çevrimiçi Kursu",
       "ts": "2026-12-30T07:52:19.698192+00:00"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
+      "attempts": 0,
+      "caption": "Boehringer Ingelheim Medical Affairs Stajyeri\n\nBoehringer Ingelheim, Tıp, Eczacılık veya ilgili bölümlerde okuyan, haftada en az 3 gün çalışabilecek stajyer arıyor.\n\n- Tıp, Eczacılık veya ilgili bölümler\n- Haftada en az 3 gün çalışma\n- En az 6 ay süreli staj\n\nBaşvuru: https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/\nTüm fırsatlar: https://diploport.dev/#0051b2ecc179\n\n#diploport #fırsat #türkgençler #staj #yurtdışıstaj #stajilanları",
+      "id": "0051b2ecc179",
+      "photo_query": "logo: www.boehringer-ingelheim.com (web sitesi ikonu (www.boehringer-ingelheim.com))",
+      "source": "Youthall",
+      "title": "Boehringer Ingelheim Medical Affairs Stajyeri",
+      "ts": "2026-12-30T16:04:06.056507+00:00"
     }
   ],
   "pending": {
@@ -1403,6 +1417,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "scene"
+    },
+    "35258b26b133": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.kuas.ac.jp/en/admission/scholarship/",
+      "category": "burs",
+      "country_tr": "Japonya",
+      "deadline": "2027-01-22",
+      "eligibility_evidence": "Kyoto University of Advanced Science (KUAS) offers several scholarships to outstanding international students who want to pursue higher education in Japan.",
+      "fee_required": false,
+      "funding_tr": "Tam burs, okul ücreti muafiyeti ve yıllık yaşam masrafı desteği",
+      "highlights_tr": [
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "Mühendislik, İşletme ve Biyolojik Çevre Bilimleri",
+        "Yıllık 1.200.000 JPY'ye varan yaşam masrafı desteği"
+      ],
+      "id": "35258b26b133",
+      "is_opportunity": true,
+      "message_id": 434,
+      "organization": "Kyoto University of Advanced Science",
+      "organization_domain": "kuas.ac.jp",
+      "queued_at": "2026-12-30T16:00:43.597639+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/kyoto-university-of-advanced-science-scholarship/",
+      "summary_tr": "Kyoto University of Advanced Science (KUAS), lisans ve lisansüstü düzeyde mühendislik, biyolojik çevre bilimleri ve işletme alanlarında uluslararası öğrencilere tam burslu eğitim imkanı sunmaktadır.",
+      "title_tr": "Kyoto University of Advanced Science 2027 Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "3836a3ff6af1": {
       "apply_link_id": 1,
@@ -1794,6 +1836,34 @@
       "title_tr": "Heilongjiang University CSC Bursu 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "e1931a1769e2": {
+      "apply_link_id": 3,
+      "apply_url": "https://www.undesa.it/index.php/fellowships-programme/callforapplications/",
+      "category": "staj",
+      "country_tr": "İtalya ve gelişmekte olan ülkeler",
+      "deadline": "2027-01-07",
+      "eligibility_evidence": "Applicants must be nationals of one of the eligible developing countries specified in the relevant Terms of Reference.",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "1998 ve sonrası doğumlu olma şartı",
+        "İleri seviye üniversite derecesi gereklidir",
+        "İngilizce dil yeterliliği zorunludur"
+      ],
+      "id": "e1931a1769e2",
+      "is_opportunity": true,
+      "message_id": 435,
+      "organization": "United Nations Department of Economic and Social Affairs",
+      "organization_domain": "undesa.it",
+      "queued_at": "2026-12-30T16:02:16.478223+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/",
+      "summary_tr": "Birleşmiş Milletler bünyesinde, İtalya'daki bir oryantasyon eğitimi ve gelişmekte olan ülkelerdeki BM ofislerinde yaklaşık bir yıllık profesyonel iş deneyimini kapsayan burs programı.",
+      "title_tr": "United Nations İtalyan Burs Programı 2026-2027",
+      "turkey_eligible": "unclear",
+      "unclear_reason_tr": "Türkiye'nin gelişmekte olan ülkeler listesinde yer alıp almadığı metinde belirtilmemiştir, resmi başvuru kılavuzunun kontrol edilmesi gerekmektedir.",
       "visual_kind": "institution"
     },
     "f59b66868985": {
@@ -2239,31 +2309,6 @@
       "source_url": "https://ab-ilan.com/fransa-buyukelciligi-vize-gorevlisi-is-ilani/",
       "summary_tr": "Fransa'nın Ankara Büyükelçiliği, vize servisinde 5 ay süreyle görev yapacak sözleşmeli vize görevlisi alımı yapacağını duyurdu.",
       "title_tr": "Fransa Ankara Büyükelçiliği Vize Görevlisi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Tıp, Eczacılık veya ilgili bölümler",
-        "Haftada en az 3 gün çalışma",
-        "En az 6 ay süreli staj"
-      ],
-      "id": "0051b2ecc179",
-      "is_opportunity": true,
-      "organization": "Boehringer Ingelheim",
-      "organization_domain": "boehringer-ingelheim.com",
-      "queued_at": "2026-12-17T00:00:01.227054+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
-      "summary_tr": "Boehringer Ingelheim, Tıp, Eczacılık veya ilgili bölümlerde okuyan, haftada en az 3 gün çalışabilecek stajyer arıyor.",
-      "title_tr": "Boehringer Ingelheim Medical Affairs Stajyeri",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
@@ -5516,6 +5561,59 @@
       "title_tr": "Malatya Turgut Özal Üniversitesi Sözleşmeli Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfrTBGe6tW2JZs7D2zQlTc1nfNWg3THUNllV3cnrFBY4FA7Qw/viewform?usp=send_form",
+      "category": "egitim",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-01",
+      "eligibility_evidence": "Avrupa Birliği’nin Avrupa Dayanışma Programı (European Solidarity Corps – ESC) kapsamında finanse edilen ve Türkiye Ulusal Ajansı tarafından desteklenen proje",
+      "fee_required": false,
+      "funding_tr": "Ücretsiz",
+      "highlights_tr": [
+        "2 Ocak 2027 tarihinde gerçekleşecek",
+        "Liderlik ve etkili iletişim odaklı",
+        "Çemberlitaş Gençlik Merkezi'nde"
+      ],
+      "id": "6835dd701a3b",
+      "is_opportunity": true,
+      "organization": "Ahali Gençlik Derneği",
+      "organization_domain": "",
+      "queued_at": "2026-12-30T16:00:50.258443+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/ahali-genclik-derneginden-retorik-ve-drama-temelli-liderlik-egitimi/",
+      "summary_tr": "Ahali Gençlik Derneği tarafından düzenlenen, retorik ve drama temelli liderlik eğitimi 2 Ocak 2027 tarihinde Çemberlitaş Gençlik Merkezi'nde gerçekleştirilecektir.",
+      "title_tr": "Ahali Gençlik Derneği Retorik ve Drama Temelli Liderlik Eğitimi",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücret, yemek ve ulaşım desteği sağlanmaktadır",
+      "highlights_tr": [
+        "Üniversite 3., 4. sınıf veya yüksek lisans öğrencileri",
+        "40 iş günü süreli yaz stajı",
+        "Ücret, yemek ve ulaşım desteği"
+      ],
+      "id": "f372fdab45a4",
+      "is_opportunity": true,
+      "organization": "KKB",
+      "organization_domain": "kkb.com.tr",
+      "queued_at": "2026-12-30T16:00:56.565381+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2/",
+      "summary_tr": "KKB'nin üniversite 3. ve 4. sınıf veya yüksek lisans öğrencilerine yönelik düzenlediği, 40 iş günü süren proje ve deneyim odaklı yaz stajı programıdır.",
+      "title_tr": "KKB GENÇİZ 2027 Yaz Staj Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6263,6 +6361,12 @@
       "title": "MMO Akademi 2027 Gelişim Programı",
       "ts": "2026-12-09T00:40:40.821932+00:00"
     },
+    "1a04159b816d": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Singapur’da Tam Burslu 2027 NUS Araştırma Stajı Fırsatı",
+      "ts": "2026-12-30T16:04:02.127698+00:00"
+    },
     "1a09fc4eeebd": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -6689,6 +6793,12 @@
       "title": "Erasmus Mundus EMLE 2027-2028 Yüksek Lisans Bursu Başvuruları Devam Ediyor",
       "ts": "2026-11-29T19:16:14.126946+00:00"
     },
+    "290c38d1857b": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "African Skills Hubs Competition 2027: ILO, UNIDO and Humana People to People Launch Pan-African Initiative Offering Up t",
+      "ts": "2026-12-30T16:00:36.053966+00:00"
+    },
     "297eba98c514": {
       "reason": "",
       "status": "queued",
@@ -7036,6 +7146,12 @@
       "status": "expired",
       "title": "IT Infrastructure Stajı",
       "ts": "2026-12-02T16:05:07.428404+00:00"
+    },
+    "35258b26b133": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Kyoto University of Advanced Science Scholarship 2027 in Japan",
+      "ts": "2026-12-30T16:00:43.597660+00:00"
     },
     "354cd17f23c1": {
       "reason": "Türkiye'ye kapalı: The stated eligibility requirement is US citizenship and possession of a US passport.",
@@ -8555,6 +8671,12 @@
       "title": "CultureCIVIC Sanatsal Üretim Fonu 5. Çağrı",
       "ts": "2026-12-10T04:04:45.998304+00:00"
     },
+    "6747296d288b": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "OECD Internship 2027 in Paris, France (1000 Euros/Month)",
+      "ts": "2026-12-30T16:00:27.640492+00:00"
+    },
     "674b9d62e9e7": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
       "status": "rejected",
@@ -8566,6 +8688,12 @@
       "status": "published",
       "title": "Pioneers In Progress Uzun Dönem Pazarlama Stajı",
       "ts": "2026-11-13T07:53:53.694354+00:00"
+    },
+    "6835dd701a3b": {
+      "reason": "",
+      "status": "queued",
+      "title": "Ahali Gençlik Derneği Retorik ve Drama Temelli Liderlik Eğitimi",
+      "ts": "2026-12-30T16:00:50.258462+00:00"
     },
     "68437356e2a5": {
       "reason": "bekleme süresi doldu",
@@ -8764,6 +8892,12 @@
       "status": "expired",
       "title": "Alman Federal Meclisi 2028 Uluslararası Parlamento Bursu Bilgilendirme",
       "ts": "2026-12-03T18:09:45.068666+00:00"
+    },
+    "70af5f6a6318": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "Almanya’da 12 Aylık ESC Gönüllülük Projesi",
+      "ts": "2026-12-30T16:02:07.606837+00:00"
     },
     "70b7f8ce68b0": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -11831,6 +11965,12 @@
       "title": "IDEP / ECA Integrated Development Planning Training Programme 2027: Funded Online Course for African Development Profess",
       "ts": "2026-12-30T00:30:30.420653+00:00"
     },
+    "e1931a1769e2": {
+      "reason": "Türkiye'nin gelişmekte olan ülkeler listesinde yer alıp almadığı metinde belirtilmemiştir, resmi başvuru kılavuzunun kontrol edilmesi gerekmektedir.",
+      "status": "pending",
+      "title": "United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions with Opportuniti",
+      "ts": "2026-12-30T16:02:16.478245+00:00"
+    },
     "e1f53463e67d": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -12065,6 +12205,12 @@
       "title": "Savunma Sanayii Başkanlığı Sözleşmeli Personel Alımı",
       "ts": "2026-11-11T21:55:12.448327+00:00"
     },
+    "ea4bb0b9ec34": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "University of St Andrews Global Fellowship 2027, UK (Fully Funded)",
+      "ts": "2026-12-30T16:01:04.325161+00:00"
+    },
     "ea54163bfa67": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -12292,6 +12438,12 @@
       "status": "queued",
       "title": "University of Rochester Yaz Araştırma Programı 2027",
       "ts": "2026-12-17T18:23:26.648388+00:00"
+    },
+    "f372fdab45a4": {
+      "reason": "",
+      "status": "queued",
+      "title": "KKB GENÇİZ 2027 Yaz Staj Programı",
+      "ts": "2026-12-30T16:00:56.565403+00:00"
     },
     "f3d92c9db02f": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -12626,10 +12778,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "otogaz satış yöneticisi ege bölge",
-    "vital strategies bölge direktörleri ve küresel program direktörü i ş i lanları",
-    "norveç'te erasmus kapsayıcı gönüllülük eğitim kursu",
-    "ida b wells society 2027 araştırmacı gazetecilik bursu",
     "yale bernstein i nsan hakları araştırma bursu 2027",
     "culturecivic sanatsal üretim fonu 5 çağrı",
     "mersin üniversitesi rektörlüğü bilişim personel alımı",
@@ -13025,6 +13173,10 @@
     "un geneva graduate study programme 2027",
     "ticaret bakanlığı personel alımı",
     "abd ankara büyükelçiliği i dari asistan alımı",
-    "malatya turgut özal üniversitesi sözleşmeli personel alımı"
+    "malatya turgut özal üniversitesi sözleşmeli personel alımı",
+    "kyoto university of advanced science 2027 bursu",
+    "ahali gençlik derneği retorik ve drama temelli liderlik eğitimi",
+    "kkb gençi z 2027 yaz staj programı",
+    "united nations i talyan burs programı 2026 2027"
   ]
 }
