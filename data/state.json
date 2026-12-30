@@ -1537,35 +1537,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
-    "7673d49cfa90": {
-      "apply_link_id": 1,
-      "apply_url": "https://openai.com/careers/search/",
-      "category": "is",
-      "country_tr": "Çok ülkeli",
-      "deadline": "",
-      "eligibility_evidence": "The recruitment listing includes opportunities in the United States, the United Kingdom, Europe, Asia-Pacific, the Middle East and other international markets.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Dünya genelinde 893 farklı açık pozisyon",
-        "Teknik, idari ve operasyonel departmanlar",
-        "Uzaktan çalışma seçenekleri mevcut"
-      ],
-      "id": "7673d49cfa90",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 350,
-      "organization": "OpenAI",
-      "organization_domain": "openai.com",
-      "queued_at": "2026-12-22T21:58:48.197702+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/openai-careers-2027-893-global-job-vacancies-across-ai-research-engineering-technology-business-sales-and-operations/",
-      "summary_tr": "OpenAI, yapay zeka araştırmaları, mühendislik, satış, pazarlama ve operasyon gibi çeşitli alanlarda dünya genelinde 893 farklı pozisyon için işe alım yapmaktadır.",
-      "title_tr": "OpenAI Küresel Kariyer Fırsatları",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "84bd72314d38": {
       "apply_link_id": 2,
       "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
@@ -1618,35 +1589,6 @@
       "source_url": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
       "summary_tr": "Eisenhower Fellowships, sosyal etki yaratan kâr amacı güden işletmeler yöneten uluslararası girişimciler için 6 haftalık ABD programı başvurularını açtı.",
       "title_tr": "Eisenhower Fellowships 2027 Yenilikçi Girişimciler Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "b46a96e8c486": {
-      "apply_link_id": 2,
-      "apply_url": "https://www.hubspot.com/products/marketing/forms",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2027-01-15",
-      "eligibility_evidence": "The Public Voices Fellowship 2027 on the Prevention of Childhood Sexual Violence is inviting applications from exceptional leaders, researchers, professionals, advocates, policymakers and community leaders.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu",
-      "highlights_tr": [
-        "18 yaş ve üzeri herkes başvurabilir",
-        "İngilizce dilinde çevrimiçi eğitim",
-        "Bir yıl süren tam burslu program"
-      ],
-      "id": "b46a96e8c486",
-      "image_queries": [],
-      "is_opportunity": true,
-      "message_id": 352,
-      "organization": "To Zero",
-      "organization_domain": "to-zero.org",
-      "queued_at": "2026-12-22T21:59:24.837095+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/public-voices-fellowship-2027-fully-funded-global-fellowship-on-preventing-childhood-sexual-violence-apply-by-15-january-2027/",
-      "summary_tr": "To Zero ve The OpEd Project tarafından düzenlenen, çocuk cinsel istismarını önleme alanında çalışan uzmanlara yönelik bir yıllık, çevrimiçi liderlik ve medya eğitimi programıdır.",
-      "title_tr": "Public Voices Fellowship 2027: Çocuk Cinsel İstismarını Önleme",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -1812,34 +1754,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "e25ce9da8882": {
-      "apply_link_id": 1,
-      "apply_url": "https://connect.hks.harvard.edu/carrfellowships/s/?_gl=1%2A7uq04y%2A_gcl_au%2AMTg0NTg3MzM3MS4xNzk1NDMyMTEz%2A_ga%2ANTA4NjI3ODEwLjE3ODY0MTU5NjY.%2A_ga_72NC9RC7VN%2AczE3OTc5MzAyMDgkbzMwJGcxJHQxNzk3OTQ4ODk4JGo1OSRsMCRoNTI0NDkxODI1",
-      "category": "diger",
-      "country_tr": "ABD",
-      "deadline": "2027-02-28",
-      "eligibility_evidence": "It welcomes both emerging and established scholars and practitioners, including postdoctoral researchers, academics on sabbatical, human rights defenders, senior leaders in international organisations and heads of human rights organisations.",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz (Maddi destek sağlanmaz)",
-      "highlights_tr": [
-        "Akademik ve profesyonel üyelik programı",
-        "1 Eylül 2027 - 30 Haziran 2028 arası",
-        "Maddi destek içermeyen gönüllü üyelik"
-      ],
-      "id": "e25ce9da8882",
-      "is_opportunity": true,
-      "message_id": 349,
-      "organization": "Harvard Kennedy School",
-      "organization_domain": "hks.harvard.edu",
-      "queued_at": "2026-12-22T21:58:33.638280+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/harvard-kennedy-school-carr-ryan-center-fellowship-2027-2028-apply-for-a-human-rights-research-fellowship-at-harvard-university/",
-      "summary_tr": "Harvard Kennedy School Carr-Ryan Center, insan hakları alanında çalışan araştırmacı ve profesyoneller için bir akademik üyelik programı sunmaktadır. Program, bağımsız araştırma ve Harvard ortamına erişim imkanı sağlar.",
-      "title_tr": "Harvard Kennedy School Carr-Ryan Center Araştırma Bursu",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
     "f59b66868985": {
       "apply_link_id": 1,
       "apply_url": "https://www.fondation-hadamard.fr/en/our-programs/transversal-programs/graduate-program/apply-for-a-sophie-germain-scholarship/",
@@ -1892,34 +1806,6 @@
       "source_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
       "summary_tr": "University of Edinburgh Business School tarafından sunulan bu burs, Online MBA programına kabul alan ve çeşitliliğe katkı sağlayacak profesyonellere 2.500 £ ile 10.000 £ arasında finansal destek sağlamaktadır.",
       "title_tr": "University of Edinburgh Online MBA Çeşitlilik Bursu 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "institution"
-    },
-    "ff743f07edcf": {
-      "apply_link_id": 1,
-      "apply_url": "https://unfccc.int/secretariat/employment/recruitment",
-      "category": "staj",
-      "country_tr": "Almanya",
-      "deadline": "2027-01-03",
-      "eligibility_evidence": "The United Nations Framework Convention on Climate Change (UNFCCC) is inviting applications for its 2027 Ocean and Climate Change Internship Assignment",
-      "fee_required": false,
-      "funding_tr": "Aylık 992 EUR (sadece Almanya'da bulunulan süre için)",
-      "highlights_tr": [
-        "6 ay süreli profesyonel staj",
-        "İyi derecede İngilizce şartı",
-        "Bonn, Almanya'da çalışma imkanı"
-      ],
-      "id": "ff743f07edcf",
-      "is_opportunity": true,
-      "message_id": 351,
-      "organization": "United Nations Framework Convention on Climate Change",
-      "organization_domain": "unfccc.int",
-      "queued_at": "2026-12-22T21:58:57.294256+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/unfccc-ocean-and-climate-change-internship-2027-in-germany-apply-for-a-six-month-un-internship-with-a-monthly-stipend-of-eur-992/",
-      "summary_tr": "UNFCCC, Bonn'daki merkezinde 6 ay sürecek, okyanus ve iklim değişikliği politikaları üzerine çalışacak iki stajyer arıyor.",
-      "title_tr": "UNFCCC Okyanus ve İklim Değişikliği Staj Programı 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -3292,33 +3178,6 @@
       "title_tr": "ÜNİDES 8. Dönem Proje Destek Programı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSej_T_c9IFwq9AcmQYd4OFmjKQz4pNqtwazF_Ba7tRtDzYMgQ/viewform",
-      "category": "egitim",
-      "country_tr": "İspanya",
-      "deadline": "2026-12-29",
-      "eligibility_evidence": "İspanya’nın Toledo bölgesindeki Ugena kasabasında gerçekleştirilecek “Go Facilitate” isimli Erasmus+ eğitim kursu için Türkiye’den 4 katılımcı aranıyor.",
-      "fee_required": false,
-      "funding_tr": "Konaklama, yemek ve seyahat masrafları karşılanır",
-      "highlights_tr": [
-        "18 yaş ve üzeri herkes başvurabilir",
-        "İngilizce iletişim becerisi gereklidir",
-        "12-19 Şubat 2027 tarihleri arasında"
-      ],
-      "id": "877567a3635a",
-      "is_opportunity": true,
-      "organization": "Erasmusgram",
-      "organization_domain": "",
-      "queued_at": "2026-12-18T21:08:02.748980+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ispanya-toledoda-8-gunluk-erasmus-egitim-projesi-4-katilimci-araniyor/",
-      "summary_tr": "İspanya'nın Toledo bölgesinde düzenlenecek olan Go Facilitate isimli Erasmus+ eğitim kursu, grup yönetimi ve kolaylaştırıcılık becerilerini geliştirmek isteyen 4 katılımcıyı bekliyor.",
-      "title_tr": "İspanya’da Erasmus+ Eğitim Kursu: Go Facilitate",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 2,
@@ -7052,6 +6911,12 @@
       "title": "AB Cabo Verde Delegasyonu 2027 Dönemi Staj Programı",
       "ts": "2026-12-24T03:12:43.274156+00:00"
     },
+    "330fab24184e": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027",
+      "ts": "2026-12-30T00:30:35.959690+00:00"
+    },
     "3319c88778df": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8949,10 +8814,10 @@
       "ts": "2026-12-21T18:54:12.679818+00:00"
     },
     "7673d49cfa90": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "OpenAI Careers 2027: 893 Global Job Vacancies Across AI Research, Engineering, Technology, Business, Sales and Operation",
-      "ts": "2026-12-22T21:58:48.197717+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "OpenAI Küresel Kariyer Fırsatları",
+      "ts": "2026-12-30T00:30:10.071711+00:00"
     },
     "76d234630269": {
       "reason": "son başvuru geçti",
@@ -9447,10 +9312,10 @@
       "ts": "2026-11-04T21:54:47.641432+00:00"
     },
     "877567a3635a": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "İspanya’da Erasmus+ Eğitim Kursu: Go Facilitate",
-      "ts": "2026-12-18T21:08:02.748998+00:00"
+      "ts": "2026-12-30T00:30:10.071438+00:00"
     },
     "877d407878b9": {
       "reason": "son başvuru geçti",
@@ -10647,10 +10512,10 @@
       "ts": "2026-11-23T12:22:01.700887+00:00"
     },
     "b46a96e8c486": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Public Voices Fellowship 2027: Fully Funded Global Fellowship on Preventing Childhood Sexual Violence – Apply by 15 Janu",
-      "ts": "2026-12-22T21:59:24.837110+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Public Voices Fellowship 2027: Çocuk Cinsel İstismarını Önleme",
+      "ts": "2026-12-30T00:30:10.071726+00:00"
     },
     "b4774d3c6d16": {
       "reason": "bekleme süresi doldu",
@@ -11882,6 +11747,12 @@
       "title": "Erasmus+ UK 2026: Over £400 Million in Funding for International Study, Training, Youth and Sports Opportunities Across ",
       "ts": "2026-11-21T09:43:42.763667+00:00"
     },
+    "e18bd084a699": {
+      "reason": "Türkiye'ye kapalı: The programme is designed to strengthen the professional capacity of African policymakers, public officials and developm",
+      "status": "rejected",
+      "title": "IDEP / ECA Integrated Development Planning Training Programme 2027: Funded Online Course for African Development Profess",
+      "ts": "2026-12-30T00:30:30.420653+00:00"
+    },
     "e1f53463e67d": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -11889,10 +11760,10 @@
       "ts": "2026-12-05T19:14:58.559435+00:00"
     },
     "e25ce9da8882": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Harvard Kennedy School Carr-Ryan Center Fellowship 2027–2028: Apply for a Human Rights Research Fellowship at Harvard Un",
-      "ts": "2026-12-22T21:58:33.638294+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Harvard Kennedy School Carr-Ryan Center Araştırma Bursu",
+      "ts": "2026-12-30T00:30:10.071748+00:00"
     },
     "e29ed9b23db2": {
       "reason": "",
@@ -12651,10 +12522,10 @@
       "ts": "2026-10-29T00:46:17.136784+00:00"
     },
     "ff743f07edcf": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "UNFCCC Ocean and Climate Change Internship 2027 in Germany: Apply for a Six-Month UN Internship with a Monthly Stipend o",
-      "ts": "2026-12-22T21:58:57.294268+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "UNFCCC Okyanus ve İklim Değişikliği Staj Programı 2027",
+      "ts": "2026-12-30T00:30:10.071761+00:00"
     },
     "ff802dc84075": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
