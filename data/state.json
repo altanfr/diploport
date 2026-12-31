@@ -768,7 +768,14 @@
     "careers.cern/programmes/summer-studentship",
     "kariyerkapisi.gov.tr/IlanDetay?i=bb835d8a-b938-443a-a2ef-8e264ccfe735",
     "sosaic.awardsplatform.com",
-    "kariyerkapisi.gov.tr/IlanDetay?i=0d6ab5f4-7e97-4d13-8b22-227d6252c875"
+    "kariyerkapisi.gov.tr/IlanDetay?i=0d6ab5f4-7e97-4d13-8b22-227d6252c875",
+    "nims.go.jp/eng/hr-development/internship.html",
+    "ua.gov.tr/ajanda/academy-beyond-borders-recognise-rethink-reimagine",
+    "youthall.com/tr/colobrix/colobrix-growth-program_2",
+    "kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+    "cyber.harvard.edu/apply/jobs/48?apptracker_id=3",
+    "swe.org/apply-for-a-swe-scholarship",
+    "youthall.com/tr/Shell/strategy-department-long-term-intern_1355"
   ],
   "outbox": [
     {
@@ -1300,6 +1307,16 @@
       "source": "Kariyer Kapısı",
       "title": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınavı",
       "ts": "2026-12-31T10:41:47.149535+00:00"
+    },
+    {
+      "apply_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
+      "attempts": 0,
+      "caption": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi\n\nAvrupa Dayanışma Programı (ESC) kapsamında Portekiz ve Kuzey Makedonya'da 58 gün sürecek gönüllülük projesi için 20 katılımcı aranıyor.\n\n- 18-30 yaş arası gençler başvurabilir\n- Temel düzeyde İngilizce yeterliliği\n- 58 gün süreli gönüllülük deneyimi\n\nBaşvuru: https://forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl\nTüm fırsatlar: https://diploport.dev/#e078d32077fb\n\nGörsel: Raquel Rocha / Unsplash\n\n#diploport #fırsat #türkgençler #gönüllülük #erasmus #avrupagönüllülükhizmeti",
+      "id": "e078d32077fb",
+      "photo_query": "Beja Portugal city",
+      "source": "Erasmusgram",
+      "title": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
+      "ts": "2026-12-31T18:41:07.739028+00:00"
     }
   ],
   "pending": {
@@ -1329,6 +1346,34 @@
       "title_tr": "OECD 2027 Staj Programı: Kamu Yönetimi ve Yolsuzlukla Mücadele",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "Metin, Türkiye vatandaşlarının uygunluğu konusunda net bir bilgi vermemekte ve başvuru sahiplerinin özel milliyet şartlarını karşılaması gerektiğini belirtmektedir.",
+      "visual_kind": "institution"
+    },
+    "148b16cd9163": {
+      "apply_link_id": 1,
+      "apply_url": "https://cyber.harvard.edu/apply/jobs/48/?apptracker_id=3",
+      "category": "diger",
+      "country_tr": "ABD",
+      "deadline": "2027-01-08",
+      "eligibility_evidence": "These are potential areas of professional relevance rather than an official list of eligibility requirements.",
+      "fee_required": false,
+      "funding_tr": "75.000 dolara kadar burs veya 10.000 dolar stipend",
+      "highlights_tr": [
+        "Yapay zeka ve toplum odaklı araştırma",
+        "12 aylık yerleşik veya uzaktan katılım",
+        "75.000 dolara kadar finansal destek"
+      ],
+      "id": "148b16cd9163",
+      "is_opportunity": true,
+      "message_id": 448,
+      "organization": "Berkman Klein Center for Internet & Society at Harvard University",
+      "organization_domain": "cyber.harvard.edu",
+      "queued_at": "2026-12-31T18:40:30.718802+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+      "summary_tr": "Harvard Üniversitesi Berkman Klein Merkezi, yapay zeka, toplum ve teknoloji üzerine araştırmalar yapacak profesyoneller ve araştırmacılar için 12 aylık yerleşik veya uzaktan çalışma seçenekleri sunan bir burs programı düzenliyor.",
+      "title_tr": "Harvard Berkman Klein Center 2027-2028 Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
     "17c2a1a265c4": {
@@ -1566,6 +1611,34 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "scene"
+    },
+    "571c8f29e272": {
+      "apply_link_id": 3,
+      "apply_url": "https://swe.org/apply-for-a-swe-scholarship/",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-02-01",
+      "eligibility_evidence": "Applications are open for the Society of Women Engineers (SWE) Scholarship 2027, an international scholarship program that provides financial assistance to students pursuing careers in engineering and technology.",
+      "fee_required": false,
+      "funding_tr": "Kısmi burs (1.000$ - 20.000$ arası)",
+      "highlights_tr": [
+        "Mühendislik ve teknoloji öğrencilerine özel",
+        "Lisans, yüksek lisans ve doktora seviyeleri",
+        "1.000$ ile 20.000$ arası destek imkanı"
+      ],
+      "id": "571c8f29e272",
+      "is_opportunity": true,
+      "message_id": 449,
+      "organization": "Society of Women Engineers",
+      "organization_domain": "swe.org",
+      "queued_at": "2026-12-31T18:40:37.110314+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/society-of-women-engineers-scholarship/",
+      "summary_tr": "Mühendislik, teknoloji veya bilgisayar bilimleri alanında eğitim gören kadın öğrencilere yönelik, ABD'de eğitim alacak öğrencileri destekleyen uluslararası bir burs programıdır.",
+      "title_tr": "Society of Women Engineers (SWE) 2027 Burs Programı",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
     },
     "5b33764b422c": {
       "apply_link_id": 1,
@@ -2318,253 +2391,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_url": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-17",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "2027 bahar dönemi mezunları için",
-        "Ankara, Bursa, İstanbul, İzmir, Mersin",
-        "B sınıfı ehliyet şartı"
-      ],
-      "id": "0b1fff170fdb",
-      "is_opportunity": true,
-      "organization": "Coca-Cola İçecek",
-      "organization_domain": "cci.com.tr",
-      "queued_at": "2026-12-17T12:54:38.390646+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
-      "summary_tr": "Coca-Cola İçecek'in 2027 baharında mezun olacak üniversite son sınıf öğrencilerine yönelik 3 aylık saha satış keşif ve gelişim programıdır.",
-      "title_tr": "Coca-Cola İçecek Drive4Sales Saha Satış Gelişim Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://www.sas.rochester.edu/chm/undergraduate/i-scholar.html",
-      "category": "staj",
-      "country_tr": "ABD",
-      "deadline": "2027-01-08",
-      "eligibility_evidence": "The program is open to international students worldwide.",
-      "fee_required": false,
-      "funding_tr": "Tam burslu (konaklama, sigorta, seyahat desteği ve harçlık)",
-      "highlights_tr": [
-        "Lisans ve yüksek lisans öğrencileri için",
-        "Kimya ve ilgili alanlar için uygun",
-        "2 ay süreli tam burslu araştırma"
-      ],
-      "id": "f3421285b563",
-      "image_queries": [
-        "University of Rochester campus",
-        "USA university research lab",
-        "students working in laboratory"
-      ],
-      "is_opportunity": true,
-      "organization": "University of Rochester",
-      "organization_domain": "rochester.edu",
-      "queued_at": "2026-12-17T18:23:26.648368+00:00",
-      "source": "Opportunities Corners",
-      "source_url": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
-      "summary_tr": "University of Rochester tarafından düzenlenen, lisans ve yüksek lisans öğrencilerine yönelik 2 aylık tam burslu yaz araştırma programı.",
-      "title_tr": "University of Rochester Yaz Araştırma Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://summerstudents.desy.de/application",
-      "category": "staj",
-      "country_tr": "Almanya",
-      "deadline": "2027-01-31",
-      "eligibility_evidence": "A copy of a valid international passport (for applicants from non-EU/EEA countries).",
-      "fee_required": false,
-      "funding_tr": "Günlük 28.50 Euro maaş, konaklama ve kısmi yol desteği",
-      "highlights_tr": [
-        "Fizik ve ilgili alanlarda lisans öğrencileri için",
-        "Günlük 28.50 Euro maaş ve ücretsiz konaklama",
-        "7.5 haftalık araştırma deneyimi"
-      ],
-      "id": "cb903cc8a2e8",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "DESY",
-      "organization_domain": "desy.de",
-      "queued_at": "2026-12-17T18:23:40.129470+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/desy-summer-student-program/",
-      "summary_tr": "Fizik ve ilgili alanlarda lisans öğrencileri için Almanya'da 7.5 haftalık ücretli araştırma stajı programı.",
-      "title_tr": "DESY 2027 Yaz Stajı Programı - Almanya",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ücretli staj",
-      "highlights_tr": [
-        "Üniversite 3. ve 4. sınıf öğrencileri ile yeni mezunlar",
-        "Uzun dönem staj ve Management Trainee seçenekleri",
-        "Farklı departmanlarda gerçek iş deneyimi ve eğitimler"
-      ],
-      "id": "40a2a88c7214",
-      "is_opportunity": true,
-      "organization": "Anadolu Efes",
-      "organization_domain": "anadoluefes.com.tr",
-      "queued_at": "2026-12-17T18:23:53.514249+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/",
-      "summary_tr": "Anadolu Efes'in üniversite öğrencileri ve yeni mezunlar için sunduğu, farklı departmanlarda uzun dönem staj ve Management Trainee (MT) imkanı sağlayan profesyonel gelişim programıdır.",
-      "title_tr": "Anadolu Efes Project Future Uzun Dönem Staj ve MT Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "B Grubu memur kadroları",
-        "ÖSYM merkezi yerleştirme",
-        "Türkiye Cumhuriyeti vatandaşlarına açık"
-      ],
-      "icon": "landmark",
-      "id": "c758df0a5632",
-      "is_opportunity": true,
-      "organization": "SAĞLIK BAKANLIĞI",
-      "organization_domain": "saglik.gov.tr",
-      "queued_at": "2026-12-17T18:24:08.630840+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
-      "summary_tr": "Sağlık Bakanlığı ve Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü bünyesinde B Grubu memur alımı için ÖSYM merkezi yerleştirme duyurusu.",
-      "title_tr": "Sağlık Bakanlığı 2026/2 ÖSYM Merkezi Yerleştirme",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://isa.ustc.edu.cn/",
-      "category": "burs",
-      "country_tr": "Çin",
-      "deadline": "2027-03-31",
-      "eligibility_evidence": "To qualify for the USTC Fellowship, applicants must be foreign nationals/non-Chinese citizens, holding a valid ordinary passport where required by the scholarship category.",
-      "fee_required": false,
-      "funding_tr": "Tam veya kısmi burs",
-      "highlights_tr": [
-        "Lisans, yüksek lisans ve doktora seviyeleri",
-        "Tam veya kısmi burs seçenekleri",
-        "Yaş sınırı (lisans için 25, lisansüstü için 35-40)"
-      ],
-      "id": "62d5a8f33be7",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "University of Science and Technology of China",
-      "organization_domain": "ustc.edu.cn",
-      "queued_at": "2026-12-17T18:24:21.673438+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/ustc-fellowship-in-china/",
-      "summary_tr": "Çin Bilim ve Teknoloji Üniversitesi (USTC), lisans, yüksek lisans ve doktora öğrencileri için tam veya kısmi burslu eğitim imkanı sunmaktadır.",
-      "title_tr": "USTC 2027 Çin Burs Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://bugenclikteisvar.com/donusumu-baslat",
-      "category": "yarisma",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-06",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ödüller ve mentorluk desteği",
-      "highlights_tr": [
-        "18-30 yaş arası gençler başvurabilir",
-        "2 ila 5 kişilik ekip zorunluluğu",
-        "Eğitim ve mentorluk desteği sağlanıyor"
-      ],
-      "id": "7961e38abff2",
-      "is_opportunity": true,
-      "organization": "TÜSİAD",
-      "organization_domain": "tusiad.org",
-      "queued_at": "2026-12-17T18:24:30.035540+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/tusiad-donusumu-baslat-is-fikri-yarismasi-basvurularinizi-bekliyor-2/",
-      "summary_tr": "TÜSİAD tarafından düzenlenen, 18-30 yaş arası gençlerin yenilikçi iş fikirlerini destekleyen, eğitim ve mentorluk imkanları sunan bir girişimcilik yarışmasıdır.",
-      "title_tr": "TÜSİAD Dönüşümü Başlat! İş Fikri Yarışması",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "Üniversite öğrencisi kadınlara özel",
-        "4 ay süren online mentorluk desteği",
-        "Koç Topluluğu profesyonelleriyle bire bir görüşme"
-      ],
-      "id": "e3c8c0a366e8",
-      "is_opportunity": true,
-      "organization": "Koç Holding",
-      "organization_domain": "koc.com.tr",
-      "queued_at": "2026-12-17T18:24:36.444094+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/learneco/koc-toplulugu-profesyonelleriyle-geleceginize-yon-verin_6/",
-      "summary_tr": "Koç Topluluğu ve Learneco iş birliğiyle düzenlenen, üniversite öğrencisi genç kadınlara yönelik 4 ay sürecek online mentorluk programı.",
-      "title_tr": "Koç Topluluğu Genç Kadınlara Mentorluk Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
-      "category": "gonulluluk",
-      "country_tr": "Portekiz ve Kuzey Makedonya",
-      "deadline": "",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Erasmusgram)",
-      "fee_required": false,
-      "funding_tr": "Ulaşım, konaklama, yemek, sigorta ve cep harçlığı karşılanır",
-      "highlights_tr": [
-        "18-30 yaş arası gençler başvurabilir",
-        "Temel düzeyde İngilizce yeterliliği",
-        "58 gün süreli gönüllülük deneyimi"
-      ],
-      "id": "e078d32077fb",
-      "image_queries": [
-        "Beja Portugal city",
-        "Portugal youth volunteering",
-        "volunteers working abroad"
-      ],
-      "is_opportunity": true,
-      "organization": "Avrupa Dayanışma Programı",
-      "organization_domain": "youth.europa.eu",
-      "queued_at": "2026-12-17T22:46:43.634554+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/portekiz-ve-kuzey-makedonyada-kisa-donem-erasmus-esc-projesi-20-katilimci-araniyor/",
-      "summary_tr": "Avrupa Dayanışma Programı (ESC) kapsamında Portekiz ve Kuzey Makedonya'da 58 gün sürecek gönüllülük projesi için 20 katılımcı aranıyor.",
-      "title_tr": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "scene"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://tbae.tubitak.gov.tr/astronomy-data-analysis-school/",
@@ -5789,6 +5615,145 @@
       "title_tr": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Personel Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.nims.go.jp/eng/hr-development/internship.html",
+      "category": "staj",
+      "country_tr": "Japonya",
+      "deadline": "2027-01-29",
+      "eligibility_evidence": "The Japan internship program is open to international researchers from all over the world.",
+      "fee_required": false,
+      "funding_tr": "Günlük harçlık ve konaklama desteği sağlanır",
+      "highlights_tr": [
+        "Lisans ve lisansüstü öğrencilere açık",
+        "90 güne kadar süren araştırma stajı",
+        "Konaklama desteği ve günlük harçlık"
+      ],
+      "id": "a925cdf73e2b",
+      "image_queries": [
+        "Japan research laboratory",
+        "Japan university campus",
+        "science students laboratory"
+      ],
+      "is_opportunity": true,
+      "organization": "National Institute for Materials Science",
+      "organization_domain": "nims.go.jp",
+      "queued_at": "2026-12-31T18:39:54.134193+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/nims-internship-program/",
+      "summary_tr": "Japonya Ulusal Malzeme Bilimi Enstitüsü (NIMS), lisans ve lisansüstü öğrencileri için 90 güne kadar süren, konaklama ve harçlık destekli bir araştırma stajı programı sunmaktadır.",
+      "title_tr": "NIMS 2027 Japonya Araştırma Stajı Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.ua.gov.tr/ajanda/academy-beyond-borders-recognise-rethink-reimagine/",
+      "category": "egitim",
+      "country_tr": "Arnavutluk",
+      "deadline": "2027-01-24",
+      "eligibility_evidence": "Türkiye’den de başvuru yapılabilen etkinlik için son başvuru tarihi 24 Ocak 2027 olarak açıklandı.",
+      "fee_required": false,
+      "funding_tr": "Seyahat, vize, konaklama ve yemek karşılanır",
+      "highlights_tr": [
+        "Tiran, Arnavutluk'ta 26-30 Nisan 2027 tarihleri arasında",
+        "Seyahat, vize ve konaklama masrafları karşılanıyor",
+        "Gençlik çalışanları ve liderlerine yönelik"
+      ],
+      "id": "0440bef25854",
+      "image_queries": [
+        "Tirana Albania city",
+        "Albania youth seminar",
+        "international youth workshop"
+      ],
+      "is_opportunity": true,
+      "organization": "Erasmus+ Gençlik Programı",
+      "organization_domain": "ua.gov.tr",
+      "queued_at": "2026-12-31T18:40:00.902055+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/arnavutlukta-erasmus-genclik-semineri-icin-basvurular-acildi/",
+      "summary_tr": "Tiran'da düzenlenecek Academy Beyond Borders semineri, gençlik çalışanları ve liderlerini bir araya getiriyor. Erasmus+ kapsamında seyahat, vize ve konaklama masrafları desteklenmektedir.",
+      "title_tr": "Arnavutluk'ta Erasmus+ Gençlik Semineri",
+      "turkey_eligible": "yes",
+      "visual_kind": "scene"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/colobrix/colobrix-growth-program_2/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-30",
+      "eligibility_evidence": "Colobrix olarak teknoloji şirketlerinin ürünlerini doğru konumlandırmasına, satmasına ve Türkiye'de ve yurt dışında büyümesine destek oluyoruz.",
+      "fee_required": false,
+      "funding_tr": "Sabit ücret + performansa dayalı prim",
+      "highlights_tr": [
+        "Üniversite öğrencileri ve yeni mezunlara açık",
+        "Haftada en az 3 gün çalışma şartı",
+        "Hibrit veya uzaktan çalışma imkanı"
+      ],
+      "id": "db2c7c6aeee6",
+      "is_opportunity": true,
+      "organization": "Colobrix",
+      "organization_domain": "colobrix.com",
+      "queued_at": "2026-12-31T18:40:07.359891+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/colobrix/colobrix-growth-program_2/",
+      "summary_tr": "Colobrix, üniversite öğrencileri ve yeni mezunlar için 6 aylık satış ve pazarlama odaklı Growth Programı düzenliyor. Hibrit veya uzaktan çalışma imkanı sunan program, eğitim ve mentorluk desteği içeriyor.",
+      "title_tr": "Colobrix Growth Programı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "3 uzman personel alımı",
+        "Kariyer Kapısı üzerinden başvuru",
+        "T.C. vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "a749151edf3f",
+      "is_opportunity": true,
+      "organization": "GÜNEY EGE KALKINMA AJANSI (GEKA)",
+      "organization_domain": "geka.gov.tr",
+      "queued_at": "2026-12-31T18:40:22.413016+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+      "summary_tr": "Güney Ege Kalkınma Ajansı (GEKA) bünyesinde görevlendirilmek üzere 3 uzman personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "Güney Ege Kalkınma Ajansı (GEKA) Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/Shell/strategy-department-long-term-intern_1355/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Ücretli staj",
+      "highlights_tr": [
+        "Pazar araştırması ve veri analizi deneyimi",
+        "Stratejik projelerde aktif rol alma",
+        "Power BI ve finansal modelleme çalışmaları"
+      ],
+      "id": "5b97c6baea6d",
+      "is_opportunity": true,
+      "organization": "Shell & Turcas",
+      "organization_domain": "shell.com.tr",
+      "queued_at": "2026-12-31T18:40:43.435475+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/Shell/strategy-department-long-term-intern_1355/",
+      "summary_tr": "Shell & Turcas bünyesinde pazar araştırması, veri analizi, finansal modelleme ve stratejik proje geliştirme süreçlerinde destek verecek uzun dönem stajyer aranıyor.",
+      "title_tr": "Shell & Turcas Strateji Departmanı Uzun Dönem Stajyer",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -5959,6 +5924,12 @@
       "status": "published",
       "title": "TOG X Starbucks Ortak Alan Kasım Ayı Atölyeleri",
       "ts": "2026-11-14T17:59:10.875682+00:00"
+    },
+    "0440bef25854": {
+      "reason": "",
+      "status": "queued",
+      "title": "Arnavutluk'ta Erasmus+ Gençlik Semineri",
+      "ts": "2026-12-31T18:40:00.902077+00:00"
     },
     "04499edc393d": {
       "reason": "bekleme süresi doldu",
@@ -6183,10 +6154,10 @@
       "ts": "2026-10-29T23:04:17.957136+00:00"
     },
     "0b1fff170fdb": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Coca-Cola İçecek Drive4Sales Saha Satış Gelişim Programı",
-      "ts": "2026-12-17T12:54:38.390668+00:00"
+      "ts": "2026-12-31T18:39:27.319054+00:00"
     },
     "0b38db86e2c6": {
       "reason": "bekleme süresi doldu",
@@ -6397,6 +6368,12 @@
       "status": "rejected",
       "title": "Sara Davies Young Entrepreneurs Academy 2027: Win a £1,000 Business Development Bursary, Expert Coaching and Six Months ",
       "ts": "2026-11-27T12:07:24.936182+00:00"
+    },
+    "148b16cd9163": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Y",
+      "ts": "2026-12-31T18:40:30.718820+00:00"
     },
     "14a2e96d84d6": {
       "reason": "",
@@ -7130,6 +7107,12 @@
       "title": "Elektrik ve Elektronik Mühendisi Uzun Dönem Stajyeri",
       "ts": "2026-11-13T07:52:37.571179+00:00"
     },
+    "2dc6245348ee": {
+      "reason": "fırsat değil (haber/liste/reklam)",
+      "status": "rejected",
+      "title": "Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America",
+      "ts": "2026-12-31T18:39:48.163373+00:00"
+    },
     "2deef25a05dc": {
       "reason": "Türkiye'ye kapalı: Candidates should be enrolled full-time in a degree-granting program at a US based college or university located in the ",
       "status": "rejected",
@@ -7671,10 +7654,10 @@
       "ts": "2026-11-23T12:23:39.017130+00:00"
     },
     "40a2a88c7214": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Anadolu Efes Project Future Uzun Dönem Staj ve MT Programı",
-      "ts": "2026-12-17T18:23:53.514265+00:00"
+      "ts": "2026-12-31T18:39:27.319084+00:00"
     },
     "40a33256dbb2": {
       "reason": "son başvuru geçti",
@@ -8396,6 +8379,12 @@
       "title": "ETS Kariyere Erken Rezervasyon Staj Programı",
       "ts": "2026-12-05T01:45:50.331159+00:00"
     },
+    "571c8f29e272": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Society of Women Engineers Scholarship 2027 in USA",
+      "ts": "2026-12-31T18:40:37.110333+00:00"
+    },
     "573fdc725932": {
       "reason": "fırsat değil (haber/liste/reklam)",
       "status": "rejected",
@@ -8521,6 +8510,12 @@
       "status": "rejected",
       "title": "Global Youth Forum 2027 in Italy: €600 Scholarships Available for Eligible Applicants",
       "ts": "2026-11-13T22:36:14.005033+00:00"
+    },
+    "5b97c6baea6d": {
+      "reason": "",
+      "status": "queued",
+      "title": "Shell & Turcas Strateji Departmanı Uzun Dönem Stajyer",
+      "ts": "2026-12-31T18:40:43.435495+00:00"
     },
     "5bba70dfe33a": {
       "reason": "bekleme süresi doldu",
@@ -8763,10 +8758,10 @@
       "ts": "2026-12-18T16:13:18.690777+00:00"
     },
     "62d5a8f33be7": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "USTC 2027 Çin Burs Programı",
-      "ts": "2026-12-17T18:24:21.673454+00:00"
+      "ts": "2026-12-31T18:39:27.319095+00:00"
     },
     "634b7973f4c0": {
       "reason": "",
@@ -9339,10 +9334,10 @@
       "ts": "2026-11-21T17:26:05.925270+00:00"
     },
     "7961e38abff2": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TÜSİAD Dönüşümü Başlat! İş Fikri Yarışması",
-      "ts": "2026-12-17T18:24:30.035556+00:00"
+      "ts": "2026-12-31T18:39:27.319101+00:00"
     },
     "79750c1eedbf": {
       "reason": "bekleme süresi doldu",
@@ -10652,6 +10647,12 @@
       "title": "Asia Foundation Development Fellows Program 2027 | Funded",
       "ts": "2026-11-21T09:43:32.025931+00:00"
     },
+    "a749151edf3f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Güney Ege Kalkınma Ajansı (GEKA) Personel Alımı",
+      "ts": "2026-12-31T18:40:22.413032+00:00"
+    },
     "a77af0facbb6": {
       "reason": "Türkiye'ye kapalı: Eligible Nationalities: Nationals of ECA member States, including eligible Africans in the diaspora",
       "status": "rejected",
@@ -10699,6 +10700,12 @@
       "status": "expired",
       "title": "XPRIZE Accelerate Learning Eğitim İnovasyonu Yarışması",
       "ts": "2026-11-20T11:35:48.264297+00:00"
+    },
+    "a925cdf73e2b": {
+      "reason": "",
+      "status": "queued",
+      "title": "NIMS 2027 Japonya Araştırma Stajı Programı",
+      "ts": "2026-12-31T18:39:54.134209+00:00"
     },
     "a93633dac2f3": {
       "reason": "bekleme süresi doldu",
@@ -11553,10 +11560,10 @@
       "ts": "2026-10-31T19:14:24.979056+00:00"
     },
     "c758df0a5632": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Sağlık Bakanlığı 2026/2 ÖSYM Merkezi Yerleştirme",
-      "ts": "2026-12-17T18:24:08.630855+00:00"
+      "ts": "2026-12-31T18:39:27.319089+00:00"
     },
     "c78d483e8a93": {
       "reason": "Türkiye'ye kapalı: Target applicants: Qualified researchers and practitioners from East and West Africa",
@@ -11661,10 +11668,10 @@
       "ts": "2026-11-30T11:31:46.886021+00:00"
     },
     "cb903cc8a2e8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "DESY 2027 Yaz Stajı Programı - Almanya",
-      "ts": "2026-12-17T18:23:40.129490+00:00"
+      "ts": "2026-12-31T18:39:27.319079+00:00"
     },
     "cba8d24e01c9": {
       "reason": "",
@@ -12080,6 +12087,12 @@
       "title": "Recep Tayyip Erdoğan Üniversitesi Sözleşmeli Personel Alımı",
       "ts": "2026-12-29T10:49:37.664681+00:00"
     },
+    "db2c7c6aeee6": {
+      "reason": "",
+      "status": "queued",
+      "title": "Colobrix Growth Programı",
+      "ts": "2026-12-31T18:40:07.359910+00:00"
+    },
     "db33b7d07a09": {
       "reason": "",
       "status": "queued",
@@ -12369,10 +12382,10 @@
       "ts": "2026-12-05T10:37:28.461779+00:00"
     },
     "e3c8c0a366e8": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Koç Topluluğu Genç Kadınlara Mentorluk Programı",
-      "ts": "2026-12-17T18:24:36.444109+00:00"
+      "ts": "2026-12-31T18:39:27.319105+00:00"
     },
     "e44f195b2ba6": {
       "reason": "bekleme süresi doldu",
@@ -12716,6 +12729,12 @@
       "title": "Commencis Future Commencer Yaz Stajı Programı",
       "ts": "2026-12-21T18:52:58.169340+00:00"
     },
+    "f04d47a4ec21": {
+      "reason": "tekrar (başka kaynakta zaten işlendi)",
+      "status": "rejected",
+      "title": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 5 SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-03)",
+      "ts": "2026-12-31T18:40:58.973997+00:00"
+    },
     "f0aef4d3310d": {
       "reason": "",
       "status": "queued",
@@ -12777,10 +12796,10 @@
       "ts": "2026-12-25T13:41:05.776888+00:00"
     },
     "f3421285b563": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "University of Rochester Yaz Araştırma Programı 2027",
-      "ts": "2026-12-17T18:23:26.648388+00:00"
+      "ts": "2026-12-31T18:39:27.319071+00:00"
     },
     "f372fdab45a4": {
       "reason": "",
@@ -13124,6 +13143,12 @@
       "title": "YSEALI Professional Fellows Program 2027 in the USA | Fully Funded",
       "ts": "2026-11-17T03:47:33.015855+00:00"
     },
+    "ffa909971c10": {
+      "reason": "Türkiye'ye kapalı: The programme requires applicants to be citizens of the United States.",
+      "status": "rejected",
+      "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+      "ts": "2026-12-31T18:41:06.091672+00:00"
+    },
     "ffc8d75fc6d6": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -13133,13 +13158,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "rsf berlin gazetecilik burs programı 2027",
-    "letonya'da avrupa kültür başkenti 2027 esc gönüllülük projesi",
-    "avrupa birliği başkanlığı sözleşmeli destek personeli şoför alımı",
-    "yunanistan i zmir başkonsolosluğu özel sekreter alımı",
-    "mısır i skenderiye 30 günlük avrupa dayanışma programı esc",
-    "amazon 2027 veri mühendisliği stajı birleşik krallık",
-    "institut français türkiye'de staj fırsatı",
     "gelir i daresi başkanlığı sözleşmeli destek personeli alımı",
     "volt europa avrupa parlamentosu staj programı",
     "boston university presidential lisans bursu",
@@ -13532,6 +13550,13 @@
     "cern yaz stajı programları 2027",
     "milli saraylar i daresi başkanlığı uzman yardımcılığı sınavı",
     "ai for good humanitarian challenge 2027",
-    "gaziantep i slam bilim ve teknoloji üniversitesi personel alımı"
+    "gaziantep i slam bilim ve teknoloji üniversitesi personel alımı",
+    "nims 2027 japonya araştırma stajı programı",
+    "arnavutluk'ta erasmus gençlik semineri",
+    "colobrix growth programı",
+    "güney ege kalkınma ajansı geka personel alımı",
+    "harvard berkman klein center 2027 2028 araştırma bursu",
+    "society of women engineers swe 2027 burs programı",
+    "shell turcas strateji departmanı uzun dönem stajyer"
   ]
 }
