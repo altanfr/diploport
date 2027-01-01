@@ -2453,59 +2453,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 1,
-      "apply_url": "https://jobs2.ajet.com/tr/jobpostings/86ead34a-644a-43ed-bfd5-881af0d07646",
-      "category": "staj",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "eligibility_evidence": "Türkiye Cumhuriyeti vatandaşı olmak.",
-      "fee_required": false,
-      "funding_tr": "Ücretli yarı zamanlı çalışma",
-      "highlights_tr": [
-        "İstanbul'da üniversite 3. sınıf öğrencisi olmak",
-        "En az 2,50 genel not ortalaması",
-        "İyi derecede İngilizce becerisi"
-      ],
-      "id": "14a2e96d84d6",
-      "is_opportunity": true,
-      "organization": "AJet",
-      "organization_domain": "ajet.com",
-      "queued_at": "2026-12-18T21:07:38.897861+00:00",
-      "source": "Erasmusgram",
-      "source_url": "https://www.erasmusgram.com/ajet-wing-up-genc-yetenek-programina-basvur/",
-      "summary_tr": "AJet, İstanbul'da üniversite üçüncü sınıfta okuyan öğrencilere yönelik yarı zamanlı çalışma ve profesyonel gelişim programı olan Wing Up için başvuruları kabul ediyor.",
-      "title_tr": "AJet Wing Up Genç Yetenek Programı",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://genclikhizmetleri.gov.tr/unides-8-donem-basvurulari-basladi/",
-      "category": "hibe",
-      "country_tr": "Türkiye",
-      "deadline": "2027-02-11",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Yerel projelere 85.000 TL, ulusal projelere 135.000 TL'ye kadar ayni destek",
-      "highlights_tr": [
-        "Üniversite öğrenci kulüplerine özel",
-        "Yerel ve ulusal proje desteği",
-        "11 farklı politika alanında başvuru"
-      ],
-      "id": "75f3c6fbd539",
-      "is_opportunity": true,
-      "organization": "Gençlik ve Spor Bakanlığı",
-      "organization_domain": "genclikhizmetleri.gov.tr",
-      "queued_at": "2026-12-18T21:07:47.868484+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/unides-8-donem-basvurulari-acildi/",
-      "summary_tr": "Gençlik ve Spor Bakanlığı tarafından yürütülen ÜNİDES, üniversite öğrenci kulüplerinin projelerine ayni destek sağlayan bir iş birliği ve destek programıdır.",
-      "title_tr": "ÜNİDES 8. Dönem Proje Destek Programı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 2,
       "apply_url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn=",
       "category": "is",
@@ -4714,33 +4661,6 @@
       "visual_kind": "institution"
     },
     {
-      "apply_link_id": 1,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfrTBGe6tW2JZs7D2zQlTc1nfNWg3THUNllV3cnrFBY4FA7Qw/viewform?usp=send_form",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-01",
-      "eligibility_evidence": "Avrupa Birliği’nin Avrupa Dayanışma Programı (European Solidarity Corps – ESC) kapsamında finanse edilen ve Türkiye Ulusal Ajansı tarafından desteklenen proje",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "2 Ocak 2027 tarihinde gerçekleşecek",
-        "Liderlik ve etkili iletişim odaklı",
-        "Çemberlitaş Gençlik Merkezi'nde"
-      ],
-      "id": "6835dd701a3b",
-      "is_opportunity": true,
-      "organization": "Ahali Gençlik Derneği",
-      "organization_domain": "",
-      "queued_at": "2026-12-30T16:00:50.258443+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/ahali-genclik-derneginden-retorik-ve-drama-temelli-liderlik-egitimi/",
-      "summary_tr": "Ahali Gençlik Derneği tarafından düzenlenen, retorik ve drama temelli liderlik eğitimi 2 Ocak 2027 tarihinde Çemberlitaş Gençlik Merkezi'nde gerçekleştirilecektir.",
-      "title_tr": "Ahali Gençlik Derneği Retorik ve Drama Temelli Liderlik Eğitimi",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
       "apply_url": "https://www.youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2/",
       "category": "staj",
       "country_tr": "Türkiye",
@@ -6292,10 +6212,10 @@
       "ts": "2026-12-31T18:40:30.718820+00:00"
     },
     "14a2e96d84d6": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "AJet Wing Up Genç Yetenek Programı",
-      "ts": "2026-12-18T21:07:38.897877+00:00"
+      "ts": "2027-01-01T23:30:44.138736+00:00"
     },
     "15413e41dc96": {
       "reason": "Türkiye'ye kapalı: ActionSA has announced recruitment for three positions as it seeks patriotic and talented South Africans to become part ",
@@ -8914,10 +8834,10 @@
       "ts": "2026-11-13T07:53:53.694354+00:00"
     },
     "6835dd701a3b": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Ahali Gençlik Derneği Retorik ve Drama Temelli Liderlik Eğitimi",
-      "ts": "2026-12-30T16:00:50.258462+00:00"
+      "ts": "2027-01-01T23:30:44.138878+00:00"
     },
     "68437356e2a5": {
       "reason": "bekleme süresi doldu",
@@ -9232,10 +9152,10 @@
       "ts": "2026-12-02T16:05:07.428434+00:00"
     },
     "75f3c6fbd539": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "ÜNİDES 8. Dönem Proje Destek Programı",
-      "ts": "2026-12-18T21:07:47.868502+00:00"
+      "ts": "2027-01-01T23:30:44.138761+00:00"
     },
     "760a8cb4ae6b": {
       "reason": "",
