@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeMAohx4praDFBahW-KqbGFnk3SibUT0L4_cKStNNlVekYb3w/viewform",
+    "category": "egitim",
+    "country_tr": "Türkiye",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Belirtilmemiş",
+    "highlights_tr": [
+      "STK'lar ve engelli hakları odaklı",
+      "İklim politikaları ve müzakereleri",
+      "23-24 Aralık 2026'da İzmir'de"
+    ],
+    "id": "59578c430b17",
+    "image": "images/59578c430b17.jpg",
+    "organization": "İzmir Kent Konseyi Engelli Meclisi",
+    "published_at": "2027-01-01T17:20:18.598924+00:00",
+    "summary_tr": "İzmir Kent Konseyi Engelli Meclisi, engellilik alanında çalışan STK'lar için iklim müzakerelerine katılım kapasitesi geliştirme çalışması düzenliyor. Etkinlik 23-24 Aralık 2026 tarihlerinde İzmir'de gerçekleşecek.",
+    "thumb": "images/t/59578c430b17.jpg",
+    "title_tr": "Engellilik STK'ları için İklim Müzakereleri Kapasite Geliştirme Çalışması"
+  },
+  {
     "apply_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "category": "burs",
     "country_tr": "Belçika",
