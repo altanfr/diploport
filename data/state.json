@@ -782,7 +782,9 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
     "kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
     "expertise-france.gestmax.fr/16972/1/rtia-foundational-learning-and-numeracy-thematic-expert-h-f/en_US",
-    "sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship"
+    "sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship",
+    "buffalo.edu/baldycenter/research/grant-applications/fellowship-application.html",
+    "tcddtasimacilik.gov.tr"
   ],
   "outbox": [
     {
@@ -1324,6 +1326,16 @@
       "source": "Erasmusgram",
       "title": "Portekiz ve Kuzey Makedonya'da Kısa Dönem ESC Gönüllülük Projesi",
       "ts": "2026-12-31T18:41:07.739028+00:00"
+    },
+    {
+      "apply_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+      "attempts": 0,
+      "caption": "Master Mind Yüksek Lisans Bursları 2027-2028\n\nFlanders ve Brüksel'deki yükseköğretim kurumlarında yüksek lisans eğitimi almak isteyen uluslararası öğrenciler için sunulan kısmi burs programıdır.\n\n- Yıllık 5.375€ veya 10.750€ hibe desteği\n- EEA öğrenim ücreti statüsü avantajı\n- Akademik başarı (GPA 3.5/4) ve İngilizce yeterlilik şartı\n\nBaşvuru: https://www.studyinflanders.be/scholarships/master-mind-scholarships\nTüm fırsatlar: https://diploport.dev/#ab8df723741c\n\nGörsel: Mikheil Kuzmidi / Unsplash\n\n#diploport #fırsat #türkgençler #burs #yurtdışıburs #üniversiteöğrencisi",
+      "id": "ab8df723741c",
+      "photo_query": "Flanders Belgium university",
+      "source": "Opportunities Circle",
+      "title": "Master Mind Yüksek Lisans Bursları 2027-2028",
+      "ts": "2027-01-01T08:09:47.313890+00:00"
     }
   ],
   "pending": {
@@ -2726,37 +2738,6 @@
       "title_tr": "NATO İdari ve Program Destek Asistanı Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 2,
-      "apply_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
-      "category": "burs",
-      "country_tr": "Belçika",
-      "deadline": "",
-      "eligibility_evidence": "The Master Mind Scholarships in Belgium are open to international students from all around the world.",
-      "fee_required": false,
-      "funding_tr": "Kısmi burs (yıllık 5.375€ veya 10.750€ ve harç indirimi)",
-      "highlights_tr": [
-        "Yıllık 5.375€ veya 10.750€ hibe desteği",
-        "EEA öğrenim ücreti statüsü avantajı",
-        "Akademik başarı (GPA 3.5/4) ve İngilizce yeterlilik şartı"
-      ],
-      "id": "ab8df723741c",
-      "image_queries": [
-        "Flanders Belgium university",
-        "Belgium university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "organization": "Flemish Ministry of Education and Training",
-      "organization_domain": "studyinflanders.be",
-      "queued_at": "2026-12-19T13:11:06.027481+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/master-mind-scholarships-in-belgium/",
-      "summary_tr": "Flanders ve Brüksel'deki yükseköğretim kurumlarında yüksek lisans eğitimi almak isteyen uluslararası öğrenciler için sunulan kısmi burs programıdır.",
-      "title_tr": "Master Mind Yüksek Lisans Bursları 2027-2028",
-      "turkey_eligible": "yes",
-      "visual_kind": "scene"
     },
     {
       "apply_link_id": 1,
@@ -5703,6 +5684,58 @@
       "title_tr": "TCDD Taşımacılık 171 Tren Makinisti Alımı",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.buffalo.edu/baldycenter/research/grant-applications/fellowship-application.html",
+      "category": "burs",
+      "country_tr": "ABD",
+      "deadline": "2027-02-21",
+      "eligibility_evidence": "One of the significant advantages of this opportunity is that international scholars, including applicants who are not US citizens or residents, are eligible to apply.",
+      "fee_required": false,
+      "funding_tr": "Aylık 2.200$ yaşam desteği ve sınırlı taşınma yardımı",
+      "highlights_tr": [
+        "Orta ve ileri kariyer seviyesindeki araştırmacılar için",
+        "Hukuk, sosyal politika ve sosyal bilimler odaklı",
+        "Aylık 2.200$ yaşam masrafı desteği"
+      ],
+      "id": "1c84c52ff414",
+      "is_opportunity": true,
+      "organization": "University at Buffalo",
+      "organization_domain": "buffalo.edu",
+      "queued_at": "2027-01-01T08:09:37.022614+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+      "summary_tr": "University at Buffalo bünyesindeki Baldy Center, hukuk ve sosyal bilimler alanında çalışan orta ve ileri kariyer seviyesindeki araştırmacılar için bir dönemlik akademik araştırma bursu sunmaktadır.",
+      "title_tr": "University at Buffalo Baldy Center Araştırma Bursu",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://www.tcddtasimacilik.gov.tr/",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "2027-01-04",
+      "eligibility_evidence": "TCDD Taşımacılık A.Ş., Türkiye genelindeki işyerlerinde görevlendirilmek üzere 171 tren makinisti ve 51 eski hükümlü daimi işçi olmak üzere toplam 222 işçi alımı gerçekleştirecek.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Ön lisans mezuniyeti şartı",
+        "KPSS puanı ile başvuru",
+        "Sözlü sınav süreci"
+      ],
+      "id": "b521fd2655f8",
+      "is_opportunity": true,
+      "organization": "TCDD Taşımacılık A.Ş.",
+      "organization_domain": "tcddtasimacilik.gov.tr",
+      "queued_at": "2027-01-01T08:09:44.427911+00:00",
+      "source": "AB İlan",
+      "source_url": "https://ab-ilan.com/tcdd-tasimacilik-222-isci-alimi-yapacak/",
+      "summary_tr": "TCDD Taşımacılık A.Ş., Türkiye genelinde görevlendirilmek üzere 171 tren makinisti ve 51 eski hükümlü daimi işçi alımı yapacaktır. Başvurular İŞKUR üzerinden alınmaktadır.",
+      "title_tr": "TCDD Taşımacılık 222 İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6563,6 +6596,12 @@
       "status": "rejected",
       "title": "Nükleer Düzenleme Kurumu 8 Sözleşmeli Bilişim Personeli Alacak",
       "ts": "2026-11-18T21:54:35.987944+00:00"
+    },
+    "1c84c52ff414": {
+      "reason": "",
+      "status": "queued",
+      "title": "University at Buffalo Baldy Center Araştırma Bursu",
+      "ts": "2027-01-01T08:09:37.022629+00:00"
     },
     "1c97770b971f": {
       "reason": "son başvuru geçti",
@@ -11034,6 +11073,12 @@
       "title": "2027 Chase Leadership Development Program in the USA: Full-Time Analyst Opportunity in Communications at JPMorgan Chase",
       "ts": "2026-11-28T20:54:18.748533+00:00"
     },
+    "b521fd2655f8": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Taşımacılık 222 İşçi Alımı",
+      "ts": "2027-01-01T08:09:44.427928+00:00"
+    },
     "b5363131d08b": {
       "reason": "",
       "status": "queued",
@@ -13167,8 +13212,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "icrc global affairs associate traineeship",
-    "gelir i daresi başkanlığı sözleşmeli tekniker giriş sınavı",
     "rips 2027 yaz staj programı abd",
     "fulbright eğitimde mükemmeliyet ve başarı programı tea",
     "heidelberg laureate forum 2027",
@@ -13566,6 +13609,8 @@
     "tcdd taşımacılık 51 eski hükümlü i şçi alımı",
     "tcdd taşımacılık 171 tren makinisti alımı",
     "expertise france rtia eğitim ve matematik uzmanı danışmanlığı",
-    "sciences po émile boutmy bursu"
+    "sciences po émile boutmy bursu",
+    "university at buffalo baldy center araştırma bursu",
+    "tcdd taşımacılık 222 i şçi alımı"
   ]
 }

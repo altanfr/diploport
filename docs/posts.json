@@ -1,5 +1,25 @@
 [
   {
+    "apply_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "category": "burs",
+    "country_tr": "Belçika",
+    "deadline": "",
+    "fee_required": false,
+    "funding_tr": "Kısmi burs (yıllık 5.375€ veya 10.750€ ve harç indirimi)",
+    "highlights_tr": [
+      "Yıllık 5.375€ veya 10.750€ hibe desteği",
+      "EEA öğrenim ücreti statüsü avantajı",
+      "Akademik başarı (GPA 3.5/4) ve İngilizce yeterlilik şartı"
+    ],
+    "id": "ab8df723741c",
+    "image": "images/ab8df723741c.jpg",
+    "organization": "Flemish Ministry of Education and Training",
+    "published_at": "2027-01-01T08:09:47.269130+00:00",
+    "summary_tr": "Flanders ve Brüksel'deki yükseköğretim kurumlarında yüksek lisans eğitimi almak isteyen uluslararası öğrenciler için sunulan kısmi burs programıdır.",
+    "thumb": "images/t/ab8df723741c.jpg",
+    "title_tr": "Master Mind Yüksek Lisans Bursları 2027-2028"
+  },
+  {
     "apply_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=7-tgTbUab0Smf0oTy_2viliKb3qFcnxGnspihfNKaHBUODJCSDI0TVYwR04xMVROTERYRjNPN083Ry4u&route=shorturl",
     "category": "gonulluluk",
     "country_tr": "Portekiz ve Kuzey Makedonya",
