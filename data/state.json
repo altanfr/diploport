@@ -775,7 +775,14 @@
     "kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
     "cyber.harvard.edu/apply/jobs/48?apptracker_id=3",
     "swe.org/apply-for-a-swe-scholarship",
-    "youthall.com/tr/Shell/strategy-department-long-term-intern_1355"
+    "youthall.com/tr/Shell/strategy-department-long-term-intern_1355",
+    "youthall.com/tr/Shell/yeni-enerjiler-uzun-donemli-stajyer_1356",
+    "kariyerkapisi.gov.tr/IlanDetay?i=eed1c3f8-43dd-477d-855c-6f6df55e0e2c",
+    "iese.edu",
+    "kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
+    "kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
+    "expertise-france.gestmax.fr/16972/1/rtia-foundational-learning-and-numeracy-thematic-expert-h-f/en_US",
+    "sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship"
   ],
   "outbox": [
     {
@@ -1494,39 +1501,6 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
-    "3836a3ff6af1": {
-      "apply_link_id": 1,
-      "apply_url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
-      "category": "burs",
-      "country_tr": "Birleşik Krallık",
-      "deadline": "2027-03-19",
-      "eligibility_evidence": "Applicants must be international students and have overseas student status for fee-paying purposes.",
-      "fee_required": false,
-      "funding_tr": "Kısmi burs (öğrenim ücreti indirimi)",
-      "highlights_tr": [
-        "Lisans ve lisansüstü programlar için",
-        "Öğrenim ücreti indirimi sağlar",
-        "Uluslararası öğrencilere açık"
-      ],
-      "id": "3836a3ff6af1",
-      "image_queries": [
-        "University of Bristol campus",
-        "United Kingdom university students",
-        "students walking campus"
-      ],
-      "is_opportunity": true,
-      "message_id": 370,
-      "organization": "University of Bristol",
-      "organization_domain": "bristol.ac.uk",
-      "queued_at": "2026-12-24T18:43:40.548960+00:00",
-      "source": "Opportunities Circle",
-      "source_url": "https://www.opportunitiescircle.com/think-big-scholarships-in-uk/",
-      "summary_tr": "University of Bristol, uluslararası lisans ve lisansüstü öğrencileri için 2027 akademik yılına yönelik Think Big burs programı başvurularını kabul etmektedir.",
-      "title_tr": "University of Bristol Think Big Bursları 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
-    },
     "4175b18f3f8c": {
       "apply_link_id": 1,
       "apply_url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
@@ -1697,6 +1671,39 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
       "visual_kind": "institution"
     },
+    "63ca90baf05a": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "category": "burs",
+      "country_tr": "Fransa",
+      "deadline": "2027-01-13",
+      "eligibility_evidence": "The scholarship is intended to make a Sciences Po education more accessible to talented students whose family tax residence is outside the European Union.",
+      "fee_required": false,
+      "funding_tr": "Kısmi veya tam öğrenim ücreti muafiyeti",
+      "highlights_tr": [
+        "Lisans ve yüksek lisans için geçerli",
+        "Akademik başarıya dayalı burs",
+        "Öğrenim ücreti muafiyeti sağlar"
+      ],
+      "id": "63ca90baf05a",
+      "image_queries": [
+        "Sciences Po Paris campus",
+        "France university students",
+        "students walking campus"
+      ],
+      "is_opportunity": true,
+      "message_id": 454,
+      "organization": "Sciences Po",
+      "organization_domain": "sciencespo.fr",
+      "queued_at": "2027-01-01T00:25:41.560415+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+      "summary_tr": "Sciences Po, Avrupa Birliği dışından gelen başarılı lisans ve yüksek lisans öğrencilerine yönelik, öğrenim ücreti muafiyeti sağlayan merit tabanlı Émile Boutmy burs programı başvurularını kabul etmektedir.",
+      "title_tr": "Sciences Po Émile Boutmy Bursu",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "visual_kind": "institution"
+    },
     "673eb49167dd": {
       "apply_link_id": 4,
       "apply_url": "https://futurehouse.smapply.us/",
@@ -1753,34 +1760,6 @@
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "İlanların bazılarının sadece Vietnam vatandaşlarına açık olduğu belirtilmiş, diğerleri için ise milliyet kısıtlaması olup olmadığı net değildir.",
       "visual_kind": "institution"
-    },
-    "84bd72314d38": {
-      "apply_link_id": 2,
-      "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJq4E2hfjwaIpuZDmfhPhpMgjaCRU1ZDOM5wih7I0cqDQbtA/viewform",
-      "category": "egitim",
-      "country_tr": "İsviçre",
-      "deadline": "2027-01-06",
-      "eligibility_evidence": "The programme offers an opportunity for young people from diverse backgrounds to engage in learning, dialogue, and discussions in an international environment connected to the work of the United Nations.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "20-26 yaş aralığı",
-        "İleri düzey İngilizce şartı",
-        "5-15 Temmuz 2027 tarihleri arasında"
-      ],
-      "id": "84bd72314d38",
-      "is_opportunity": true,
-      "message_id": 371,
-      "organization": "Quaker United Nations Office",
-      "organization_domain": "quno.org",
-      "queued_at": "2026-12-24T18:43:53.254774+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
-      "summary_tr": "İsviçre'de gerçekleşecek olan Quaker United Nations Summer School, 20-26 yaş arası gençlere uluslararası ilişkiler ve Birleşmiş Milletler çalışmaları üzerine eğitim ve diyalog imkanı sunuyor.",
-      "title_tr": "Quaker United Nations Summer School 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "visual_kind": "scene"
     },
     "8622cc8d56ac": {
       "apply_link_id": 2,
@@ -1901,6 +1880,34 @@
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
     },
+    "c554b1006e98": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.iese.edu/",
+      "category": "egitim",
+      "country_tr": "Çok ülkeli",
+      "deadline": "",
+      "eligibility_evidence": "International applicants should investigate the relevant immigration and study requirements.",
+      "fee_required": true,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "MBA, yüksek lisans ve doktora seçenekleri",
+        "ABD, Brezilya, İspanya ve Almanya'da kampüsler",
+        "Uluslararası öğrenci kabulü"
+      ],
+      "id": "c554b1006e98",
+      "is_opportunity": true,
+      "message_id": 452,
+      "organization": "IESE Business School",
+      "organization_domain": "iese.edu",
+      "queued_at": "2027-01-01T00:25:10.892675+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+      "summary_tr": "IESE Business School; MBA, yüksek lisans, doktora ve yönetici eğitimi alanlarında New York, São Paulo, Madrid, Barselona ve Münih kampüslerinde çeşitli akademik programlar sunmaktadır.",
+      "title_tr": "IESE Business School Lisansüstü ve Yönetici Eğitim Programları",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
+      "visual_kind": "institution"
+    },
     "ca0dbbf9cccb": {
       "apply_link_id": 1,
       "apply_url": "https://www.theearthprize.org/onboarding",
@@ -1929,39 +1936,6 @@
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
-    },
-    "d0dbccdbfda6": {
-      "apply_link_id": 3,
-      "apply_url": "https://bluedot.org/programs/deep-field",
-      "category": "burs",
-      "country_tr": "ABD",
-      "deadline": "2027-01-24",
-      "eligibility_evidence": "The programme is intended for people from a wide range of academic, professional and personal backgrounds who have decided to pursue work that helps make AI go well.",
-      "fee_required": false,
-      "funding_tr": "Tam burs, uçuşlar, konaklama, yemek ve 10.000$ burs",
-      "highlights_tr": [
-        "8 haftalık yoğun yüz yüze eğitim",
-        "Ulaşım, konaklama ve yemek masrafları karşılanır",
-        "10.000$ hazırlık süreci bursu"
-      ],
-      "id": "d0dbccdbfda6",
-      "image_queries": [
-        "San Francisco campus",
-        "USA university students",
-        "students studying together"
-      ],
-      "is_opportunity": true,
-      "message_id": 369,
-      "organization": "BlueDot Impact",
-      "organization_domain": "bluedot.org",
-      "queued_at": "2026-12-24T18:43:33.099730+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
-      "summary_tr": "BlueDot Impact tarafından düzenlenen, yapay zeka güvenliği alanında kariyer yapmak isteyenler için San Francisco'da gerçekleşecek 8 haftalık tam kapsamlı ve tam destekli bir fellowship programıdır.",
-      "title_tr": "BlueDot Impact Deep Field Fellowship 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
-      "visual_kind": "scene"
     },
     "d5adcddcb33a": {
       "apply_link_id": 1,
@@ -2025,6 +1999,34 @@
       "source_url": "https://www.opportunitiescircle.com/heilongjiang-university-csc-scholarship/",
       "summary_tr": "Heilongjiang Üniversitesi, Çin Hükümeti Bursu (CSC) kapsamında uluslararası öğrencilere yüksek lisans ve doktora düzeyinde tam burslu eğitim imkanı sunmaktadır.",
       "title_tr": "Heilongjiang University CSC Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "visual_kind": "institution"
+    },
+    "dbbc50944c99": {
+      "apply_link_id": 3,
+      "apply_url": "https://expertise-france.gestmax.fr/16972/1/rtia-foundational-learning-and-numeracy-thematic-expert-h-f/en_US",
+      "category": "is",
+      "country_tr": "Afrika",
+      "deadline": "2027-01-10",
+      "eligibility_evidence": "The opportunity requires a Master’s degree in a relevant discipline, at least 10 years of relevant professional experience, strong technical expertise and excellent command of English and French.",
+      "fee_required": false,
+      "funding_tr": "Ücretli danışmanlık sözleşmesi",
+      "highlights_tr": [
+        "10 yıl mesleki deneyim şartı",
+        "İngilizce ve Fransızca yetkinliği",
+        "Uzaktan çalışma ve saha görevleri"
+      ],
+      "id": "dbbc50944c99",
+      "is_opportunity": true,
+      "message_id": 453,
+      "organization": "Expertise France",
+      "organization_domain": "expertisefrance.fr",
+      "queued_at": "2027-01-01T00:25:35.114295+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+      "summary_tr": "Expertise France, Afrika'daki öğretmen eğitimi ve eğitim politikalarını desteklemek üzere 12 aylık, kısmi zamanlı ve uluslararası bir danışmanlık pozisyonu için uzman arıyor.",
+      "title_tr": "Expertise France RTIA Eğitim ve Matematik Uzmanı Danışmanlığı",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
       "visual_kind": "institution"
@@ -2391,86 +2393,6 @@
     }
   ],
   "queue": [
-    {
-      "apply_link_id": 1,
-      "apply_url": "https://tbae.tubitak.gov.tr/astronomy-data-analysis-school/",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2027-01-07",
-      "eligibility_evidence": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu’nun (TÜBİTAK) Astronomi Veri Analizi Kış Okulu 2027 Yılı başvuruları başladı.",
-      "fee_required": false,
-      "funding_tr": "Belirtilmemiş",
-      "highlights_tr": [
-        "Yüksek lisans ve doktora öğrencilerine öncelik",
-        "Gebze'de yüz yüze veya Zoom üzerinden çevrim içi",
-        "18-22 Ocak 2027 tarihleri arasında 5 gün"
-      ],
-      "id": "2bca4f91d176",
-      "is_opportunity": true,
-      "organization": "TÜBİTAK Temel Bilimler Araştırma Enstitüsü",
-      "organization_domain": "tbae.tubitak.gov.tr",
-      "queued_at": "2026-12-17T22:46:51.313706+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/tubitak-astronomi-veri-analizi-kis-okulu-2027-yili-basvurulari-acildi/",
-      "summary_tr": "TÜBİTAK TBAE tarafından düzenlenen Astronomi Veri Analizi Kış Okulu, astronomi verilerinin analizi ve yorumlanması üzerine 5 günlük teorik ve uygulamalı eğitim sunuyor. Yüz yüze ve çevrim içi katılım seçenekleri mevcuttur.",
-      "title_tr": "TÜBİTAK Astronomi Veri Analizi Kış Okulu 2027",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "KPSS puanı ile merkezi yerleştirme"
-      ],
-      "icon": "landmark",
-      "id": "55cbf38bb8ba",
-      "is_opportunity": true,
-      "organization": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-      "organization_domain": "dhmi.gov.tr",
-      "queued_at": "2026-12-17T22:47:07.036480+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
-      "summary_tr": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü tarafından KPSS-2026/2 kapsamında sözleşmeli personel alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
-      "title_tr": "Devlet Hava Meydanları İşletmesi Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kariyer Kapısı üzerinden başvuru",
-        "Sözleşmeli personel statüsü"
-      ],
-      "icon": "landmark",
-      "id": "a51b5c270ad7",
-      "is_opportunity": true,
-      "organization": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-      "organization_domain": "agri.edu.tr",
-      "queued_at": "2026-12-17T22:47:36.769988+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
-      "summary_tr": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü tarafından Kariyer Kapısı üzerinden sözleşmeli personel alımı yapılacaktır.",
-      "title_tr": "Ağrı İbrahim Çeçen Üniversitesi Sözleşmeli Personel Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
     {
       "apply_link_id": 1,
       "apply_url": "https://webportalapp.com/sp/login/2027_stgallensymposium_globalideascompetition",
@@ -3444,34 +3366,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://wto.wd103.myworkdayjobs.com/en-US/External/job/CWR/Intern_JR104610",
-      "category": "staj",
-      "country_tr": "İsviçre",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Applications are open to eligible nationals of WTO member states and countries or customs territories engaged in accession negotiations.",
-      "fee_required": false,
-      "funding_tr": "Günlük 60 CHF ödenek",
-      "highlights_tr": [
-        "Lisansüstü öğrencileri ve yeni mezunlar için",
-        "6 ay süreli tam zamanlı staj",
-        "Minimum 21 yaş şartı"
-      ],
-      "id": "9737df841226",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "World Trade Organization (WTO)",
-      "organization_domain": "wto.org",
-      "queued_at": "2026-12-22T21:58:19.795875+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/",
-      "summary_tr": "Dünya Ticaret Örgütü (WTO), Cenevre'deki Etik, Risk ve Uyum Ofisi'nde lisansüstü öğrencileri ve yeni mezunlar için 6 aylık ücretli staj imkanı sunuyor.",
-      "title_tr": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
-      "turkey_eligible": "yes",
-      "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://www.emailmeform.com/builder/form/q88i8b1e7n2Ah51Fzdo8",
       "category": "staj",
       "country_tr": "Online",
@@ -3522,31 +3416,6 @@
       "title_tr": "AAIF Ambassador Program 2027",
       "turkey_eligible": "yes",
       "unclear_reason_tr": "",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_url": "https://www.youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15/",
-      "category": "egitim",
-      "country_tr": "Türkiye",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "18-29 yaş arası kadınlara özel",
-        "6 haftalık çevrim içi program",
-        "Kariyer ve mülakat hazırlık desteği"
-      ],
-      "id": "8d4fcd3f5429",
-      "is_opportunity": true,
-      "organization": "BinYaprak",
-      "organization_domain": "binyaprak.com",
-      "queued_at": "2026-12-23T09:52:13.919895+00:00",
-      "source": "Youthall",
-      "source_url": "https://www.youthall.com/tr/turkishwin/is-arama-kiz-kardeslik-cemberleri_15/",
-      "summary_tr": "BinYaprak tarafından düzenlenen bu çevrim içi program, Gaziantep, Adıyaman ve Hatay'da yaşayan 18-29 yaş arası genç kadınlara kariyer rehberliği ve iş arama desteği sunmaktadır.",
-      "title_tr": "BinYaprak İş Arama Kız Kardeşlik Çemberleri",
-      "turkey_eligible": "yes",
       "visual_kind": "institution"
     },
     {
@@ -4884,32 +4753,6 @@
     },
     {
       "apply_link_id": 1,
-      "apply_url": "https://genclikcalismalari.org/ilan/almanca-konusma-kulubu-a1-a2-10/",
-      "category": "egitim",
-      "country_tr": "Online",
-      "deadline": "2026-12-31",
-      "eligibility_evidence": "Kaynak Türkiye merkezli (AB İlan)",
-      "fee_required": false,
-      "funding_tr": "Ücretsiz",
-      "highlights_tr": [
-        "15-30 yaş arası gençler için",
-        "A1-A2 Almanca seviyesi gereklidir",
-        "Ocak ayında 5 oturum şeklinde"
-      ],
-      "id": "e69e54b35584",
-      "is_opportunity": true,
-      "organization": "Pi Gençlik Derneği",
-      "organization_domain": "genclikcalismalari.org",
-      "queued_at": "2026-12-29T10:49:51.925150+00:00",
-      "source": "AB İlan",
-      "source_url": "https://ab-ilan.com/pi-genclik-derneginden-ucretsiz-almanca-konusma-kulubu/",
-      "summary_tr": "Pi Gençlik Derneği tarafından 15-30 yaş arası gençler için düzenlenen, A1-A2 seviyesinde Almanca konuşma pratiği yapma imkanı sunan ücretsiz çevrim içi etkinlik.",
-      "title_tr": "Pi Gençlik Derneği Ücretsiz Almanca Konuşma Kulübü",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
-      "apply_link_id": 1,
       "apply_url": "https://www.eui.eu/en/public/educational-programmes",
       "category": "burs",
       "country_tr": "İtalya",
@@ -5754,6 +5597,112 @@
       "title_tr": "Shell & Turcas Strateji Departmanı Uzun Dönem Stajyer",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://www.youthall.com/tr/Shell/yeni-enerjiler-uzun-donemli-stajyer_1356/",
+      "category": "staj",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "eligibility_evidence": "Kaynak Türkiye merkezli (Youthall)",
+      "fee_required": false,
+      "funding_tr": "Belirtilmemiş",
+      "highlights_tr": [
+        "Uzun dönemli staj programı",
+        "Saha ve ofis operasyonlarına destek",
+        "IT ve proje yönetimi süreçleri"
+      ],
+      "id": "10bcfa46930f",
+      "is_opportunity": true,
+      "organization": "Trugo",
+      "organization_domain": "trugo.com.tr",
+      "queued_at": "2027-01-01T00:24:48.568288+00:00",
+      "source": "Youthall",
+      "source_url": "https://www.youthall.com/tr/Shell/yeni-enerjiler-uzun-donemli-stajyer_1356/",
+      "summary_tr": "Trugo bünyesinde ağ işletim sözleşmeleri, saha operasyonları, faturalandırma süreçleri ve IT geliştirme projelerinde destek verecek uzun dönemli stajyer aranıyor.",
+      "title_tr": "Trugo Uzun Dönemli Stajyer",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=eed1c3f8-43dd-477d-855c-6f6df55e0e2c",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sözleşmeli personel statüsü"
+      ],
+      "icon": "landmark",
+      "id": "52d850db69de",
+      "is_opportunity": true,
+      "organization": "İZMİR DEMOKRASİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "organization_domain": "idu.edu.tr",
+      "queued_at": "2027-01-01T00:25:03.731432+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=eed1c3f8-43dd-477d-855c-6f6df55e0e2c",
+      "summary_tr": "İzmir Demokrasi Üniversitesi Rektörlüğü tarafından Kariyer Kapısı üzerinden sözleşmeli personel alımı yapılacaktır.",
+      "title_tr": "İzmir Demokrasi Üniversitesi Sözleşmeli Personel Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Eski hükümlü statüsünde alım",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Türkiye Cumhuriyeti vatandaşlarına özel"
+      ],
+      "icon": "landmark",
+      "id": "ca884d8ea184",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "tcddtasimacilik.gov.tr",
+      "queued_at": "2027-01-01T00:25:17.006511+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
+      "summary_tr": "TCDD Taşımacılık Genel Müdürlüğü bünyesinde 51 eski hükümlü işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "TCDD Taşımacılık 51 Eski Hükümlü İşçi Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
+      "category": "is",
+      "country_tr": "Türkiye",
+      "deadline": "",
+      "detail_missing": true,
+      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
+      "fee_required": false,
+      "funding_tr": "Maaşlı",
+      "highlights_tr": [
+        "Türkiye Cumhuriyeti vatandaşlarına açık",
+        "Kariyer Kapısı üzerinden başvuru",
+        "Sürekli işçi statüsünde alım"
+      ],
+      "icon": "landmark",
+      "id": "e9264258a814",
+      "is_opportunity": true,
+      "organization": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
+      "organization_domain": "tcddtasimacilik.gov.tr",
+      "queued_at": "2027-01-01T00:25:28.612105+00:00",
+      "source": "Kariyer Kapısı",
+      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
+      "summary_tr": "TCDD Taşımacılık Genel Müdürlüğü bünyesinde görevlendirilmek üzere 171 tren makinisti işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet girişi ile gerçekleştirilmektedir.",
+      "title_tr": "TCDD Taşımacılık 171 Tren Makinisti Alımı",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
     }
   ],
   "seen": {
@@ -6278,6 +6227,12 @@
       "status": "rejected",
       "title": "Friends of Pakistan Fellowship 2027: Apply for a Seven-Day Leadership and Social Impact Scaling Programme in Pakistan",
       "ts": "2026-11-26T09:28:44.203241+00:00"
+    },
+    "10bcfa46930f": {
+      "reason": "",
+      "status": "queued",
+      "title": "Trugo Uzun Dönemli Stajyer",
+      "ts": "2027-01-01T00:24:48.568308+00:00"
     },
     "1105e45c1d83": {
       "reason": "bekleme süresi doldu",
@@ -6999,6 +6954,12 @@
       "title": "Gates Foundation AI Fellows Program 2027",
       "ts": "2026-11-03T09:28:26.017236+00:00"
     },
+    "2ab41a014d45": {
+      "reason": "Türkiye'ye kapalı: Applicants must be based in and familiar with Europe",
+      "status": "rejected",
+      "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Dev",
+      "ts": "2027-01-01T00:24:42.191956+00:00"
+    },
     "2b1ede9e6f61": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -7048,10 +7009,10 @@
       "ts": "2026-11-13T22:34:34.616043+00:00"
     },
     "2bca4f91d176": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "TÜBİTAK Astronomi Veri Analizi Kış Okulu 2027",
-      "ts": "2026-12-17T22:46:51.313724+00:00"
+      "ts": "2027-01-01T00:24:20.211991+00:00"
     },
     "2c28fbf07cad": {
       "reason": "son başvuru geçti",
@@ -7426,10 +7387,10 @@
       "ts": "2026-12-08T13:07:47.114580+00:00"
     },
     "3836a3ff6af1": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Think Big Scholarships 2027 at University of Bristol | Study in UK",
-      "ts": "2026-12-24T18:43:40.548977+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "University of Bristol Think Big Bursları 2027",
+      "ts": "2027-01-01T00:24:20.212262+00:00"
     },
     "3850da9928a8": {
       "reason": "",
@@ -7989,6 +7950,12 @@
       "title": "British Council English Language Assistants Programme 2027–2028: Paid Teaching Opportunities Abroad",
       "ts": "2026-12-23T22:51:59.173853+00:00"
     },
+    "49a74d9553e6": {
+      "reason": "Türkiye'ye kapalı: However, applicants should carefully consider the eligibility requirements because the programme is specifically restric",
+      "status": "rejected",
+      "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Pr",
+      "ts": "2027-01-01T00:25:22.343508+00:00"
+    },
     "49bd515fd3d4": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8265,6 +8232,12 @@
       "title": "Brooklyn College New York'ta Eğitim Webinarı",
       "ts": "2026-12-06T10:17:20.574069+00:00"
     },
+    "52d850db69de": {
+      "reason": "",
+      "status": "queued",
+      "title": "İzmir Demokrasi Üniversitesi Sözleşmeli Personel Alımı",
+      "ts": "2027-01-01T00:25:03.731454+00:00"
+    },
     "52ff6e17902d": {
       "reason": "bekleme süresi doldu",
       "status": "expired",
@@ -8338,10 +8311,10 @@
       "ts": "2026-12-15T12:38:42.602099+00:00"
     },
     "55cbf38bb8ba": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Devlet Hava Meydanları İşletmesi Sözleşmeli Personel Alımı",
-      "ts": "2026-12-17T22:47:07.036497+00:00"
+      "ts": "2027-01-01T00:24:20.212003+00:00"
     },
     "55e94a2a13bb": {
       "reason": "",
@@ -8786,6 +8759,12 @@
       "status": "queued",
       "title": "University of St Andrews Blue Carbon Yaz Kursu 2027",
       "ts": "2026-12-28T18:57:02.033549+00:00"
+    },
+    "63ca90baf05a": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
+      "status": "pending",
+      "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Stu",
+      "ts": "2027-01-01T00:25:41.560433+00:00"
     },
     "63cb7dfd1d1b": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -9676,10 +9655,10 @@
       "ts": "2026-12-16T17:57:55.568804+00:00"
     },
     "84bd72314d38": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
-      "status": "pending",
-      "title": "Quaker United Nations Summer School 2027 in Switzerland: Applications Now Open for Young People Aged 20–26",
-      "ts": "2026-12-24T18:43:53.254791+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "Quaker United Nations Summer School 2027",
+      "ts": "2027-01-01T00:24:20.212278+00:00"
     },
     "84c0b5d3ce3b": {
       "reason": "Türkiye'ye kapalı: However, eligibility is restricted to students currently enrolled in a Columbia University degree programme during the c",
@@ -9964,10 +9943,10 @@
       "ts": "2026-12-16T06:31:01.355485+00:00"
     },
     "8d4fcd3f5429": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "BinYaprak İş Arama Kız Kardeşlik Çemberleri",
-      "ts": "2026-12-23T09:52:13.919921+00:00"
+      "ts": "2027-01-01T00:24:20.212073+00:00"
     },
     "8d6585902d2b": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -10228,10 +10207,10 @@
       "ts": "2026-12-03T18:10:36.337031+00:00"
     },
     "9737df841226": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "WTO Etik, Risk ve Uyum Ofisi Staj Programı 2027",
-      "ts": "2026-12-22T21:58:19.795890+00:00"
+      "ts": "2027-01-01T00:24:20.212060+00:00"
     },
     "97396eb614d1": {
       "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
@@ -10582,10 +10561,10 @@
       "ts": "2026-11-21T01:28:27.540848+00:00"
     },
     "a51b5c270ad7": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "Ağrı İbrahim Çeçen Üniversitesi Sözleşmeli Personel Alımı",
-      "ts": "2026-12-17T22:47:36.770005+00:00"
+      "ts": "2027-01-01T00:24:20.212009+00:00"
     },
     "a52c02979e31": {
       "reason": "bekleme süresi doldu",
@@ -11385,6 +11364,12 @@
       "title": "Yunanistan, Selanik: Kısa Dönem ESC Projesi",
       "ts": "2026-12-27T20:38:54.574326+00:00"
     },
+    "c11cee646a23": {
+      "reason": "Türkiye'ye kapalı: Applicants must come from Sub-Saharan Africa.",
+      "status": "rejected",
+      "title": "Ashinaga Africa Initiative (AAI): Fully Funded International Leadership and University Scholarship Programme for Young A",
+      "ts": "2027-01-01T00:25:46.928474+00:00"
+    },
     "c12623df0df7": {
       "reason": "",
       "status": "queued",
@@ -11492,6 +11477,12 @@
       "status": "rejected",
       "title": "KOSGEB Yeşil Sanayi Destek Programı İlan Edildi",
       "ts": "2026-11-17T13:16:24.805539+00:00"
+    },
+    "c554b1006e98": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor. Katılım ücreti var.",
+      "status": "pending",
+      "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campu",
+      "ts": "2027-01-01T00:25:10.892694+00:00"
     },
     "c574c90175db": {
       "reason": "Türkiye'ye kapalı: Target applicants: Primarily nationals of European Union Member States",
@@ -11630,6 +11621,12 @@
       "status": "expired",
       "title": "University of Notre Dame Sürdürülebilir Kalkınma Doktora Bursu",
       "ts": "2026-11-27T21:15:29.873488+00:00"
+    },
+    "ca884d8ea184": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Taşımacılık 51 Eski Hükümlü İşçi Alımı",
+      "ts": "2027-01-01T00:25:17.006533+00:00"
     },
     "caa345c5486f": {
       "reason": "bekleme süresi doldu",
@@ -11800,10 +11797,10 @@
       "ts": "2026-11-08T15:07:02.750037+00:00"
     },
     "d0dbccdbfda6": {
-      "reason": "Model 'uygun' dedi ama kanıt cümlesi sayfada doğrulanamadı.",
-      "status": "pending",
-      "title": "BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipend, Flights an",
-      "ts": "2026-12-24T18:43:33.099747+00:00"
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
+      "title": "BlueDot Impact Deep Field Fellowship 2027",
+      "ts": "2027-01-01T00:24:20.212289+00:00"
     },
     "d133f69a3c88": {
       "reason": "tekrar (başka kaynakta zaten işlendi)",
@@ -12116,6 +12113,12 @@
       "status": "queued",
       "title": "TİKA Uzman Yardımcılığı Giriş Sınavı",
       "ts": "2026-12-31T02:35:44.264117+00:00"
+    },
+    "dbbc50944c99": {
+      "reason": "Model 'uygun' dedi ama kanıt cümlesi kimlerin başvurabileceğinden söz etmiyor.",
+      "status": "pending",
+      "title": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027: Apply for a 12-Month International Educat",
+      "ts": "2027-01-01T00:25:35.114314+00:00"
     },
     "dbc179fb2253": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
@@ -12466,10 +12469,10 @@
       "ts": "2026-11-17T03:48:11.043779+00:00"
     },
     "e69e54b35584": {
-      "reason": "",
-      "status": "queued",
+      "reason": "son başvuru geçti",
+      "status": "expired",
       "title": "Pi Gençlik Derneği Ücretsiz Almanca Konuşma Kulübü",
-      "ts": "2026-12-29T10:49:51.925171+00:00"
+      "ts": "2027-01-01T00:24:20.212187+00:00"
     },
     "e70ecf10ffad": {
       "reason": "bekleme süresi doldu",
@@ -12542,6 +12545,12 @@
       "status": "queued",
       "title": "T.C. Sağlık Bakanlığı Sürekli İşçi Alımı",
       "ts": "2026-12-22T08:47:44.603715+00:00"
+    },
+    "e9264258a814": {
+      "reason": "",
+      "status": "queued",
+      "title": "TCDD Taşımacılık 171 Tren Makinisti Alımı",
+      "ts": "2027-01-01T00:25:28.612124+00:00"
     },
     "e9a754959642": {
       "reason": "bekleme süresi doldu",
@@ -13158,13 +13167,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "gelir i daresi başkanlığı sözleşmeli destek personeli alımı",
-    "volt europa avrupa parlamentosu staj programı",
-    "boston university presidential lisans bursu",
-    "avustralya çanakkale konsolosluğu anzak günü çalışma fırsatı",
-    "gelir i daresi başkanlığı sözleşmeli şoför alımı",
-    "rocket up 2027 kadın girişimciler i çin avrupa pazarına açılma",
-    "gelir i daresi başkanlığı sözleşmeli koruma ve güvenlik görevlisi",
     "icrc global affairs associate traineeship",
     "gelir i daresi başkanlığı sözleşmeli tekniker giriş sınavı",
     "rips 2027 yaz staj programı abd",
@@ -13557,6 +13559,13 @@
     "güney ege kalkınma ajansı geka personel alımı",
     "harvard berkman klein center 2027 2028 araştırma bursu",
     "society of women engineers swe 2027 burs programı",
-    "shell turcas strateji departmanı uzun dönem stajyer"
+    "shell turcas strateji departmanı uzun dönem stajyer",
+    "trugo uzun dönemli stajyer",
+    "i zmir demokrasi üniversitesi sözleşmeli personel alımı",
+    "iese business school lisansüstü ve yönetici eğitim programları",
+    "tcdd taşımacılık 51 eski hükümlü i şçi alımı",
+    "tcdd taşımacılık 171 tren makinisti alımı",
+    "expertise france rtia eğitim ve matematik uzmanı danışmanlığı",
+    "sciences po émile boutmy bursu"
   ]
 }
