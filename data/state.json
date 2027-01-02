@@ -793,7 +793,8 @@
     "builder.aws.com/content/3ITldzpQS7bvgVN01IkU2rFJn1o/applications-are-open-become-an-aws-student-builder-group-leader",
     "lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship",
     "jobs.smartrecruiters.com/CERN/744000166231714-administrative-student-programme-2027-2",
-    "forms.osv.llc/fellowship-2027"
+    "forms.osv.llc/fellowship-2027",
+    "kent.ac.uk/scholarships/search/FNADMBAFLE01"
   ],
   "outbox": [
     {
@@ -1355,6 +1356,16 @@
       "source": "AB İlan",
       "title": "Engellilik STK'ları için İklim Müzakereleri Kapasite Geliştirme Çalışması",
       "ts": "2027-01-01T17:20:18.662399+00:00"
+    },
+    {
+      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+      "attempts": 0,
+      "caption": "Kültür ve Turizm Bakanlığı 15 Sürekli İşçi Alımı\n\nKültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı bünyesinde istihdam edilmek üzere 15 sürekli işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.\n\n- Türkiye Cumhuriyeti vatandaşlarına açık\n- Kapadokya Alan Başkanlığı bünyesinde\n- Kariyer Kapısı üzerinden başvuru\n\nBaşvuru: https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79\nTüm fırsatlar: https://diploport.dev/#d8ced5eaf4ef\n\n#diploport #fırsat #türkgençler #işilanı #kariyer #yeniMezun",
+      "id": "d8ced5eaf4ef",
+      "photo_query": "logo: Kültür ve Turizm Bakanlığı (Türkiye) (Vikipedi (tr))",
+      "source": "Kariyer Kapısı",
+      "title": "Kültür ve Turizm Bakanlığı 15 Sürekli İşçi Alımı",
+      "ts": "2027-01-02T13:31:57.479053+00:00"
     }
   ],
   "pending": {
@@ -1847,6 +1858,34 @@
       "title_tr": "UNICEF Vietnam İş ve Danışmanlık Fırsatları",
       "turkey_eligible": "unclear",
       "unclear_reason_tr": "İlanların bazılarının sadece Vietnam vatandaşlarına açık olduğu belirtilmiş, diğerleri için ise milliyet kısıtlaması olup olmadığı net değildir.",
+      "visual_kind": "institution"
+    },
+    "7e3de06fb182": {
+      "apply_link_id": 1,
+      "apply_url": "https://www.kent.ac.uk/scholarships/search/FNADMBAFLE01",
+      "category": "burs",
+      "country_tr": "Birleşik Krallık",
+      "deadline": "2027-07-20",
+      "eligibility_evidence": "Applicants from the United Kingdom and other countries can apply.",
+      "fee_required": true,
+      "funding_tr": "Eğitim ücretinde %40 indirim",
+      "highlights_tr": [
+        "MBA programı için %40 eğitim ücreti indirimi",
+        "Liderlik potansiyeli ve akademik başarı şartı",
+        "İki adet burs kontenjanı mevcuttur"
+      ],
+      "id": "7e3de06fb182",
+      "is_opportunity": true,
+      "message_id": 467,
+      "organization": "University of Kent",
+      "organization_domain": "kent.ac.uk",
+      "queued_at": "2027-01-02T13:31:48.783104+00:00",
+      "source": "Opportunities Circle",
+      "source_url": "https://www.opportunitiescircle.com/kent-mba-future-leader-scholarship/",
+      "summary_tr": "University of Kent tarafından sunulan bu burs, MBA programına kabul alan ve liderlik potansiyeli sergileyen uluslararası öğrencilere eğitim ücretlerinde %40 indirim sağlar.",
+      "title_tr": "Kent MBA Future Leader Bursu 2027",
+      "turkey_eligible": "yes",
+      "unclear_reason_tr": "Katılım ücreti var.",
       "visual_kind": "institution"
     },
     "8622cc8d56ac": {
@@ -2454,33 +2493,6 @@
   ],
   "queue": [
     {
-      "apply_link_id": 2,
-      "apply_url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261903&srcLinkedIn=",
-      "category": "is",
-      "country_tr": "Belçika",
-      "deadline": "2027-01-20",
-      "eligibility_evidence": "The recruitment exercise is open to candidates from NATO member countries and covers different types of employment contracts, including established positions and project-based appointments.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı pozisyon",
-      "highlights_tr": [
-        "NATO üyesi ülke vatandaşlığı şartı",
-        "Brüksel'de tam zamanlı çalışma",
-        "İdari ve operasyonel destek rolleri"
-      ],
-      "id": "3da5263a2090",
-      "image_queries": [],
-      "is_opportunity": true,
-      "organization": "North Atlantic Treaty Organization",
-      "organization_domain": "nato.int",
-      "queued_at": "2026-12-19T06:08:29.640881+00:00",
-      "source": "Opportunities For Youth",
-      "source_url": "https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/",
-      "summary_tr": "NATO, Brüksel'deki merkezinde görevlendirilmek üzere idari, finansal ve proje destek alanlarında asistanlar arıyor. Başvurular, NATO üyesi ülke vatandaşlarına açıktır.",
-      "title_tr": "NATO İdari ve Program Destek Asistanı Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
-    },
-    {
       "apply_link_id": 1,
       "apply_url": "https://youth.europa.eu/solidarity/opportunity/55632_en",
       "category": "gonulluluk",
@@ -2595,33 +2607,6 @@
       "title_tr": "Cambridge Amgen Scholars Programı 2027",
       "turkey_eligible": "yes",
       "visual_kind": "scene"
-    },
-    {
-      "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
-      "category": "is",
-      "country_tr": "Türkiye",
-      "deadline": "",
-      "detail_missing": true,
-      "eligibility_evidence": "ilan Türkiye Cumhuriyeti vatandaşlarına yöneliktir.",
-      "fee_required": false,
-      "funding_tr": "Maaşlı",
-      "highlights_tr": [
-        "Türkiye Cumhuriyeti vatandaşlarına açık",
-        "Kapadokya Alan Başkanlığı bünyesinde",
-        "Kariyer Kapısı üzerinden başvuru"
-      ],
-      "icon": "landmark",
-      "id": "d8ced5eaf4ef",
-      "is_opportunity": true,
-      "organization": "KÜLTÜR VE TURİZM BAKANLIĞI",
-      "organization_domain": "ktb.gov.tr",
-      "queued_at": "2026-12-20T22:19:35.984724+00:00",
-      "source": "Kariyer Kapısı",
-      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
-      "summary_tr": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı bünyesinde istihdam edilmek üzere 15 sürekli işçi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden e-Devlet aracılığıyla gerçekleştirilecektir.",
-      "title_tr": "Kültür ve Turizm Bakanlığı 15 Sürekli İşçi Alımı",
-      "turkey_eligible": "yes",
-      "visual_kind": "institution"
     },
     {
       "apply_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
@@ -7469,10 +7454,10 @@
       "ts": "2026-11-13T22:34:34.616242+00:00"
     },
     "3da5263a2090": {
-      "reason": "",
-      "status": "queued",
+      "reason": "bekleme süresi doldu",
+      "status": "expired",
       "title": "NATO İdari ve Program Destek Asistanı Alımı",
-      "ts": "2026-12-19T06:08:29.640904+00:00"
+      "ts": "2027-01-02T13:31:27.382423+00:00"
     },
     "3e25bf52264e": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -9381,6 +9366,12 @@
       "status": "expired",
       "title": "IEP Ambassador Program: Barış İnşası ve Toplumsal Etki Eğitimi",
       "ts": "2026-12-17T22:46:14.248982+00:00"
+    },
+    "7e3de06fb182": {
+      "reason": "Katılım ücreti var.",
+      "status": "pending",
+      "title": "Kent MBA Future Leader Scholarship 2027 in UK",
+      "ts": "2027-01-02T13:31:48.783124+00:00"
     },
     "7e63e7f1d9fa": {
       "reason": "fırsat değil (haber/liste/reklam)",
@@ -12622,6 +12613,12 @@
       "title": "Morgan Stanley Tayvan Staj Programı 2027",
       "ts": "2026-12-23T17:13:43.107138+00:00"
     },
+    "ed4633f8be60": {
+      "reason": "Türkiye'ye kapalı: Pakistani, Lithuanian, Latvian, Cypriot, Croatian, and Turkish nationals cannot be considered because the ceiling define",
+      "status": "rejected",
+      "title": "CERN Technical Student Program 2027 in Switzerland | Fully Funded",
+      "ts": "2027-01-02T13:31:54.410559+00:00"
+    },
     "ed5d9ceae165": {
       "reason": "resmî başvuru linki bulunamadı (model link seçmedi; sayfada 0 aday link)",
       "status": "rejected",
@@ -13141,7 +13138,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "i spanya'da erasmus eğitim kursu guriezo",
     "hollanda ankara büyükelçiliği kıdemli ekonomi politikaları danışmanı",
     "law ai yaz araştırma bursu 2027 cambridge birleşik krallık",
     "equality now uzaktan çalışma fırsatları",
@@ -13540,6 +13536,7 @@
     "aws student builder group liderleri programı 2027",
     "lancaster university lisansüstü uluslararası bölgesel bursu 2027",
     "cern i dari öğrenci programı 2027",
-    "o'shaughnessy fellowships grants 2027"
+    "o'shaughnessy fellowships grants 2027",
+    "kent mba future leader bursu 2027"
   ]
 }
