@@ -792,7 +792,8 @@
     "careers.swire.com/en/faq?q=swire-summer-internship-programme-1",
     "builder.aws.com/content/3ITldzpQS7bvgVN01IkU2rFJn1o/applications-are-open-become-an-aws-student-builder-group-leader",
     "lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship",
-    "jobs.smartrecruiters.com/CERN/744000166231714-administrative-student-programme-2027-2"
+    "jobs.smartrecruiters.com/CERN/744000166231714-administrative-student-programme-2027-2",
+    "forms.osv.llc/fellowship-2027"
   ],
   "outbox": [
     {
@@ -5576,6 +5577,32 @@
       "source_url": "https://www.opportunitiescircle.com/lancaster-postgraduate-international-regional-scholarship/",
       "summary_tr": "Lancaster Üniversitesi, Türkiye dahil 12 ülkeden seçilen öğrencilere tam zamanlı yüksek lisans programları için 10.000 £ tutarında öğrenim ücreti indirimi sağlayan bir burs programı sunmaktadır.",
       "title_tr": "Lancaster University Lisansüstü Uluslararası Bölgesel Bursu 2027",
+      "turkey_eligible": "yes",
+      "visual_kind": "institution"
+    },
+    {
+      "apply_link_id": 1,
+      "apply_url": "https://forms.osv.llc/fellowship-2027",
+      "category": "hibe",
+      "country_tr": "Online",
+      "deadline": "2027-02-15",
+      "eligibility_evidence": "Eligibility: anyone worldwide, from any nationality, background or discipline",
+      "fee_required": false,
+      "funding_tr": "100.000$ veya en az 10.000$ hibe",
+      "highlights_tr": [
+        "Dünya çapında herkese açık",
+        "12 ay süreli uzaktan çalışma",
+        "Hisse payı alınmıyor"
+      ],
+      "id": "f733685dc653",
+      "is_opportunity": true,
+      "organization": "O’Shaughnessy Ventures",
+      "organization_domain": "osvfellowship.com",
+      "queued_at": "2027-01-02T05:57:50.770882+00:00",
+      "source": "Opportunities For Youth",
+      "source_url": "https://opportunitiesforyouth.org/2027/01/02/call-for-applications-oshaughnessy-fellowships-2024receive-100000-grant-and-awards/",
+      "summary_tr": "Bilim, teknoloji, sanat ve insanlık adına yenilikçi projeler geliştiren bireylere yönelik, dünya çapında açık, hisse payı talep etmeyen 12 aylık bir destek programıdır.",
+      "title_tr": "O’Shaughnessy Fellowships & Grants 2027",
       "turkey_eligible": "yes",
       "visual_kind": "institution"
     }
@@ -12835,6 +12862,12 @@
       "title": "Deakin Vice-Chancellor’s International Scholarship 2027",
       "ts": "2026-11-19T21:27:26.709075+00:00"
     },
+    "f733685dc653": {
+      "reason": "",
+      "status": "queued",
+      "title": "O’Shaughnessy Fellowships & Grants 2027",
+      "ts": "2027-01-02T05:57:50.770903+00:00"
+    },
     "f7e55d791ed2": {
       "reason": "Türkiye'ye kapalı: Small and medium-sized enterprises (SMEs) in the Philippines and Indonesia working in climate-related sectors have an op",
       "status": "rejected",
@@ -13108,7 +13141,6 @@
   },
   "tg_offset": 85657187,
   "titles": [
-    "one future conference i sviçre 2027",
     "i spanya'da erasmus eğitim kursu guriezo",
     "hollanda ankara büyükelçiliği kıdemli ekonomi politikaları danışmanı",
     "law ai yaz araştırma bursu 2027 cambridge birleşik krallık",
@@ -13507,6 +13539,7 @@
     "swire yaz stajı programı 2027 hong kong",
     "aws student builder group liderleri programı 2027",
     "lancaster university lisansüstü uluslararası bölgesel bursu 2027",
-    "cern i dari öğrenci programı 2027"
+    "cern i dari öğrenci programı 2027",
+    "o'shaughnessy fellowships grants 2027"
   ]
 }
